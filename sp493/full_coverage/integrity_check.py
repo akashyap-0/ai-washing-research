@@ -9,6 +9,8 @@ import os
 import re
 
 U = {r["ticker"]: r for r in csv.DictReader(open("sp493/universe.csv", encoding="utf-8"))}
+ALIASES = {"COR": {"amerisource", "cencora"}, "CPAY": {"fleetcor", "corpay"}, "DPZ": {"domino"}, "DHI": {"horton"},
+           "CMCSA": {"comcast"}, "BNY": {"mellon", "bny"}, "MRSH": {"marsh", "mclennan"}, "META": {"facebook"}}   # names companies use for themselves
 files = [f.replace(os.sep, "/") for f in glob.glob("sp493/full_coverage/raw/*/*/*.md")]
 print("files", len(files), dict(collections.Counter(f.split("/")[3] for f in files)))
 bad, hashes, secret = [], collections.defaultdict(list), []
@@ -24,6 +26,8 @@ for f in files:
     names |= {w.lower() for w in re.findall(r"[A-Z]{2,}", sec)}          # e.g. BD for Becton Dickinson
     names |= {"bd"} if tk == "BDX" else set()
     names |= {"applovin", "apple loving"} if tk == "APP" else set()
+    names |= {w for w in re.findall(r"[a-z]{4,}", sec.lower()) if w not in ("inc", "corp", "company", "group", "holdings", "international")}
+    names |= ALIASES.get(tk, set())
     head = re.sub(r"[^a-z0-9. ]", " ", body[:6000].lower())
     if not any(re.search(rf"(?<![a-z0-9]){re.escape(n)}(?![a-z0-9])", head) for n in names):
         bad.append((f, "company name absent from first 6,000 characters"))

@@ -1,0 +1,125 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Dow Inc. spun off from DowDuPont and began regular-way trading on NYSE 2019-04-01 (S&P 500 add date 2019-04-01 per firm brief); 10-K filings from FY2019."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dow/DOW_2023_Q1_official_text.md",
+  "source_publisher": "Dow Inc. IR (S&P Global transcript PDF)",
+  "source_url": "https://s23.q4cdn.com/981382065/files/doc_financials/2023/q1/Dow-Inc-1Q23-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots allows, crawl-delay respected",
+  "searches": [
+   "investors.dow.com FinancialReport.svc GetFinancialReportList year=2023 listed transcript PDF",
+   "web search Dow 2023 Q1 transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dow/DOW_2025_Q1_official_text.md",
+  "source_publisher": "Dow Inc. IR (S&P Global transcript PDF)",
+  "source_url": "https://s23.q4cdn.com/981382065/files/doc_financials/2025/q1/Dow-Inc-_Earnings-Call_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots allows, crawl-delay respected",
+  "searches": [
+   "investors.dow.com FinancialReport.svc GetFinancialReportList year=2025 listed transcript PDF",
+   "web search Dow 2025 Q1 transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dow/DOW_2025_Q2_official_text.md",
+  "source_publisher": "Dow Inc. IR (S&P Global transcript PDF)",
+  "source_url": "https://s23.q4cdn.com/981382065/files/doc_financials/2025/q2/Dow-Inc-Q2-2025-Earnings-Call_Transcript_FINAL_.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots allows, crawl-delay respected",
+  "searches": [
+   "investors.dow.com FinancialReport.svc GetFinancialReportList year=2025 listed transcript PDF",
+   "web search Dow 2025 Q2 transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dow/DOW_2025_Q3_official_text.md",
+  "source_publisher": "Dow Inc. IR (S&P Global transcript PDF)",
+  "source_url": "https://s23.q4cdn.com/981382065/files/doc_financials/2025/q3/Dow-Inc-Q3-2025-Earnings-Call_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots allows, crawl-delay respected",
+  "searches": [
+   "investors.dow.com FinancialReport.svc GetFinancialReportList year=2025 listed transcript PDF",
+   "web search Dow 2025 Q3 transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dow/DOW_2025_Q4_official_text.md",
+  "source_publisher": "Dow Inc. IR (S&P Global transcript PDF)",
+  "source_url": "https://s23.q4cdn.com/981382065/files/doc_financials/2025/q4/Dow-Inc-_4Q25-Earnings-Call_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots allows, crawl-delay respected",
+  "searches": [
+   "investors.dow.com FinancialReport.svc GetFinancialReportList year=2025 listed transcript PDF",
+   "web search Dow 2025 Q4 transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dow/DOW_2026_Q1_official_text.md",
+  "source_publisher": "Dow Inc. IR (S&P Global transcript PDF)",
+  "source_url": "https://s23.q4cdn.com/981382065/files/doc_financials/2026/q1/Dow-Inc-_Earnings-Call_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots allows, crawl-delay respected",
+  "searches": [
+   "investors.dow.com FinancialReport.svc GetFinancialReportList year=2026 listed transcript PDF",
+   "web search Dow 2026 Q1 transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dow/DOW_2026_Q2_official_text.md",
+  "source_publisher": "Dow Inc. IR (S&P Global transcript PDF)",
+  "source_url": "https://s23.q4cdn.com/981382065/files/doc_financials/2026/q2/Dow-Inc-_2Q26_Earnings-Call_Final.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots allows, crawl-delay respected",
+  "searches": [
+   "investors.dow.com FinancialReport.svc GetFinancialReportList year=2026 listed transcript PDF",
+   "web search Dow 2026 Q2 transcript"
+  ]
+ }
+]

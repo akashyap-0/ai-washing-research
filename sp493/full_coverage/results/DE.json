@@ -1,0 +1,330 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Deere & Company (CIK 315189) has been NYSE-listed for decades and was added to the S&P 500 in 1957; investor.deere.com lists earnings calls back to 2015."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY21_Q2",
+  "call_date": "2021-05-21",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY21_Q2_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2021/q2/2Q_2021_Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY21_Q3",
+  "call_date": "2021-08-20",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY21_Q3_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2021/08/3Q_2021_Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2022-02-18",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY22_Q1_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2022/02/DE-1Q22-Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-05-20",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY22_Q2_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2022/DE-2Q22-Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-08-19",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY22_Q3_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2022/08/DE-3Q22-Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-11-23",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY22_Q4_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2022/12/DE-4Q22-Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-02-17",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY23_Q1_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2023/02/de-1q23-earnings-call-transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-05-19",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY23_Q2_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2023/q2/CORRECTED-TRANSCRIPT_-Deere-Co-DE-US-Q2-2023-Earnings-Call-19-May-2023-10_00-AM-ET.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-08-18",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY23_Q3_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2023/q3/corrected-transcript_-deere-co-de-us-q3-2023-earnings-call-18-august-2023-10_00-am-et.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-11-22",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY23_Q4_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2023/q4/CORRECTED-TRANSCRIPT_-Deere-Co-DE-US-Q4-2023-Earnings-Call-22-November-2023-10_00-AM-ET.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-05-16",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY24_Q2_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2024/05/corrected-transcript_-deere-co-de-us-q2-2024-earnings-call-16-may-2024-10_00-am-et.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-08-15",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY24_Q3_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2024/q3/de-corrected-transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-05-15",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY25_Q2_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2025/q2/CORRECTED-TRANSCRIPT_-Deere-Co-DE-US-Q2-2025-Earnings-Call-15-May-2025-10_00-AM-ET-1.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-08-14",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY25_Q3_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2025/q3/CORRECTED-TRANSCRIPT_-Deere-Co-DE-US-Q3-2025-Earnings-Call-14-August-2025-10_00-AM-ET_UPDATE.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-11-26",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY25_Q4_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2025/q4/DE-4Q-Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-19",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY26_Q1_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2026/q1/DE-1Q26-Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-05-21",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY26_Q2_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2026/q2/DE-2Q26-Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-08-20",
+  "file": "sp493/full_coverage/raw/official_text/de/DE_FY26_Q3_official_text.md",
+  "source_url": "https://s22.q4cdn.com/253594569/files/doc_financials/2026/q3/DE-3Q26-Earnings-Call-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "source_publisher": "Deere & Company Investor Relations (FactSet CallStreet corrected transcript PDF)",
+  "audio_url": "",
+  "tos_note": "official IR PDF; robots.txt allows crawling (Crawl-delay 10s respected)",
+  "searches": [
+   "investor.deere.com/feed/Event.svc/GetEventList: event list with Transcript attachment found",
+   "downloaded transcript PDF from s22.q4cdn.com, pdftotext, first lines name Deere & Co."
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-02-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/de/DE_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DE/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (/tos) bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on reading a free public page; single page fetched",
+  "searches": [
+   "investor.deere.com event list: Transcript PDF for 2024-02-15 is image-only scan with no text layer (no OCR tool available)",
+   "marketscreener.com transcript page: body truncated/gated (subscribe), not used",
+   "roic.ai transcript page: full text, ~10.5k words, speakers match call"
+  ]
+ }
+]

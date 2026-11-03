@@ -1,0 +1,114 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "DLR added to S&P 500 on 2016-05-18; NYSE-listed since 2004 IPO; SEC filer CIK 0001297996"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dlr/DLR_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-24-digital-realty-trust-inc-stock",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "curl investor.digitalrealty.com -> 403 Access Denied (Akamai), not bypassed",
+   "web search: Digital Realty Q1 2025 / Q1 2026 / Q2 2026 earnings call transcript -> MarketBeat, roic.ai, Insider Monkey, AlphaStreet found",
+   "fetched MarketBeat earnings report page for the date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dlr/DLR_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-24-digital-realty-trust-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "curl investor.digitalrealty.com -> 403 Access Denied (Akamai), not bypassed",
+   "web search: Digital Realty Q1 2025 / Q1 2026 / Q2 2026 earnings call transcript -> MarketBeat, roic.ai, Insider Monkey, AlphaStreet found",
+   "fetched MarketBeat earnings report page for the date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dlr/DLR_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-23-digital-realty-trust-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "curl investor.digitalrealty.com -> 403 Access Denied (Akamai), not bypassed",
+   "web search: Digital Realty Q1 2025 / Q1 2026 / Q2 2026 earnings call transcript -> MarketBeat, roic.ai, Insider Monkey, AlphaStreet found",
+   "fetched MarketBeat earnings report page for the date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dlr/DLR_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-5-digital-realty-trust-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "curl investor.digitalrealty.com -> 403 Access Denied (Akamai), not bypassed",
+   "web search: Digital Realty Q1 2025 / Q1 2026 / Q2 2026 earnings call transcript -> MarketBeat, roic.ai, Insider Monkey, AlphaStreet found",
+   "fetched MarketBeat earnings report page for the date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dlr/DLR_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-23-digital-realty-trust-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "curl investor.digitalrealty.com -> 403 Access Denied (Akamai), not bypassed",
+   "web search: Digital Realty Q1 2025 / Q1 2026 / Q2 2026 earnings call transcript -> MarketBeat, roic.ai, Insider Monkey, AlphaStreet found",
+   "fetched MarketBeat earnings report page for the date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dlr/DLR_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-23-digital-realty-trust-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "curl investor.digitalrealty.com -> 403 Access Denied (Akamai), not bypassed",
+   "web search: Digital Realty Q1 2025 / Q1 2026 / Q2 2026 earnings call transcript -> MarketBeat, roic.ai, Insider Monkey, AlphaStreet found",
+   "fetched MarketBeat earnings report page for the date"
+  ]
+ }
+]

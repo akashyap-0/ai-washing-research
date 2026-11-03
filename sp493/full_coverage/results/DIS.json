@@ -1,0 +1,108 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Disney has been listed on NYSE for decades (S&P 500 member since 1976); CIK 0001744489 is the post-2019 registrant."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dis/DIS_FY25_Q2_official_text.md",
+  "source_publisher": "The Walt Disney Company Investor Relations",
+  "source_url": "https://s206.q4cdn.com/979796730/files/doc_events/2025/05/q2-fy25-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF; no secondary sites used",
+  "searches": [
+   "investors.thewaltdisneycompany.com events-and-presentations event page lists transcript PDF",
+   "fetched q4cdn transcript PDF directly; first lines name Disney"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dis/DIS_FY25_Q3_official_text.md",
+  "source_publisher": "The Walt Disney Company Investor Relations",
+  "source_url": "https://s206.q4cdn.com/979796730/files/doc_events/2025/08/q3-fy25-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF; no secondary sites used",
+  "searches": [
+   "investors.thewaltdisneycompany.com events-and-presentations event page lists transcript PDF",
+   "fetched q4cdn transcript PDF directly; first lines name Disney"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-11-13",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dis/DIS_FY25_Q4_official_text.md",
+  "source_publisher": "The Walt Disney Company Investor Relations",
+  "source_url": "https://s206.q4cdn.com/979796730/files/doc_events/2025/11/q4-fy25-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF; no secondary sites used",
+  "searches": [
+   "investors.thewaltdisneycompany.com events-and-presentations event page lists transcript PDF",
+   "fetched q4cdn transcript PDF directly; first lines name Disney"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dis/DIS_FY26_Q1_official_text.md",
+  "source_publisher": "The Walt Disney Company Investor Relations",
+  "source_url": "https://s206.q4cdn.com/979796730/files/doc_events/2026/Feb/02/q1-fy26-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF; no secondary sites used",
+  "searches": [
+   "investors.thewaltdisneycompany.com events-and-presentations event page lists transcript PDF",
+   "fetched q4cdn transcript PDF directly; first lines name Disney"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dis/DIS_FY26_Q2_official_text.md",
+  "source_publisher": "The Walt Disney Company Investor Relations",
+  "source_url": "https://s206.q4cdn.com/979796730/files/doc_events/2026/May/06/q2-fy26-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF; no secondary sites used",
+  "searches": [
+   "investors.thewaltdisneycompany.com events-and-presentations event page lists transcript PDF",
+   "fetched q4cdn transcript PDF directly; first lines name Disney"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dis/DIS_FY26_Q3_official_text.md",
+  "source_publisher": "The Walt Disney Company Investor Relations",
+  "source_url": "https://s206.q4cdn.com/979796730/files/doc_events/2026/Aug/05/q3-fy26-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF; no secondary sites used",
+  "searches": [
+   "investors.thewaltdisneycompany.com events-and-presentations event page lists transcript PDF",
+   "fetched q4cdn transcript PDF directly; first lines name Disney"
+  ]
+ }
+]

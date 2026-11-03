@@ -1,0 +1,327 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Copart IPO'd on Nasdaq in 1994; S&P 500 member since 2018-07-02 per universe file; CIK 0000900075 files 10-K/10-Q well before 2021."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-11-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2023-year/1-quarter -> 200, full prepared remarks and Q&A, call date 2022-11-17"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-02-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2023-year/2-quarter -> 200, full prepared remarks and Q&A, call date 2023-02-21"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-05-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2023-year/3-quarter -> 200, full prepared remarks and Q&A, call date 2023-05-17"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-09-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2023-year/4-quarter -> 200, full prepared remarks and Q&A, call date 2023-09-14"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-11-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2024-year/1-quarter -> 200, full prepared remarks and Q&A, call date 2023-11-16"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-02-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2024-year/2-quarter -> 200, full prepared remarks and Q&A, call date 2024-02-22"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-05-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2024-year/3-quarter -> 200, full prepared remarks and Q&A, call date 2024-05-16"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-09-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2024-year/4-quarter -> 200, full prepared remarks and Q&A, call date 2024-09-04"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-11-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2025-year/1-quarter -> 200, full prepared remarks and Q&A, call date 2024-11-21"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-02-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2025-year/2-quarter -> 200, full prepared remarks and Q&A, call date 2025-02-20"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-05-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2025-year/3-quarter -> 200, full prepared remarks and Q&A, call date 2025-05-22"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-09-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2025-year/4-quarter -> 200, full prepared remarks and Q&A, call date 2025-09-04"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-11-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2026-year/1-quarter -> 200, full prepared remarks and Q&A, call date 2025-11-20"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-02-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2026-year/2-quarter -> 200, full prepared remarks and Q&A, call date 2026-02-19"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-05-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2026-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2026-year/3-quarter -> 200, full prepared remarks and Q&A, call date 2026-05-21"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-09-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2026-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
+  "searches": [
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers -> not used (terms forbid automated access)",
+   "marketbeat.com: transcripts exist; ToS says access only via provided interface, ambiguous; not used since roic.ai covered all slots",
+   "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
+   "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
+   "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2026-year/4-quarter -> 200, full prepared remarks and Q&A, call date 2026-09-10",
+   "NOTE: source text contains a stray non-transcript line ('default_api:view_file{...audio.mp3...}') at the start of the first Operator turn; left unedited per rules, flag for review"
+  ]
+ }
+]

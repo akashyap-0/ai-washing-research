@@ -1,0 +1,177 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "DoorDash IPO on NYSE 2020-12-09 (ticker DASH, later moved to Nasdaq); IR event list shows Q4 2020 earnings call on 2021-02-25 as first call; Fool Q1-Q3 2021 already held."
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dash/DASH_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/DASH-1Q24-transcript",
+  "audio_url": "https://events.q4inc.com/attendee/740758760",
+  "tos_note": "Terms of Use (transcripts.platformaeronaut.com/terms-of-use) say only lawful use and informational purposes; no ban on automated access or copying; robots.txt allows /transcripts/. Site provenance of transcript text is not stated (see notes).",
+  "searches": [
+   "ir.doordash.com events-and-presentations (JS-loaded, empty archive); feed/Event.svc/GetEventList lists all calls, no transcript attachments, webcast links only (events.q4inc.com)",
+   "ir.doordash.com robots.txt: Crawl-delay 10, Allow /",
+   "web search: DoorDash Q1 2024 earnings call transcript -> Seeking Alpha, MarketBeat, GuruFocus, Insider Monkey, Yahoo, fintool, equibles, platformaeronaut",
+   "insidermonkey.com: full text login-gated, not used",
+   "platformaeronaut.com page fetched: full transcript with Q&A",
+   "Opening operator remarks are truncated at the start in the source (page begins mid-operator introduction)."
+  ],
+  "notes": "IR webcast URL is q4inc event page; openness not verified."
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dash/DASH_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/DASH-4Q24-transcript",
+  "audio_url": "https://events.q4inc.com/attendee/946196420",
+  "tos_note": "Terms of Use (transcripts.platformaeronaut.com/terms-of-use) say only lawful use and informational purposes; no ban on automated access or copying; robots.txt allows /transcripts/. Site provenance of transcript text is not stated (see notes).",
+  "searches": [
+   "ir.doordash.com events-and-presentations (JS-loaded, empty archive); feed/Event.svc/GetEventList lists all calls, no transcript attachments, webcast links only (events.q4inc.com)",
+   "ir.doordash.com robots.txt: Crawl-delay 10, Allow /",
+   "web search: DoorDash Q4 2024 earnings call transcript -> Seeking Alpha, MarketBeat, GuruFocus, Insider Monkey, Yahoo, fintool, equibles, platformaeronaut",
+   "insidermonkey.com: full text login-gated, not used",
+   "platformaeronaut.com page fetched: full transcript with Q&A"
+  ],
+  "notes": "IR webcast URL is q4inc event page; openness not verified."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dash/DASH_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/DASH-1Q25-transcript",
+  "audio_url": "https://events.q4inc.com/attendee/618706799",
+  "tos_note": "Terms of Use (transcripts.platformaeronaut.com/terms-of-use) say only lawful use and informational purposes; no ban on automated access or copying; robots.txt allows /transcripts/. Site provenance of transcript text is not stated (see notes).",
+  "searches": [
+   "ir.doordash.com events-and-presentations (JS-loaded, empty archive); feed/Event.svc/GetEventList lists all calls, no transcript attachments, webcast links only (events.q4inc.com)",
+   "ir.doordash.com robots.txt: Crawl-delay 10, Allow /",
+   "web search: DoorDash Q1 2025 earnings call transcript -> Seeking Alpha, MarketBeat, GuruFocus, Insider Monkey, Yahoo, fintool, equibles, platformaeronaut",
+   "insidermonkey.com: full text login-gated, not used",
+   "platformaeronaut.com page fetched: full transcript with Q&A",
+   "Source page metadata dates the call 2025-05-07 (UTC); DoorDash IR event list gives 2025-05-06."
+  ],
+  "notes": "IR webcast URL is q4inc event page; openness not verified."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dash/DASH_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/DASH-2Q25-transcript",
+  "audio_url": "https://events.q4inc.com/attendee/609590771",
+  "tos_note": "Terms of Use (transcripts.platformaeronaut.com/terms-of-use) say only lawful use and informational purposes; no ban on automated access or copying; robots.txt allows /transcripts/. Site provenance of transcript text is not stated (see notes).",
+  "searches": [
+   "ir.doordash.com events-and-presentations (JS-loaded, empty archive); feed/Event.svc/GetEventList lists all calls, no transcript attachments, webcast links only (events.q4inc.com)",
+   "ir.doordash.com robots.txt: Crawl-delay 10, Allow /",
+   "web search: DoorDash Q2 2025 earnings call transcript -> Seeking Alpha, MarketBeat, GuruFocus, Insider Monkey, Yahoo, fintool, equibles, platformaeronaut",
+   "insidermonkey.com: full text login-gated, not used",
+   "platformaeronaut.com page fetched: full transcript with Q&A",
+   "Opening operator remarks are truncated at the start in the source (page begins mid-operator introduction)."
+  ],
+  "notes": "IR webcast URL is q4inc event page; openness not verified."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dash/DASH_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/DASH-3Q25-transcript",
+  "audio_url": "https://events.q4inc.com/attendee/489027440",
+  "tos_note": "Terms of Use (transcripts.platformaeronaut.com/terms-of-use) say only lawful use and informational purposes; no ban on automated access or copying; robots.txt allows /transcripts/. Site provenance of transcript text is not stated (see notes).",
+  "searches": [
+   "ir.doordash.com events-and-presentations (JS-loaded, empty archive); feed/Event.svc/GetEventList lists all calls, no transcript attachments, webcast links only (events.q4inc.com)",
+   "ir.doordash.com robots.txt: Crawl-delay 10, Allow /",
+   "web search: DoorDash Q3 2025 earnings call transcript -> Seeking Alpha, MarketBeat, GuruFocus, Insider Monkey, Yahoo, fintool, equibles, platformaeronaut",
+   "insidermonkey.com: full text login-gated, not used",
+   "platformaeronaut.com page fetched: full transcript with Q&A"
+  ],
+  "notes": "IR webcast URL is q4inc event page; openness not verified."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dash/DASH_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/DASH-4Q25-transcript",
+  "audio_url": "https://events.q4inc.com/attendee/553685716",
+  "tos_note": "Terms of Use (transcripts.platformaeronaut.com/terms-of-use) say only lawful use and informational purposes; no ban on automated access or copying; robots.txt allows /transcripts/. Site provenance of transcript text is not stated (see notes).",
+  "searches": [
+   "ir.doordash.com events-and-presentations (JS-loaded, empty archive); feed/Event.svc/GetEventList lists all calls, no transcript attachments, webcast links only (events.q4inc.com)",
+   "ir.doordash.com robots.txt: Crawl-delay 10, Allow /",
+   "web search: DoorDash Q4 2025 earnings call transcript -> Seeking Alpha, MarketBeat, GuruFocus, Insider Monkey, Yahoo, fintool, equibles, platformaeronaut",
+   "insidermonkey.com: full text login-gated, not used",
+   "platformaeronaut.com page fetched: full transcript with Q&A"
+  ],
+  "notes": "IR webcast URL is q4inc event page; openness not verified."
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dash/DASH_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/DASH-1Q26-transcript",
+  "audio_url": "https://events.q4inc.com/attendee/117675103",
+  "tos_note": "Terms of Use (transcripts.platformaeronaut.com/terms-of-use) say only lawful use and informational purposes; no ban on automated access or copying; robots.txt allows /transcripts/. Site provenance of transcript text is not stated (see notes).",
+  "searches": [
+   "ir.doordash.com events-and-presentations (JS-loaded, empty archive); feed/Event.svc/GetEventList lists all calls, no transcript attachments, webcast links only (events.q4inc.com)",
+   "ir.doordash.com robots.txt: Crawl-delay 10, Allow /",
+   "web search: DoorDash Q1 2026 earnings call transcript -> Seeking Alpha, MarketBeat, GuruFocus, Insider Monkey, Yahoo, fintool, equibles, platformaeronaut",
+   "insidermonkey.com: full text login-gated, not used",
+   "platformaeronaut.com page fetched: full transcript with Q&A"
+  ],
+  "notes": "IR webcast URL is q4inc event page; openness not verified."
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dash/DASH_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/DASH-2Q26-transcript",
+  "audio_url": "https://events.q4inc.com/attendee/208215885",
+  "tos_note": "Terms of Use (transcripts.platformaeronaut.com/terms-of-use) say only lawful use and informational purposes; no ban on automated access or copying; robots.txt allows /transcripts/. Site provenance of transcript text is not stated (see notes).",
+  "searches": [
+   "ir.doordash.com events-and-presentations (JS-loaded, empty archive); feed/Event.svc/GetEventList lists all calls, no transcript attachments, webcast links only (events.q4inc.com)",
+   "ir.doordash.com robots.txt: Crawl-delay 10, Allow /",
+   "web search: DoorDash Q2 2026 earnings call transcript -> Seeking Alpha, MarketBeat, GuruFocus, Insider Monkey, Yahoo, fintool, equibles, platformaeronaut",
+   "insidermonkey.com: full text login-gated, not used",
+   "platformaeronaut.com page fetched: full transcript with Q&A"
+  ],
+  "notes": "IR webcast URL is q4inc event page; openness not verified."
+ }
+]

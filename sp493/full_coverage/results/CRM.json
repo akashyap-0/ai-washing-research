@@ -1,0 +1,114 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Salesforce IPO June 2004 (NYSE: CRM); added to S&P 500 2008-09-15 per universe.csv"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-05-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/crm/CRM_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-28-salesforcecom-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (marketbeat.com/terms) bars resale/commercial reproduction and modification of Services; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.salesforce.com financials and events pages: no transcript links; robots Crawl-delay 10 respected",
+   "Q4 Event.svc GetEventList on investor.salesforce.com returned empty list",
+   "web search: Salesforce earnings call transcript FY26_Q1 -> marketbeat.com page with full Quartr transcript, fetched"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-09-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/crm/CRM_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-9-3-salesforcecom-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (marketbeat.com/terms) bars resale/commercial reproduction and modification of Services; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.salesforce.com financials and events pages: no transcript links; robots Crawl-delay 10 respected",
+   "Q4 Event.svc GetEventList on investor.salesforce.com returned empty list",
+   "web search: Salesforce earnings call transcript FY26_Q2 -> marketbeat.com page with full Quartr transcript, fetched"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2025-12-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/crm/CRM_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-12-3-salesforcecom-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (marketbeat.com/terms) bars resale/commercial reproduction and modification of Services; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.salesforce.com financials and events pages: no transcript links; robots Crawl-delay 10 respected",
+   "Q4 Event.svc GetEventList on investor.salesforce.com returned empty list",
+   "web search: Salesforce earnings call transcript FY26_Q3 -> marketbeat.com page with full Quartr transcript, fetched"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-02-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/crm/CRM_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-25-salesforcecom-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (marketbeat.com/terms) bars resale/commercial reproduction and modification of Services; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.salesforce.com financials and events pages: no transcript links; robots Crawl-delay 10 respected",
+   "Q4 Event.svc GetEventList on investor.salesforce.com returned empty list",
+   "web search: Salesforce earnings call transcript FY26_Q4 -> marketbeat.com page with full Quartr transcript, fetched"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-05-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/crm/CRM_FY27_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-27-salesforcecom-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (marketbeat.com/terms) bars resale/commercial reproduction and modification of Services; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.salesforce.com financials and events pages: no transcript links; robots Crawl-delay 10 respected",
+   "Q4 Event.svc GetEventList on investor.salesforce.com returned empty list",
+   "web search: Salesforce earnings call transcript FY27_Q1 -> marketbeat.com page with full Quartr transcript, fetched"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q2",
+  "call_date": "2026-08-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/crm/CRM_FY27_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-26-salesforcecom-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (marketbeat.com/terms) bars resale/commercial reproduction and modification of Services; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.salesforce.com financials and events pages: no transcript links; robots Crawl-delay 10 respected",
+   "Q4 Event.svc GetEventList on investor.salesforce.com returned empty list",
+   "web search: Salesforce earnings call transcript FY27_Q2 -> marketbeat.com page with full Quartr transcript, fetched"
+  ]
+ }
+]

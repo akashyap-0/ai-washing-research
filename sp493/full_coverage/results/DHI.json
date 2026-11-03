@@ -1,0 +1,133 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "D.R. Horton listed on NYSE in 1992; S&P 500 member since 2005-06-22 (universe file)"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-04-20",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "insidermonkey.com terms forbid automated access/copying; seekingalpha not used; marketbeat/alphastreet not fetched",
+  "searches": [
+   "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
+   "guessed dhi-qN-fy-YYYY-earnings-call-transcript.pdf -> 404",
+   "web search: transcripts found only on Seeking Alpha, Insider Monkey, MarketBeat, AlphaStreet, aol/Fool mirror: none located in search",
+   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-04-17",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "insidermonkey.com terms forbid automated access/copying; seekingalpha not used; marketbeat/alphastreet not fetched",
+  "searches": [
+   "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
+   "guessed dhi-qN-fy-YYYY-earnings-call-transcript.pdf -> 404",
+   "web search: transcripts found only on Seeking Alpha, Insider Monkey, MarketBeat, AlphaStreet, aol/Fool mirror: SA, Insider Monkey, AlphaStreet",
+   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-07-22",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "insidermonkey.com terms forbid automated access/copying; seekingalpha not used; marketbeat/alphastreet not fetched",
+  "searches": [
+   "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
+   "guessed dhi-qN-fy-YYYY-earnings-call-transcript.pdf -> 404",
+   "web search: transcripts found only on Seeking Alpha, Insider Monkey, MarketBeat, AlphaStreet, aol/Fool mirror: SA, MarketBeat, itiger",
+   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-10-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "insidermonkey.com terms forbid automated access/copying; seekingalpha not used; marketbeat/alphastreet not fetched",
+  "searches": [
+   "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
+   "guessed dhi-qN-fy-YYYY-earnings-call-transcript.pdf -> 404",
+   "web search: transcripts found only on Seeking Alpha, Insider Monkey, MarketBeat, AlphaStreet, aol/Fool mirror: SA, Insider Monkey, aol(Fool)",
+   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-01-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dhi/DHI_FY26_Q1_official_text.md",
+  "source_publisher": "D.R. Horton IR",
+  "source_url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/reports-and-presentations/dhi-q1-fy-2026-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company PDF; no site terms checked",
+  "searches": [
+   "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
+   "web search found PDF URL / pattern guess confirmed 200"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dhi/DHI_FY26_Q2_official_text.md",
+  "source_publisher": "D.R. Horton IR",
+  "source_url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/reports-and-presentations/dhi-q2-fy-2026-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company PDF; no site terms checked",
+  "searches": [
+   "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
+   "web search found PDF URL / pattern guess confirmed 200"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dhi/DHI_FY26_Q3_official_text.md",
+  "source_publisher": "D.R. Horton IR",
+  "source_url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/reports-and-presentations/d-r-horton-3q26-earnings-call-transcript-7-21-2026.pdf",
+  "audio_url": "",
+  "tos_note": "official company PDF; no site terms checked",
+  "searches": [
+   "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
+   "web search found PDF URL / pattern guess confirmed 200"
+  ]
+ }
+]

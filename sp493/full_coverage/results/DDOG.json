@@ -1,0 +1,138 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Datadog IPO'd on Nasdaq 2019-09-19; CIK 0001561550; 2021 Q1 call already in corpus"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ddog/DDOG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/datadog/earnings-call/fy2025-q1",
+  "audio_url": "",
+  "tos_note": "No terms page found at bullfincher.io (/terms, /terms-of-service, /terms-and-conditions return 404; no footer link); robots.txt lists only a sitemap; terms not found",
+  "searches": [
+   "Datadog IR investors.datadoghq.com: robots.txt and events page return 403 Access Denied to scripted requests (Akamai); not bypassed",
+   "investors.datadoghq.com/static-files (S&P transcripts per web search) and datadog.gcs-web.com static file: 403 via curl and WebFetch",
+   "web search '<quarter> Datadog earnings call transcript': found Seeking Alpha, Insider Monkey, Investing.com, bullfincher, platformaeronaut, statementdog",
+   "insidermonkey.com: terms of use forbid robots/automated retrieval and copying; not used (terms forbid automated access)",
+   "stocklight.com DDOG transcripts page: only links to fool.com (excluded)",
+   "seekingalpha.com not fetched: login/paywall-gated",
+   "bullfincher.io page fy2025-q1 fetched: full operator/prepared remarks/Q&A text, call date 2025-05-06"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ddog/DDOG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/datadog/earnings-call/fy2025-q2",
+  "audio_url": "",
+  "tos_note": "No terms page found at bullfincher.io (/terms, /terms-of-service, /terms-and-conditions return 404; no footer link); robots.txt lists only a sitemap; terms not found",
+  "searches": [
+   "Datadog IR investors.datadoghq.com: robots.txt and events page return 403 Access Denied to scripted requests (Akamai); not bypassed",
+   "investors.datadoghq.com/static-files (S&P transcripts per web search) and datadog.gcs-web.com static file: 403 via curl and WebFetch",
+   "web search '<quarter> Datadog earnings call transcript': found Seeking Alpha, Insider Monkey, Investing.com, bullfincher, platformaeronaut, statementdog",
+   "insidermonkey.com: terms of use forbid robots/automated retrieval and copying; not used (terms forbid automated access)",
+   "stocklight.com DDOG transcripts page: only links to fool.com (excluded)",
+   "seekingalpha.com not fetched: login/paywall-gated",
+   "bullfincher.io page fy2025-q2 fetched: full operator/prepared remarks/Q&A text, call date 2025-08-07"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ddog/DDOG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/datadog/earnings-call/fy2025-q3",
+  "audio_url": "",
+  "tos_note": "No terms page found at bullfincher.io (/terms, /terms-of-service, /terms-and-conditions return 404; no footer link); robots.txt lists only a sitemap; terms not found",
+  "searches": [
+   "Datadog IR investors.datadoghq.com: robots.txt and events page return 403 Access Denied to scripted requests (Akamai); not bypassed",
+   "investors.datadoghq.com/static-files (S&P transcripts per web search) and datadog.gcs-web.com static file: 403 via curl and WebFetch",
+   "web search '<quarter> Datadog earnings call transcript': found Seeking Alpha, Insider Monkey, Investing.com, bullfincher, platformaeronaut, statementdog",
+   "insidermonkey.com: terms of use forbid robots/automated retrieval and copying; not used (terms forbid automated access)",
+   "stocklight.com DDOG transcripts page: only links to fool.com (excluded)",
+   "seekingalpha.com not fetched: login/paywall-gated",
+   "bullfincher.io page fy2025-q3 fetched: full operator/prepared remarks/Q&A text, call date 2025-11-06"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ddog/DDOG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/datadog/earnings-call/fy2025-q4",
+  "audio_url": "",
+  "tos_note": "No terms page found at bullfincher.io (/terms, /terms-of-service, /terms-and-conditions return 404; no footer link); robots.txt lists only a sitemap; terms not found",
+  "searches": [
+   "Datadog IR investors.datadoghq.com: robots.txt and events page return 403 Access Denied to scripted requests (Akamai); not bypassed",
+   "investors.datadoghq.com/static-files (S&P transcripts per web search) and datadog.gcs-web.com static file: 403 via curl and WebFetch",
+   "web search '<quarter> Datadog earnings call transcript': found Seeking Alpha, Insider Monkey, Investing.com, bullfincher, platformaeronaut, statementdog",
+   "insidermonkey.com: terms of use forbid robots/automated retrieval and copying; not used (terms forbid automated access)",
+   "stocklight.com DDOG transcripts page: only links to fool.com (excluded)",
+   "seekingalpha.com not fetched: login/paywall-gated",
+   "bullfincher.io page fy2025-q4 fetched: full operator/prepared remarks/Q&A text, call date 2026-02-10"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ddog/DDOG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/datadog/earnings-call/fy2026-q1",
+  "audio_url": "",
+  "tos_note": "No terms page found at bullfincher.io (/terms, /terms-of-service, /terms-and-conditions return 404; no footer link); robots.txt lists only a sitemap; terms not found",
+  "searches": [
+   "Datadog IR investors.datadoghq.com: robots.txt and events page return 403 Access Denied to scripted requests (Akamai); not bypassed",
+   "investors.datadoghq.com/static-files (S&P transcripts per web search) and datadog.gcs-web.com static file: 403 via curl and WebFetch",
+   "web search '<quarter> Datadog earnings call transcript': found Seeking Alpha, Insider Monkey, Investing.com, bullfincher, platformaeronaut, statementdog",
+   "insidermonkey.com: terms of use forbid robots/automated retrieval and copying; not used (terms forbid automated access)",
+   "stocklight.com DDOG transcripts page: only links to fool.com (excluded)",
+   "seekingalpha.com not fetched: login/paywall-gated",
+   "bullfincher.io page fy2026-q1 fetched: full operator/prepared remarks/Q&A text, call date 2026-05-07"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ddog/DDOG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/datadog/earnings-call/fy2026-q2",
+  "audio_url": "",
+  "tos_note": "No terms page found at bullfincher.io (/terms, /terms-of-service, /terms-and-conditions return 404; no footer link); robots.txt lists only a sitemap; terms not found",
+  "searches": [
+   "Datadog IR investors.datadoghq.com: robots.txt and events page return 403 Access Denied to scripted requests (Akamai); not bypassed",
+   "investors.datadoghq.com/static-files (S&P transcripts per web search) and datadog.gcs-web.com static file: 403 via curl and WebFetch",
+   "web search '<quarter> Datadog earnings call transcript': found Seeking Alpha, Insider Monkey, Investing.com, bullfincher, platformaeronaut, statementdog",
+   "insidermonkey.com: terms of use forbid robots/automated retrieval and copying; not used (terms forbid automated access)",
+   "stocklight.com DDOG transcripts page: only links to fool.com (excluded)",
+   "seekingalpha.com not fetched: login/paywall-gated",
+   "bullfincher.io page fy2026-q2 fetched: full operator/prepared remarks/Q&A text, call date 2026-08-06"
+  ]
+ }
+]

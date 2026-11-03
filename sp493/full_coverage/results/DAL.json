@@ -1,0 +1,125 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Delta Air Lines has traded on NYSE for decades (CIK 0000027904; S&P 500 member since 2013-09-11 per universe file); 10-K/10-Q filings predate 2021."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-13",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dal/DAL_2023_Q1_official_text.md",
+  "source_publisher": "Delta Air Lines IR (FactSet CallStreet)",
+  "source_url": "https://s2.q4cdn.com/181345880/files/doc_financials/2023/q1/CORRECTED-TRANSCRIPT_-Delta-Air-Lines-Inc-DAL-US-Q1-2023-Earnings-Call-13-April-2023-10_00-AM-ET-1-vFinal.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows with crawl-delay 10, respected",
+  "searches": [
+   "https://ir.delta.com/financials/default.aspx: Transcripts section lists corrected transcript PDF for this quarter",
+   "downloaded PDF, first lines name Delta Air Lines, Inc. (DAL)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-09",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dal/DAL_2025_Q1_official_text.md",
+  "source_publisher": "Delta Air Lines IR (FactSet CallStreet)",
+  "source_url": "https://s2.q4cdn.com/181345880/files/doc_earnings/2025/q1/transcript/CORRECTED-TRANSCRIPT_-Delta-Air-Lines-Inc-DAL-US-Q1-2025-Earnings-Call.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows with crawl-delay 10, respected",
+  "searches": [
+   "https://ir.delta.com/financials/default.aspx: Transcripts section lists corrected transcript PDF for this quarter",
+   "downloaded PDF, first lines name Delta Air Lines, Inc. (DAL)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-10",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dal/DAL_2025_Q2_official_text.md",
+  "source_publisher": "Delta Air Lines IR (FactSet CallStreet)",
+  "source_url": "https://s2.q4cdn.com/181345880/files/doc_earnings/2025/q2/transcript/CORRECTED-TRANSCRIPT_-Delta-Air-Lines-Inc-DAL-US-Q2-2025-Earnings-Call.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows with crawl-delay 10, respected",
+  "searches": [
+   "https://ir.delta.com/financials/default.aspx: Transcripts section lists corrected transcript PDF for this quarter",
+   "downloaded PDF, first lines name Delta Air Lines, Inc. (DAL)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-09",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dal/DAL_2025_Q3_official_text.md",
+  "source_publisher": "Delta Air Lines IR (FactSet CallStreet)",
+  "source_url": "https://s2.q4cdn.com/181345880/files/doc_earnings/2025/q3/transcript/CORRECTED-TRANSCRIPT-Delta-Air-Lines-Inc-DAL-US-Q3-2025-Earnings-Call.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows with crawl-delay 10, respected",
+  "searches": [
+   "https://ir.delta.com/financials/default.aspx: Transcripts section lists corrected transcript PDF for this quarter",
+   "downloaded PDF, first lines name Delta Air Lines, Inc. (DAL)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-13",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dal/DAL_2025_Q4_official_text.md",
+  "source_publisher": "Delta Air Lines IR (FactSet CallStreet)",
+  "source_url": "https://s2.q4cdn.com/181345880/files/doc_earnings/2025/q4/transcript/CORRECTED-TRANSCRIPT-Delta-Air-Lines-Inc-DAL-US-Q4-2025-Earnings-Call.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows with crawl-delay 10, respected",
+  "searches": [
+   "https://ir.delta.com/financials/default.aspx: Transcripts section lists corrected transcript PDF for this quarter",
+   "downloaded PDF, first lines name Delta Air Lines, Inc. (DAL)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dal/DAL_2026_Q1_official_text.md",
+  "source_publisher": "Delta Air Lines IR (FactSet CallStreet)",
+  "source_url": "https://s2.q4cdn.com/181345880/files/doc_financials/2026/q1/CORRECTED-TRANSCRIPT_-Delta-Air-Lines-Inc-DAL-US-Q1-2026-Earnings-Call-8-April-2026-10_00-AM-ET-2.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows with crawl-delay 10, respected",
+  "searches": [
+   "https://ir.delta.com/financials/default.aspx: Transcripts section lists corrected transcript PDF for this quarter",
+   "downloaded PDF, first lines name Delta Air Lines, Inc. (DAL)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-10",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dal/DAL_2026_Q2_official_text.md",
+  "source_publisher": "Delta Air Lines IR (FactSet CallStreet)",
+  "source_url": "https://s2.q4cdn.com/181345880/files/doc_events/2026/July/CORRECTED-TRANSCRIPT_-Delta-Air-Lines-Inc-DAL-US-Q2-2026-Earnings-Call-10-July-2026-10_00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows with crawl-delay 10, respected",
+  "searches": [
+   "https://ir.delta.com/financials/default.aspx: Transcripts section lists corrected transcript PDF for this quarter",
+   "downloaded PDF, first lines name Delta Air Lines, Inc. (DAL)"
+  ]
+ }
+]

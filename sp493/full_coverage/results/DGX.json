@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Quest Diagnostics (NYSE: DGX) listed since 1996 (spun off from Corning); S&P 500 member since 2002-12-12 per universe file; SEC CIK 0001022079 with filings long before 2021."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-3-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_financials/2021/q4/Prepared-comments-for-the-website-Q4-2021-ds-hb.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2022-2-3-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-21-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_financials/2022/q1/Prepared-comments-for-the-website-Q1-2022-ds_hb.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2022-4-21-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-21-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_financials/2022/q2/Prepared-comments-for-the-website-Q2-2022-ds-hb.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2022-7-21-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-20-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_financials/2022/q3/ds-prepared-comments-for-website-Q3.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2022-10-20-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-2-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_financials/2022/q4/ds_hb-prepared-comments-for-website-Q4.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2023-2-2-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-27-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_financials/2023/q1/prepared-comments-for-website-Q1-2023-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2023-4-27-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-26-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2023/q2/transcript/prepared-comments-for-website-Q2-2023-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2023-7-26-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-24-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2023/q3/transcript/prepared-comments-for-website-Q3-2023-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2023-10-24-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-1-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2023/q4/transcript/prepared-comments-for-website-Q4-2023-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2024-2-1-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-23-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2024/q1/transcript/prepared-comments-for-website-Q1-2024-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2024-4-23-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-23-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2024/q2/transcript/prepared-comments-for-website-Q2-2024-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2024-7-23-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/transcripts/110934/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2024/q3/transcript/prepared-comments-for-website-Q3-2024-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/transcripts/110934/"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-30-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2024/q4/transcript/prepared-comments-for-website-Q4-2024-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2025-1-30-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-22-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2025/q1/transcript/prepared-comments-for-website-Q1-2025-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2025-4-22-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-22-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2025/q2/transcript/prepared-comments-for-website-Q2-2025-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2025-7-22-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-21-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_financials/2025/q3/Quest-Diagnostics-Q3-2025-Earnings-Presentation-Remarks.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2025-10-21-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-10-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_financials/2025/q4/Quest-Diagnostics-2025-Q4-Year-End-Webcast-Script.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2026-2-10-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-21-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2026/q1/transcript/prepared-comments-for-website-Q1-2026-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2026-4-21-quest-diagnostics-incorporated-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dgx/DGX_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-23-quest-diagnostics-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allows /earnings/. Research use, 5s delay.",
+  "searches": [
+   "ir.questdiagnostics.com Event.svc/GetEventList and FinancialReport.svc: only 'Company Prepared Comments' PDF (prepared remarks, no Q&A) for this call: https://s2.q4cdn.com/390454341/files/doc_earnings/2026/q2/transcript/prepared-comments-for-website-Q2-2026-final.pdf",
+   "web search 'Quest Diagnostics DGX Q3 2024 earnings call transcript': insidermonkey (ToS forbids robots/data mining, not used), seekingalpha/gurufocus (not accessed)",
+   "marketbeat.com page with full Q&A transcript fetched: https://www.marketbeat.com/earnings/reports/2026-7-23-quest-diagnostics-incorporated-stock/"
+  ]
+ }
+]

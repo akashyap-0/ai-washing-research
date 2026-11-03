@@ -1,0 +1,349 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Dover Corp is an S&P 500 member since 1985-10-31 and long NYSE-listed; SEC CIK 0000029905 with 10-K filings well before 2021.",
+  "site_notes": "allmind.ai terms forbid scraping/data-mining (not used; one page fetched during ToS check was discarded); seekingalpha.com terms forbid robots/scrape (not used); gurufocus.com returned 403 to scripted client (not used)"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/transcripts/69998/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q4 2021': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2022-01-27: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-21-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q1 2022': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2022-04-21: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-21-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q2 2022': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2022-07-21: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-20-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q3 2022': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2022-10-20: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-31-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q4 2022': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2023-01-31: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-26-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q1 2023': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2023-04-26: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-25-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q2 2023': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2023-07-25: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-24-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q3 2023': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2023-10-24: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-1-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q4 2023': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2024-02-01: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-25-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q1 2024': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2024-04-25: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-25-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q2 2024': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2024-07-25: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-24-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q3 2024': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2024-10-24: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-30-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q4 2024': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2025-01-30: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-24-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q1 2025': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2025-04-24: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-24-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q2 2025': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2025-07-24: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-23-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q3 2025': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2025-10-23: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-29-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q4 2025': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2026-01-29: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-23-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q1 2026': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2026-04-23: full speaker-labelled prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dov/DOV_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript attributed to Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-23-dover-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction without license, no explicit ban on automated access; robots.txt does not disallow /earnings/reports/ or /earnings/transcripts/; fetched at ~5s pace",
+  "searches": [
+   "Dover IR investors.dovercorporation.com and dovercorporation.gcs-web.com (incl. robots.txt, events page, Event.svc feed): HTTP 403 Akamai Access Denied to scripted and fetch tools; not bypassed",
+   "web search 'Dover DOV earnings call transcript Q2 2026': found MarketBeat, GuruFocus, AllMind, Seeking Alpha, Investing.com hits",
+   "marketbeat.com earnings report page for 2026-07-23: full speaker-labelled prepared remarks and Q&A"
+  ]
+ }
+]
