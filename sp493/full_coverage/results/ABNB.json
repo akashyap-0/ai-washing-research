@@ -1,0 +1,159 @@
+[
+ {
+  "first_public_date": "2020-12-10",
+  "evidence": "Airbnb IPO'd on Nasdaq (ABNB) on 2020-12-10 (priced 2020-12-09); Q4 2020 call held 2021-02-25 was its first earnings call. Public before 2021, so no pre_ipo slots. Official IR event list (investors.airbnb.com Event.svc) shows Q4 2020 call 2021-02-25."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-13",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2021_Q1_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2021/q1/ABNB_Q12021_EarningsCall_Transcript.pdf",
+  "audio_url": "https://event.on24.com/wcc/r/3079663/4BEEF8BCB567EBDAF160241375DC574D",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2021_Q2_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2021/q2/Q2-2021_ABNB-Transcript_8.12.21.pdf",
+  "audio_url": "https://event.on24.com/wcc/r/3190686/A93AB0B62632754F7EF5742A923D6A2B",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2021_Q3_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2021/q3/ABNB_Q32021_EarningsCall_Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/790511411",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2025_Q1_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2025/q1/Airbnb-Q1-25-Earnings-Call-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/959452497",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2025_Q2_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2025/q2/Airbnb-Q2-25-Earnings-Call-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/560804494",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2025_Q3_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2025/q3/Airbnb-Q3-25-Earnings-Call-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/923467587",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2025_Q4_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2025/q4/Airbnb-Q4-25-Earnings-Call-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/468531313",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2026_Q1_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2026/q1/Airbnb-Q1-26-Earnings-Call-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/783575036",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/abnb/ABNB_2026_Q2_official_text.md",
+  "source_publisher": "Airbnb IR (FactSet CallStreet)",
+  "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2026/q2/Airbnb-Q2-2026-Earnings-Call-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/603228677",
+  "searches": [
+   "investors.airbnb.com robots.txt (crawl-delay 10 respected)",
+   "investors.airbnb.com Event.svc/GetEventList: calls listed, attachments only shareholder letters",
+   "investors.airbnb.com FinancialReport.svc feed: lists official transcript PDF on s26.q4cdn.com; downloaded and pdftotext-extracted, full prepared remarks and Q&A present"
+  ]
+ }
+]

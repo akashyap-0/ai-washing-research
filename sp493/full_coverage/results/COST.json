@@ -1,0 +1,147 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Costco listed on Nasdaq in 1985 (Price Co.), merged 1993 into Costco Wholesale; S&P 500 member since 1993-10-01 per universe file; fiscal year ends ~Aug 31."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY21_Q2",
+  "call_date": "2021-03-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY21_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/COST/transcripts/2021-year/2-quarter",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investor.costco.com/events-and-presentations: archive list empty/JS-loaded, no transcripts offered",
+   "web search 'Costco earnings call transcript ...': found roic.ai, tickertrends.io, Investing.com (Cloudflare 403), InsiderMonkey (truncated, premium), Yahoo (404 to bot), stockanalysis (index only)",
+   "fetched https://www.roic.ai/quote/COST/transcripts/2021-year/2-quarter: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY21_Q3",
+  "call_date": "2021-05-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY21_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/COST/transcripts/2021-year/3-quarter",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investor.costco.com/events-and-presentations: archive list empty/JS-loaded, no transcripts offered",
+   "web search 'Costco earnings call transcript ...': found roic.ai, tickertrends.io, Investing.com (Cloudflare 403), InsiderMonkey (truncated, premium), Yahoo (404 to bot), stockanalysis (index only)",
+   "fetched https://www.roic.ai/quote/COST/transcripts/2021-year/3-quarter: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "2021-09-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY21_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/COST/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investor.costco.com/events-and-presentations: archive list empty/JS-loaded, no transcripts offered",
+   "web search 'Costco earnings call transcript ...': found roic.ai, tickertrends.io, Investing.com (Cloudflare 403), InsiderMonkey (truncated, premium), Yahoo (404 to bot), stockanalysis (index only)",
+   "fetched https://www.roic.ai/quote/COST/transcripts/2021-year/4-quarter: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-05-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/COST/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investor.costco.com/events-and-presentations: archive list empty/JS-loaded, no transcripts offered",
+   "web search 'Costco earnings call transcript ...': found roic.ai, tickertrends.io, Investing.com (Cloudflare 403), InsiderMonkey (truncated, premium), Yahoo (404 to bot), stockanalysis (index only)",
+   "fetched https://www.roic.ai/quote/COST/transcripts/2025-year/3-quarter: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-09-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/COST/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investor.costco.com/events-and-presentations: archive list empty/JS-loaded, no transcripts offered",
+   "web search 'Costco earnings call transcript ...': found roic.ai, tickertrends.io, Investing.com (Cloudflare 403), InsiderMonkey (truncated, premium), Yahoo (404 to bot), stockanalysis (index only)",
+   "fetched https://www.roic.ai/quote/COST/transcripts/2025-year/4-quarter: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-12-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "TickerTrends",
+  "source_url": "https://tickertrends.io/transcripts/COST.NE/Q1-earnings-transcript-2026",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investor.costco.com/events-and-presentations: archive list empty/JS-loaded, no transcripts offered",
+   "web search 'Costco earnings call transcript ...': found roic.ai, tickertrends.io, Investing.com (Cloudflare 403), InsiderMonkey (truncated, premium), Yahoo (404 to bot), stockanalysis (index only)",
+   "fetched https://tickertrends.io/transcripts/COST.NE/Q1-earnings-transcript-2026: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-03-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/COST/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investor.costco.com/events-and-presentations: archive list empty/JS-loaded, no transcripts offered",
+   "web search 'Costco earnings call transcript ...': found roic.ai, tickertrends.io, Investing.com (Cloudflare 403), InsiderMonkey (truncated, premium), Yahoo (404 to bot), stockanalysis (index only)",
+   "fetched https://www.roic.ai/quote/COST/transcripts/2026-year/2-quarter: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-05-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/COST/transcripts/2026-year/3-quarter",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investor.costco.com/events-and-presentations: archive list empty/JS-loaded, no transcripts offered",
+   "web search 'Costco earnings call transcript ...': found roic.ai, tickertrends.io, Investing.com (Cloudflare 403), InsiderMonkey (truncated, premium), Yahoo (404 to bot), stockanalysis (index only)",
+   "fetched https://www.roic.ai/quote/COST/transcripts/2026-year/3-quarter: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "note": "roic.ai page for FY26 Q1 rejected: ~11k chars, truncated mid-prepared-remarks and ends with an LLM refusal plus AI-written summary; replaced by tickertrends.io full text"
+ }
+]

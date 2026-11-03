@@ -1,0 +1,358 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Dell Technologies returned to public markets on NYSE 2018-12-28 (Class C shares via Class V exchange); fiscal-year transcripts on its IR site go back to FY2017. Listed before 2021 Q1."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2021-05-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY22_Q1_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34501/webcast_transcript/Q1_FY22_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2021-08-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY22_Q2_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34502/webcast_transcript/Q2_FY22_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2021-11-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY22_Q3_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34503/webcast_transcript/Q3_FY22_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY22_Q4_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34504/webcast_transcript/Q4_FY22_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-05-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY23_Q1_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34505/webcast_transcript/Q1_FY23_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2022-08-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY23_Q2_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34506/webcast_transcript/Q2_FY23_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2022-11-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY23_Q3_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34507/webcast_transcript/Q3_FY23_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-03-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY23_Q4_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34508/webcast_transcript/Q4_FY23_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-06-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY24_Q1_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34509/webcast_transcript/Q1FY24_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2023-08-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY24_Q2_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34510/webcast_transcript/DELL_Q2_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2023-11-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY24_Q3_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34511/webcast_transcript/DELL_Q3_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-02-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY24_Q4_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34512/webcast_transcript/DELL_Q4FY24_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-05-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY25_Q1_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34513/webcast_transcript/DELL_Q1FY25_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2024-08-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY25_Q2_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34514/webcast_transcript/DELL_Q2FY25_Earnings_Transcript_%281%29.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2024-11-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY25_Q3_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34515/webcast_transcript/DELL_Q3FY25_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-02-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY25_Q4_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34516/webcast_transcript/DELL_Q4FY25_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-05-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY26_Q1_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34517/webcast_transcript/DELL_Q1FY26_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-08-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY26_Q2_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34518/webcast_transcript/DELL_Q2FY26_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2025-11-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY26_Q3_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34519/webcast_transcript/DELL_Q3FY26_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-02-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY26_Q4_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34520/webcast_transcript/DELL_Q4FY26_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-05-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY27_Q1_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34521/webcast_transcript/Q1_FY27_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q2",
+  "call_date": "2026-09-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/dell/DELL_FY27_Q2_official_text.md",
+  "source_publisher": "Dell Technologies investor relations",
+  "source_url": "https://investors.delltechnologies.com/_assets/_4d1748beeaea6fadf081baed99b452df/delltechnologies/db/3595/34748/webcast_transcript/Q2_FY27_Transcript.pdf",
+  "audio_url": "",
+  "searches": [
+   "WebFetch investors.delltechnologies.com/financial-information/financial-results: Transcripts list with PDF for this quarter",
+   "downloaded PDF, pdftotext, confirmed header and ~9k words"
+  ]
+ }
+]

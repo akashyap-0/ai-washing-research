@@ -1,0 +1,166 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "J&J (CIK 200406) is a long-listed NYSE company; added to S&P 500 1973-06-30 (firm brief); SEC 10-Q/8-K filings throughout 2021."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jnj/JNJ_2023_Q1_official_text.md",
+  "source_publisher": "Johnson & Johnson Investor Relations (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://s203.q4cdn.com/636242992/files/doc_events/Transcripts/Final-JNJ-Q1-2023-Earnings-Transcript.pdf",
+  "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1601252&tp_key=a69a13ac35",
+  "searches": [
+   "investor.jnj.com robots.txt (crawl-delay 10s, honored); Q4 IR feed /feed/Event.svc/GetEventList lists the call with attached Transcript PDF",
+   "Downloaded official transcript PDF from s203.q4cdn.com; pdftotext extraction"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jnj/JNJ_2025_Q1_official_text.md",
+  "source_publisher": "Johnson & Johnson Investor Relations (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://s203.q4cdn.com/636242992/files/doc_downloads/2025/04/JNJ_N-Transcript-2025-04-15T12_30.pdf",
+  "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1710024&tp_key=f293c469f9",
+  "searches": [
+   "investor.jnj.com robots.txt (crawl-delay 10s, honored); Q4 IR feed /feed/Event.svc/GetEventList lists the call with attached Transcript PDF",
+   "Downloaded official transcript PDF from s203.q4cdn.com; pdftotext extraction"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-16",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jnj/JNJ_2025_Q2_official_text.md",
+  "source_publisher": "Johnson & Johnson Investor Relations (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://s203.q4cdn.com/636242992/files/doc_events/2025/Jul/16/JNJ-USQ_Transcript_2025-07-16.pdf",
+  "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1721458&tp_key=8ffc698b65",
+  "searches": [
+   "investor.jnj.com robots.txt (crawl-delay 10s, honored); Q4 IR feed /feed/Event.svc/GetEventList lists the call with attached Transcript PDF",
+   "Downloaded official transcript PDF from s203.q4cdn.com; pdftotext extraction"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jnj/JNJ_2025_Q3_official_text.md",
+  "source_publisher": "Johnson & Johnson Investor Relations (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://s203.q4cdn.com/636242992/files/doc_events/2025/Oct/14/JNJ-USQ_Transcript_2025-10-14.pdf",
+  "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1731764&tp_key=1729903167",
+  "searches": [
+   "investor.jnj.com robots.txt (crawl-delay 10s, honored); Q4 IR feed /feed/Event.svc/GetEventList lists the call with attached Transcript PDF",
+   "Downloaded official transcript PDF from s203.q4cdn.com; pdftotext extraction"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jnj/JNJ_2025_Q4_official_text.md",
+  "source_publisher": "Johnson & Johnson Investor Relations (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://s203.q4cdn.com/636242992/files/doc_events/2026/Jan/21/JNJ-USQ_Transcript_2026-01-21.pdf",
+  "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1743812&tp_key=bbe9691c9d",
+  "searches": [
+   "investor.jnj.com robots.txt (crawl-delay 10s, honored); Q4 IR feed /feed/Event.svc/GetEventList lists the call with attached Transcript PDF",
+   "Downloaded official transcript PDF from s203.q4cdn.com; pdftotext extraction"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jnj/JNJ_2026_Q1_official_text.md",
+  "source_publisher": "Johnson & Johnson Investor Relations (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://s203.q4cdn.com/636242992/files/doc_events/2026/Apr/14/JNJ-USQ_Transcript_2026-04-14.pdf",
+  "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1754141&tp_key=61db3732b6",
+  "searches": [
+   "investor.jnj.com robots.txt (crawl-delay 10s, honored); Q4 IR feed /feed/Event.svc/GetEventList lists the call with attached Transcript PDF",
+   "Downloaded official transcript PDF from s203.q4cdn.com; pdftotext extraction"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jnj/JNJ_2026_Q2_official_text.md",
+  "source_publisher": "Johnson & Johnson Investor Relations (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://s203.q4cdn.com/636242992/files/doc_financials/2026/q2/JNJ-USQ_Transcript_2026-07-15.pdf",
+  "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1765248&tp_key=d41c1c3140",
+  "searches": [
+   "investor.jnj.com robots.txt (crawl-delay 10s, honored); Q4 IR feed /feed/Event.svc/GetEventList lists the call with attached Transcript PDF",
+   "Downloaded official transcript PDF from s203.q4cdn.com; pdftotext extraction"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jnj/JNJ_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "AlphaStreet",
+  "source_url": "https://news.alphastreet.com/johnson-johnson-jnj-q1-2021-earnings-call-transcript/",
+  "audio_url": "",
+  "searches": [
+   "investor.jnj.com Event feed has no events before 2022-07 (year=2021 returned 0); no official 2021 transcript",
+   "WebSearch: JNJ Q1 2021 earnings call transcript (non-fool); found AlphaStreet"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jnj/JNJ_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "AlphaStreet",
+  "source_url": "https://news.alphastreet.com/johnson-johnson-jnj-q2-2021-earnings-call-transcript/",
+  "audio_url": "",
+  "searches": [
+   "investor.jnj.com Event feed has no events before 2022-07 (year=2021 returned 0); no official 2021 transcript",
+   "WebSearch: JNJ Q2 2021 earnings call transcript (non-fool); found AlphaStreet"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jnj/JNJ_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/transcripts/64944/",
+  "audio_url": "",
+  "searches": [
+   "investor.jnj.com Event feed has no events before 2022-07 (year=2021 returned 0); no official 2021 transcript",
+   "WebSearch: JNJ Q3 2021 earnings call transcript (non-fool); found MarketBeat/Quartr"
+  ]
+ }
+]
