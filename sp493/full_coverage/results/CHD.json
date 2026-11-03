@@ -1,0 +1,405 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Church & Dwight (CIK 313927) is a long-listed NYSE company; added to S&P 500 2015-12-29; IR archive on investor.churchdwight.com shows earnings calls back to 2013."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-1-28-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2021 Q4 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-28-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2022 Q1 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-29-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2022 Q2 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-28-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2022 Q3 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-3-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2022 Q4 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-27-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2023 Q1 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-28-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2023 Q2 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-3-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2023 Q3 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-2-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2023 Q4 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2024 Q1 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-2-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2024 Q2 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-1-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2024 Q3 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-31-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2024 Q4 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2025 Q1 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-1-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2025 Q2 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-31-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2025 Q3 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-30-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2025 Q4 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-1-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2026 Q1 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chd/CHD_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-31-church-dwight-co-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use (marketbeat.com/terms) checked 2026-11-03: no explicit ban on automated access found, only a resale/bulk-redistribution limit; robots.txt allows /earnings/reports/ pages; fetched one page at a time, 5s apart",
+  "searches": [
+   "https://investor.churchdwight.com/Investors/events-and-presentations/default.aspx",
+   "Q4 feed investor.churchdwight.com/feed/Event.svc/GetEventList (121 events): earnings-call events 2021-2026 list only press releases; official transcripts only for 2014-2016; no transcripts/captions for 2021+",
+   "webcast links edge.media-server.com (robots Disallow /, replay returned 404), events.q4inc.com (JS shell, no open replay verified), app.webinar.net (Analyst Day): no open audio verified",
+   "web search 'Church & Dwight CHD 2026 Q2 earnings call transcript'",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com earnings report page: full transcript found"
+  ]
+ }
+]

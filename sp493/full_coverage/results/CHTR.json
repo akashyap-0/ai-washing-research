@@ -1,0 +1,367 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Charter Communications (CIK 0001091667) has been SEC-registered since 1999 and an S&P 500 member since 2016-09-08 per firm_brief."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-1-28-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-1-28-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-29-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-4-29-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-29-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-7-29-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-28-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-10-28-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-27-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-1-27-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-28-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-4-28-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-28-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-7-28-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-27-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-10-27-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-2-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-2-2-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": "Guessed Jan 26 URL returned generic page; real page dated 2024-02-02"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-26-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-4-26-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-26-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-7-26-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-1-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-10-29-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": "Fetched via 2024-10-29 URL alias; canonical page and header date are 2024-11-01"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-7-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-2-7-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-25-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-4-25-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-25-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-7-25-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-31-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-10-31-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-30-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-1-30-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-24-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-4-24-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chtr/CHTR_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-24-charter-communications-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt allows /earnings/ pages; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-7-24-charter-communications-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A)",
+   "WebSearch 'Charter Communications earnings call transcript Q4 2021': marketbeat, gurufocus (login-gated), alphastreet, statementdog, allmind, reportify",
+   "ir.charter.com robots.txt and events page: HTTP 403 Access Denied for scripted client (also WebFetch); not bypassed"
+  ],
+  "note": ""
+ }
+]

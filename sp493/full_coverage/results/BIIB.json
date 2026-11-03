@@ -1,0 +1,132 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Biogen listed on Nasdaq in 1983 (Biogen Idec merger 2003); in S&P 500 since 2003-11-13 per universe file; 10-Qs/8-Ks for 2021 onward on SEC EDGAR CIK 875045."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/biib/biib_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-25-biogen-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt allows /earnings/ (checked 2026-11-03)",
+  "searches": [
+   "investors.biogen.com/events-presentations: HTTP 403 to WebFetch and curl (IR site blocked); not worked around",
+   "WebSearch 'Biogen Q1 2025 earnings call transcript': Seeking Alpha, GuruFocus, Investing.com, MarketBeat hits (SA/GuruFocus not fetched)",
+   "marketbeat.com BIIB earnings index and report page fetched; full speaker-labelled transcript present, ~10k words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/biib/biib_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-biogen-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt allows /earnings/ (checked 2026-11-03)",
+  "searches": [
+   "investors.biogen.com/events-presentations: HTTP 403 to WebFetch and curl (IR site blocked); not worked around",
+   "WebSearch 'Biogen Q1 2025 earnings call transcript': Seeking Alpha, GuruFocus, Investing.com, MarketBeat hits (SA/GuruFocus not fetched)",
+   "marketbeat.com BIIB earnings index and report page fetched; full speaker-labelled transcript present, ~10k words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/biib/biib_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-31-biogen-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt allows /earnings/ (checked 2026-11-03)",
+  "searches": [
+   "investors.biogen.com/events-presentations: HTTP 403 to WebFetch and curl (IR site blocked); not worked around",
+   "WebSearch 'Biogen Q1 2025 earnings call transcript': Seeking Alpha, GuruFocus, Investing.com, MarketBeat hits (SA/GuruFocus not fetched)",
+   "marketbeat.com BIIB earnings index and report page fetched; full speaker-labelled transcript present, ~10k words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/biib/biib_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-30-biogen-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt allows /earnings/ (checked 2026-11-03)",
+  "searches": [
+   "investors.biogen.com/events-presentations: HTTP 403 to WebFetch and curl (IR site blocked); not worked around",
+   "WebSearch 'Biogen Q1 2025 earnings call transcript': Seeking Alpha, GuruFocus, Investing.com, MarketBeat hits (SA/GuruFocus not fetched)",
+   "marketbeat.com BIIB earnings index and report page fetched; full speaker-labelled transcript present, ~10k words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/biib/biib_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-6-biogen-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt allows /earnings/ (checked 2026-11-03)",
+  "searches": [
+   "investors.biogen.com/events-presentations: HTTP 403 to WebFetch and curl (IR site blocked); not worked around",
+   "WebSearch 'Biogen Q1 2025 earnings call transcript': Seeking Alpha, GuruFocus, Investing.com, MarketBeat hits (SA/GuruFocus not fetched)",
+   "marketbeat.com BIIB earnings index and report page fetched; full speaker-labelled transcript present, ~10k words"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/biib/biib_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-29-biogen-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt allows /earnings/ (checked 2026-11-03)",
+  "searches": [
+   "investors.biogen.com/events-presentations: HTTP 403 to WebFetch and curl (IR site blocked); not worked around",
+   "WebSearch 'Biogen Q1 2025 earnings call transcript': Seeking Alpha, GuruFocus, Investing.com, MarketBeat hits (SA/GuruFocus not fetched)",
+   "marketbeat.com BIIB earnings index and report page fetched; full speaker-labelled transcript present, ~10k words"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/biib/biib_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-29-biogen-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without license; no explicit ban on automated access found; robots.txt allows /earnings/ (checked 2026-11-03)",
+  "searches": [
+   "investors.biogen.com/events-presentations: HTTP 403 to WebFetch and curl (IR site blocked); not worked around",
+   "WebSearch 'Biogen Q1 2025 earnings call transcript': Seeking Alpha, GuruFocus, Investing.com, MarketBeat hits (SA/GuruFocus not fetched)",
+   "marketbeat.com BIIB earnings index and report page fetched; full speaker-labelled transcript present, ~10k words"
+  ]
+ }
+]

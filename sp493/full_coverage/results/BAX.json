@@ -1,0 +1,389 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Baxter (NYSE: BAX) is an S&P 500 member since 1972; CIK 0000010456"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "audio_url": "",
+  "source_publisher": "",
+  "source_url": "",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2021-10-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai 2021-year/3-quarter: HTTP 404",
+   "web search 'Baxter Q3 2021 earnings call transcript October 2021': results from marketbeat, gurufocus (mostly paywalled), alphaspread, alphastreet, allmind; not fetched/ToS not reviewed, so unresolved",
+   "webcast replay link on IR not captured for 2021 (event list for 2021 not checked)"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2021-year/4-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2022-02-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2021_Q4_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2021-year/4-quarter: full transcript, 62 speaker turns, 48688 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2022-year/1-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2022-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2022_Q1_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2022-year/1-quarter: full transcript, 49 speaker turns, 47674 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2022-year/2-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2022-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2022_Q2_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2022-year/2-quarter: full transcript, 49 speaker turns, 53461 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2022-year/3-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2022_Q3_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2022-year/3-quarter: full transcript, 59 speaker turns, 51852 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2022-year/4-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2023-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2022_Q4_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2022-year/4-quarter: full transcript, 41 speaker turns, 53717 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2023-year/1-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2023_Q1_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2023-year/1-quarter: full transcript, 63 speaker turns, 51143 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2023-year/2-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2023_Q2_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2023-year/2-quarter: full transcript, 51 speaker turns, 51688 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2023-year/3-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2023_Q3_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2023-year/3-quarter: full transcript, 66 speaker turns, 54289 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2023-year/4-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2023_Q4_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2023-year/4-quarter: full transcript, 67 speaker turns, 53394 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2024-year/1-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2024_Q1_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2024-year/1-quarter: full transcript, 48 speaker turns, 52517 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2024-year/2-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2024-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2024_Q2_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2024-year/2-quarter: full transcript, 66 speaker turns, 54730 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2024-year/3-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2024-11-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2024_Q3_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2024-year/3-quarter: full transcript, 56 speaker turns, 61199 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2024-year/4-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2025-02-20",
+  "outcome": "requires_review",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2024_Q4_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2024-year/4-quarter: full transcript, 58 speaker turns, 59611 chars",
+   "call date on roic.ai 2025-02-20 vs Fool-derived brief 2025-02-13; transcript text is complete, file saved; date conflict to confirm"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2025-year/1-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2025_Q1_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2025-year/1-quarter: full transcript, 55 speaker turns, 55469 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2025-year/2-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2025_Q2_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2025-year/2-quarter: full transcript, 39 speaker turns, 53579 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2025-year/3-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2025_Q3_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2025-year/3-quarter: full transcript, 42 speaker turns, 53730 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2025-year/4-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2026-02-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2025_Q4_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2025-year/4-quarter: full transcript, 56 speaker turns, 54906 chars"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2026-year/1-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2026_Q1_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2026-year/1-quarter: full transcript, 51 speaker turns, 52444 chars"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "audio_url": "",
+  "source_publisher": "Roic.ai",
+  "source_url": "https://www.roic.ai/quote/BAX/transcripts/2026-year/2-quarter",
+  "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2026_Q2_secondary_verbatim.md",
+  "searches": [
+   "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
+   "investor.baxter.com robots.txt: crawl-delay 10, respected",
+   "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
+   "roic.ai https://www.roic.ai/quote/BAX/transcripts/2026-year/2-quarter: full transcript, 56 speaker turns, 51313 chars"
+  ]
+ }
+]

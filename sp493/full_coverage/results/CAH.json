@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Cardinal Health (NYSE: CAH) IPO 1983 (listed since 1983); S&P 500 member since 1997-05-27 per universe.csv; CIK 0000721371"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY22_Q2_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_events/2022/02/1/Q2FY22-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/716932125",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY22_Q3_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_events/2022/05/1/Q3FY22-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/512203793",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-08-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY22_Q4_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_events/2022/08/1/Q4FY22-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/168860746",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY23_Q1_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_events/2022/11/1/Q1FY23-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/332169361",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY23_Q2_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2023/q2/Q2FY23-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/748565303",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY23_Q3_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2023/q3/Q3FY23-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/791409321",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-08-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY23_Q4_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2023/q4/Q4FY23-CAH-Earnings_Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/624924031",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY24_Q1_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2024/q1/Q1FY24-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/703889127",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY24_Q2_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2024/q2/Q2FY24-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/944768691",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY24_Q3_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2024/q3/Q3FY24-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/400940460",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-08-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY24_Q4_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2024/q4/Q4FY24-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/272331306",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY25_Q1_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2025/q1/Q1FY25-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/850213532",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY25_Q2_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2025/q2/Q2FY25-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/179764423",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY25_Q3_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2025/q3/Q3FY25-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/774856836",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-08-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY25_Q4_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2025/q4/Q4FY25-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/292576526",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY26_Q1_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2026/q1/Q1FY26-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/597055322",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY26_Q2_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2026/q2/Q2-FY26-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/742882343",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY26_Q3_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2026/q3/Q3-FY26-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/109534971",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-08-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cah/CAH_FY26_Q4_official_text.md",
+  "source_publisher": "Cardinal Health, Inc. Investor Relations",
+  "source_url": "https://s201.q4cdn.com/566741227/files/doc_financials/2026/q4/Q4-FY26-CAH-Earnings-Transcript.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/702473644",
+  "tos_note": "official IR site; robots.txt allows /, crawl-delay 10 respected; no secondary site used",
+  "searches": [
+   "ir.cardinalhealth.com/feed/Event.svc/GetEventList year 2021-2026: each earnings event has a Transcript PDF attachment",
+   "ir.cardinalhealth.com/robots.txt: crawl-delay 10, allow /"
+  ]
+ }
+]

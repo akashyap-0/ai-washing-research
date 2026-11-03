@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Bunge Limited listed on NYSE (ticker BG) in 2001; Bunge Global SA is the successor registrant after the July 2023 Viterra merger and continues the BG listing; S&P 500 addition of new entity 2023-03-15 per universe file. Transcripts exist for all 2021 Q4 onward."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2022 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2022 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2022-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2022 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2022 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2023 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2023 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2023 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2023 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2024 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2024 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2024 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2024 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2024-year/4-quarter",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=grYiQoG0",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2025 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2025-year/1-quarter",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=92dnv4nl",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2025 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2025-year/2-quarter",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=KC5oqyL9",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2025 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2025-year/3-quarter",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=pWn4ccFb",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2025 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2026 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2026 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bg/BG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/BG/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids scraping/crawling 'beyond the access granted by your plan' and redistribution; no explicit ban on scripted access to public pages; robots.txt allows /. Fetched one page at a time, 5s apart.",
+  "searches": [
+   "investors.bunge.com/financial-information/quarterly-results/2026 (via WebFetch): official transcript PDF listed for this call (official PDFs on www.bunge.com/investors.bunge.com return Cloudflare 403/challenge to scripted curl, not bypassed; official PDF not saved)",
+   "roic.ai BG transcript page fetched; full speaker-attributed text with operator, remarks and Q&A"
+  ]
+ }
+]

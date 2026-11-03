@@ -1,0 +1,395 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Cboe Holdings IPO'd on Nasdaq (CBOE) in June 2010; Cboe Global Markets (after Bats merger, 2017) is in the S&P 500 since 2017-03-01; call archive on ir.cboe.com lists earnings calls from 2011."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2021",
+  "call_date": "2021-04-30",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q1-2021_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2021-year/1-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2021",
+  "call_date": "2021-07-30",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q2-2021_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2021-year/2-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2021",
+  "call_date": "2021-10-29",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q3-2021_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2021-year/3-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2021",
+  "call_date": "2022-02-04",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q4-2021_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2021-year/4-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2022",
+  "call_date": "2022-04-29",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q1-2022_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2022-year/1-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2022",
+  "call_date": "2022-07-29",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q2-2022_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2022-year/2-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2022",
+  "call_date": "2022-11-04",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q3-2022_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2022-year/3-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2022",
+  "call_date": "2023-02-03",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q4-2022_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2022-year/4-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2023",
+  "call_date": "2023-05-05",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q1-2023_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2023-year/1-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2023",
+  "call_date": "2023-08-04",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q2-2023_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2023-year/2-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2023",
+  "call_date": "2023-11-03",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q3-2023_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2023-year/3-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2023",
+  "call_date": "2024-02-02",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q4-2023_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2023-year/4-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2024",
+  "call_date": "2024-05-03",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q1-2024_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2024-year/1-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2024",
+  "call_date": "2024-08-02",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q2-2024_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2024-year/2-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2024",
+  "call_date": "2024-11-01",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q3-2024_secondary_verbatim.md",
+  "source_publisher": "Roic AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2024-year/3-quarter",
+  "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
+   "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
+   "roic.ai transcript page: full text with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2024",
+  "call_date": "2025-02-07",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q4-2024_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-7-cboe-global-markets-inc-stock-3/",
+  "tos_note": "marketbeat.com ToS: no explicit ban on automated access found (forbids commercial resale/reproduction and use of non-provided interfaces); robots.txt does not disallow /earnings/",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script, no full transcript for this call",
+   "marketbeat.com earnings page: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2025",
+  "call_date": "2025-05-02",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q1-2025_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-2-cboe-global-markets-inc-stock-3/",
+  "tos_note": "marketbeat.com ToS: no explicit ban on automated access found (forbids commercial resale/reproduction and use of non-provided interfaces); robots.txt does not disallow /earnings/",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script, no full transcript for this call",
+   "marketbeat.com earnings page: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2025",
+  "call_date": "2025-08-01",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q2-2025_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-1-cboe-global-markets-inc-stock-3/",
+  "tos_note": "marketbeat.com ToS: no explicit ban on automated access found (forbids commercial resale/reproduction and use of non-provided interfaces); robots.txt does not disallow /earnings/",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script, no full transcript for this call",
+   "marketbeat.com earnings page: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2025",
+  "call_date": "2025-10-31",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q3-2025_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-31-cboe-global-markets-inc-stock-3/",
+  "tos_note": "marketbeat.com ToS: no explicit ban on automated access found (forbids commercial resale/reproduction and use of non-provided interfaces); robots.txt does not disallow /earnings/",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script, no full transcript for this call",
+   "marketbeat.com earnings page: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2025",
+  "call_date": "2026-02-06",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q4-2025_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-6-cboe-global-markets-inc-stock-3/",
+  "tos_note": "marketbeat.com ToS: no explicit ban on automated access found (forbids commercial resale/reproduction and use of non-provided interfaces); robots.txt does not disallow /earnings/",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script, no full transcript for this call",
+   "marketbeat.com earnings page: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2026",
+  "call_date": "2026-05-01",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cboe/CBOE_Q1-2026_official_text.md",
+  "source_publisher": "Cboe IR (ir.cboe.com)",
+  "source_url": "https://s202.q4cdn.com/174824971/files/doc_financials/2026/q1/32624297_1990435765_3708278_Transcript_EditedCopy_20260501171734.pdf",
+  "tos_note": "official company site",
+  "searches": [
+   "ir.cboe.com Event.svc/GetEventList feed: Q1 2026 event 'Prepared Remarks' attachment is a full edited-copy transcript PDF with Q&A",
+   "MarketBeat page also has full transcript (https://www.marketbeat.com/earnings/reports/2026-5-1-cboe-global-markets-inc-stock-3/), secondary, audit only"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2026",
+  "call_date": "2026-07-31",
+  "audio_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q2-2026_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-31-cboe-global-markets-inc-stock-3/",
+  "tos_note": "marketbeat.com ToS: no explicit ban on automated access found (forbids commercial resale/reproduction and use of non-provided interfaces); robots.txt does not disallow /earnings/",
+  "searches": [
+   "ir.cboe.com Event.svc feed: only prepared-remarks script, no full transcript for this call",
+   "marketbeat.com earnings page: full transcript with Q&A found"
+  ]
+ }
+]

@@ -1,0 +1,386 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Becton Dickinson (CIK 0000010795) is a long-listed NYSE company (S&P 500 member since 1972-09-30 per universe file; SEC 10-K/8-K filings throughout 2021-2026)."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2022-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-3-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-2-3-becton-dickinson-and-company-stock/: full transcript found; page date label February 2, 2022"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-5-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-5-5-becton-dickinson-and-company-stock/: full transcript found; page date label May 5, 2022"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-4-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-8-4-becton-dickinson-and-company-stock/: full transcript found; page date label August 3, 2022"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-11-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-10-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-11-10-becton-dickinson-and-company-stock/: full transcript found; page date label November 10, 2022"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-2-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-2-2-becton-dickinson-and-company-stock/: full transcript found; page date label February 2, 2023"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-4-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-5-4-becton-dickinson-and-company-stock/: full transcript found; page date label May 4, 2023"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-3-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-8-3-becton-dickinson-and-company-stock/: full transcript found; page date label August 3, 2023"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-11-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-9-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-11-9-becton-dickinson-and-company-stock/: full transcript found; page date label November 9, 2023"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-1-becton-dickinson-and-company-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-2-1-becton-dickinson-and-company-stock/: full transcript found; page date label February 1, 2024"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=77vDJCMZ",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-5-2-becton-dickinson-and-company-stock/: full transcript found; page date label May 2, 2024"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-1-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=HCYemYRM",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-8-1-becton-dickinson-and-company-stock/: full transcript found; page date label August 1, 2024"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-7-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=XFJVMjGG",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-11-7-becton-dickinson-and-company-stock/: full transcript found; page date label November 7, 2024"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-5-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=h72vnNtA",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-2-5-becton-dickinson-and-company-stock/: full transcript found; page date label February 6, 2025"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=vpqx3KK3",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-5-1-becton-dickinson-and-company-stock/: full transcript found; page date label May 1, 2025"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-7-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=fgI49lB8",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-8-7-becton-dickinson-and-company-stock/: full transcript found; page date label (date not shown on page)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-6-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=v91ksiK4",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-11-6-becton-dickinson-and-company-stock/: full transcript found; page date label (date not shown on page)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-9-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=AUT6EQ9V",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-2-9-becton-dickinson-and-company-stock/: full transcript found; page date label (date not shown on page)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-7-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=VerQ8qKq",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-5-7-becton-dickinson-and-company-stock/: full transcript found; page date label (date not shown on page)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-6-becton-dickinson-and-company-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=SsRQ8YoQ",
+  "tos_note": "MarketBeat terms: bar resale/commercial reproduction without licence and copying of Software; no explicit ban on automated access found; robots.txt (User-agent * ) does not block /earnings/reports/. Used one page at a time, 5 s apart, no login needed.",
+  "searches": [
+   "investors.bd.com IR calendar archive ?year=2021..2026 and event detail pages: only press release, presentation, 8-K PDF and (from FY24 Q2) Chorus Call webcast links; no transcript",
+   "investors.bd.com/robots.txt: only /form-submit disallowed",
+   "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
+   "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-8-6-becton-dickinson-and-company-stock/: full transcript found; page date label (date not shown on page)"
+  ]
+ }
+]

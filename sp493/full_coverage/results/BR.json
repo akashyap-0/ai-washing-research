@@ -1,0 +1,367 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Spun off from ADP and began trading on NYSE as BR on 2007-03-30 (SEC 8-K/10-K FY2007, CIK 1383312); S&P 500 member since 2018-06-18."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-1-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-2-1-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-3-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-5-3-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-08-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-12-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-8-12-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-2-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-11-2-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-2-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-2-2-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-2-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-5-2-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-08-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-8-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-8-8-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-2-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-11-2-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-1-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-2-1-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-05-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-8-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-5-8-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-6-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-8-6-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-5-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-11-5-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-31-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-1-31-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-5-1-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-5-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-8-5-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-4-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-11-4-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-3-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-2-3-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-30-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-4-30-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/br/BR_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-4-broadridge-financial-solutions-inc-stock/",
+  "audio_url": "https://edge.media-server.com/mmc/p/ (Broadridge IR webcast link in Q4 event feed; replay availability not verified)",
+  "tos_note": "MarketBeat TOS prohibits resale/commercial reproduction and bulk redistribution; no explicit ban on automated access found; personal research use, robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "broadridge-ir.com Q4 Event.svc GetEventList (175 events): earnings events list only Press Release/Presentation + webcast link; no transcripts after FY2015 call; robots crawl-delay 10s respected",
+   "investor.broadridge.com is the shareholder portal, not IR; broadridge.com/investor-relations 404",
+   "earningscalls.dev BR page: transcript text locked (paywalled); skipped",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-8-4-broadridge-financial-solutions-inc-stock/: full speaker-labelled transcript incl. Q&A found and saved"
+  ]
+ }
+]

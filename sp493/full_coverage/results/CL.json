@@ -1,0 +1,405 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Colgate-Palmolive listed on NYSE long before 2021; added to S&P 500 1957-03-04 per universe file"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
+  "searches": [
+   "WebSearch 'Colgate-Palmolive earnings call transcript full text' and '... CL <quarter> transcript': results were seekingalpha.com, finance.yahoo.com, marketscreener.com, gurufocus.com, capedge.com (paywalled), alphastreet (excerpt), marketbeat.com, stockanalysis.com",
+   "curl investor.colgatepalmolive.com, investors.colgatepalmolive.com, www.colgatepalmolive.com/robots.txt and /en-us/investors: HTTP 403 Access Denied (Akamai); not bypassed, official IR archive unreachable by script",
+   "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
+   "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
+   "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+  ]
+ }
+]

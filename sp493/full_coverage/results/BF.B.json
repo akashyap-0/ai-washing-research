@@ -1,0 +1,406 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Brown-Forman listed on NYSE for decades; added to S&P 500 1982-10-31 (firm_brief); CIK 0000014693."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "2021-06-09",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-03-03",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-06-08",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-08-31",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2022-12-07",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-03-08",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-06-07",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-08-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2023-12-06",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-03-06",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-06-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-08-29",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2024-12-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-03-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-06-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-08-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-12-04",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-03-04",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-06-04",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-09-02",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
+  "searches": [
+   "investors.brown-forman.com (Q4 IR site) robots ok crawl-delay 10; events-presentations page and homepage: no transcript links, webcast links are JS-templated; GetEventList endpoint 404",
+   "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
+   "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
+   "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+  ]
+ }
+]

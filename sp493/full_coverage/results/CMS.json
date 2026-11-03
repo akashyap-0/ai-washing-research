@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "CMS Energy Corp (CIK 811156) NYSE-listed, S&P 500 member since 1957-03-04 per universe file; SEC filer long before 2021"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2021_Q4_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2021/q4/CMS-Q4-2021-Earnings-Corrected-Transcript-Factset-sign-off-for-website.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2021/q4/CMSEnergy_20220203_930AME.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2022_Q1_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2022/q1/CMS-Q1-2022-Earnings-Call-Corrected-Transcript-Updated-www.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_downloads/2022/05/CMS-Energy-Corporation-1Q22-Full-Audio.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2022_Q2_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_downloads/2022/07/Corrected-Transcript-CMS-www.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_downloads/2022/07/CMS-Energy-2Q22.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2022_Q3_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_events/2022/10/Updated_Corrected_Transcript_CMS.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_events/2022/10/CMS-Energy-3Q22-Audio-(1)_01.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2022_Q4_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_events/2023/02/CMS-Energy-Corporation-2022-Earnings-Call-Feb-02-2023-Transcript-FINAL.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_events/2023/02/CMS-4Q22-Archive-compressed.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2023_Q1_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2023/q1/CMS-Energy-Corporation-Q1-2023-Earnings-Call-Transcript-FINAL.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2023/q1/CMS-Energy-1Q-23_Compressed.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2023_Q2_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2023/q2/CMS-Energy-2Q23-Transcript-vFINAL.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2023/q2/CMS-Energy-2Q23-Archive-32kbps.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2023_Q3_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_events/2023/10/CMS-Q3-2023-Earnings-Call-Transcript-FINAL.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_events/2023/10/CMS-Energy-Q3-2023-Earnings-Conference-Call-Audio.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2023_Q4_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_events/2024/02/CMS-Energy-Corporation-2023-Earnings-Call-Feb-01-2024.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_events/2024/02/CMS-Energy-Year-End-2023-Earnings-Call-Compressed-Audio.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2024_Q1_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_events/2024/04/CMS-ENERGY-1Q24-Transcript-Edited_Final.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_events/2024/04/CMS-ENERGY-1Q24-AUDIO-FILE.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2024_Q2_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2024/q2/CMS-Energy-Q2-2024-Earnings-Transcript-FINAL.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_downloads/2024/07/CMS-Energy-Q2-2024-Earnings-Call.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2024_Q3_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2024/q3/CMS-Energy-Q3-2024-Earnings-Transcript-FINAL.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2024/q3/CMS-Energy-Q3-2024-Earnings.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2024_Q4_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2024/q4/Transcript-CMS-Energy-YE-2024-Earnings-FINAL.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2024/q4/CMS-Energy-YE-2024-Earnings-Call.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2025_Q1_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2025/q1/CMS-Energy-Corporation-Q1-2025-Earnings-Call-Apr-24-2025.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2025/q1/CMS-Energy-Q1-2025-Audio.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2025_Q2_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2025/q2/CMS-Energy-Q2-2025-Transcript-FINAL.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2025/q2/CMS-Energy-Q2-2025-Earnings.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2025_Q3_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2025/q3/CMS-Energy-Q3-2025-Transcript-Final.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2025/q3/CMS-Energy-Q3-2025-Earnings-Call.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2025_Q4_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2025/q4/V2/CMS-Energy-Year-End-2025-Transcript-Final.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2025/q4/CMS-Energy-YE-2025-Earnings-Call.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2026_Q1_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2026/q1/CMS-Energy-Q1-2026-Earnings-Call-Transcript-Final.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2026/q1/CMS-Energy-Q1-2026-Earnings-Call.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cms/CMS_2026_Q2_official_text.md",
+  "source_publisher": "CMS Energy IR (q4cdn)",
+  "source_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2026/q2/CMS-Energy-Q2-2026-Earnings-Call-Transcript-Final.pdf",
+  "audio_url": "https://s26.q4cdn.com/888045447/files/doc_financials/2026/q2/CMS-Energy-Q2-2026-Earnings-Call.mp3",
+  "tos_note": "official company IR document; robots.txt allows (crawl-delay 10 honored)",
+  "searches": [
+   "cmsenergy.com Event.svc GetEventList (year-specific) listed Transcript attachment for the earnings call",
+   "downloaded PDF from s26.q4cdn.com and extracted text"
+  ]
+ }
+]

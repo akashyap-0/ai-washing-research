@@ -19,10 +19,14 @@ for f in files:
     if not body.strip():
         bad.append((f, "no body"))
         continue
-    name = re.split(r"[ ,.]", U[tk]["security"])[0].lower()
-    low = body.lower()
-    if name not in low and tk.lower() not in low:
-        bad.append((f, "company name absent"))
+    sec = U[tk]["security"]
+    names = {re.sub(r"[^a-z0-9.]", "", re.split(r"[ ,]", sec)[0].lower()), tk.lower().replace("-", ".")}
+    names |= {w.lower() for w in re.findall(r"[A-Z]{2,}", sec)}          # e.g. BD for Becton Dickinson
+    names |= {"bd"} if tk == "BDX" else set()
+    names |= {"applovin", "apple loving"} if tk == "APP" else set()
+    head = re.sub(r"[^a-z0-9. ]", " ", body[:6000].lower())
+    if not any(re.search(rf"(?<![a-z0-9]){re.escape(n)}(?![a-z0-9])", head) for n in names):
+        bad.append((f, "company name absent from first 6,000 characters"))
     if len(body.split()) < 1500:
         bad.append((f, f"short {len(body.split())} words"))
     hashes[hashlib.sha256(body.encode()).hexdigest()].append(f)

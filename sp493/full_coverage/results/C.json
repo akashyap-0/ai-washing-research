@@ -1,0 +1,118 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Citigroup (CIK 831001) long-listed NYSE company; S&P 500 member since 1988-05-31"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/c/c_2023_Q1_official_text.md",
+  "source_publisher": "Citigroup Inc. Investor Relations",
+  "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/2023trptqtr1scr.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows",
+  "searches": [
+   "https://www.citigroup.com/global/investors/quarterly-earnings: lists official transcript PDF for every quarter; downloaded PDF"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/c/c_2025_Q1_official_text.md",
+  "source_publisher": "Citigroup Inc. Investor Relations",
+  "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/Earnings/Q12025/transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows",
+  "searches": [
+   "https://www.citigroup.com/global/investors/quarterly-earnings: lists official transcript PDF for every quarter; downloaded PDF"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/c/c_2025_Q2_official_text.md",
+  "source_publisher": "Citigroup Inc. Investor Relations",
+  "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/Earnings/Q22025/transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows",
+  "searches": [
+   "https://www.citigroup.com/global/investors/quarterly-earnings: lists official transcript PDF for every quarter; downloaded PDF"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/c/c_2025_Q3_official_text.md",
+  "source_publisher": "Citigroup Inc. Investor Relations",
+  "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/Earnings/Q32025/2025psqtr3-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows",
+  "searches": [
+   "https://www.citigroup.com/global/investors/quarterly-earnings: lists official transcript PDF for every quarter; downloaded PDF"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/c/c_2025_Q4_official_text.md",
+  "source_publisher": "Citigroup Inc. Investor Relations",
+  "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/2025psqtr4-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows",
+  "searches": [
+   "https://www.citigroup.com/global/investors/quarterly-earnings: lists official transcript PDF for every quarter; downloaded PDF"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/c/c_2026_Q1_official_text.md",
+  "source_publisher": "Citigroup Inc. Investor Relations",
+  "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/2026psqtr1-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows",
+  "searches": [
+   "https://www.citigroup.com/global/investors/quarterly-earnings: lists official transcript PDF for every quarter; downloaded PDF"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/c/c_2026_Q2_official_text.md",
+  "source_publisher": "Citigroup Inc. Investor Relations",
+  "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/2026psqtr2-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows",
+  "searches": [
+   "https://www.citigroup.com/global/investors/quarterly-earnings: lists official transcript PDF for every quarter; downloaded PDF"
+  ]
+ }
+]

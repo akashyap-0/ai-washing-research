@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "CBRE Group (NYSE: CBRE) listed on NYSE in June 2004 IPO and has been S&P 500 member since 2006-11-10; filing 10-K history and 8-K exhibits for 2021 Q1 exist; CIK 0001138118."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2021_Q4_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33116/webcast_transcript/4Q%2721-CBRE-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20220224-q4-2021-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2022_Q1_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33117/webcast_transcript/Q1%2722-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20220505-q1-2022-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2022_Q2_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33118/webcast_transcript/Q2%2722-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20220804-q2-2022-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2022_Q3_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33119/webcast_transcript/Q3%2722-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20221027-q3-2022-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2022_Q4_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33120/webcast_transcript/Q4%2722-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20230223-q4-2022-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2023_Q1_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33346/webcast_transcript/CBRE-Q1-23-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20230427-q1-2023-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2023_Q2_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33382/webcast_transcript/Q2%2723+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20230727-q2-2023-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2023_Q3_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33392/webcast_transcript/Q3%2723+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20231027-q3-2023-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2023_Q4_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33398/webcast_transcript/Q4+2023+CBRE+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20240215-q4-2023-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2024_Q1_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33405/webcast_transcript/Q1+2024+CBRE+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20240503-q1-2024-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2024_Q2_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33413/webcast_transcript/CORRECTED+TRANSCRIPT_+CBRE+Group%2C+Inc.%28CBRE-US%29%2C+Q2+2024+Earnings+Call%2C+25-July-2024+8_30+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20240725-q2-2024-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2024_Q3_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33420/webcast_transcript/Q3+2024+CBRE+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20241024-q3-2024-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2024_Q4_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33427/webcast_transcript/Q4+2024+CBRE+Earnings+Call+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20250213-q4-2024-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2025_Q1_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33435/webcast_transcript/Q1+2025+-+Earnings+Call+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20250424-q1-2025-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2025_Q2_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33447/webcast_transcript/Q2%2725+Final+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20250729-q2-2025-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2025_Q3_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33450/webcast_transcript/Q325+Final+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20251023-q3-2025-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2025_Q4_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33456/webcast_transcript/CBRE+Group%2C+Inc.%28CBRE-US%29%2C+Q4+2025+Earnings+Call%2C+12-February-2026+8_30+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20260212-q4-2025-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2026_Q1_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33460/webcast_transcript/CORRECTED+TRANSCRIPT_+CBRE+Group%2C+Inc.%28CBRE-US%29%2C+Q1+2026+Earnings+Call.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20260423-q1-2026-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/cbre/CBRE_2026_Q2_official_text.md",
+  "source_publisher": "CBRE Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_9fc126ae7c09a4841cb52d0213e70f57/cbre/db/3606/33472/webcast_transcript/CBREUS+Q2+2026+Earnings+Call+29July2026+830-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt only disallows /form-submit",
+  "searches": [
+   "ir.cbre.com event detail page https://ir.cbre.com/events-presentations/events/detail/20260729-q2-2026-cbre-group-inc-earnings-conference-call: lists transcript PDF under webcast_transcript",
+   "downloaded PDF from d1io3yog0oux5.cloudfront.net"
+  ]
+ }
+]

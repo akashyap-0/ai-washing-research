@@ -3,7 +3,7 @@
 Reads   sp493/universe.csv, sp493/coverage/half{1,2}_availability.csv
 Writes  sp493/full_coverage/panel_work.csv   (working ledger; the final ledger is built in phase 5)
 No network. Existing raw files are only referenced, never touched.
-Existing Fool coverage only spans 2021 Q4 - 2026 Q2, so 2021 Q1-Q3 slots start as todo.
+Fool coverage: 2021 Q4-2026 Q2 (original pull) plus 2021 Q1-Q3 (fool_2021/).
 """
 import csv
 from collections import Counter
@@ -29,6 +29,13 @@ for half in (1, 2):
     for r in rd(SP / "coverage" / f"half{half}_availability.csv"):
         avail[(r["ticker"], int(r["calendar_year"]), int(r["calendar_quarter"]))] = r
 calls = {}
+F21 = SP / "full_coverage" / "fool_2021" / "coverage"      # 2021 Q1-Q3 Fool pull (phase 2a)
+for half in (1, 2):
+    for r in rd(F21 / f"half{half}_availability.csv"):
+        avail[(r["ticker"], int(r["calendar_year"]), int(r["calendar_quarter"]))] = r
+    for r in rd(F21 / f"half{half}_calls.csv"):
+        if r["status"] == "ok":
+            calls[(r["ticker"], int(r["calendar_year"]), int(r["calendar_quarter"]))] = r
 for half in (1, 2):
     for r in rd(SP / "coverage" / f"half{half}_calls.csv"):
         if r["status"] == "ok":
@@ -45,7 +52,7 @@ for u in universe:
                "source_publisher": "", "source_url": "", "secondary_source_url": "", "search_evidence": "",
                "notes": ""}
         if a is None:
-            row["notes"] = "outside existing Fool window (2021 Q1-Q3): not yet searched"
+            row["notes"] = "no Fool page"
         elif a["status"] == "tierA":
             c = calls[(u["ticker"], y, q)]
             row.update(work_status="existing_complete", transcript_quality="secondary_verbatim",
@@ -67,5 +74,4 @@ with open(out, "w", newline="", encoding="utf-8") as f:
     w.writerows(rows)
 print(len(rows), "slots =", len(universe), "firms x", len(QUARTERS), "quarters")
 print(dict(Counter(r["work_status"] for r in rows)))
-print("todo with no prior search (2021 Q1-Q3):", sum(r["notes"].startswith("outside") for r in rows))
-print("todo inside Fool window (searched on Fool, no page):", sum(r["work_status"] == "todo" and not r["notes"].startswith("outside") for r in rows))
+print("todo inside Fool window (searched on Fool, no page):", sum(r["work_status"] == "todo" for r in rows))
