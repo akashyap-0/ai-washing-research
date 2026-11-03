@@ -1,0 +1,427 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "AJG is a long-listed NYSE company, in S&P 500 since 2016-05-31 (universe file); CIK 0000354190; IR feed lists earnings calls back to Q4 2017"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-29",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "official webcast replay page https://edge.media-server.com/mmc/p/grgprcbx noted, not verified as direct audio"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-29",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "official webcast replay page https://event.on24.com/wcc/r/3332334/776D197638E830B3E14DC2939A3FF5E8 noted, not verified as direct audio"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "official webcast replay page https://event.on24.com/wcc/r/3408830/540EB076D1054E7E62AA23EA6D2CBEF9 noted, not verified as direct audio"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-27",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-27",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-26",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-26",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-25",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-25",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-24",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-29",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "audio_url": "",
+  "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
+   "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
+   "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+  ]
+ }
+]

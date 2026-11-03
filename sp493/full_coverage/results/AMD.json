@@ -1,0 +1,168 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "AMD listed on NYSE in 1972 (now Nasdaq: AMD); filing 10-K/8-K history on SEC EDGAR CIK 2488 long predates 2021; S&P 500 member since 2017-03-20."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amd/AMD_2025_Q1_official_text.md",
+  "source_publisher": "AMD Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_20cb783ee999b1d31638bc4bf89a3869/amd/db/841/9160/webcast_transcript/AMD+Q1+2025+Earnings+Call.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt disallows only /form-submit; no terms restricting access found",
+  "searches": [
+   "ir.amd.com/financial-information/financial-results page: found webcast_transcript PDF link for this quarter",
+   "downloaded PDF and checked it contains prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amd/AMD_2025_Q2_official_text.md",
+  "source_publisher": "AMD Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_20cb783ee999b1d31638bc4bf89a3869/amd/db/841/9167/webcast_transcript/amd2q2025.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt disallows only /form-submit; no terms restricting access found",
+  "searches": [
+   "ir.amd.com/financial-information/financial-results page: found webcast_transcript PDF link for this quarter",
+   "downloaded PDF and checked it contains prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amd/AMD_2025_Q3_official_text.md",
+  "source_publisher": "AMD Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_20cb783ee999b1d31638bc4bf89a3869/amd/db/841/9182/webcast_transcript/amd3q2025call.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt disallows only /form-submit; no terms restricting access found",
+  "searches": [
+   "ir.amd.com/financial-information/financial-results page: found webcast_transcript PDF link for this quarter",
+   "downloaded PDF and checked it contains prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amd/AMD_2025_Q4_official_text.md",
+  "source_publisher": "AMD Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_20cb783ee999b1d31638bc4bf89a3869/amd/db/841/9223/webcast_transcript/AMD+Fiscal+Fourth+Quarter+and+Full+Year+2025+Financial+Results.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt disallows only /form-submit; no terms restricting access found",
+  "searches": [
+   "ir.amd.com/financial-information/financial-results page: found webcast_transcript PDF link for this quarter",
+   "downloaded PDF and checked it contains prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amd/AMD_2026_Q1_official_text.md",
+  "source_publisher": "AMD Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_20cb783ee999b1d31638bc4bf89a3869/amd/db/841/9232/webcast_transcript/AMD_1Q_2026_Earnings.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt disallows only /form-submit; no terms restricting access found",
+  "searches": [
+   "ir.amd.com/financial-information/financial-results page: found webcast_transcript PDF link for this quarter",
+   "downloaded PDF and checked it contains prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amd/AMD_2026_Q2_official_text.md",
+  "source_publisher": "AMD Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_20cb783ee999b1d31638bc4bf89a3869/amd/db/841/9237/webcast_transcript/AMD2Q26EarningsCallTranscript.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt disallows only /form-submit; no terms restricting access found",
+  "searches": [
+   "ir.amd.com/financial-information/financial-results page: found webcast_transcript PDF link for this quarter",
+   "downloaded PDF and checked it contains prepared remarks and Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amd/AMD_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/AMD-1Q21-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of Use (updated 2026-02-10) contain no prohibition on automated access or copying; robots.txt allows /transcripts",
+  "searches": [
+   "ir.amd.com financial-results page and sitemap: no 2021 transcripts or webcast_transcript links (only 2023Q4 onward)",
+   "web search 'AMD Qx 2021 earnings call transcript': found fool.com (excluded), seekingalpha, gurufocus, rev.com, alphastreet, bullfincher, bitcoinminingstock, platformaeronaut",
+   "rev.com: no AMD 2021 call page (404/generic redirect)",
+   "bullfincher.io: transcript text blurred behind login, not used; no terms page found",
+   "platformaeronaut page fetched once, full text with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amd/AMD_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/AMD-2Q21-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of Use (updated 2026-02-10) contain no prohibition on automated access or copying; robots.txt allows /transcripts",
+  "searches": [
+   "ir.amd.com financial-results page and sitemap: no 2021 transcripts or webcast_transcript links (only 2023Q4 onward)",
+   "web search 'AMD Qx 2021 earnings call transcript': found fool.com (excluded), seekingalpha, gurufocus, rev.com, alphastreet, bullfincher, bitcoinminingstock, platformaeronaut",
+   "rev.com: no AMD 2021 call page (404/generic redirect)",
+   "bullfincher.io: transcript text blurred behind login, not used; no terms page found",
+   "platformaeronaut page fetched once, full text with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amd/AMD_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/AMD-3Q21-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of Use (updated 2026-02-10) contain no prohibition on automated access or copying; robots.txt allows /transcripts",
+  "searches": [
+   "ir.amd.com financial-results page and sitemap: no 2021 transcripts or webcast_transcript links (only 2023Q4 onward)",
+   "web search 'AMD Qx 2021 earnings call transcript': found fool.com (excluded), seekingalpha, gurufocus, rev.com, alphastreet, bullfincher, bitcoinminingstock, platformaeronaut",
+   "rev.com: no AMD 2021 call page (404/generic redirect)",
+   "bullfincher.io: transcript text blurred behind login, not used; no terms page found",
+   "platformaeronaut page fetched once, full text with Q&A"
+  ]
+ }
+]

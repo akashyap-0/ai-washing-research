@@ -1,0 +1,195 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "American Express listed on NYSE long before 2021; S&P 500 member since 1976-06-30 (universe file); CIK 0000004962.",
+  "searches_general": [
+   "ir.americanexpress.com (events, earnings): no transcript files",
+   "amex2020ir.q4web.com event feed: not usable",
+   "terms forbid automated access: stockanalysis.com (Automated access section), insidermonkey.com (robot/spider clause)",
+   "blocked technically (403), not bypassed: finanzen.net, gurufocus.com",
+   "seekingalpha.com not used (terms restrict scraping, unchecked page fetch)",
+   "marketbeat.com: page has no verbatim transcript text",
+   "bullfincher.io: text visible but terms page not found; roic.ai used instead"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2021-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2021-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2021-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/axp/AXP_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.AI",
+  "source_url": "https://www.roic.ai/quote/AXP/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos (Apr 2026) found; no explicit ban on scripted access or copying of page text; restricts redistribution/resale of API data; robots.txt allows /quote/ pages. Fetched one page per slot, 6 s apart.",
+  "searches": [
+   "ir.americanexpress.com events + earnings pages: no transcripts, only webcast links (JS-rendered); robots crawl-delay 10 honored",
+   "web search for AXP transcript found roic.ai",
+   "roic.ai transcript page fetched: full call text"
+  ]
+ }
+]

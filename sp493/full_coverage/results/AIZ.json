@@ -1,0 +1,358 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Assurant (AIZ) IPO on NYSE Feb 2004; added to S&P 500 2007-04-10 per universe.csv; IR event archive lists calls since 2017."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2021_Q1_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2021/05/1/Assurant-1Q21-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2021_Q2_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2021/08/1/Assurant-2Q21-Earnings-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2021_Q3_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2021/11/1/Assurant-3Q21-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2021_Q4_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2022/02/1/Assurant-4Q21-Earnings-Transcript-FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2022_Q1_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2022/05/1/Assurant-1Q22-Earnings-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2022_Q2_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2022/08/1/Assurant-2Q22-Earnings-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2022_Q3_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2022/11/1/Assurant-3Q22-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2022_Q4_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2023/02/1/Assurant-4Q22-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2023_Q1_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2023/05/1/Assurant-1Q23-Earnings-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2023_Q2_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2023/08/1/Assurant-2Q23-Earnings-Transcript_Final.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2023_Q3_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2023/11/1/Assurant-3Q23-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2023_Q4_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2024/02/1/Assurant-Q4-23-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2024_Q1_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2024/05/1/Assurant-Q1-2024-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2024_Q2_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2024/08/1/assurant-q2-24-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2024_Q3_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2024/11/1/Assurant-Q3-2024-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2024_Q4_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2025/02/1/Assurant-Q4-2024-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2025_Q1_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2025/05/1/Assurant-Q1-2025-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2025_Q2_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_events/2025/08/1/Assurant-Q2-2025-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2025_Q3_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_financials/2025/q3/Assurant-Q325-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2025_Q4_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_financials/2025/q4/Assurant-Q4-2025-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2026_Q1_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_financials/2026/q1/Assurant-Q1-2026-Call-Transcript1.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aiz/AIZ_2026_Q2_official_text.md",
+  "source_publisher": "Assurant IR (ir.assurant.com)",
+  "source_url": "https://s21.q4cdn.com/997934001/files/doc_financials/2026/q2/Assurant-Q2-2026-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling with Crawl-delay 10 (honored)",
+  "searches": [
+   "ir.assurant.com /feed/Event.svc/GetEventList: event with attached Transcript PDF; downloaded at 10s spacing"
+  ]
+ }
+]

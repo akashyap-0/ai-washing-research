@@ -1,0 +1,176 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Boeing is a long-listed NYSE/DJIA company; S&P 500 member since 1957-03-04 (universe.csv)."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2021_Q1_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2021/q1/1Q21-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2021_Q2_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2021/q2/Boeing-2Q21-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2021_Q3_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2021/q3/3Q21-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2023_Q1_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2023/q1/1Q23-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2025_Q1_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_events/2025/Apr/23/Transcript-Q1-2025-Earnings-Call.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2025_Q2_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2025/q2/Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2025_Q3_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2025/q3/Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2025_Q4_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2025/q4/Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2026_Q1_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2026/q1/Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ba/BA_2026_Q2_official_text.md",
+  "source_publisher": "Boeing IR (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s2.q4cdn.com/661678649/files/doc_financials/2026/q2/Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR page; no restriction on access found; robots/terms not violated",
+  "searches": [
+   "investors.boeing.com event-details pages: transcript link found",
+   "web search for Boeing transcripts; secondary sites (Insider Monkey ToS forbids automated access; Investing.com restricts copying; Seeking Alpha ToS page 404) not used since official source found"
+  ]
+ }
+]

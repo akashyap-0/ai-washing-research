@@ -1,0 +1,402 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "ADP has been listed since 1961 (S&P 500 member since 1981-03-31 per universe file); public throughout 2021-2026."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY21_Q3",
+  "call_date": "2021-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY21_Q3_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2021/q3/Transcript-FY21-Q3.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "2021-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY21_Q4_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2021/q4/Transcript-FY21-Q4.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2021-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY22_Q1_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2022/q1/Transcript-FY22-Q1.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY22_Q2_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2022/q2/Transcript-FY22-Q2.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY22_Q3_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2022/q3/Transcript-FY22-Q3.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY22_Q4_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2022/q4/Transcript-FY22-Q4.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY23_Q1_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2023/q1/Transcript-FY23-Q1.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY23_Q2_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2023/q2/transcript-fy23-q2.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY23_Q3_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2023/q3/transcript-fy23-q3.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY23_Q4_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2023/q4/transcript-fy23-q4.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY24_Q1_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2024/q1/transcript-fy24-q1.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY24_Q2_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2024/q2/transcript-fy24-q2.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY24_Q3_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2024/q3/transcript-fy24-q3.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY24_Q4_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2024/q4/Transcript-FY24-Q4.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY25_Q1_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2025/q1/Transcript-FY25-Q1.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY25_Q2_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2025/q2/Transcript-FY25-Q2.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY25_Q3_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2025/q3/ADP-USQ_Transcript_2025-04-30.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY25_Q4_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2025/q4/Transcript-FY25-Q4.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY26_Q1_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2026/q1/ADP-1Q26-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY26_Q2_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_downloads/2026/01/ADP-2QFY26-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY26_Q3_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2026/q3/ADP-3QFY26-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adp/ADP_FY26_Q4_official_text.md",
+  "source_publisher": "ADP investor relations (q4cdn)",
+  "source_url": "https://s205.q4cdn.com/887941133/files/doc_financials/2026/q4/ADP-Transcript-4QFY26.pdf",
+  "audio_url": "",
+  "tos_note": "ADP IR public site; robots.txt allows (Crawl-delay 10 honored); no login used",
+  "searches": [
+   "investors.adp.com robots.txt checked",
+   "investors.adp.com FinancialReport.svc feed: transcript PDF listed for this quarter",
+   "downloaded PDF, pdftotext extraction, event date verified in text"
+  ]
+ }
+]

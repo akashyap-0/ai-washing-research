@@ -1,0 +1,168 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "AbbVie spun off from Abbott and began trading on NYSE 2013-01-02; S&P 500 member since 2012-12-31 per universe file; CIK 1551152 Form 10 filed 2012."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2021-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2021-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2021-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/abbv/ABBV_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ABBV/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 4s+ pacing, no login",
+  "searches": [
+   "curl investors.abbvie.com/robots.txt and /events-and-presentations: Akamai Access Denied for scripted access; not circumvented (official IR page not reachable by script)",
+   "web search 'AbbVie earnings call transcript Q1 2021' and 'ABBV Q1 2025 earnings call transcript': found roic.ai, MarketBeat, Seeking Alpha, Insider Monkey, Investing.com, bullfincher (login), allmind",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; heading date matches call date"
+  ]
+ }
+]

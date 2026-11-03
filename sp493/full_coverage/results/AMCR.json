@@ -1,0 +1,395 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Amcor plc began trading on NYSE (AMCR) 2019-06-11 after the Bemis combination (S&P 500 added 2019-06-07); SEC CIK 0001748790 filings from 2018; fiscal year ends June 30"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2021_Q3 (quarter ended 2021-03-31)",
+  "call_date": "2021-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2021_Q3_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/288m1q4UFLcJcQw1VgRtLw/645409e04601f9f624016c22a51b529c/Q3_21_transcript_-_Final.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2021_Q4 (quarter ended 2021-06-30)",
+  "call_date": "2021-08-17",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Equibles: Cloudflare challenge (403), not bypassed; fool.com excluded by instruction; seekingalpha/investing.com/marketbeat/gurufocus not fetched; marketscreener repost shows excerpts only",
+  "searches": [
+   "web search: Amcor transcript ctfassets pdf for this period (no official PDF indexed)",
+   "amcor.com/investors and /investors/financial-information/results pages: document lists load dynamically, only latest FY26 transcript linked",
+   "amcor.com/_next/data results/presentations json: no document list",
+   "equibles.com/stocks/amcr/calls/ 403 Cloudflare challenge",
+   "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2022_Q1 (quarter ended 2021-09-30)",
+  "call_date": "2021-11-02",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Equibles: Cloudflare challenge (403), not bypassed; fool.com excluded by instruction; seekingalpha/investing.com/marketbeat/gurufocus not fetched; marketscreener repost shows excerpts only",
+  "searches": [
+   "web search: Amcor transcript ctfassets pdf for this period (no official PDF indexed)",
+   "amcor.com/investors and /investors/financial-information/results pages: document lists load dynamically, only latest FY26 transcript linked",
+   "amcor.com/_next/data results/presentations json: no document list",
+   "equibles.com/stocks/amcr/calls/ 403 Cloudflare challenge",
+   "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2022_Q2 (quarter ended 2021-12-31)",
+  "call_date": "2022-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2022_Q2_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/24Um4uyKxzvWwT0JAFW7f5/2074b55181fe4b25970f72c8e99e18c5/HY22_transcript_-_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2022_Q3 (quarter ended 2022-03-31)",
+  "call_date": "2022-05-03",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Equibles: Cloudflare challenge (403), not bypassed; fool.com excluded by instruction; seekingalpha/investing.com/marketbeat/gurufocus not fetched; marketscreener repost shows excerpts only",
+  "searches": [
+   "web search: Amcor transcript ctfassets pdf for this period (no official PDF indexed)",
+   "amcor.com/investors and /investors/financial-information/results pages: document lists load dynamically, only latest FY26 transcript linked",
+   "amcor.com/_next/data results/presentations json: no document list",
+   "equibles.com/stocks/amcr/calls/ 403 Cloudflare challenge",
+   "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2022_Q4 (quarter ended 2022-06-30)",
+  "call_date": "2022-08-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2022_Q4_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/3BQ4xk2eexiXIxSI4ezC3F/2e573a1a66db712b1d59dd0035648437/FY22_Transcript_-_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2023_Q1 (quarter ended 2022-09-30)",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2023_Q1_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/1LTb6daEFx6fxmJBJ3wLkz/3d224ce5156aae023f525dacd5143259/1Q23_Transcript_-_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2023_Q2 (quarter ended 2022-12-31)",
+  "call_date": "2023-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2023_Q2_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/59BkPfY5X3TpmiUYziyPbi/5e825185ce4f313a6b939be57aeb8cb0/2Q23_Transcript_-_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2023_Q3 (quarter ended 2023-03-31)",
+  "call_date": "2023-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2023_Q3_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/2f5KC61N6IQ0ccgG8A8wKD/7fcef170a8ed8c474894e3033d4150e6/Amcor_3Q23_Transcript_-_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2023_Q4 (quarter ended 2023-06-30)",
+  "call_date": "2023-08-16",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2023_Q4_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/4f5otQKkClHHvmcVydqkWf/fb5a2f680bcf0358fd512665914f9b6c/Amcor_FY23_-_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2024_Q1 (quarter ended 2023-09-30)",
+  "call_date": "2023-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2024_Q1_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/2AVvPZ7UBJM8SI6HLidMPC/22758bf0b2f0406861c96c6c487234cd/Amcor_1Q24_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2024_Q2 (quarter ended 2023-12-31)",
+  "call_date": "2024-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2024_Q2_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/6UuRXb7jggk0Z85uwsEj9T/e853c57a66996d73483bb8de79feb477/Amcor_2024_Half_Year_Results_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2024_Q3 (quarter ended 2024-03-31)",
+  "call_date": "2024-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2024_Q3_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/7MDa8XKJ1N1NbTebwYqJsT/6b225d79656b5be26ec653a1d3572111/Amcor_3Q24_transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2024_Q4 (quarter ended 2024-06-30)",
+  "call_date": "2024-08-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2024_Q4_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/6jajiSPPFcJEwIFfx2F1oM/3cbfd0facbe72e7849b8b837f45bff62/Amcor_FY24_-_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2025_Q1 (quarter ended 2024-09-30)",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2025_Q1_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/1RWT8R8FmCLdedHQEydwmy/46332384960495564381af381bc29527/Amcor_Q1_2025_Results_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2025_Q2 (quarter ended 2024-12-31)",
+  "call_date": "2025-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2025_Q2_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/1p3mhiL0Gh4qOTJldayx0q/4f8975cabc2e8d4544e473f6788a24c0/2Q25_Transcript_-_FINAL__1_.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2025_Q3 (quarter ended 2025-03-31)",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2025_Q3_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/2IUvW8l2ZkkMOUAveZMHrA/71cbbf26a9d779acda23a567ddc65681/3Q25_Transcript__FINAL_.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2025_Q4 (quarter ended 2025-06-30)",
+  "call_date": "2025-08-14",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Equibles: Cloudflare challenge (403), not bypassed; fool.com excluded by instruction; seekingalpha/investing.com/marketbeat/gurufocus not fetched; marketscreener repost shows excerpts only",
+  "searches": [
+   "web search: Amcor transcript ctfassets pdf for this period (no official PDF indexed)",
+   "amcor.com/investors and /investors/financial-information/results pages: document lists load dynamically, only latest FY26 transcript linked",
+   "amcor.com/_next/data results/presentations json: no document list",
+   "equibles.com/stocks/amcr/calls/ 403 Cloudflare challenge",
+   "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2026_Q1 (quarter ended 2025-09-30)",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2026_Q1_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/9YaEEC9FBu8PUaKbY6zBC/ffe8c45e071f3a81c03051a36eb1073a/1Q26_transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2026_Q2 (quarter ended 2025-12-31)",
+  "call_date": "2026-02-03",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Equibles: Cloudflare challenge (403), not bypassed; fool.com excluded by instruction; seekingalpha/investing.com/marketbeat/gurufocus not fetched; marketscreener repost shows excerpts only",
+  "searches": [
+   "web search: Amcor transcript ctfassets pdf for this period (no official PDF indexed)",
+   "amcor.com/investors and /investors/financial-information/results pages: document lists load dynamically, only latest FY26 transcript linked",
+   "amcor.com/_next/data results/presentations json: no document list",
+   "equibles.com/stocks/amcr/calls/ 403 Cloudflare challenge",
+   "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2026_Q3 (quarter ended 2026-03-31)",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2026_Q3_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/7fM6ywHE27HJ6pQlj6kLn3/ae3d2f94b52fa452d695e7989c0ade87/3Q26_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2026_Q4 (quarter ended 2026-06-30)",
+  "call_date": "2026-08-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/amcr/AMCR_FY2026_Q4_official_text.md",
+  "source_publisher": "Amcor plc IR (amcor.com / ctfassets PDF)",
+  "source_url": "https://assets.ctfassets.net/f7tuyt85vtoa/7eNfOlcSIf32UnTLE6av5S/b7651988c934df251534bb8b16dc3f02/Amcor_FY26_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "amcor.com terms of use: copyright notice, personal-use download licence; no explicit ban on automated access found; robots.txt allows",
+  "searches": [
+   "web search for Amcor transcript PDFs on assets.ctfassets.net",
+   "downloaded PDF once with descriptive UA, 5s spacing"
+  ]
+ }
+]

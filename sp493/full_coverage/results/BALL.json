@@ -1,0 +1,358 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Ball Corp NYSE-listed since 1972 (S&P 500 member since 1984-10-31 per universe.csv); IR transcript archive back to 2015."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2021_Q1_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9496/webcast_transcript/BLL-USQ_Transcript_2021-05-06-%281%29.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2021_Q2_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9497/webcast_transcript/BLL-USQ_Transcript_2021-08-05.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2021_Q3_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9498/webcast_transcript/BLL-USQ_Transcript_2021-11-04.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2021_Q4_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9499/webcast_transcript/BLL-USQ_Transcript_2022-01-27.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2022_Q1_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9500/webcast_transcript/BLL-USQ_Transcript_2022-05-05-Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2022_Q2_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9501/webcast_transcript/BALL-USQ_Transcript_2022-08-04.-Finalpdf.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2022_Q3_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9502/webcast_transcript/BALL-USQ_Transcript_2022-11-03.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2022_Q4_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9503/webcast_transcript/FINAL_BALL-USQ_Transcript_2023-02-02.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2023_Q1_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9504/webcast_transcript/Edited_BALL-USQ_Transcript_2023-05-04.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2023_Q2_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9505/webcast_transcript/FINAL_2Q23-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2023_Q3_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9506/webcast_transcript/Final-Ball-3Q23-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2023_Q4_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9507/webcast_transcript/FINAL_BALL-4Q23-Edited-Trascript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2024_Q1_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9508/webcast_transcript/Edited-Final-Ball-Corporation_Earnings-Call_2024-04-26_.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2024_Q2_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9509/webcast_transcript/FINAL-Ball-2Q-2024-Earnings-Call-Transcript-August-1-2024.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2024_Q3_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9733/webcast_transcript/Ball+3Q+2024+Earnings+Conference+Call+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2024_Q4_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9751/webcast_transcript/Ball+Corporation_4Q24_Earnings+Call_2025-02-04_English.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2025_Q1_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9757/webcast_transcript/Ball+Corporation_Earnings+Call_2025-05-06_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2025_Q2_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9758/webcast_transcript/Transcript+Ball+Corporation_Earnings+Call_2025-08-05.pdf_vFINAL.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2025_Q3_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9763/webcast_transcript/3Q+2025+Transcript_Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2025_Q4_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9772/webcast_transcript/Q4+2025+Ball+Earnings+Call+Transcript_vFINAL.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2026_Q1_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9783/webcast_transcript/Q1+2026+Ball+Earnings+Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ball/BALL_2026_Q2_official_text.md",
+  "source_publisher": "Ball Corporation IR",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_61577c9caa3fb70a68db9df0c77c80c8/ball/db/953/9790/webcast_transcript/Q2+2026+Ball+Earnings+Transcript+FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows; no terms restricting; polite fetch",
+  "searches": [
+   "https://investors.ball.com/financial-results: webcast_transcript PDF listed"
+  ]
+ }
+]

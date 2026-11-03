@@ -1,0 +1,311 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Apollo Global Management (NYSE: APO; predecessor AGM, CIK 1411494) listed 2011; IR site ir.apollo.com shows earnings call events from 2011; new holding company CIK 1858681 since Jan 2022 merger with Athene."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/apo/APO_2021_Q1_official_text.md",
+  "source_publisher": "Apollo IR",
+  "source_url": "https://ir.apollo.com/_assets/_4d78ea0278c7eff425a87b0d289155f8/apollo/db/2220/21120/file/agm-1q21-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt disallows only /form-submit",
+  "searches": [
+   "fetched IR event page https://ir.apollo.com/news-events/events/detail/20210504-q1-2021-apollo-global-management-inc-earnings-conference : transcript PDF attached"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-8-4-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "fetched https://www.marketbeat.com/earnings/reports/2021-8-4-apollo-global-management-inc-stock/",
+   "Apollo IR PDF agm-q221-transcript-final.pdf: pdftotext output garbled/unusable"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/apo/APO_2021_Q3_official_text.md",
+  "source_publisher": "Apollo IR",
+  "source_url": "https://ir.apollo.com/_assets/_4d78ea0278c7eff425a87b0d289155f8/apollo/db/2220/21129/file/apo-3q21-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt disallows only /form-submit",
+  "searches": [
+   "fetched IR event page https://ir.apollo.com/news-events/events/detail/20211102-q3-2021-apollo-global-management-inc-earnings-conference : transcript PDF attached"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/apo/APO_2022_Q3_official_text.md",
+  "source_publisher": "Apollo IR",
+  "source_url": "https://ir.apollo.com/_assets/_4d78ea0278c7eff425a87b0d289155f8/apollo/db/2247/21426/webcast_transcript/apo-3q22-final-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt disallows only /form-submit",
+  "searches": [
+   "fetched IR event page https://ir.apollo.com/news-events/events/detail/20221102-3q-2022-apollo-global-management-inc-earnings-conference : transcript PDF attached"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-9-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2023-2-9-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-9-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2023-5-9-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-3-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2023-8-3-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-1-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2023-11-1-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/apo/APO_2023_Q4_official_text.md",
+  "source_publisher": "Apollo IR",
+  "source_url": "https://ir.apollo.com/_assets/_327c7a35545f603e0550892a4bd6e0ba/apollo/db/2247/21604/webcast_transcript/CORRECTED+TRANSCRIPT+Apollo+Global+Management,+Inc.(APO-US),+Q4+2023+Earnings+Call,+8-February-2024+830+AM+ET+.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt disallows only /form-submit",
+  "searches": [
+   "fetched IR event page https://ir.apollo.com/news-events/events/detail/20240208-4q-and-full-year-2023-apollo-global-management-inc : transcript PDF attached"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2024-5-2-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-1-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2024-8-1-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-5-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2024-11-5-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-4-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2025-2-4-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-2-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2025-5-2-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/apo/APO_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-5-apollo-global-management-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (checked marketbeat.com/terms); prohibit resale/commercial reproduction without license; page text publicly visible without login; transcript credited to Quartr",
+  "searches": [
+   "Apollo IR event page checked, no transcript attached; fetched https://www.marketbeat.com/earnings/reports/2025-8-5-apollo-global-management-inc-stock/"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/apo/APO_2025_Q3_official_text.md",
+  "source_publisher": "Apollo IR",
+  "source_url": "https://ir.apollo.com/_assets/_4d78ea0278c7eff425a87b0d289155f8/apollo/db/2247/21796/webcast_transcript/CORRECTED+TRANSCRIPT_+Apollo+Global+Management%2C+Inc.%28APO-US%29%2C+Q3+2025+Earnings+Call%2C+4-November-2025+8_30+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt disallows only /form-submit",
+  "searches": [
+   "fetched IR event page https://ir.apollo.com/news-events/events/detail/20251104-3q25-apollo-global-management-inc-earnings-conference : transcript PDF attached"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/apo/APO_2025_Q4_official_text.md",
+  "source_publisher": "Apollo IR",
+  "source_url": "https://ir.apollo.com/_assets/_4d78ea0278c7eff425a87b0d289155f8/apollo/db/2247/22854/webcast_transcript/CORRECTED+TRANSCRIPT_+Apollo+Global+Management%2C+Inc.%28APO-US%29%2C+Q4+2025+Earnings+Call%2C+9-February-2026+8_30+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt disallows only /form-submit",
+  "searches": [
+   "fetched IR event page https://ir.apollo.com/news-events/events/detail/20260209-4q-and-full-year-2025-apollo-global-management-inc : transcript PDF attached"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/apo/APO_2026_Q1_official_text.md",
+  "source_publisher": "Apollo IR",
+  "source_url": "https://ir.apollo.com/_assets/_4d78ea0278c7eff425a87b0d289155f8/apollo/db/2247/22868/webcast_transcript/APO+Q1+2026+Earnings+Call+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt disallows only /form-submit",
+  "searches": [
+   "fetched IR event page https://ir.apollo.com/news-events/events/detail/20260506-1q26-apollo-global-management-inc-earnings-conference : transcript PDF attached"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/apo/APO_2026_Q2_official_text.md",
+  "source_publisher": "Apollo IR",
+  "source_url": "https://ir.apollo.com/_assets/_4d78ea0278c7eff425a87b0d289155f8/apollo/db/2247/22879/webcast_transcript/APO+2Q26+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt disallows only /form-submit",
+  "searches": [
+   "fetched IR event page https://ir.apollo.com/news-events/events/detail/20260804-2q-2026-apollo-global-management-inc-earnings-conference : transcript PDF attached"
+  ]
+ }
+]

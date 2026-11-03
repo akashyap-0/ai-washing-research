@@ -1,0 +1,370 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Ameren (NYSE: AEE) listed long before 2021; added to S&P 500 1991-09-19 per universe file."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2021_Q1_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2021/q1/Q1-2021-Ameren-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2021_Q3_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2021/q3/AmerenCorpQ32021EarningsCall.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2021_Q4_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2021/q4/AmerenCorpQ42021EarningsCallTranscript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2022_Q1_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2022/q1/AmerenCorpQ12022EarningsCall.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2022_Q2_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2022/q2/Ameren-Corporation-Q2-2022-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2022_Q3_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2022/q3/AEE-Q32022-Earnings-Call-Transcript-Nov-4,-2022.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2023_Q1_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2023/q1/AEE-First-Quarter-2023-Earnings-Call_Transcript_V2.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2023_Q2_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2023/q2/Ameren-Corporation-Q2-2023-Earnings-Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-09",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2023_Q3_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2023/q3/AEE-Transcript-Q3-2023_V4.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2023_Q4_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2023/q4/Ameren-Corp_02-23-24_Transcript_V4.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2024_Q1_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2024/q1/Ameren-Corporation_Transcript_V2.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2024_Q2_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2024/q2/Ameren-Corporation-Q2-2024-Earnings-Call-Transcript-Aug-02-2024.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2024_Q3_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2024/q3/Ameren-Corporation-Q3-2024-Earnings-Call-Nov-07-2024-FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2024_Q4_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2024/q4/Ameren-Corporation-Q4-2024-Earnings-Call-Feb-14-2025.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2025_Q1_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2025/q1/Ameren-Corporation-Q1-2025_Transcript-Corrected.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2025_Q2_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2025/q2/Ameren-Corporation_Earnings-Call_2025-08-01T00_00_00_English.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2025_Q3_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2025/q3/Ameren-Corporation-Q3-2025-Earnings-Call-Nov-06-2025.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2025_Q4_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2025/q4/AEE-Q4-2025-Earnings-Conference-Call-Transcript-Feb-12-2026.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/aee/AEE_2026_Q2_official_text.md",
+  "source_publisher": "Ameren IR",
+  "source_url": "https://s21.q4cdn.com/448935352/files/doc_financials/2026/q2/Q2-2026-Ameren-Corporation-Earnings-Call-Final-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10 respected for HTML",
+  "searches": [
+   "amereninvestors.com Event.svc/GetEventList feed: event with Transcript attachment"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-06",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://event.on24.com/wcc/r/3194115/0CE8223016B855C63ABD4EEF8314B404",
+  "tos_note": "insidermonkey.com terms (sec.17) forbid robots/scraping/copying: terms forbid automated access; not used. AlphaStreet terms page 404 (terms not found), page fetch failed",
+  "searches": [
+   "amereninvestors.com Event.svc feed: event has only release+slides, no transcript attachment",
+   "web search 'Ameren AEE Q2 2021 earnings call transcript': AlphaStreet, MarketBeat, GuruFocus, Fool hits; no fully read verbatim obtained. Webcast link is on24 archive, openness unverified",
+   "insidermonkey.com: terms forbid automated access",
+   "gurufocus/seekingalpha/alphastreet/marketbeat appear in search results; not fetched (terms unchecked or likely restrictive, bounded budget)",
+   "fool.com excluded per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "insidermonkey.com terms (sec.17) forbid robots/scraping/copying: terms forbid automated access; not used. AlphaStreet terms page 404 (terms not found), page fetch failed",
+  "searches": [
+   "amereninvestors.com Event.svc feed: event has only release+slides, no transcript attachment",
+   "web search 'Ameren AEE Q4 2022 earnings call transcript': Seeking Alpha, Insider Monkey, AlphaStreet, GuruFocus hits; none retrieved",
+   "insidermonkey.com: terms forbid automated access",
+   "gurufocus/seekingalpha/alphastreet/marketbeat appear in search results; not fetched (terms unchecked or likely restrictive, bounded budget)",
+   "fool.com excluded per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://ameren-corporation-first-quarter-2026-earnings-call.open-exchange.net/registration",
+  "tos_note": "insidermonkey.com terms (sec.17) forbid robots/scraping/copying: terms forbid automated access; not used. AlphaStreet terms page 404 (terms not found), page fetch failed",
+  "searches": [
+   "amereninvestors.com Event.svc feed: event has only release+slides, no transcript attachment",
+   "web search 'Ameren AEE Q1 2026 earnings call transcript': Insider Monkey, Quartr, MarketBeat hits; none retrieved. Webcast requires registration; only Fool LLM fallback held",
+   "insidermonkey.com: terms forbid automated access",
+   "gurufocus/seekingalpha/alphastreet/marketbeat appear in search results; not fetched (terms unchecked or likely restrictive, bounded budget)",
+   "fool.com excluded per instructions"
+  ]
+ }
+]

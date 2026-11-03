@@ -1,0 +1,159 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Axon (formerly TASER International) has been Nasdaq-listed since 2001 (IPO 2001); SEC CIK 0001069183 files 10-K/10-Q throughout 2021; investor.axon.com hosts 2015-2020 transcripts."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2021_Q1_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Axon-Enterprise-Inc.-Q1-2021-Earnings-Call-May-06-2021.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2021_Q2_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Axon-Enterprise-Inc.-Quarterly-Earnings-Transcript-August-5-2021.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-11-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2021_Q3_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Axon+Enterprise+Inc.+Q3+2021+Quarterly+Earnings+Transcript++VF.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2025_Q1_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Q1_2025_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2025_Q2_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Axon_Enterprise_Inc_Q2_2025_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2025_Q3_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Axon_Enterprise_Inc_Q3_2025_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2025_Q4_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Axon_Q4_2025_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2026_Q1_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Axon_Q1_2026_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/axon/AXON_2026_Q2_official_text.md",
+  "source_publisher": "Axon Enterprise IR",
+  "source_url": "https://investor.axon.com/image/Axon_Q2_2026_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary sites needed",
+  "searches": [
+   "https://investor.axon.com/robots.txt (no disallow on /image)",
+   "https://investor.axon.com/quarterly-results: transcript PDF link found, downloaded"
+  ]
+ }
+]

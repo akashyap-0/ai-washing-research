@@ -1,0 +1,468 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "AWK listed on NYSE in April 2008 (IPO); S&P 500 member since 2016-03-04 per firm_brief; 10-K filings for FY2008 onward under CIK 1410636"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-5-2-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2021_Q1: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-8-1-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2021_Q2: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com forbids automated access; investing.com/seekingalpha terms not retrievable, not used",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat 2021-11-1/2/3 page exists but has no transcript block"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com forbids automated access; investing.com/seekingalpha terms not retrievable, not used",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat date probes 2022-2-21..25 and 3-1: no page/transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-27-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2022_Q1: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-27-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2022_Q2: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-31-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2022_Q3: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com forbids automated access; investing.com/seekingalpha terms not retrievable, not used",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat date probes 2023-2-21..24: no page/transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-27-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2023_Q1: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-27-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2023_Q2: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-2-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2023_Q3: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com forbids automated access; investing.com/seekingalpha terms not retrievable, not used",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat date probes 2024-2-20..23: no page/transcript"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2024_Q1: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-31-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2024_Q2: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-30-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2024_Q3: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-19-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2024_Q4: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-30-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2025_Q1: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-30-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2025_Q2: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com forbids automated access; investing.com/seekingalpha terms not retrievable, not used",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat 2025-10-29 page exists (call 2025-10-30) but has no transcript block; investing.com article snippet only, not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-18-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2025_Q4: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-29-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2026_Q1: full transcript with Q&A found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/awk/AWK_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-29-american-water-works-company-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence; robots.txt allows /earnings/reports/. Used at human pace (>=5s).",
+  "searches": [
+   "IR site ir.amwater.com (robots ok, crawl-delay 10): quarterly-results and events pages are JS-rendered, no transcript links in static HTML; Q4 Event.svc feed returned empty list; no official transcript found",
+   "WebSearch: American Water Works AWK earnings call transcript (results: investing.com, seekingalpha, stockanalysis, marketbeat, fool)",
+   "stockanalysis.com: terms forbid automated access (bots/scripts); listing page fetched once before ToS read, no content saved; not used",
+   "fool.com: excluded by instruction",
+   "investing.com and seekingalpha.com: terms text could not be retrieved by script and pages bot-gated/paywalled; not used",
+   "marketbeat.com earnings report page for 2026_Q2: full transcript with Q&A found"
+  ]
+ }
+]

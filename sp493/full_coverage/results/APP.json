@@ -1,0 +1,168 @@
+[
+ {
+  "first_public_date": "2021-04-15",
+  "evidence": "AppLovin IPO on Nasdaq April 15, 2021 (prospectus filed 2021-04-15, cited in Q1 2021 call); first call was Q1 2021 on 2021-05-12, so 2021 Q1-Q3 are in scope. SEC earliest filing 2018 reflects confidential/private-era filings, not listing."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-1Q21-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-2Q21-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-11-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-3Q21-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-1Q25-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-2Q25-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-3Q25-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-4Q25-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-1Q26-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/app/APP_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "Platform Aeronaut Transcripts",
+  "source_url": "https://transcripts.platformaeronaut.com/transcripts/APP-2Q26-transcript",
+  "audio_url": "",
+  "tos_note": "Terms of use page contains no automated-access ban; robots.txt Allow /; site says transcripts are AI-powered (machine-derived, errors present)",
+  "searches": [
+   "investors.applovin.com robots.txt (crawl-delay 10, allow all); events-and-presentations and quarterly-results pages load via JS, no transcript/webcast links in static HTML or via fetch",
+   "WebSearch 'AppLovin earnings call transcript' queries for each period: Seeking Alpha, GuruFocus, MarketBeat, Insider Monkey, roic.ai, StockAnalysis, Platform Aeronaut surfaced",
+   "roic.ai ToS sec 8 forbids scraping beyond plan: skipped; insidermonkey.com ToS sec 17 forbids robots/spiders: skipped; stockanalysis.com ToS 'Automated access' forbids bots/scripts: skipped; marketbeat ToS sec 6 only via provided interface/no copying: skipped; Seeking Alpha/GuruFocus paywalled/not used"
+  ]
+ }
+]

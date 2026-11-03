@@ -1,0 +1,394 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Amgen (CIK 318154) IPO 1983; S&P 500 member since 1992-01-02"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-amgen-inc-stock/#transcript",
+  "audio_url": "",
+  "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "https://www.marketbeat.com/earnings/reports/2025-5-1-amgen-inc-stock/ fetched, full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-5-amgen-inc-stock/#transcript",
+  "audio_url": "",
+  "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "https://www.marketbeat.com/earnings/reports/2025-8-5-amgen-inc-stock/ fetched, full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-4-amgen-inc-stock/#transcript",
+  "audio_url": "",
+  "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "https://www.marketbeat.com/earnings/reports/2025-11-4-amgen-inc-stock/ fetched, full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-3-amgen-inc-stock/#transcript",
+  "audio_url": "",
+  "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "https://www.marketbeat.com/earnings/reports/2026-2-3-amgen-inc-stock/ fetched, full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-30-amgen-inc-stock/#transcript",
+  "audio_url": "",
+  "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "https://www.marketbeat.com/earnings/reports/2026-4-30-amgen-inc-stock/ fetched, full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-4-amgen-inc-stock/#transcript",
+  "audio_url": "",
+  "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "https://www.marketbeat.com/earnings/reports/2026-8-4-amgen-inc-stock/ fetched, full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
+  "searches": [
+   "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
+   "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
+   "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
+   "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
+   "Seeking Alpha has pages for these quarters but skipped for ToS"
+  ]
+ }
+]

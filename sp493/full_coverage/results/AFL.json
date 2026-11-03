@@ -1,0 +1,431 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Aflac (NYSE: AFL) listed for decades; in S&P 500 since 1999-05-28 per universe.csv; SEC CIK 0000004977 filings predate 2021."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-4-28-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-7-28-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ],
+  "notes": "Quartr/MarketBeat header date is the release date; call date from Aflac IR event list and roic.ai"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-10-27-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ],
+  "notes": "Quartr/MarketBeat header date is the release date; call date from Aflac IR event list and roic.ai"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-2-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-27-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-1-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-31-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-1-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-26-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-1-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-1-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-1-31-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-6-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A",
+   "marketbeat reports/2024-5-1, 5-2, 4-30 returned generic fallback page; web search found reports/2024-5-6 holding the transcript"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-31-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-30-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-5-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-30-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-5-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/AFL/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos: prohibits scraping/crawling 'beyond the access granted by your plan'; page openly served on free plan; one page fetched at human pace per user direction",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report pages hold only the pre-recorded CFO financial update, not the live call; not saved",
+   "websearch: roic.ai transcript page found (full call incl. Q&A)"
+  ],
+  "notes": "Quartr/MarketBeat header date is the release date; call date from Aflac IR event list and roic.ai"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/AFL/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos: prohibits scraping/crawling 'beyond the access granted by your plan'; page openly served on free plan; one page fetched at human pace per user direction",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report pages hold only the pre-recorded CFO financial update, not the live call; not saved",
+   "websearch: roic.ai transcript page found (full call incl. Q&A)"
+  ],
+  "notes": "Quartr/MarketBeat header date is the release date; call date from Aflac IR event list and roic.ai"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-29-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/afl/AFL_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-6-aflac-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat.com/terms: no explicit ban on automated access found; bars resale/commercial reproduction; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.aflac.com home and events-calendar checked (no transcript attachments)",
+   "investors.aflac.com feed/Event.svc/GetEventList: 2021-2026 events list webcast links (on24/q4inc) and press releases only; no transcript documents",
+   "robots.txt of investors.aflac.com allows crawling (crawl-delay 10 respected)",
+   "marketbeat report page fetched, full transcript incl. Q&A"
+  ]
+ }
+]

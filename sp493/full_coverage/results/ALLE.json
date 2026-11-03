@@ -1,0 +1,424 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Allegion plc (CIK 0001579241) spun off from Ingersoll-Rand and began trading on NYSE Dec 2013; added to S&P 500 2013-12-02 per universe file; SEC 8-K earnings filings throughout 2021"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-4-20-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2021-4-20-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-7-20-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2021-7-20-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-10-19-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2021-10-19-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-15-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-2-15-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-26-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-4-26-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-28-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-7-28-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-27-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-10-27-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-22-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-2-22-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-27-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-4-27-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-27-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-7-27-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-31-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-10-31-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-20-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-2-20-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-25-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-4-25-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-25-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-7-25-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-24-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-10-24-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-18-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-2-18-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": "Fool LLM-page fallback exists for some slots; this verbatim file supersedes it"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-24-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-4-24-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-24-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-7-24-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": "Fool LLM-page fallback exists for some slots; this verbatim file supersedes it"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-23-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-10-23-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-17-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-2-17-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": "Fool LLM-page fallback exists for some slots; this verbatim file supersedes it"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-28-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-4-28-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": "Fool LLM-page fallback exists for some slots; this verbatim file supersedes it"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/alle/ALLE_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-23-allegion-plc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) bar access other than through its interface and restrict commercial reproduction/bulk redistribution but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, descriptive User-Agent, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-7-23-allegion-plc-stock/: HTTP 200, full transcript (prepared remarks + Q&A), 'Provided by Quartr'",
+   "investor.allegion.com: HTTP 403 Cloudflare challenge for scripted client; not bypassed",
+   "WebSearch 'Allegion investor relations earnings call transcript' and per-quarter marketbeat/SEC queries: found seekingalpha, roic.ai, gurufocus, insidermonkey, alphastreet, allmind (not fetched: terms not reviewed or known restrictions); fool.com not used per instructions"
+  ],
+  "note": "Fool LLM-page fallback exists for some slots; this verbatim file supersedes it"
+ }
+]

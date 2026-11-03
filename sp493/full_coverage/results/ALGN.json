@@ -1,0 +1,216 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Align Technology (CIK 1097149) IPO'd January 2001 on Nasdaq; added to S&P 500 2017-06-19 per universe file"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-4-28-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2021-4-28-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-7-28-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2021-7-28-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-10-27-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2021-10-27-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-26-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2023-4-26-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-30-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2025-4-30-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-30-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2025-7-30-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-29-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2025-10-29-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-4-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2026-2-4-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-29-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2026-4-29-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/algn/ALGN_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-29-align-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms (marketbeat.com/terms/) restrict resale/commercial reproduction and copying of the Services software; no explicit ban on scripted access found; robots.txt allows /earnings/ pages",
+  "searches": [
+   "WebFetch investor.aligntech.com/events-and-presentations: HTTP 403 Access Denied (Akamai); curl robots.txt also 403, so IR archive not accessible without bypassing a technical control",
+   "WebSearch 'Align Technology ALGN earnings call transcript' for the quarter: found SEC 8-K press release, fool.com (excluded), gurufocus (paywall snippet), seekingalpha, marketbeat",
+   "insidermonkey.com: terms forbid automated access (robot/spider/data mine) - terms forbid automated access; not used",
+   "stockanalysis.com: terms 'Automated access' section limits to manual personal use (bots/scripts/scrapers not allowed) - terms forbid automated access; not used",
+   "seekingalpha.com, gurufocus.com: not fetched (paywalled/login; not attempted)",
+   "GET https://www.marketbeat.com/earnings/reports/2026-7-29-align-technology-inc-stock/ -> 200, full transcript with Q&A"
+  ]
+ }
+]

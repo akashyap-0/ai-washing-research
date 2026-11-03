@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "ADM is an established NYSE-listed company (added to S&P 500 1957-03-04 per universe file); public throughout 2021-2026."
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2026_Q2_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2026/q2/2Q26-ADM-Earnings-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2026_Q1_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2026/q1/Archer-Daniels-Midland-Co-Earnings-Call-Transcript-May-5-26-002.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2025_Q4_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2025/q4/2026-Feb-03-ADM-N-138236902526-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2025_Q3_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2025/q3/Q3-2025-Archer-Daniels-Midland-Co-Earnings-Call-final.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2025_Q2_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2025/q2/ADM-USQ_Transcript_2025-08-05.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2025_Q1_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2025/q1/ADM_N-Transcript-2025-05-06T14_00.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2024_Q4_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2024/q4/ADM_N-Transcript-2025-02-04T15_00.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-12-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2024_Q3_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2024/q3/ADM-_-USQ_Transcript_2024-12-03.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2024_Q2_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2024/q2/2024-Jul-30-ADM-N-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2024_Q1_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2024/q1/Archer-Daniels-Midland-Company-Q1-2024-Earnings-Call-Apr-30-2024-Final.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-03-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2023_Q4_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_downloads/transcript/ADM-USQ_Transcript_2024-03-12.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2023_Q3_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2023/q3/ADM-USQ_Transcript_2023-10-24.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2023_Q2_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2023/q2/ADM-USQ_Transcript_2023-07-25.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2023_Q1_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2023/q1/ADM-USQ_Transcript_2023-04-25.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2022_Q4_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2022/q4/ADM-USQ_Transcript_2023-01-26.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2022_Q3_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2022/q3/ADM-USQ_Transcript_2022-10-25.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2021_Q3_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2021/q3/ADM-USQ_Transcript_2021-10-26.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2021_Q2_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2021/q2/ADM-USQ_Transcript_2021-07-27-(1).pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/adm/ADM_2021_Q1_official_text.md",
+  "source_publisher": "ADM Investor Relations",
+  "source_url": "https://s1.q4cdn.com/365366812/files/doc_financials/2021/q1/ADM-USQ_Transcript_2021-04-27.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt allows with Crawl-delay 10 (honored)",
+  "searches": [
+   "investors.adm.com robots.txt: Crawl-delay 10, Allow /",
+   "investors.adm.com/feed/FinancialReport.svc/GetFinancialReportList: report list lists a 'transcript' PDF for this quarter; downloaded and pdftotext-extracted"
+  ]
+ }
+]
