@@ -1,0 +1,274 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Henry Schein (Nasdaq: HSIC) has been listed since its 1995 IPO and joined the S&P 500 on 2015-03-17 (universe file); 10-K filings exist from the 1990s under CIK 0001000228."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hsic/HSIC_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/HSIC/transcripts/2022-year/3-quarter",
+  "audio_url": "https://investor.henryschein.com/events-presentations/default.aspx",
+  "tos_note": "roic.ai /tos (checked 2026-11-03): prohibits scraping 'beyond the access granted by your plan' and redistribution; does not explicitly ban scripted access to freely viewable pages; read at human pace, single requests >=5s apart, no login or paywall bypass.",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: 2022-2023 events have webcast links but no transcript attachment",
+   "WebSearch 'Henry Schein HSIC earnings call transcript Q3 2022': roic.ai, marketbeat, gurufocus (paywalled), statementdog",
+   "fetched roic.ai transcript page; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hsic/HSIC_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/HSIC/transcripts/2022-year/4-quarter",
+  "audio_url": "https://investor.henryschein.com/events-presentations/default.aspx",
+  "tos_note": "roic.ai /tos (checked 2026-11-03): prohibits scraping 'beyond the access granted by your plan' and redistribution; does not explicitly ban scripted access to freely viewable pages; read at human pace, single requests >=5s apart, no login or paywall bypass.",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: 2022-2023 events have webcast links but no transcript attachment",
+   "WebSearch 'Henry Schein HSIC earnings call transcript Q3 2022': roic.ai, marketbeat, gurufocus (paywalled), statementdog",
+   "fetched roic.ai transcript page; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hsic/HSIC_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/HSIC/transcripts/2023-year/1-quarter",
+  "audio_url": "https://investor.henryschein.com/events-presentations/default.aspx",
+  "tos_note": "roic.ai /tos (checked 2026-11-03): prohibits scraping 'beyond the access granted by your plan' and redistribution; does not explicitly ban scripted access to freely viewable pages; read at human pace, single requests >=5s apart, no login or paywall bypass.",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: 2022-2023 events have webcast links but no transcript attachment",
+   "WebSearch 'Henry Schein HSIC earnings call transcript Q3 2022': roic.ai, marketbeat, gurufocus (paywalled), statementdog",
+   "fetched roic.ai transcript page; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hsic/HSIC_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/HSIC/transcripts/2023-year/2-quarter",
+  "audio_url": "https://investor.henryschein.com/events-presentations/default.aspx",
+  "tos_note": "roic.ai /tos (checked 2026-11-03): prohibits scraping 'beyond the access granted by your plan' and redistribution; does not explicitly ban scripted access to freely viewable pages; read at human pace, single requests >=5s apart, no login or paywall bypass.",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: 2022-2023 events have webcast links but no transcript attachment",
+   "WebSearch 'Henry Schein HSIC earnings call transcript Q3 2022': roic.ai, marketbeat, gurufocus (paywalled), statementdog",
+   "fetched roic.ai transcript page; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hsic/HSIC_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/HSIC/transcripts/2023-year/3-quarter",
+  "audio_url": "https://investor.henryschein.com/events-presentations/default.aspx",
+  "tos_note": "roic.ai /tos (checked 2026-11-03): prohibits scraping 'beyond the access granted by your plan' and redistribution; does not explicitly ban scripted access to freely viewable pages; read at human pace, single requests >=5s apart, no login or paywall bypass.",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: 2022-2023 events have webcast links but no transcript attachment",
+   "WebSearch 'Henry Schein HSIC earnings call transcript Q3 2022': roic.ai, marketbeat, gurufocus (paywalled), statementdog",
+   "fetched roic.ai transcript page; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hsic/HSIC_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/HSIC/transcripts/2023-year/4-quarter",
+  "audio_url": "https://investor.henryschein.com/events-presentations/default.aspx",
+  "tos_note": "roic.ai /tos (checked 2026-11-03): prohibits scraping 'beyond the access granted by your plan' and redistribution; does not explicitly ban scripted access to freely viewable pages; read at human pace, single requests >=5s apart, no login or paywall bypass.",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: 2022-2023 events have webcast links but no transcript attachment",
+   "WebSearch 'Henry Schein HSIC earnings call transcript Q3 2022': roic.ai, marketbeat, gurufocus (paywalled), statementdog",
+   "fetched roic.ai transcript page; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2024_Q1_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_events/2024/05/Q1-2024-Henry-Schein-Inc-Earnings-Call-_05-07-24.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2024_Q2_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_events/2024/08/HSIC-USQ_Transcript_2024-08-06.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2024_Q3_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_events/2024/11/HSIC-USQ_Transcript_2024-11-05.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2024_Q4_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_events/2025/02/HSIC-USQ_Transcript_2025-02-25-1.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2025_Q1_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_events/2025/05/HSIC-USQ_Transcript_2025-05-05-1.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2025_Q2_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_events/2025/08/HSIC-USQ_Transcript_2025-08-05.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2025_Q3_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_financials/2025/q3/HSIC-USQ_Transcript_2025-11-04.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2025_Q4_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_financials/2025/q4/HSIC-USQ_Transcript_2026-02-24.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2026_Q1_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_financials/2026/q1/HSIC-USQ_Transcript_2026-05-05.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hsic/HSIC_2026_Q2_official_text.md",
+  "source_publisher": "Henry Schein IR",
+  "source_url": "https://s206.q4cdn.com/399858780/files/doc_financials/2026/q2/HSIC-USQ_Transcript_2026-08-04.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "investor.henryschein.com Event.svc GetEventList: Transcript attachment found for this call"
+  ]
+ }
+]

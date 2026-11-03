@@ -1,0 +1,278 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Interactive Brokers Group, Inc. IPO on Nasdaq May 3, 2007 (ticker IBKR); SEC CIK 0001381197 files 10-K/10-Q well before 2021; first 2021 slot (Q1 2021 call 2021-04-20) already held."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2022_Q3_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/3Q22_Earnings_Call_Trans.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2022_Q4_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/4Q22_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2023_Q1_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/1Q23_Earnings_Call_Trans.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2023_Q2_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/2Q23_Earnings_Call_Trans.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2023_Q3_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/3Q23_Earnings_Call_Trans.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-16",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2023_Q4_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/4Q23_Earnings_Call_Trans.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-16",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2024_Q1_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/1Q24_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-16",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2024_Q2_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/2Q24_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2024_Q3_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/3Q24_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2024_Q4_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/4Q24_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2025_Q1_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/1Q25_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2025_Q2_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/2Q25_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-16",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2025_Q3_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/3Q25_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2025_Q4_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/4Q25_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2026_Q1_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/1Q26_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ibkr/IBKR_2026_Q2_official_text.md",
+  "source_publisher": "Interactive Brokers IR",
+  "source_url": "https://investors.interactivebrokers.com/download/ir/2Q26_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows /download/ir/; one request per 5 s, descriptive UA, no login",
+  "searches": [
+   "investors.interactivebrokers.com/en/general/about/quarterly-earnings.php: lists a Transcript PDF per quarter; downloaded this one",
+   "Cross-check only (not saved): MarketBeat/Quartr page for same call also carries full transcript; official version kept as canonical"
+  ]
+ }
+]

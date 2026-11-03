@@ -1,0 +1,114 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Intel IPO 1971 (Nasdaq: INTC); S&P 500 member since 1976; 10-K/10-Q filings on SEC EDGAR throughout 2021-2026."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intc/INTC_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-24-intel-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; one page at a time, 6s apart, descriptive UA",
+  "searches": [
+   "intc.com IR site (robots ok): financial-results, ir-calendar, events pages list no transcripts or webcast archive files",
+   "web search: Intel Q1 2025 earnings call transcript -> marketbeat/roic/investing/stockanalysis results",
+   "fetched marketbeat earnings report page; full presentation + Q&A with analysts present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intc/INTC_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-24-intel-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; one page at a time, 6s apart, descriptive UA",
+  "searches": [
+   "intc.com IR site (robots ok): financial-results, ir-calendar, events pages list no transcripts or webcast archive files",
+   "web search: Intel Q2 2025 earnings call transcript -> marketbeat/roic/investing/stockanalysis results",
+   "fetched marketbeat earnings report page; full presentation + Q&A with analysts present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intc/INTC_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-23-intel-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; one page at a time, 6s apart, descriptive UA",
+  "searches": [
+   "intc.com IR site (robots ok): financial-results, ir-calendar, events pages list no transcripts or webcast archive files",
+   "web search: Intel Q3 2025 earnings call transcript -> marketbeat/roic/investing/stockanalysis results",
+   "fetched marketbeat earnings report page; full presentation + Q&A with analysts present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intc/INTC_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-22-intel-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; one page at a time, 6s apart, descriptive UA",
+  "searches": [
+   "intc.com IR site (robots ok): financial-results, ir-calendar, events pages list no transcripts or webcast archive files",
+   "web search: Intel Q4 2025 earnings call transcript -> marketbeat/roic/investing/stockanalysis results",
+   "fetched marketbeat earnings report page; full presentation + Q&A with analysts present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intc/INTC_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-23-intel-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; one page at a time, 6s apart, descriptive UA",
+  "searches": [
+   "intc.com IR site (robots ok): financial-results, ir-calendar, events pages list no transcripts or webcast archive files",
+   "web search: Intel Q1 2026 earnings call transcript -> marketbeat/roic/investing/stockanalysis results",
+   "fetched marketbeat earnings report page; full presentation + Q&A with analysts present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intc/INTC_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-23-intel-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; one page at a time, 6s apart, descriptive UA",
+  "searches": [
+   "intc.com IR site (robots ok): financial-results, ir-calendar, events pages list no transcripts or webcast archive files",
+   "web search: Intel Q2 2026 earnings call transcript -> marketbeat/roic/investing/stockanalysis results",
+   "fetched marketbeat earnings report page; full presentation + Q&A with analysts present"
+  ]
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "HPE spun off from HP Inc. and began trading on NYSE 2015-11-02 (S&P 500 add date 2015-11-02; CIK 0001645590)"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-11-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY22_Q4_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2022/hewlett-packard-enterprise-q4-2022-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-03-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY23_Q1_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q1-2023/q1-2023-hewlettpackard-enterprise-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-05-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY23_Q2_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q2-2023/q2-2023-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-08-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY23_Q3_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q3-2023/hpe-q3-2023-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-11-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY23_Q4_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2023/hpe-q4-2023-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-02-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY24_Q1_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q1-2024/hpe-q1-2024-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-06-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY24_Q2_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/hpe-q2-2024-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-09-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY24_Q3_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/hpe-q3-2024-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-12-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY24_Q4_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2024/hpe-q4-2024-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-03-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY25_Q1_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q1-2025/03-07-2025-hpe-250306-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-06-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY25_Q2_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q2-2025/q2-2025-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-09-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY25_Q3_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q3-2025/q3-2025-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-12-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY25_Q4_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2025/q4-earnings-transcript-final.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-03-09",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY26_Q1_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q1-2026/hpe-q1-26-earnings-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-06-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY26_Q2_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q2-2026/q2-2026-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-09-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpe/HPE_FY26_Q3_official_text.md",
+  "source_publisher": "HPE investor relations",
+  "source_url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q3-2026/q3-2026-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no secondary site used",
+  "searches": [
+   "https://investors.hpe.com/financial/quarterly-results: transcript PDF listed and downloaded; first lines name HPE and call date"
+  ]
+ }
+]

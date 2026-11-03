@@ -1,0 +1,386 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "IFF is a long-listed NYSE company (S&P 500 member since 1976-03-31, per universe file)."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-10",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-10",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-09",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-08",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-09",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-09",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-08",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-07",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-21",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-07",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-07",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-06",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-19",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-07",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-12",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
+  "searches": [
+   "ir.iff.com/robots.txt and events-presentations: HTTP 403 Access Denied (Akamai); not bypassed; WebFetch also 403",
+   "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
+   "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
+   "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+  ]
+ }
+]

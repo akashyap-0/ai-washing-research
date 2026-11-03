@@ -1,0 +1,104 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Johnson Controls International plc (CIK 833444) has been NYSE-listed for decades; added to S&P 500 2010-08-27 per universe file."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jci/JCI_FY25_Q2_official_text.md",
+  "source_publisher": "Johnson Controls investor relations (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/502874060/files/doc_financials/2025/q2/transcript-jci-q2-2025-earnings-call-7-may-2025.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investors.johnsoncontrols.com feed/FinancialReport.svc GetFinancialReportList transcript docs: found PDF"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jci/JCI_FY25_Q3_official_text.md",
+  "source_publisher": "Johnson Controls investor relations (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/502874060/files/doc_financials/2025/q3/transcript-jci-q3-2025-earnings-call-29-july-2025.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investors.johnsoncontrols.com feed/FinancialReport.svc GetFinancialReportList transcript docs: found PDF"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jci/JCI_FY25_Q4_official_text.md",
+  "source_publisher": "Johnson Controls investor relations (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/502874060/files/doc_financials/2025/q4/jci-q4-2025-earnings-call-transcrip.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investors.johnsoncontrols.com feed/FinancialReport.svc GetFinancialReportList transcript docs: found PDF"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jci/JCI_FY26_Q1_official_text.md",
+  "source_publisher": "Johnson Controls investor relations (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/502874060/files/doc_financials/2026/q1/transcript-jci-q1-2026-earnings-call-4-february-2026-8-30-am-et.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investors.johnsoncontrols.com feed/FinancialReport.svc GetFinancialReportList transcript docs: found PDF"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/jci/JCI_FY26_Q2_official_text.md",
+  "source_publisher": "Johnson Controls investor relations (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/502874060/files/doc_earnings/2026/q2/transcript/Q2-2026-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investors.johnsoncontrols.com feed/FinancialReport.svc GetFinancialReportList transcript docs: found PDF"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-07-29",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://johnson-controls-q3-2026-earnings.open-exchange.net",
+  "tos_note": "n/a",
+  "searches": [
+   "IR FinancialReport feed: FY26 Q3 entry lists press release, webcast, presentation, 10-Q but no transcript",
+   "guessed doc_earnings/2026/q3/transcript/Q3-2026-Transcript.pdf returned 404",
+   "web search for secondary transcript not performed (search budget exhausted); Fool LLM fallback page exists"
+  ]
+ }
+]

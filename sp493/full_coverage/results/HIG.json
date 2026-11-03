@@ -1,0 +1,332 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "NYSE-listed, S&P 500 member since 1957-03-04 per universe file; SEC CIK 874766 files 10-K/10-Q well before 2021"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2021_Q4_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_events/2022/02/1/Revised-Q421-Transcript-HIG.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2022_Q1_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_events/2022/04/1/The-Hartford-Financial-Services-Group-Inc-1.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hig/HIG_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-28-the-hartford-financial-services-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat robots.txt allows /earnings/; terms do not explicitly ban automated access (per prior agents note); no login used",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs",
+   "IR event feed has no transcript attachment for this call; marketbeat.com earnings report page fetched with full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hig/HIG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-27-the-hartford-financial-services-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat robots.txt allows /earnings/; terms do not explicitly ban automated access (per prior agents note); no login used",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs",
+   "IR event feed has no transcript attachment for this call; marketbeat.com earnings report page fetched with full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hig/HIG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-3-the-hartford-financial-services-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat robots.txt allows /earnings/; terms do not explicitly ban automated access (per prior agents note); no login used",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs",
+   "IR event feed has no transcript attachment for this call; marketbeat.com earnings report page fetched with full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2023_Q1_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_events/2023/04/1/HIG-1Q23-Earnings-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2023_Q2_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_events/2023/07/1/2Q23-Final-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2023_Q3_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_events/2023/10/1/3Q23_Final_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2023_Q4_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2023/q4/The-Hartford-Financial-Services-Group-Inc-_Earnings-Call_4Q23.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2024_Q1_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2024/q1/HIG-1Q24-Final-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2024_Q2_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2024/q2/HIG-2Q-2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2024_Q3_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2024/q3/HIG-3Q24-Earnings-Call-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hig/HIG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-30-the-hartford-financial-services-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat robots.txt allows /earnings/; terms do not explicitly ban automated access (per prior agents note); no login used",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs",
+   "IR event feed has no transcript attachment for this call; marketbeat.com earnings report page fetched with full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2025_Q1_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2025/q1/HIG-1Q25-Webcast-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2025_Q2_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2025/q2/HIG-2Q25-Earnings-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2025_Q3_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2025/q3/HIG-3Q25-Earnings-Call-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2025_Q4_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2025/q4/HIG-4Q25-Earnings-Call-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2026_Q1_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2026/q1/HIG-1Q26-Earnings-Call-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hig/HIG_2026_Q2_official_text.md",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_financials/2026/q2/HIG-2Q26-Earnings-Call-Transcript-Final.pdf",
+  "audio_url": "",
+  "tos_note": "IR site: no terms issue; robots.txt allows; crawl-delay 10 respected approx (>=5s)",
+  "searches": [
+   "ir.thehartford.com events feed (Event.svc/GetEventList): lists every results webcast with attached transcript PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-22",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "The Hartford Investor Relations",
+  "source_url": "https://s203.q4cdn.com/260861639/files/doc_events/2021/04/1/The-Hartford-Financial-Services-Group-Inc-Q1-2021-Earnings-Call-Apr.pdf",
+  "audio_url": "https://event.on24.com/wcc/r/3135314/2F58D7393DFDC234CB76EEADD1134AE8",
+  "tos_note": "IR site: no terms issue",
+  "searches": [
+   "IR event feed lists official transcript PDF (S&P Global) but pdftotext yields only the 2-page-cover text (~2.4k chars); body pages are image-only, needs OCR",
+   "marketbeat.com earnings report URLs for 2021-4-28/29/30 redirect (no page)",
+   "web search: gurufocus (paywalled), roic.ai (partial), allmind (no transcript); fool.com excluded per instructions"
+  ]
+ }
+]

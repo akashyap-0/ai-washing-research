@@ -1,0 +1,210 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Anthem/Elevance Health (CIK 1156039) IPO'd on NYSE in Oct 2001 (as WellPoint Health Networks successor listing); S&P 500 member since 2002-07-25 per universe file; trading continuously through 2021-2026."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2021-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2021-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2021-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/elv/ELV_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ELV/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "ir.elevancehealth.com robots.txt/homepage: 301 redirect from script, no transcript archive reached",
+   "fetched roic.ai transcript page: full prepared remarks and Q&A; title date matches call date"
+  ]
+ }
+]

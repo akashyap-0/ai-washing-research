@@ -1,0 +1,278 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Flex Ltd. (formerly Flextronics) listed on Nasdaq since 1994; SEC CIK 0000866374 filings long predate 2021; sp493 SEC first-filing evidence; call transcripts for FY21 Q4 onward exist."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2022-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-26-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2022-10-26-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-25-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2023-1-25-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-05-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-10-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2023-5-10-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-26-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2023-7-26-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2023-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-25-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2023-10-25-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-1-31-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2024-1-31-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-1-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2024-5-1-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-24-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2024-7-24-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-30-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2024-10-30-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-29-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2025-1-29-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-7-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2025-5-7-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-24-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2025-7-24-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-29-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2025-10-29-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-4-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2026-2-4-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-6-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2026-5-6-flex-ltd-stock: full transcript found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/flex/FLEX_FY27_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-29-flex-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS (/terms/): bans copying for commercial resale and unauthorized access methods; no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.flex.com Event.svc GetEventList: no transcript attachments for earnings calls",
+   "marketbeat.com/earnings/reports/2026-7-29-flex-ltd-stock: full transcript found"
+  ]
+ }
+]

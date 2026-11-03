@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Illumina IPO'd on Nasdaq in July 2000 (CIK 1110803); trading continuously 2021-2026; S&P 500 added 2026-09-21 per universe file."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2022-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ilmn/ILMN_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/ILMN/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai/tos bans scraping/crawling 'beyond the access granted by your plan'; no blanket ban; robots.txt allows /; free public page fetched once at 5s pacing, no login",
+  "searches": [
+   "investor.illumina.com robots.txt and events page: 403 Access Denied to scripted fetch, not bypassed",
+   "web search for ILMN Q4 2021 transcript: MarketBeat/AlphaStreet partial, GuruFocus gated; used roic.ai full page",
+   "fetched roic.ai transcript page (full prepared remarks and Q&A; title date matches call date)"
+  ]
+ }
+]

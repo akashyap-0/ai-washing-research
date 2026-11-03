@@ -1,0 +1,294 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Huntington Bancshares is a long-listed Nasdaq company (HBAN); S&P 500 member since 1997-08-28; SEC filer CIK 0000049196; 2021 Q1-Q3 Fool transcripts already held."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/30377-q3-2022/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27691/webcast_replay/102122-0900%2528HBS-IR-EVT%2529Huntington%2BBancshares.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/38455-q4-2022/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27692/webcast_replay/012023-0900%2528HBS-IR-EVT%2529Huntington_Bancshares.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/50192-q1-2023/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27693/webcast_replay/042023-1100%2528HBS-IR-EVT%2529Huntington%2BBancshares.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/64114-q2-2023/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27694/webcast_replay/072123-0900%2528HBS-IR-EVT%2529Huntington%2BBancshares.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/77960-q3-2023/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27695/webcast_replay/102023-0900%2528HBS-IR-EVT%2529Huntington%2BBancshares.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/124913-q4-2023/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27696/webcast_replay/011924-0900%2528HBS-IR-EVT%2529Huntington%2BBancshares.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/160499-q1-2024/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27697/webcast_replay/041924-0800%2528HBS-IR-EVT%2529Huntington%2BBancshares.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/181905-q2-2024/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27698/webcast_replay/071924-0800%2528HBS-IR-EVT%2529Huntington%2BBancshares.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/186746-q3-2024/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27699/webcast_replay/Huntington%2BBancshares_241017.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/216697-q4-2024/",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/247664-q1-2025/",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/307815-q2-2025/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/27702/webcast_replay/Huntington_250718.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/337484-q3-2025/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/28692/webcast_replay/Huntington+Bancshares_251017.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/367722-q4-2025/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/28717/webcast_replay/Huntington_260122.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/403287-q1-2026/",
+  "audio_url": "https://d1io3yog0oux5.cloudfront.net/_4bed7458c016389c70a0bc6f6a932495/huntington/db/2725/28806/webcast_replay/Huntington+Bancshares_260423.mp3",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hban/HBAN_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr)",
+  "source_url": "https://stockanalysis.com/stocks/hban/transcripts/546454-q2-2026/",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com/terms-of-use bans bots/scripts/bulk collection but exempts crawlers and AI agents that follow robots.txt; transcript paths not disallowed in robots.txt; polite one-request-per-5s, no login needed",
+  "searches": [
+   "ir.huntington.com/financial-information/financial-results: official IR lists only press release, slides, mp3 webcast replay per quarter; no transcript or captions",
+   "web search 'Huntington Bancshares earnings call transcript HBAN' ; stockanalysis.com/stocks/hban/transcripts lists all quarters; full transcript fetched",
+   "www.huntington.com robots/IR pages returned 403 Access Denied"
+  ]
+ }
+]

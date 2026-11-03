@@ -1,0 +1,166 @@
+[
+ {
+  "first_public_date": "2021-07-29",
+  "evidence": "Robinhood IPO priced 2021-07-28, began trading on Nasdaq 2021-07-29; first reported quarter 2021 Q2 (call 2021-08-17). CIK 0001783879."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "",
+  "outcome": "pre_ipo",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "",
+  "searches": [
+   "Listed 2021-07-29; no public earnings call for Q1 2021"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hood/HOOD_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-8-17-robinhood-markets-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms checked (/terms/): no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.robinhood.com events page: HTTP 403",
+   "web search for Q1 2025 and Q4 2021 transcripts",
+   "MarketBeat page fetched; full transcript with Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hood/HOOD_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-1-27-robinhood-markets-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms checked (/terms/): no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.robinhood.com events page: HTTP 403",
+   "web search for Q1 2025 and Q4 2021 transcripts",
+   "MarketBeat page fetched; full transcript with Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hood/HOOD_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-30-robinhood-markets-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms checked (/terms/): no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.robinhood.com events page: HTTP 403",
+   "web search for Q1 2025 and Q4 2021 transcripts",
+   "MarketBeat page fetched; full transcript with Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hood/HOOD_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-30-robinhood-markets-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms checked (/terms/): no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.robinhood.com events page: HTTP 403",
+   "web search for Q1 2025 and Q4 2021 transcripts",
+   "MarketBeat page fetched; full transcript with Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hood/HOOD_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-5-robinhood-markets-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms checked (/terms/): no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.robinhood.com events page: HTTP 403",
+   "web search for Q1 2025 and Q4 2021 transcripts",
+   "MarketBeat page fetched; full transcript with Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hood/HOOD_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-10-robinhood-markets-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms checked (/terms/): no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.robinhood.com events page: HTTP 403",
+   "web search for Q1 2025 and Q4 2021 transcripts",
+   "MarketBeat page fetched; full transcript with Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hood/HOOD_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-28-robinhood-markets-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms checked (/terms/): no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.robinhood.com events page: HTTP 403",
+   "web search for Q1 2025 and Q4 2021 transcripts",
+   "MarketBeat page fetched; full transcript with Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hood/HOOD_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-29-robinhood-markets-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms checked (/terms/): no explicit ban on automated access found; robots.txt allows /earnings/",
+  "searches": [
+   "investors.robinhood.com events page: HTTP 403",
+   "web search for Q1 2025 and Q4 2021 transcripts",
+   "MarketBeat page fetched; full transcript with Q&A present"
+  ]
+ }
+]

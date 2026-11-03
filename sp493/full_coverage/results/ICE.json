@@ -1,0 +1,310 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "ICE listed on NYSE in Nov 2005; S&P 500 member since 2007-09-26; existing 2021 Q1-Q3 calls held"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2021_Q4_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2021/q4/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange,-Inc.pdf",
+  "audio_url": " https://services.choruscall.com/links/ice220203.html",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2022/ICE-Fourth-Quarter-2021-Earnings-Conference-Call--Webcast-/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2022_Q1_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2022/q1/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange,-Inc.(ICE-US),-Q1-2022-Earnings-Call,-5-May-2022-8_30-AM-ET.pdf",
+  "audio_url": "https://services.choruscall.com/links/ice220505.html",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2022/ICE-First-Quarter-2022-Earnings-Conference-Call--Webcast-/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2022_Q2_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2022/q2/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange,-Inc.(ICE-US),-Q2-2022-Earnings-Call,-4-August-2022-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/881666398",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2022/ICE-Second-Quarter-2022-Earnings-Conference-Call--Webcast-/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2022_Q3_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2022/q3/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange,-Inc.(ICE-US),-Q3-2022-Earnings-Call,-3-November-2022-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/195094506",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2022/ICE-Third-Quarter-2022-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2022_Q4_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2022/q4/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc.ICE-US-Q4-2022-Earnings-Call-2-February-2023-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/933280234",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2023/ICE-Fourth-Quarter-2022-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2023_Q1_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2023/q1/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q1-2023-Earnings-Call-4-May-2023-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/632861003",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2023/ICE-First-Quarter-2023-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2023_Q2_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_events/2023/08/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q2-2023-Earnings-Call-3-August-2023-8_30-AM-ET-3.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/300683451",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2023/ICE-Second-Quarter-2023-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2023_Q3_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2023/q3/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q3-2023-Earnings-Call-2-November-2023-8_30-AM-ET-1.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/184170797",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2023/ICE-Third-Quarter-2023-Earnings-Conference-Call--Webcast2/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2023_Q4_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2023/q4/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q4-2023-Earnings-Call-8-February-2024-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/843407508",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2024/ICE-Fourth-Quarter-2023-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2024_Q1_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_downloads/2024/05/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q1-2024-Earnings-Call-2-May-2024-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/351254344",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2024/ICE-First-Quarter-2024-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2024_Q2_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_downloads/2024/08/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q2-2024-Earnings-Call-1-August-2024-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/886618254",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2024/ICE-Second-Quarter-2024-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2024_Q3_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2024/q3/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q3-2024-Earnings-Call-31-October-2024-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/397089837",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2024/ICE-Third-Quarter-2024-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2024_Q4_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2024/q4/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-_Q4-2024-Earnings-Call-6-February-2025-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/473415292",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2025/ICE-Fourth-Quarter-2024-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2025_Q1_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_downloads/2025/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q1-2025-Earnings-Call-1-May-2025-8_30-AM-ET-1.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/142371873",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2025/ICE-First-Quarter-2025-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2025_Q2_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_downloads/2025/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q2-2025-Earnings-Call-31-July-2025-8_30-AM-ET-vF.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/166800736",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2025/ICE-Second-Quarter-2025-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2025_Q3_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2025/q3/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q3-2025-Earnings-Call-30-October-2025-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/961445060",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2025/ICE-Third-Quarter-2025-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2025_Q4_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2025/q4/CORRECTED-TRANSCRIPT_-Intercontinental-Exchange-Inc-ICE-US-Q4-2025-Earnings-Call-5-February-2026-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/419962924",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2026/ICE-Fourth-Quarter-2025-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2026_Q1_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_downloads/2026/04/Intercontinental-Exchange-Inc-ICE-US-Q1-2026-Earnings-Call-30-April-2026-8_30-AM-ET.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/111807097",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2026/ICE-First-Quarter-2026-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ice/ICE_2026_Q2_official_text.md",
+  "source_publisher": "ICE investor relations",
+  "source_url": "https://s2.q4cdn.com/154085107/files/doc_financials/2026/q2/ICE-US-CORRECTED-TRANSCRIPT-Intercontinental-Exchange-IncICEUS-Q2-2026-Earnings-Call-30Ju-ET-AM-29-07-2026-2026-07-29-0.pdf",
+  "audio_url": "https://events.q4inc.com/attendee/217666188",
+  "tos_note": "company IR site; robots.txt allows; crawl-delay honored",
+  "searches": [
+   "ir.theice.com Event.svc GetEventList: transcript PDF attached to event /events-and-presentations/event-details/2026/ICE-Second-Quarter-2026-Earnings-Conference-Call--Webcast/default.aspx"
+  ]
+ }
+]

@@ -1,0 +1,310 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "HP Inc. (NYSE: HPQ) began trading Nov 2015 after Hewlett-Packard separation; HPQ is an S&P 500 member since 1974 (firm_brief); investor.hp.com lists earnings calls back to 2018."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2022-02-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY22_Q1_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2022/02/1/HPQ-Q1-22-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-05-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY22_Q2_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2022/05/1/HPQ-Q2-22-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-08-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY22_Q3_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2022/08/1/HPQ-Earnings-Call-Transcript_Q3-22.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-11-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY22_Q4_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2022/11/1/HPQ-Earnings-Call-Transcript_Q4-22.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-02-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY23_Q1_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2023/02/1/Q1-23-Earnings-Transcript_final_02-28-23.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-05-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY23_Q2_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2023/05/1/q223-earnings-transcript-final.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-08-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY23_Q3_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2023/08/1/q323-earnings-transcript-final.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-11-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY23_Q4_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2023/11/1/q423-earnings-transcript-final.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-02-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY24_Q1_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_events/2024/02/1/q1-2024-earnings-call-transcript-28-february-2024.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-05-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY24_Q2_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2024/q2/HP_Q2_FY24_Earnings_Call_Transcriptr.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-08-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY24_Q3_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2024/q3/HPQ-Q324-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-11-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY24_Q4_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2024/q4/HPQ-Q424-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-02-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY25_Q1_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2025/q1/HPQ-Q1-2025-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-05-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY25_Q2_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2025/q2/HPQ-Q2-2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-08-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY25_Q3_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2025/q3/HPQ-Q3-2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-11-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY25_Q4_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2025/q4/HPQ-Q4-2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY26_Q1_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2026/q1/HPQ-Q1-2026-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-05-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY26_Q2_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/doc_financials/2026/q2/HPQ_Q2-2026_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-08-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/hpq/HPQ_FY26_Q3_official_text.md",
+  "source_publisher": "HP Inc. Investor Relations",
+  "source_url": "https://s203.q4cdn.com/918857832/files/content_files/Q3-2026_HP-Inc_Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay 10 respected",
+  "searches": [
+   "investor.hp.com Event.svc GetEventList: Transcript PDF attached to event"
+  ]
+ }
+]

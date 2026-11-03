@@ -1,0 +1,103 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Ford has been listed on NYSE since 1956 (S&P 500 member since 1957-03-04 per universe file)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/f/F_2025_Q1_official_text.md",
+  "source_publisher": "Ford IR",
+  "source_url": "https://s205.q4cdn.com/882619693/files/doc_financials/2025/q1/Ford-Q1-2025-Earnings-Call-Transcript-5-5-25.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows",
+  "searches": [
+   "shareholder.ford.com event page / q4cdn doc_financials transcript PDF found",
+   "Q1 transcript URL found via event page link on shareholder.ford.com; guessed standard URL 404"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/f/F_2025_Q2_official_text.md",
+  "source_publisher": "Ford IR",
+  "source_url": "https://s205.q4cdn.com/882619693/files/doc_financials/2025/q2/Ford-Q2-2025-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows",
+  "searches": [
+   "shareholder.ford.com event page / q4cdn doc_financials transcript PDF found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/f/F_2025_Q3_official_text.md",
+  "source_publisher": "Ford IR",
+  "source_url": "https://s205.q4cdn.com/882619693/files/doc_financials/2025/q3/Ford-Q3-2025-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows",
+  "searches": [
+   "shareholder.ford.com event page / q4cdn doc_financials transcript PDF found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/f/F_2025_Q4_official_text.md",
+  "source_publisher": "Ford IR",
+  "source_url": "https://s205.q4cdn.com/882619693/files/doc_financials/2025/q4/Ford-Q4-2025-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows",
+  "searches": [
+   "shareholder.ford.com event page / q4cdn doc_financials transcript PDF found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/f/F_2026_Q1_official_text.md",
+  "source_publisher": "Ford IR",
+  "source_url": "https://s205.q4cdn.com/882619693/files/doc_financials/2026/q1/Ford-Q1-2026-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows",
+  "searches": [
+   "shareholder.ford.com event page / q4cdn doc_financials transcript PDF found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/f/F_2026_Q2_official_text.md",
+  "source_publisher": "Ford IR",
+  "source_url": "https://s205.q4cdn.com/882619693/files/doc_financials/2026/q2/Ford-Q2-2026-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows",
+  "searches": [
+   "shareholder.ford.com event page / q4cdn doc_financials transcript PDF found"
+  ]
+ }
+]

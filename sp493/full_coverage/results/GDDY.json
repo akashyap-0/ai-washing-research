@@ -1,0 +1,294 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "GoDaddy IPO on NYSE 2015-04-01 (IR site lists conference events from 2015; SEC CIK 0001609711; earnings events on IR feed from 2020). All 22 quarters eligible."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-3-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2022_Q3 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-11-3-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-14-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2022_Q4 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-2-14-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-4-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2023_Q1 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-5-4-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-3-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2023_Q2 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-8-3-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-2-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2023_Q3 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-11-2-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-13-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2023_Q4 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-2-13-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-godaddy-inc-stock/",
+  "audio_url": "https://s23.q4cdn.com/406380394/files/doc_downloads/2024/05/2024q1_earnings_1.wav",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2024_Q1 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-5-2-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-1-godaddy-inc-stock/",
+  "audio_url": "https://s23.q4cdn.com/406380394/files/doc_downloads/2024/08/video1197173686.mp4",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2024_Q2 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-8-1-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-30-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2024_Q3 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-10-30-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-13-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2024_Q4 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-2-13-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2025_Q1 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-5-1-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-7-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2025_Q2 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-8-7-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-30-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2025_Q3 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-10-30-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-24-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2025_Q4 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-2-24-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-30-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2026_Q1 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-4-30-godaddy-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gddy/GDDY_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-30-godaddy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access; bars resale/commercial reproduction only; transcript text supplied by Quartr and served openly in page HTML, no login used",
+  "searches": [
+   "IR feed aboutus.godaddy.net Event.svc/GetEventList: only prepared-remarks PDFs, no transcripts",
+   "web search 'GoDaddy GDDY 2026_Q2 earnings call transcript': GuruFocus/Seeking Alpha gated",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-7-30-godaddy-inc-stock/: full transcript present"
+  ]
+ }
+]

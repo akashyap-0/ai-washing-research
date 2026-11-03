@@ -1,0 +1,384 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Goldman Sachs IPO'd 1999 (NYSE: GS); S&P 500 member since 2002-07-22 per universe file; CIK 0000886982 files 10-K/10-Q for all years."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2021-q2",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2021-q3",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2021-q4",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2022-q1",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2022-q2",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2022-q3",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2022-q4",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2023-q1",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2023-q2",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2023-q3",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2023-q4",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2024-q1",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2024-q2",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2024-q3",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2024-q4",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2025-q1",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2025-q2",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2025-q3",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2025-q4",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2026-q1",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-14",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "Bullfincher",
+  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2026-q2",
+  "audio_url": "",
+  "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
+  "searches": [
+   "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
+   "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
+   "fetched bullfincher.io page; transcript text served in page HTML"
+  ]
+ }
+]

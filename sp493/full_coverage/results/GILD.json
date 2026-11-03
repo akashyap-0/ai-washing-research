@@ -1,0 +1,120 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Gilead Sciences (NASDAQ: GILD) IPO'd Jan 1992; S&P 500 member since 2004-07-01 per universe.csv; CIK 0000882095 files 10-Ks long before 2021."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2025",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gild/GILD_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-24-gilead-sciences-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found (bars commercial resale/reproduction); robots.txt allows /earnings/; 6s spacing used",
+  "searches": [
+   "investors.gilead.com Event.svc GetEventList: official attachments are prepared remarks/summary/slides only, no full transcript or captions",
+   "web search 'Gilead Q1 2025 earnings call transcript': found marketbeat, investing.com, seekingalpha, stockanalysis, equibles",
+   "stockanalysis.com terms forbid bots/scripts (not used); equibles.com Cloudflare challenge (not bypassed)",
+   "marketbeat.com/earnings/reports page transcript fetched"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2025",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gild/GILD_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-7-gilead-sciences-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found (bars commercial resale/reproduction); robots.txt allows /earnings/; 6s spacing used",
+  "searches": [
+   "investors.gilead.com Event.svc GetEventList: official attachments are prepared remarks/summary/slides only, no full transcript or captions",
+   "web search 'Gilead Q1 2025 earnings call transcript': found marketbeat, investing.com, seekingalpha, stockanalysis, equibles",
+   "stockanalysis.com terms forbid bots/scripts (not used); equibles.com Cloudflare challenge (not bypassed)",
+   "marketbeat.com/earnings/reports page transcript fetched"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2025",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gild/GILD_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-30-gilead-sciences-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found (bars commercial resale/reproduction); robots.txt allows /earnings/; 6s spacing used",
+  "searches": [
+   "investors.gilead.com Event.svc GetEventList: official attachments are prepared remarks/summary/slides only, no full transcript or captions",
+   "web search 'Gilead Q1 2025 earnings call transcript': found marketbeat, investing.com, seekingalpha, stockanalysis, equibles",
+   "stockanalysis.com terms forbid bots/scripts (not used); equibles.com Cloudflare challenge (not bypassed)",
+   "marketbeat.com/earnings/reports page transcript fetched"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2025",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gild/GILD_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-10-gilead-sciences-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found (bars commercial resale/reproduction); robots.txt allows /earnings/; 6s spacing used",
+  "searches": [
+   "investors.gilead.com Event.svc GetEventList: official attachments are prepared remarks/summary/slides only, no full transcript or captions",
+   "web search 'Gilead Q1 2025 earnings call transcript': found marketbeat, investing.com, seekingalpha, stockanalysis, equibles",
+   "stockanalysis.com terms forbid bots/scripts (not used); equibles.com Cloudflare challenge (not bypassed)",
+   "marketbeat.com/earnings/reports page transcript fetched"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2026",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gild/GILD_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-7-gilead-sciences-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found (bars commercial resale/reproduction); robots.txt allows /earnings/; 6s spacing used",
+  "searches": [
+   "investors.gilead.com Event.svc GetEventList: official attachments are prepared remarks/summary/slides only, no full transcript or captions",
+   "web search 'Gilead Q1 2025 earnings call transcript': found marketbeat, investing.com, seekingalpha, stockanalysis, equibles",
+   "stockanalysis.com terms forbid bots/scripts (not used); equibles.com Cloudflare challenge (not bypassed)",
+   "marketbeat.com/earnings/reports page transcript fetched"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2026",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gild/GILD_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr text)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-3-gilead-sciences-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found (bars commercial resale/reproduction); robots.txt allows /earnings/; 6s spacing used",
+  "searches": [
+   "investors.gilead.com Event.svc GetEventList: official attachments are prepared remarks/summary/slides only, no full transcript or captions",
+   "web search 'Gilead Q1 2025 earnings call transcript': found marketbeat, investing.com, seekingalpha, stockanalysis, equibles",
+   "stockanalysis.com terms forbid bots/scripts (not used); equibles.com Cloudflare challenge (not bypassed)",
+   "marketbeat.com/earnings/reports page transcript fetched"
+  ]
+ }
+]

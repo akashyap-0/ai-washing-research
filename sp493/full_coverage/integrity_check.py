@@ -10,7 +10,7 @@ import re
 
 U = {r["ticker"]: r for r in csv.DictReader(open("sp493/universe.csv", encoding="utf-8"))}
 ALIASES = {"COR": {"amerisource", "cencora"}, "CPAY": {"fleetcor", "corpay"}, "DPZ": {"domino"}, "DHI": {"horton"},
-           "CMCSA": {"comcast"}, "BNY": {"mellon", "bny"}, "MRSH": {"marsh", "mclennan"}, "META": {"facebook"}}   # names companies use for themselves
+           "GEN": {"nortonlifelock", "symantec"}, "CMCSA": {"comcast"}, "BNY": {"mellon", "bny"}, "MRSH": {"marsh", "mclennan"}, "META": {"facebook"}}   # names companies use for themselves
 files = [f.replace(os.sep, "/") for f in glob.glob("sp493/full_coverage/raw/*/*/*.md")]
 print("files", len(files), dict(collections.Counter(f.split("/")[3] for f in files)))
 bad, hashes, secret = [], collections.defaultdict(list), []

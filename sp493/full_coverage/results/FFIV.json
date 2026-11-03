@@ -1,0 +1,326 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "F5 Networks IPO'd on Nasdaq June 1999; S&P 500 member since 2010-12-20 (universe.csv)"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-24-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-01-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-24-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-04-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-19-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-25-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-24-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-1-29-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-29-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-29-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-28-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-28-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-28-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-30-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-27-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-27-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-28-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-27-f5-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms page checked: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; fetched 5s apart",
+  "searches": [
+   "investors.f5.com home, quarterly-results and events-and-presentations pages: no transcript links; Q4 Event.svc GetEventList returns only upcoming events (no transcript attachments)",
+   "robots.txt of investors.f5.com: crawl-delay 10s, honored",
+   "web search 'F5 FFIV earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Equibles pages",
+   "insidermonkey.com: terms explicitly forbid robots/automated retrieval - not used",
+   "fetched marketbeat.com earnings/reports page for the call date: full timestamped transcript present"
+  ]
+ }
+]

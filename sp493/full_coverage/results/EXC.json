@@ -1,0 +1,313 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Exelon (CIK 0001109357) listed on NYSE/Nasdaq long before 2021; S&P 500 member since 1957; 8-K filings throughout 2021"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.exeloncorp.com: HTTP 403 to scripted fetch; exeloncorp.com/investor-relations/earnings: 404",
+   "SEC submissions JSON: no 8-K Item 2.02 in recent list for Feb 2022",
+   "marketbeat.com/earnings/reports/2022-2-7..2022-2-16-exelon-co-stock: no page (fallback listing page returned)",
+   "web search 'Exelon investor relations earnings conference call transcript': only Seeking Alpha, GuruFocus, Equibles, Quartr, MarketBeat; MarketBeat has no Q4 2021 page"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-9-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-3-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-3-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-14-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-3-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-2-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-2-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-21-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-1-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-30-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-12-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-31-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-4-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-12-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-6-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exc/EXC_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-30-exelon-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no resale/commercial reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/reports/",
+  "searches": [
+   "official IR site blocked (403); used MarketBeat earnings report page transcript section; SEC 8-K 2.02 dates used to cross-check"
+  ]
+ }
+]

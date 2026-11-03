@@ -1,0 +1,112 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Hasbro long-listed (S&P 500 since 1984; Nasdaq HAS)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-24-hasbro-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.hasbro.com: HTTP 403 Access Denied (Akamai) on robots.txt and events page; not bypassed",
+   "web search for transcript; MarketBeat full transcript page fetched"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-23-hasbro-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.hasbro.com: HTTP 403 Access Denied (Akamai) on robots.txt and events page; not bypassed",
+   "web search for transcript; MarketBeat full transcript page fetched"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-23-hasbro-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.hasbro.com: HTTP 403 Access Denied (Akamai) on robots.txt and events page; not bypassed",
+   "web search for transcript; MarketBeat full transcript page fetched ; speaker labels mislabelled in source"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-10-hasbro-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.hasbro.com: HTTP 403 Access Denied (Akamai) on robots.txt and events page; not bypassed",
+   "web search for transcript; MarketBeat full transcript page fetched"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-20",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "roic.ai (not used)",
+  "source_url": "https://www.roic.ai/quote/HAS/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai TOS section 8 prohibits scraping/crawling 'beyond the access granted by your plan'; ambiguous for free pages, so not used. insidermonkey.com TOS explicitly forbids robots/automated retrieval: terms forbid automated access",
+  "searches": [
+   "marketbeat 2026-4-23 page: no transcript, stale preview",
+   "marketbeat 2026-5-13 page: no transcript",
+   "marketbeat 2026-5-20 redirects to stock page",
+   "web search found roic.ai, insidermonkey, jbiznews, stocklight, quartr, stockanalysis pages listing a May 20 2026 transcript",
+   "stockanalysis.com transcripts URL returned 301, no usable text",
+   "investor.hasbro.com 403"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-21-hasbro-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investor.hasbro.com: HTTP 403 Access Denied (Akamai) on robots.txt and events page; not bypassed",
+   "web search for transcript; MarketBeat full transcript page fetched"
+  ]
+ }
+]

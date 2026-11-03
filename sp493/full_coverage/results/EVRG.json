@@ -1,0 +1,405 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Evergy, Inc. (CIK 1711269) formed 2018-06-04 via Westar/KCP&L merger; S&P 500 since 2018-06-05"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
+  "searches": [
+   "WebFetch/curl investors.evergy.com events page and robots.txt: HTTP 403 (bot-blocked)",
+   "evergyinc.gcs-web.com events page: 403",
+   "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
+   "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
+   "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
+   "fool.com not used per instructions"
+  ]
+ }
+]

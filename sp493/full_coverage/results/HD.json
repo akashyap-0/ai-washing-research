@@ -1,0 +1,114 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Home Depot listed on NYSE 1981; S&P 500 member since 1988-03-31"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-05-20",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "ir.homedepot.com: robots.txt not readable (Cloudflare 403); no explicit ToS checked",
+  "searches": [
+   "WebFetch IR events page: no Q1 2025 (May 20, 2025) transcript listed",
+   "web search 'Home Depot Q1 2025 earnings call transcript': only secondary sites (gurufocus, insidermonkey, bullfincher, investing.com)",
+   "insidermonkey.com: terms of use forbid robots/automated download; not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-08-19",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "The Home Depot IR",
+  "source_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/reports-and-presentations/quarterly-earnings/2025/hd-2q25-transcript-vf.pdf",
+  "audio_url": "",
+  "tos_note": "ir.homedepot.com: robots.txt not readable (Cloudflare 403); no explicit ToS checked",
+  "searches": [
+   "WebFetch https://ir.homedepot.com/events-and-presentations: lists official transcript PDF for this call",
+   "ir.homedepot.com PDF fetched by script: HTTP 403 Cloudflare challenge (3 identical 403 on 5 PDFs); not bypassed",
+   "insidermonkey.com: terms of use forbid robots/automated download; not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-11-18",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "The Home Depot IR",
+  "source_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/2025/the-home-depot-inc-hd-us-q3-2025-earnings-call-v1.pdf",
+  "audio_url": "",
+  "tos_note": "ir.homedepot.com: robots.txt not readable (Cloudflare 403); no explicit ToS checked",
+  "searches": [
+   "WebFetch https://ir.homedepot.com/events-and-presentations: lists official transcript PDF for this call",
+   "ir.homedepot.com PDF fetched by script: HTTP 403 Cloudflare challenge (3 identical 403 on 5 PDFs); not bypassed",
+   "insidermonkey.com: terms of use forbid robots/automated download; not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2026-02-24",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "The Home Depot IR",
+  "source_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/reports-and-presentations/quarterly-earnings/hd-4q25-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "ir.homedepot.com: robots.txt not readable (Cloudflare 403); no explicit ToS checked",
+  "searches": [
+   "WebFetch https://ir.homedepot.com/events-and-presentations: lists official transcript PDF for this call",
+   "ir.homedepot.com PDF fetched by script: HTTP 403 Cloudflare challenge (3 identical 403 on 5 PDFs); not bypassed",
+   "insidermonkey.com: terms of use forbid robots/automated download; not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-05-19",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "The Home Depot IR",
+  "source_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/2026/hd-1q26-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "ir.homedepot.com: robots.txt not readable (Cloudflare 403); no explicit ToS checked",
+  "searches": [
+   "WebFetch https://ir.homedepot.com/events-and-presentations: lists official transcript PDF for this call",
+   "ir.homedepot.com PDF fetched by script: HTTP 403 Cloudflare challenge (3 identical 403 on 5 PDFs); not bypassed",
+   "insidermonkey.com: terms of use forbid robots/automated download; not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-08-18",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "The Home Depot IR",
+  "source_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/2026/hd-2q26-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "ir.homedepot.com: robots.txt not readable (Cloudflare 403); no explicit ToS checked",
+  "searches": [
+   "WebFetch https://ir.homedepot.com/events-and-presentations: lists official transcript PDF for this call",
+   "ir.homedepot.com PDF fetched by script: HTTP 403 Cloudflare challenge (3 identical 403 on 5 PDFs); not bypassed",
+   "insidermonkey.com: terms of use forbid robots/automated download; not used"
+  ]
+ }
+]

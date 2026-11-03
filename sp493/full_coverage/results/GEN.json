@@ -1,0 +1,361 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Gen Digital (formerly Symantec, NortonLifeLock) is listed on Nasdaq; S&P 500 member since 2003-03-25; CIK 849399 files 10-K/10-Q throughout 2021-2026; IR event feed lists earnings calls back to 2019."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2021-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY22_Q1_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2021/07/1/NLOK-Q1-22-Earnings-Transcript-FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2021-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY22_Q2_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2021/11/1/CORRECTED-TRANSCRIPT-NortonLifeLock-Inc-NLOK-US-Q2-2022-Earnings-Call-4-November-2021.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY22_Q3_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2022/02/1/NLOK-Q3-22-ER-Transcript-FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY22_Q4_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2022/05/1/Q4-22-Earnings-Transcript-website.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY23_Q1_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2022/08/1/NLOK-Q1FY23-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2022-11-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY23_Q2_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2022/11/1/GEN-USQ_Transcript_2022-11-08.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY23_Q3_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2023/02/1/gen-q3-fy23-transcript-corrected.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-05-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY23_Q4_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2023/05/1/GEN-Q4-FY23-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY24_Q1_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2023/08/1/GEN-USQ_Transcript_2023-08-03.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2023-11-07",
+  "outcome": "requires_review",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY24_Q2_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2023/11/1/GEN-USQ_Transcript_2023-11-07.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY24_Q3_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2024/02/1/2024-Feb-02-GEN-OQ-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY24_Q4_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2024/05/1/GEN-USQ_Transcript_2024-05-09.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY25_Q1_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2024/08/1/GEN-USQ_Transcript_2024-08-01.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY25_Q2_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2024/10/1/GEN-USQ_Transcript_2024-10-30.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY25_Q3_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2025/01/1/GEN-USQ_Transcript_2025-01-30.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY25_Q4_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2025/05/1/GEN-USQ_Transcript_2025-05-06-1.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY26_Q1_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2025/08/1/GEN-USQ_Transcript_2025-08-07.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY26_Q2_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2025/11/1/GEN-USQ_Transcript_2025-11-06.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY26_Q3_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2026/02/1/GEN-USQ_Transcript_2026-02-05.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY26_Q4_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_events/2026/05/1/Gen-Digital-4Q26-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gen/GEN_FY27_Q1_official_text.md",
+  "source_publisher": "Gen Digital IR",
+  "source_url": "https://s25.q4cdn.com/670692841/files/doc_financials/2027/q1/Gen-Q1-FY27-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows, crawl-delay respected",
+  "searches": [
+   "investor.gendigital.com Event.svc GetEventList: transcript attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "2021-05-10",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "gurufocus not used (no ToS review); not needed",
+  "searches": [
+   "IR Event.svc GetEventList: 2021-05-10 'FY21 Q4 Earnings' event has only press release, slides, supplemental, investor letter, 10-K; no transcript or webcast",
+   "IR FinancialReport.svc: Fourth Quarter 2021 has no transcript document",
+   "IR: results were paired with 2021 Investor Day (May 10 on-demand, May 11 live Q&A); no standalone earnings call found; Investor Day excluded by rules",
+   "websearch 'NortonLifeLock Q4 fiscal 2021 earnings call transcript May 10 2021': only gurufocus/alphastreet pages labelled Q4 2021 that are the May 11 Investor Day Q&A, not an earnings call"
+  ]
+ }
+]

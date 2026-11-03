@@ -1,0 +1,310 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Global Payments (CIK 1123360) NYSE-listed since 2001 spin-off; added to S&P 500 2016-04-25; investor site lists earnings events from 2017."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2021_Q4_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/20736/webcast_transcript/CORRECTED-TRANSCRIPT_-Global-Payments-Inc.%28GPN-US%29-Q4-2021-Earnings-Call-10-February-2022-8_00-AM-ET-%281%29.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2022_Q1_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/20737/webcast_transcript/Global-Payments-Inc.%28GPN-US%29-Q1-2022-Earnings-Call-2-May-2022-8_00-AM-ET-%281%29.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2022_Q2_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/20738/webcast_transcript/CORRECTED-TRANSCRIPT_-Global-Payments-Inc.%28GPN-US%29-Q2-2022-Earnings-Call-1-August-2022-8_00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2022_Q3_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/20739/webcast_transcript/CORRECTED-TRANSCRIPT-Global-Payments%2C-Inc.%28GPN-US%29%2C-Q3-2022-Earnings-Call%2C-31-October-2022-800-AM-ET-31-Oct-22.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2022_Q4_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21065/webcast_transcript/TRANSCRIPT_-Global-Payments-Inc.%28GPN-US%29-Q4-2022-Earnings-Call-10-February-2023-8_00-AM-ET-%281%29+%281%29.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2023_Q1_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21084/webcast_transcript/CORRECTED+TRANSCRIPT+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q1+2023+Earnings+Call%2C+1-May-2023+800+AM+ET+-+01-May-23.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2023_Q2_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21173/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q2+2023+Earnings+Call%2C+1-August-2023+8_00+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2023_Q3_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21191/webcast_transcript/CORRECTEDTRANSCRIPT_GlobalPayments%2CInc%28GPN-US%29%2CQ32023EarningsCall%2C31-October-20238_00AMET_16113304681.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-14",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2023_Q4_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21202/webcast_transcript/CORRECTED+TRANSCRIPT+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q4+2023+Earnings+Call%2C+14-February-2024+800+AM+ET+-+14-Feb-24.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2024_Q1_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21216/webcast_transcript/CORRECTED+TRANSCRIPT+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q1+2024+Earnings+Call%2C+1-May-2024+800+AM+ET+-+01-May-24.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2024_Q2_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21235/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q2+2024+Earnings+Call%2C+7-August-2024+8_00+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2024_Q3_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21257/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q3+2024+Earnings+Call%2C+30-October-2024+8_00+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2024_Q4_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21266/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q4+2024+Earnings+Call%2C+13-February-2025+8_00+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2025_Q1_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21283/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q1+2025+Earnings+Call%2C+6-May-2025+7_30+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2025_Q2_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21295/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q2+2025+Earnings+Call%2C+6-August-2025+8_00+AM+ET+%281%29.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2025_Q3_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21311/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q3+2025+Earnings+Call%2C+4-November-2025+8_00+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2025_Q4_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21339/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q4+2025+Earnings+Call%2C+18-February-2026+8_00+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2026_Q1_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21353/webcast_transcript/CORRECTED+TRANSCRIPT_+Global+Payments%2C+Inc.%28GPN-US%29%2C+Q1+2026+Earnings+Call%2C+6-May-2026+8_00+AM+ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/gpn/GPN_2026_Q2_official_text.md",
+  "source_publisher": "Global Payments IR (corrected transcript PDF)",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_c87d70cbe48629018ef4da5c8d8bcefc/globalpayments/db/2250/21410/webcast_transcript/GPN-US-CORRECTED+TRANSCRIPT+2026+Q2+Earnings+Call.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt only disallows /form-submit; 5s spacing",
+  "searches": [
+   "investors.globalpayments.com events-presentations past list; detail page for the call listed a webcast_transcript PDF; extracted with pdftotext, header names Global Payments"
+  ]
+ }
+]
