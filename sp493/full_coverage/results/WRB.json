@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "W. R. Berkley is a long-established NYSE-listed insurer (S&P 500 since 2019-12-05 per universe file); SEC submissions show filings predating 2021 (CIK 0000011544)."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2021_Q4_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2021/q4/42Q21-Earnings-2022-1-27.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/428200934); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2022-01-27; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2022_Q1_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2022/q1/1Q22-Earnings-2022-4-25.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/842337921); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2022-04-25; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2022_Q2_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2022/q2/2Q22-Earnings-2022-07-21.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/660281366); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2022-07-21; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2022_Q3_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2022/q3/3Q22-Earnings-2022-10-24.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/747818096); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2022-10-24; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2022_Q4_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2022/q4/4Q22-Earnings-2023-1-26.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/424175611); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2023-01-26; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2023_Q1_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2023/q1/1Q23-Earnings-2023-4-20.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/699795332); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2023-04-20; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2023_Q2_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2023/q2/2Q23-Earnings-2023-7-20.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/472626337); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2023-07-20; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2023_Q3_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2023/q3/3Q23-Earnings-2023-10-23.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/814057309); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2023-10-23; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2023_Q4_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2023/q4/4Q23-Earnings-2024-1-24.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/713171230); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2024-01-24; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2024_Q1_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2024/q1/1Q24-Earnings-2024-4-23.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/366876026); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2024-04-23; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2024_Q2_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2024/q2/2Q24-Earnings-2024-7-22.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/524515405); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2024-07-22; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2024_Q3_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2024/q3/3Q234-Earnings-2024-10-21.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/321502413); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2024-10-21; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2024_Q4_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (Refinitiv StreetEvents edited transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2024/q4/4Q24-Earnings-2025-1-27.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/302766920); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2025-01-27; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2025_Q1_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (S&P Global Market Intelligence transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2025/q1/1Q25-Earnings-2025-4-21.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/684600353); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2025-04-21; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2025_Q2_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (S&P Global Market Intelligence transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2025/q2/2Q25-Earnings-2025-7-21.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/769905466); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2025-07-21; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2025_Q3_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (S&P Global Market Intelligence transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2025/q3/3Q25-Earnings-2025-10-20.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/256740699); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2025-10-20; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2025_Q4_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (S&P Global Market Intelligence transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2025/q4/4Q25-Earnings-2026-1-26.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/810213998); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2026-01-26; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2026_Q1_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (S&P Global Market Intelligence transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2026/q1/1Q26-Earnings-2026-4-21.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/647597137); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2026-04-21; transcript PDF title page confirms the same call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wrb/WRB_2026_Q2_official_text.md",
+  "source_publisher": "W. R. Berkley Investor Relations (S&P Global Market Intelligence transcript)",
+  "source_url": "https://s21.q4cdn.com/514440399/files/doc_financials/2026/q2/2Q26-Earnings-2026-7-20.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (ir.berkley.com) Crawl-delay 10, Allow / (honored); s21.q4cdn.com serves no robots.txt (403)",
+  "searches": [
+   "ir.berkley.com/robots.txt: Crawl-delay 10, Allow /",
+   "ir.berkley.com/feed/FinancialReport.svc/GetFinancialReportList: report for this quarter lists a 'Transcript' PDF (webcast https://events.q4inc.com/attendee/404855103); downloaded and pdftotext-extracted",
+   "ir.berkley.com/feed/Event.svc/GetEventList: quarterly earnings call listed on 2026-07-20; transcript PDF title page confirms the same call date"
+  ]
+ }
+]

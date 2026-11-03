@@ -1,0 +1,204 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Block, Inc. (formerly Square, Inc.) IPO'd on NYSE in November 2015 (ticker SQ, now XYZ); CIK 0001512673 filings predate 2021; added to S&P 500 2025-07-23 per universe file."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-05-06",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://event.on24.com/wcc/r/3082021/D456E25AD8663B6A73DDEB984A2AC154",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2021: earnings call listed 05/06/2021 14:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2021/First-Quarter-2021-Earnings/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2021-year/1-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated May 6, 2021; read in memory only, not saved"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-08-02",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2021: earnings call listed 08/02/2021 05:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2021/Second-Quarter-2021-Earnings/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "OFFICIAL TRANSCRIPT IN SEC FILING (not fetched as text): https://www.sec.gov/Archives/edgar/data/1512673/000119312521233513/d48591d425.htm - Square Form 425 filed 2021-08-02, found via EDGAR full-text search (q=transcript, CIK 0001512673) before the coordinator's no-SEC rule; header reads that it is the transcript of the Second Quarter 2021 earnings call 'held on August 2, 2021'; WebFetch summary: full call (Jason Lee, Jack Dorsey, Nick Molnar, Amrita Ahuja, operator, analyst Q&A incl. Lisa Ellis, Tien-Tsin Huang), ~7,000 words. Direct download with the study User-Agent returned HTTP 403 (SEC requires a declared contact UA); no further SEC requests made per coordinator rule. Candidate official_text source - needs review/fetch by the team",
+   "other Square 425s found by the same search are NOT the call: d48579d425.htm (2021-08-02, CNBC Squawk on the Street interview) and d193584d425.htm (2021-08-05, ABC radio interviews)",
+   "call date: SEC 425 text and IR event feed both give 2021-08-02; the 8-K announcing the results/Afterpay deal (0001193125-21-232215) lists event date 2021-08-01, and IR feed time '05:00' is odd - confirm date on review",
+   "IR event feed lists no webcast link for this call",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2021-year/2-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated August 5, 2021 (roic page date; same call - Afterpay, Q2 2021); read in memory only, not saved"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-11-04",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://event.on24.com/wcc/r/3418579/52134751E61FD9812B6189585EF2E865",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2021: earnings call listed 11/04/2021 14:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2021/Third-Quarter-2021-Earnings/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2021-year/3-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated November 4, 2021; read in memory only, not saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://events.q4inc.com/attendee/935352762",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2025: earnings call listed 05/01/2025 17:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2025/Block-First-Quarter-2025-Earnings-Call/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/1-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated May 1, 2025; read in memory only, not saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-07",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://events.q4inc.com/attendee/577935960",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2025: earnings call listed 08/07/2025 17:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2025/Block-Second-Quarter-2025-Earnings-Call/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/2-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated August 7, 2025; read in memory only, not saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-06",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://events.q4inc.com/attendee/756179057",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2025: earnings call listed 11/06/2025 17:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2025/Block-Third-Quarter-2025-Earnings-Call/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "call date 2025-11-06 from IR event feed (11/06/2025 17:00) and 8-K Item 2.02 filed 2025-11-06; web search snippet (Seeking Alpha) also says call held November 6, 2025 at 5:00 PM ET; roic.ai page is dated Nov 7",
+   "IR feed WebCastLink has trailing non-breaking spaces (https://events.q4inc.com/attendee/756179057%C2%A0%C2%A0); cleaned id recorded in audio_url",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/3-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated November 7, 2025 (roic page date); read in memory only, not saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-26",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://block.brandlive.com/Block-Q4-2025-Earnings-Call/en/registration",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2026: earnings call listed 02/26/2026 17:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2026/Block-Fourth-Quarter-2025-Earnings-Call/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/4-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated February 26, 2026; read in memory only, not saved",
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/xyz/xyz_2025_Q4.md); not a verbatim transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-07",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://block.brandlive.com/Block-Q1-2026-Earnings-Call/en",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2026: earnings call listed 05/07/2026 17:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2026/Block-First-Quarter-2026-Earnings-Call/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2026-year/1-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated May 7, 2026; read in memory only, not saved",
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/xyz/xyz_2026_Q1.md); not a verbatim transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://block.brandlive.com/Block-Q2-2026-Earnings-Call/en/registration",
+  "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
+  "searches": [
+   "investors.block.xyz robots.txt: Crawl-delay 10, Allow / (honored)",
+   "investors.block.xyz/feed/FinancialReport.svc/GetFinancialReportList (all years): this quarter has a Shareholder Letter PDF (and 'Historical Financial Information' xlsx mislabelled category 'transcript'); no call transcript",
+   "investors.block.xyz/feed/Event.svc/GetEventList year=2026: earnings call listed 08/05/2026 17:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2026/Block-Second-Quarter-2026-Earnings-Call/default.aspx",
+   "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
+   "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2026-year/2-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated August 5, 2026; read in memory only, not saved",
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/xyz/xyz_2026_Q2.md); not a verbatim transcript"
+  ]
+ }
+]

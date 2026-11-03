@@ -1,0 +1,121 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "ExxonMobil has been NYSE-listed for decades (S&P 500 since 1957-03-04 per universe file); in 2026 the listed parent became ExxonMobil Holdings Corporation (CIK 0002115436), predecessor filer Exxon Mobil Corporation CIK 0000034088."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/xom/XOM_2025_Q1_official_text.md",
+  "source_publisher": "ExxonMobil Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22414/webcast_transcript/1Q25+Earnings+Call+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; investor.exxonmobil.com robots.txt allows all except /form-submit (no crawl-delay); 4.5 s spacing used. CloudFront CDN robots.txt returns 403 (none published).",
+  "searches": [
+   "investor.exxonmobil.com robots.txt: Disallow /form-submit only",
+   "investor.exxonmobil.com/earnings/financial-results archive page: lists an 'Earnings call transcript' PDF (webcast_transcript) for every quarter 4Q20-3Q26, plus separate 'prepared remarks' PDFs",
+   "Downloaded https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22414/webcast_transcript/1Q25+Earnings+Call+Transcript.pdf: 2025 Q1 earnings call transcript, call date stated in document (2025-05-02); pdftotext default extraction passed checks (company name, >1,500 words, main quarterly call, date matches slot)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/xom/XOM_2025_Q2_official_text.md",
+  "source_publisher": "ExxonMobil Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22462/webcast_transcript/2Q25+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; investor.exxonmobil.com robots.txt allows all except /form-submit (no crawl-delay); 4.5 s spacing used. CloudFront CDN robots.txt returns 403 (none published).",
+  "searches": [
+   "investor.exxonmobil.com robots.txt: Disallow /form-submit only",
+   "investor.exxonmobil.com/earnings/financial-results archive page: lists an 'Earnings call transcript' PDF (webcast_transcript) for every quarter 4Q20-3Q26, plus separate 'prepared remarks' PDFs",
+   "Downloaded https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22462/webcast_transcript/2Q25+Earnings+Transcript.pdf: 2025 Q2 earnings call transcript, call date stated in document (2025-08-01); pdftotext default extraction passed checks (company name, >1,500 words, main quarterly call, date matches slot)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/xom/XOM_2025_Q3_official_text.md",
+  "source_publisher": "ExxonMobil Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22477/webcast_transcript/3Q25+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; investor.exxonmobil.com robots.txt allows all except /form-submit (no crawl-delay); 4.5 s spacing used. CloudFront CDN robots.txt returns 403 (none published).",
+  "searches": [
+   "investor.exxonmobil.com robots.txt: Disallow /form-submit only",
+   "investor.exxonmobil.com/earnings/financial-results archive page: lists an 'Earnings call transcript' PDF (webcast_transcript) for every quarter 4Q20-3Q26, plus separate 'prepared remarks' PDFs",
+   "Downloaded https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22477/webcast_transcript/3Q25+Earnings+Transcript.pdf: 2025 Q3 earnings call transcript, call date stated in document (2025-10-31); pdftotext default extraction passed checks (company name, >1,500 words, main quarterly call, date matches slot)",
+   "Replaces Fool LLM fallback page (sp493/earnings_calls_fool_llm/xom/xom_2025_Q3.md)."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/xom/XOM_2025_Q4_official_text.md",
+  "source_publisher": "ExxonMobil Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22589/webcast_transcript/4Q25+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; investor.exxonmobil.com robots.txt allows all except /form-submit (no crawl-delay); 4.5 s spacing used. CloudFront CDN robots.txt returns 403 (none published).",
+  "searches": [
+   "investor.exxonmobil.com robots.txt: Disallow /form-submit only",
+   "investor.exxonmobil.com/earnings/financial-results archive page: lists an 'Earnings call transcript' PDF (webcast_transcript) for every quarter 4Q20-3Q26, plus separate 'prepared remarks' PDFs",
+   "Downloaded https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22589/webcast_transcript/4Q25+Earnings+Transcript.pdf: 2025 Q4 earnings call transcript, call date stated in document (2026-01-30); pdftotext default extraction passed checks (company name, >1,500 words, main quarterly call, date matches slot)",
+   "Replaces Fool LLM fallback page (sp493/earnings_calls_fool_llm/xom/xom_2025_Q4.md)."
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/xom/XOM_2026_Q1_official_text.md",
+  "source_publisher": "ExxonMobil Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22639/webcast_transcript/ExxonMobil+1Q26+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; investor.exxonmobil.com robots.txt allows all except /form-submit (no crawl-delay); 4.5 s spacing used. CloudFront CDN robots.txt returns 403 (none published).",
+  "searches": [
+   "investor.exxonmobil.com robots.txt: Disallow /form-submit only",
+   "investor.exxonmobil.com/earnings/financial-results archive page: lists an 'Earnings call transcript' PDF (webcast_transcript) for every quarter 4Q20-3Q26, plus separate 'prepared remarks' PDFs",
+   "Downloaded https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22639/webcast_transcript/ExxonMobil+1Q26+Earnings+Transcript.pdf: 2026 Q1 earnings call transcript, call date stated in document (2026-05-01); pdftotext default extraction passed checks (company name, >1,500 words, main quarterly call, date matches slot)",
+   "Replaces Fool LLM fallback page (sp493/earnings_calls_fool_llm/xom/xom_2026_Q1.md)."
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-31",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ExxonMobil Investor Relations",
+  "source_url": "https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22701/webcast_transcript/2Q26+ExxonMobil+Earnings+Call+Transcript.pdf",
+  "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1770134&tp_key=90907396e5",
+  "tos_note": "Official IR site; investor.exxonmobil.com robots.txt allows all except /form-submit (no crawl-delay); 4.5 s spacing used. CloudFront CDN robots.txt returns 403 (none published). Secondary: seekingalpha (terms forbid scraping), quartr/stocktaper/betafinch pages are summaries; none used.",
+  "searches": [
+   "investor.exxonmobil.com robots.txt: Disallow /form-submit only",
+   "investor.exxonmobil.com/earnings/financial-results archive page: lists an 'Earnings call transcript' PDF (webcast_transcript) for every quarter 4Q20-3Q26, plus separate 'prepared remarks' PDFs",
+   "Downloaded the official 2Q26 'Earnings Call Transcript' PDF (26 pages, 11.9 MB, 'Microsoft: Print To PDF'): it has no extractable text layer (pdftotext output empty; glyphs drawn as vector paths, no images), so it fails the 1,500-word check and was not saved; OCR would be needed. Temp copy deleted.",
+   "Call date 2026-07-31 8:30 a.m. CT from press release investor.exxonmobil.com/company-information/press-releases/detail/1208 and IR calendar page /news-events/ir-calendar/detail/20260731-2q-2026-earnings-call (event page links only the same PDF, slides, release, prepared-remarks PDF and webcast.com replay)",
+   "Separate official '2Q26 Prepared Remarks' PDF exists (https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2404/22710/pdf/2Q26+Prepared+Remarks.pdf) but it is the pre-recorded remarks, not the call",
+   "web search 'ExxonMobil Q2 2026 earnings call transcript': SEC 8-K (press release only), quartr/stocktaper/betafinch summaries, barchart/boereport press-release reposts; no full verbatim text found",
+   "Existing Fool page: none for this slot"
+  ]
+ }
+]

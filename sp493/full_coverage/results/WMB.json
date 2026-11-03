@@ -1,0 +1,379 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Williams Companies (CIK 0000107263) has been NYSE-listed for decades; added to the S&P 500 1975-03-31 per sp493/universe.csv; public throughout 2021-2026."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-22",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/af0d15bc-7b17-465c-89de-09116c3b00d7",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "No separate 4Q 2021 earnings call in the IR events archive: 4Q'21 results released 2022-02-21 (press release title: 'Williams Reports Record 4Q and Full-Year 2021 Results; Analyst Day Set for Feb. 22')",
+   "Official transcript exists for event 'Williams 2022 Analyst Day' (2022-02-22), PDF header 'EDITED TRANSCRIPT 2022 Analyst Day' (34,536 words); it reviews the fourth-quarter/full-year results but is an investor/analyst day, so not saved under the earnings-call-only rule; temp copy deleted",
+   "Decision needed: whether this Analyst Day (which took the place of the Q4 call) should count as the Q4 earnings call for this firm; if yes, the official PDF above can be saved as-is",
+   "WebSearch 'Williams Companies WMB Q4 2021 earnings call transcript February 2022': no separate Q4 call found (MarketBeat placeholder page, GuruFocus/Reportify only other quarters); Business Wire release confirms Analyst Day the next day"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2022_Q1_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/ab66897c-e8d2-42e5-9f60-6eee648f06a0",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams First Quarter Earnings 2022' (2022-05-03): 'Transcript' PDF downloaded; header reads '1Q 2022 Earnings Call' dated 2022-05-03; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2022_Q2_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/e5c5d933-7de3-4e88-a58f-3f0eedb19f58",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Second Quarter Earnings 2022' (2022-08-02): 'Transcript' PDF downloaded; header reads '2Q 2022 Earnings Call' dated 2022-08-02; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2022_Q3_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/2b8fb974-8203-47ed-a7d5-fc5162b05760",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Third Quarter Earnings 2022' (2022-11-01): 'Transcript' PDF downloaded; header reads '3Q 2022 Earnings Call' dated 2022-11-01; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-21",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/f57d7a83-49bb-4620-97b3-e5bb463f27ba",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "No separate 4Q 2022 earnings call in the IR events archive: 4Q'22 earnings release and presentation are attached to the 2023 Analyst Day event",
+   "Official transcript exists for event 'Williams 2023 Analyst Day' (2023-02-21), PDF header 'EDITED TRANSCRIPT 2023 Analyst Day' (35,395 words); it reviews the fourth-quarter/full-year results but is an investor/analyst day, so not saved under the earnings-call-only rule; temp copy deleted",
+   "Decision needed: whether this Analyst Day (which took the place of the Q4 call) should count as the Q4 earnings call for this firm; if yes, the official PDF above can be saved as-is",
+   "Secondary sources not pursued: the company held no separate Q4 call to transcribe"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2023_Q1_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/081b3e84-0576-45f2-b1f6-c5e35b42cc2d",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams First Quarter Earnings 2023' (2023-05-04): 'Transcript' PDF downloaded; header reads '1Q 2023 Earnings Call' dated 2023-05-04; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2023_Q2_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/f13b34b2-f745-40f7-84a4-cd5e3450bea4",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Second Quarter Earnings 2023' (2023-08-03): 'Transcript' PDF downloaded; header reads '2Q 2023 Earnings Call' dated 2023-08-03; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2023_Q3_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/66f8aca0-5a7d-473f-81f6-e31053e906f4",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Third Quarter Earnings 2023' (2023-11-02): 'Transcript' PDF downloaded; header reads '3Q 2023 Earnings Call' dated 2023-11-02; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/4493771c-16e1-48c8-bd51-5ccaab6e6b16",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "No separate 4Q 2023 earnings call in the IR events archive: 4Q'23 earnings presentation and release are attached to the 2024 Analyst Day event",
+   "Official transcript exists for event 'Williams 2024 Analyst Day' (2024-02-14), PDF header 'EDITED TRANSCRIPT 2024 Analyst Day' (34,298 words); it reviews the fourth-quarter/full-year results but is an investor/analyst day, so not saved under the earnings-call-only rule; temp copy deleted",
+   "Decision needed: whether this Analyst Day (which took the place of the Q4 call) should count as the Q4 earnings call for this firm; if yes, the official PDF above can be saved as-is",
+   "Secondary sources not pursued: the company held no separate Q4 call to transcribe"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2024_Q1_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/c15f220e-0dc7-48c7-8938-5eb464d44402",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams First Quarter Earnings 2024' (2024-05-07): 'Transcript' PDF downloaded; header reads '1Q 2024 Earnings Call' dated 2024-05-07; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2024_Q2_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/60f8d0cd-4ead-4085-82ce-e49265c6c2ca",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Second Quarter Earnings 2024' (2024-08-06): 'Transcript' PDF downloaded; header reads '2Q 2024 Earnings Call' dated 2024-08-06; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2024_Q3_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/0c4da0ff-5527-47a7-ba02-be5db76d55f1",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Third Quarter Earnings 2024' (2024-11-07): 'Transcript' PDF downloaded; header reads '3Q 2024 Earnings Call' dated 2024-11-07; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2024_Q4_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/07515bc9-c3e5-41b7-bcaf-a993728ec359",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Fourth Quarter Earnings 2024' (2025-02-13): 'Transcript' PDF downloaded; header reads '4Q 2024 Earnings Call' dated 2025-02-13; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2025_Q1_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/8caa7892-03c5-47f8-9ee6-0a4d1c5a70e9",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams First Quarter Earnings 2025' (2025-05-06): 'Transcript' PDF downloaded; header reads '1Q 2025 Earnings Call' dated 2025-05-06; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2025_Q2_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/a693248d-419a-44f7-852c-854899ab2787",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Second Quarter Earnings 2025' (2025-08-05): 'Transcript' PDF downloaded; header reads '2Q 2025 Earnings Call' dated 2025-08-05; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2025_Q3_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/3c92434b-0737-45de-b3fe-6b4b0d86201b",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Third Quarter Earnings 2025' (2025-11-04): 'Transcript' PDF downloaded; header reads '3Q 2025 Earnings Call' dated 2025-11-04; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/794bad2b-10c3-467a-83ec-13c9f0bcdfe4",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "No separate 4Q 2025 earnings call in the IR events archive: IR quarterly-results page footnote: 'The Company's Q4 2025 earnings webcast was replaced by the 2026 Analyst Day presentation.'",
+   "Official transcript exists for event 'Williams 2026 Analyst Day' (2026-02-10), PDF header 'EDITED TRANSCRIPT 2026 Analyst Day' (22,091 words); it reviews the fourth-quarter/full-year results but is an investor/analyst day, so not saved under the earnings-call-only rule; temp copy deleted",
+   "Decision needed: whether this Analyst Day (which took the place of the Q4 call) should count as the Q4 earnings call for this firm; if yes, the official PDF above can be saved as-is",
+   "Secondary sources not pursued: the company held no separate Q4 call to transcribe"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2026_Q1_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/353aec2d-f03a-444c-9216-3e4e168c40dc",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams First Quarter Earnings 2026' (2026-05-05): 'Transcript' PDF downloaded; header reads '1Q 2026 Earnings Call' dated 2026-05-05; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmb/WMB_2026_Q2_official_text.md",
+  "source_publisher": "Williams Investor Relations",
+  "source_url": "https://investor.williams.com/static-files/e6b2ece3-71f4-4a61-9a22-07c61cc2a314",
+  "audio_url": "",
+  "tos_note": "Official IR site (investor.williams.com, Nasdaq IR Drupal); robots.txt allows /events-and-presentations and /static-files (disallows only /admin, /search, /user etc.; no Crawl-delay); 4.5 s spacing used",
+  "searches": [
+   "investor.williams.com robots.txt: User-agent * allows these paths, no Crawl-delay",
+   "investor.williams.com/financials/quarterly-earnings-and-annual-reports: earnings presentation, webcast and release links per quarter; no transcript links on this page",
+   "investor.williams.com/events-and-presentations, archived events filtered by year 2021-2026: each earnings event lists a 'Transcript' PDF from 1Q 2022 onward; 2021 earnings events list no transcript",
+   "Event 'Williams Second Quarter Earnings 2026' (2026-08-04): 'Transcript' PDF downloaded; header reads '2Q 2026 Earnings Call' dated 2026-08-04; pdftotext default extraction, company name present, >10,000 words"
+  ]
+ }
+]
