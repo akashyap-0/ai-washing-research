@@ -1,0 +1,108 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Occidental Petroleum is a long-listed NYSE company (S&P 500 member since 1957); SEC CIK 0000797468 with filings long predating 2021."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/oxy/OXY_2025_Q1_official_text.md",
+  "source_publisher": "oxy.com IR (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://www.oxy.com/siteassets/documents/investors/quarterly-earnings/oxy1q25transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows; no secondary site used",
+  "searches": [
+   "https://www.oxy.com/robots.txt: allows",
+   "https://www.oxy.com/investors/quarterly-earnings/ + POST /quarterly-earnings-api/filter for 2025 and 2026: 'Complete Transcript' PDF listed for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/oxy/OXY_2025_Q2_official_text.md",
+  "source_publisher": "oxy.com IR (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://www.oxy.com/siteassets/documents/investors/quarterly-earnings/oxy2q25transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows; no secondary site used",
+  "searches": [
+   "https://www.oxy.com/robots.txt: allows",
+   "https://www.oxy.com/investors/quarterly-earnings/ + POST /quarterly-earnings-api/filter for 2025 and 2026: 'Complete Transcript' PDF listed for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/oxy/OXY_2025_Q3_official_text.md",
+  "source_publisher": "oxy.com IR (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://www.oxy.com/siteassets/documents/investors/quarterly-earnings/oxy3q25transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows; no secondary site used",
+  "searches": [
+   "https://www.oxy.com/robots.txt: allows",
+   "https://www.oxy.com/investors/quarterly-earnings/ + POST /quarterly-earnings-api/filter for 2025 and 2026: 'Complete Transcript' PDF listed for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-19",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/oxy/OXY_2025_Q4_official_text.md",
+  "source_publisher": "oxy.com IR (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://www.oxy.com/siteassets/documents/investors/quarterly-earnings/oxy4q25transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows; no secondary site used",
+  "searches": [
+   "https://www.oxy.com/robots.txt: allows",
+   "https://www.oxy.com/investors/quarterly-earnings/ + POST /quarterly-earnings-api/filter for 2025 and 2026: 'Complete Transcript' PDF listed for this call"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/oxy/OXY_2026_Q1_official_text.md",
+  "source_publisher": "oxy.com IR (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://www.oxy.com/siteassets/documents/investors/quarterly-earnings/oxy1q26transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows; no secondary site used",
+  "searches": [
+   "https://www.oxy.com/robots.txt: allows",
+   "https://www.oxy.com/investors/quarterly-earnings/ + POST /quarterly-earnings-api/filter for 2025 and 2026: 'Complete Transcript' PDF listed for this call"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/oxy/OXY_2026_Q2_official_text.md",
+  "source_publisher": "oxy.com IR (Refinitiv/LSEG StreetEvents)",
+  "source_url": "https://www.oxy.com/siteassets/documents/investors/quarterly-earnings/oxy2q26transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows; no secondary site used",
+  "searches": [
+   "https://www.oxy.com/robots.txt: allows",
+   "https://www.oxy.com/investors/quarterly-earnings/ + POST /quarterly-earnings-api/filter for 2025 and 2026: 'Complete Transcript' PDF listed for this call"
+  ]
+ }
+]

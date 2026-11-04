@@ -1,0 +1,349 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Nasdaq, Inc. (CIK 0001120193) listed on Nasdaq/NYSE-era predecessors long before 2021; in S&P 500 since 2008-10-22 (universe.csv); SEC submissions show filings from 2016 onward (first_public_evidence.csv)."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-1-26-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2022-1-26-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-21-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2022-4-21-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-21-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2022-7-21-nasdaq-inc-stock/ -> full transcript with Q&A",
+   "Call date conflict: SEC 8-K Item 2.02 filed 2022-07-20, MarketBeat page dates the call 2022-07-19; recorded date follows SEC filing."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-20-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2022-10-20-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-26-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2023-1-26-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-20-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2023-4-20-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-20-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2023-7-20-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-19-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2023-10-19-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-1-31-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2024-1-31-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-25-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2024-4-25-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-25-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2024-7-25-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-24-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2024-10-24-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-29-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2025-1-29-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-24-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2025-4-24-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-24-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2025-7-24-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-21-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2025-10-21-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-29-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2026-1-29-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-23-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2026-4-23-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ndaq/NDAQ_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-23-nasdaq-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) fetched: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/reports/; used at 5s pace, non-commercial research",
+  "searches": [
+   "web search 'Nasdaq NDAQ earnings call transcript Q4 2021' -> gurufocus/roic/alphastreet/bullfincher/allmind listed (partial or other)",
+   "ir.nasdaq.com: no transcripts, webcast only (not fetched in detail)",
+   "marketbeat https://www.marketbeat.com/earnings/reports/2026-7-23-nasdaq-inc-stock/ -> full transcript with Q&A"
+  ]
+ }
+]

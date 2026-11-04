@@ -1,0 +1,365 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "NetApp (CIK 0001002047) Nasdaq-listed since its 1995 IPO; added to S&P 500 1999-06-25; filed 10-Ks throughout 2021-2026."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "2021-06-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY21_Q4_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://investors.netapp.com/static-files/955ee31c-1f49-46e1-b826-17781df325eb",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "web search found official static-files PDF; fetched via web.archive.org copy"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2021-08-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY22_Q1_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://investors.netapp.com/static-files/63158f32-266a-42e0-aa70-e72421e6f23b",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "web search found official static-files PDF; fetched via web.archive.org copy"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2021-11-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY22_Q2_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://investors.netapp.com/static-files/21c823c9-cb27-4d6d-a619-8e5cbfbc9825",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "web search found official static-files PDF; fetched via web.archive.org copy"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-02-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY22_Q3_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://investors.netapp.com/static-files/618048c5-ada7-49cc-a144-4ed73f67090d",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "web search found official static-files PDF; fetched via web.archive.org copy"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-06-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY22_Q4_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://investors.netapp.com/static-files/8a751056-8528-47f6-a2ce-f52ce3eb0797",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "web search found official static-files PDF; fetched via web.archive.org copy"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-02-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY23_Q3_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2023/q3/NTAP-Q3-FY2023-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-05-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY23_Q4_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2023/q4/NTAP-Q4-and-FY23-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-08-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY24_Q1_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2024/q1/NTAP-Q1-FY2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2023-11-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY24_Q2_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2024/q2/NTAP-Q2-FY2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-02-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY24_Q3_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2024/q3/NTAP-Q3-FY2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-05-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY24_Q4_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2024/q4/NTAP-Q4-and-FY2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-08-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY25_Q1_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2025/q1/NTAP-Q1-FY-2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2024-11-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY25_Q2_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2025/q2/NTAP-Q2-FY2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-02-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY25_Q3_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2025/q3/NTAP-Q3-FY25-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-05-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY25_Q4_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2025/q4/NTAP-Q4-and-FY2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-08-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY26_Q1_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2026/q1/NTAP-Q1-FY2026-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-11-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY26_Q2_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_earnings/2026/q2/transcript/q2-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-02-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY26_Q3_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_earnings/2026/q3/transcript/q3-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-05-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY26_Q4_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2026/q4/NTAP-Q4-and-FY2026-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-09-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/ntap/ntap_FY27_Q1_official_text.md",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/content_files/NTAP-Q1-FY2027-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR document",
+  "searches": [
+   "investors.netapp.com/financials/quarterly-results (Earnings Transcript section / q4cdn link)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-08-24",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "alphastreet: blocked 403; marketbeat: terms prohibit copying of Services content (Sec 6/7.4)",
+  "searches": [
+   "web search: NetApp Q1 fiscal 2023 call transcript Aug 24 2022; official IR static-files/q4cdn guesses (404); investors.netapp.com page lists only FY24+ transcripts",
+   "news.alphastreet.com: HTTP 403 request blocked (technical control, not bypassed)",
+   "marketbeat.com/earnings/reports/2022-8-24-netapp-inc-stock/: full Quartr transcript exists, but MarketBeat terms prohibit copying; not used",
+   "gurufocus.com: login wall, not used",
+   "stockanalysis.com/stocks/ntap/transcripts, capedge.com, insidermonkey: listed in results, not pulled within budget"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2022-11-29",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "NetApp Investor Relations",
+  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2023/q2/NTAP-Q2-FY2023-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official PDF; unreadable text layer",
+  "searches": [
+   "official IR guess q4cdn doc_financials/2023/q2/NTAP-Q2-FY2023-Transcript.pdf exists (HTTP 200) but PDF text layer is garbled (broken font encoding, no usable text); not saved; OCR not available",
+   "web search: NetApp Q2 2023 corrected transcript 29-Nov-2022: no other official copy found",
+   "marketbeat.com/earnings/reports/2022-11-29-netapp-inc-stock/ and insidermonkey.com (11-page split) exist; MarketBeat terms prohibit copying; insidermonkey not pulled within budget",
+   "gurufocus: login wall"
+  ]
+ }
+]

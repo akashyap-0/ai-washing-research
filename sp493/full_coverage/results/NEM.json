@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Newmont (NYSE: NEM) is a long-listed S&P 500 member (added 1969-06-30); public well before 2021; SEC CIK 0001164727."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-24-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2021_Q4 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-22-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2022_Q1 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-25-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2022_Q2 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-1-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2022_Q3 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-23-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2022_Q4 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-27-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2023_Q1 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-20-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2023_Q2 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-26-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2023_Q3 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-22-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2023_Q4 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-25-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2024_Q1 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-25-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2024_Q2 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-24-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2024_Q3 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-20-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2024_Q4 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-23-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2025_Q1 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-24-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2025_Q2 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-23-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2025_Q3 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-19-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2025_Q4 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-23-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2026_Q1 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nem/NEM_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-23-newmont-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access/copying of page content found (restrictions cover software/bulk data resale); robots.txt allows /earnings/",
+  "searches": [
+   "Newmont IR events feed (Event.svc GetEventList): no transcripts, only press release/presentation/webcast links",
+   "web search '2026_Q2 Newmont earnings call transcript' found marketbeat.com page; fetched and extracted"
+  ]
+ }
+]

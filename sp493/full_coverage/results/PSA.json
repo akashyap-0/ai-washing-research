@@ -1,0 +1,358 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Public Storage (PSA) listed on NYSE since 1980s; S&P 500 member since 2005-08-19; CIK 0001393311 filings predate 2021."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-23",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-04",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-05",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-02",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-22",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://investors.publicstorage.com/files/doc_multimedia/2023/PSAQ223-080323.mp3",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment; MP3 audio attached",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-31",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-21",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-01",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-31",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-31",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-25",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
+  "searches": [
+   "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
+   "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
+   "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
+   "WebSearch unavailable (budget used up); no other secondary sources checked"
+  ],
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": ""
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-13",
+  "source_publisher": "Public Storage IR",
+  "source_url": "https://s1.q4cdn.com/588671402/files/doc_financials/2025/q4/4Q25-Earnings-Conference-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "IR event feed lists 'Earnings Call Transcript' PDF attachment for this call; downloaded and verified company name"
+  ],
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/psa/PSA_2025_Q4_official_text.md"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-28",
+  "source_publisher": "Public Storage IR",
+  "source_url": "https://s1.q4cdn.com/588671402/files/doc_downloads/2026/08/1Q26-Earnings-Conference-Call-Transcript-4.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "IR event feed lists 'Earnings Call Transcript' PDF attachment for this call; downloaded and verified company name"
+  ],
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/psa/PSA_2026_Q1_official_text.md"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "source_publisher": "Public Storage IR",
+  "source_url": "https://s1.q4cdn.com/588671402/files/doc_financials/2026/q2/2Q26-Earnings-Conference-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "IR site robots.txt allows crawling (Crawl-delay 10 respected)",
+  "searches": [
+   "IR event feed lists 'Earnings Call Transcript' PDF attachment for this call; downloaded and verified company name"
+  ],
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/psa/PSA_2026_Q2_official_text.md"
+ }
+]

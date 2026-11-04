@@ -1,0 +1,132 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Northrop Grumman is a long-listed NYSE company, S&P 500 member since 1957 (firm_brief)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-22",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
+  "searches": [
+   "investor.northropgrumman.com events page via WebFetch: HTTP 403 (Akamai Access Denied)",
+   "curl with descriptive UA to investor.northropgrumman.com (incl. robots.txt and static-files): 403 Access Denied, technical block not bypassed",
+   "WebSearch 'Northrop Grumman first quarter 2025 earnings call transcript': hits on seekingalpha, marketbeat, insidermonkey, gurufocus, alphaspread; an official-site static-files Refinitiv transcript URL (investor.northropgrumman.com/static-files/5fbebc32-4dee-45f6-a2b5-80ce00d4bf39) exists but returns 403 to fetch",
+   "Insider Monkey: skipped (terms forbid automated access)",
+   "MarketBeat: skipped (terms restrict non-interface access)",
+   "Seeking Alpha: skipped (paywalled)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-22",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
+  "searches": [
+   "investor.northropgrumman.com events page via WebFetch: HTTP 403 (Akamai Access Denied)",
+   "curl with descriptive UA to investor.northropgrumman.com (incl. robots.txt and static-files): 403 Access Denied, technical block not bypassed",
+   "WebSearch 'Northrop Grumman Q2 2025 earnings call transcript': seekingalpha, gurufocus, insidermonkey, alphaspread, reportify; none openly retrievable",
+   "Insider Monkey: skipped (terms forbid automated access)",
+   "MarketBeat: skipped (terms restrict non-interface access)",
+   "Seeking Alpha: skipped (paywalled)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-21",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
+  "searches": [
+   "investor.northropgrumman.com events page via WebFetch: HTTP 403 (Akamai Access Denied)",
+   "curl with descriptive UA to investor.northropgrumman.com (incl. robots.txt and static-files): 403 Access Denied, technical block not bypassed",
+   "Not searched individually beyond general results; IR blocked",
+   "Insider Monkey: skipped (terms forbid automated access)",
+   "MarketBeat: skipped (terms restrict non-interface access)",
+   "Seeking Alpha: skipped (paywalled)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-27",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
+  "searches": [
+   "investor.northropgrumman.com events page via WebFetch: HTTP 403 (Akamai Access Denied)",
+   "curl with descriptive UA to investor.northropgrumman.com (incl. robots.txt and static-files): 403 Access Denied, technical block not bypassed",
+   "Not searched individually beyond general results; IR blocked",
+   "Insider Monkey: skipped (terms forbid automated access)",
+   "MarketBeat: skipped (terms restrict non-interface access)",
+   "Seeking Alpha: skipped (paywalled)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-21",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
+  "searches": [
+   "investor.northropgrumman.com events page via WebFetch: HTTP 403 (Akamai Access Denied)",
+   "curl with descriptive UA to investor.northropgrumman.com (incl. robots.txt and static-files): 403 Access Denied, technical block not bypassed",
+   "WebSearch Q1 2026 webcast replay: only release/date announcements; call was audio-only webcast on IR site, no direct media URL found",
+   "Insider Monkey: skipped (terms forbid automated access)",
+   "MarketBeat: skipped (terms restrict non-interface access)",
+   "Seeking Alpha: skipped (paywalled)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
+  "searches": [
+   "investor.northropgrumman.com events page via WebFetch: HTTP 403 (Akamai Access Denied)",
+   "curl with descriptive UA to investor.northropgrumman.com (incl. robots.txt and static-files): 403 Access Denied, technical block not bypassed",
+   "No search evidence for a Q2 2026 call transcript; IR blocked",
+   "Insider Monkey: skipped (terms forbid automated access)",
+   "MarketBeat: skipped (terms restrict non-interface access)",
+   "Seeking Alpha: skipped (paywalled)"
+  ]
+ }
+]

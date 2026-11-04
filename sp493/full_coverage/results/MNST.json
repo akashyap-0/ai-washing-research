@@ -1,0 +1,312 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Monster Beverage (Hansen Natural) listed on Nasdaq long before 2021; added to S&P 500 2012-06-28 per universe file; 10-K filings for FY2020 exist."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-24-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2022-2-24-monster-beverage-co-stock/: full speaker-labelled transcript, 46483 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-5-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2022-5-5-monster-beverage-co-stock/: full speaker-labelled transcript, 43467 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-4-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2022-8-4-monster-beverage-co-stock/: full speaker-labelled transcript, 52568 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-3-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2022-11-3-monster-beverage-co-stock/: full speaker-labelled transcript, 50274 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-27-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2023-2-27-monster-beverage-co-stock/: full speaker-labelled transcript, 49395 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-4-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2023-5-4-monster-beverage-co-stock/: full speaker-labelled transcript, 47608 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-3-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2023-8-3-monster-beverage-co-stock/: full speaker-labelled transcript, 45337 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-2-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2023-11-2-monster-beverage-co-stock/: full speaker-labelled transcript, 42558 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-29-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2024-2-29-monster-beverage-co-stock/: full speaker-labelled transcript, 44027 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2024-5-2-monster-beverage-co-stock/: full speaker-labelled transcript, 45800 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-8-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2024-8-8-monster-beverage-co-stock/: full speaker-labelled transcript, 47757 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-8-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2025-5-8-monster-beverage-co-stock/: full speaker-labelled transcript, 44205 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-7-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2025-8-7-monster-beverage-co-stock/: full speaker-labelled transcript, 36258 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-6-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2025-11-6-monster-beverage-co-stock/: full speaker-labelled transcript, 42259 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-26-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2026-2-26-monster-beverage-co-stock/: full speaker-labelled transcript, 46897 chars"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-7-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2026-5-7-monster-beverage-co-stock/: full speaker-labelled transcript, 42714 chars"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mnst/MNST_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-6-monster-beverage-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Service checked (marketbeat.com/terms/): bars resale/commercial reproduction without license; no explicit ban on automated access; robots.txt does not disallow /earnings/. Used for personal research, one page per 5s, descriptive UA, no login needed.",
+  "searches": [
+   "IR site investors.monsterbevcorp.com/events-and-presentations: HTTP 403 to curl and WebFetch (not bypassed); www.monsterbevcorp.com financials.php/presentations.php only link to the IR site, no transcripts",
+   "web search 'Monster Beverage earnings call transcript Q4 2021': results MarketBeat, GuruFocus (gated), Bullfincher (no body in fetch), Equibles, AllMind, StatementDog",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2026-8-6-monster-beverage-co-stock/: full speaker-labelled transcript, 46814 chars"
+  ]
+ }
+]

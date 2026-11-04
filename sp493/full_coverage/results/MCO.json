@@ -1,0 +1,405 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Moody's Corporation (MCO) has been listed on NYSE since its 2000 spin-off from Dun & Bradstreet; added to S&P 500 1998-07-01 per universe file."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-10-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-2-10-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-2-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-5-2-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-26-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-7-26-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-25-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-10-25-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-31-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-1-31-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-25-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-4-25-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-25-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-7-25-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-25-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-10-25-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-13-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-2-13-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-5-2-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-23-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-7-23-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-22-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-10-22-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-13-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-2-13-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-22-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-4-22-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-23-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-7-23-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-22-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-10-22-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-18-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-2-18-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-22-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-4-22-moodys-co-stock/ -> full transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mco/MCO_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-22-moodys-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms contain no explicit ban on automated access; robots.txt allows /earnings/; one page at ~6s pace, descriptive UA",
+  "searches": [
+   "https://ir.moodys.com/financials/quarterly-results/ and /events-and-presentations: IR pages list prepared remarks/presentations only; no full call transcript or captions found",
+   "Event.svc GetEventList on ir.moodys.com returned 404",
+   "web search 'Moody's MCO earnings call transcript': results from SeekingAlpha, GuruFocus, StockAnalysis, Yahoo/Quartr, MarketBeat",
+   "StockAnalysis (Quartr) lists all transcripts but terms forbid bots/scripts: terms forbid automated access; transcripts not used (only the public index page was loaded once before the terms were read)",
+   "Seeking Alpha, GuruFocus, Insider Monkey: not scraped (terms bar automated access / not needed)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-7-22-moodys-co-stock/ -> full transcript"
+  ]
+ }
+]

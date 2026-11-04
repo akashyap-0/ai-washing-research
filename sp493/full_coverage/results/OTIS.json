@@ -1,0 +1,144 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Otis spun off from United Technologies and began regular-way trading on NYSE 2020-04-03; S&P 500 addition 2020-04-03 (firm brief); CIK 0001781335."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/otis/OTIS_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/OTIS/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at guessed URLs; robots.txt allows; public page, no login used",
+  "searches": [
+   "web search 'Otis OTIS Q1 2022 earnings call transcript' found roic.ai, gurufocus (paywalled), reportify, allmind",
+   "otisinvestors.com events page is JS-rendered, no transcript link for this quarter (checked); official IR transcript PDFs only exist from 2023Q4 onward in search",
+   "fetched roic.ai transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/otis/OTIS_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/OTIS/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at guessed URLs; robots.txt allows; public page, no login used",
+  "searches": [
+   "web search 'Otis OTIS Q1 2023 earnings call transcript' found roic.ai, gurufocus (paywalled), reportify, allmind",
+   "otisinvestors.com events page is JS-rendered, no transcript link for this quarter (checked); official IR transcript PDFs only exist from 2023Q4 onward in search",
+   "fetched roic.ai transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/otis/OTIS_2025_Q1_official_text.md",
+  "source_publisher": "Otis Worldwide investor relations (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s203.q4cdn.com/227649559/files/doc_financials/2025/q1/CORRECTED-TRANSCRIPT-Otis-Worldwide-Corp-OTIS-US-Q1-2025-Earnings-Call-23-April-2025-830-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF on company CDN; robots.txt allows",
+  "searches": [
+   "web search q4cdn doc_financials transcript pdfs found the official corrected transcript",
+   "downloaded PDF from s203.q4cdn.com (Otis IR CDN), checked company name in text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/otis/OTIS_2025_Q2_official_text.md",
+  "source_publisher": "Otis Worldwide investor relations (transcript PDF)",
+  "source_url": "https://s203.q4cdn.com/227649559/files/doc_financials/2025/q2/Otis-Worldwide-Corp-Earnings-Call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF on company CDN; robots.txt allows",
+  "searches": [
+   "web search q4cdn doc_financials transcript pdfs found the official corrected transcript",
+   "downloaded PDF from s203.q4cdn.com (Otis IR CDN), checked company name in text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/otis/OTIS_2025_Q3_official_text.md",
+  "source_publisher": "Otis Worldwide investor relations (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s203.q4cdn.com/227649559/files/doc_financials/2025/q3/3Q25-Otis-Worldwide-Corp-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF on company CDN; robots.txt allows",
+  "searches": [
+   "web search q4cdn doc_financials transcript pdfs found the official corrected transcript",
+   "downloaded PDF from s203.q4cdn.com (Otis IR CDN), checked company name in text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/otis/OTIS_2025_Q4_official_text.md",
+  "source_publisher": "Otis Worldwide investor relations (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s203.q4cdn.com/227649559/files/doc_financials/2025/q4/4Q25-Otis-Worldwide-Corp-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF on company CDN; robots.txt allows",
+  "searches": [
+   "web search q4cdn doc_financials transcript pdfs found the official corrected transcript",
+   "downloaded PDF from s203.q4cdn.com (Otis IR CDN), checked company name in text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/otis/OTIS_2026_Q1_official_text.md",
+  "source_publisher": "Otis Worldwide investor relations (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s203.q4cdn.com/227649559/files/doc_financials/2026/q1/1Q26-Otis-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF on company CDN; robots.txt allows",
+  "searches": [
+   "web search q4cdn doc_financials transcript pdfs found the official corrected transcript",
+   "downloaded PDF from s203.q4cdn.com (Otis IR CDN), checked company name in text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/otis/OTIS_2026_Q2_official_text.md",
+  "source_publisher": "Otis Worldwide investor relations (FactSet CallStreet corrected transcript PDF)",
+  "source_url": "https://s203.q4cdn.com/227649559/files/doc_financials/2026/q2/2Q26-Otis-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF on company CDN; robots.txt allows",
+  "searches": [
+   "web search q4cdn doc_financials transcript pdfs found the official corrected transcript",
+   "downloaded PDF from s203.q4cdn.com (Otis IR CDN), checked company name in text"
+  ]
+ }
+]

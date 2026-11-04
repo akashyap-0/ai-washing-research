@@ -1,0 +1,166 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "ServiceNow IPO on NYSE June 29, 2012; added to S&P 500 2019-11-21 (per universe file)."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/now/now_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/transcripts/73224",
+  "audio_url": "",
+  "tos_note": "Terms page has no explicit ban on automated access/copying found; robots.txt allows /earnings/",
+  "searches": [
+   "investor.servicenow.com robots.txt (crawl-delay 10) and events-and-presentations page: no transcripts listed",
+   "investor.servicenow.com feed/Event.svc/GetEventList: empty list",
+   "www.servicenow.com robots.txt: 403 Access Denied",
+   "web search '<quarter> ServiceNow earnings call transcript': MarketBeat, Seeking Alpha, GuruFocus, roic.ai, Insider Monkey found",
+   "marketbeat.com robots.txt: /earnings/ not disallowed; terms page: no explicit ban on automated access found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/now/now_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-26-servicenow-inc-stock/",
+  "audio_url": "",
+  "tos_note": "Terms page has no explicit ban on automated access/copying found; robots.txt allows /earnings/",
+  "searches": [
+   "investor.servicenow.com robots.txt (crawl-delay 10) and events-and-presentations page: no transcripts listed",
+   "investor.servicenow.com feed/Event.svc/GetEventList: empty list",
+   "www.servicenow.com robots.txt: 403 Access Denied",
+   "web search '<quarter> ServiceNow earnings call transcript': MarketBeat, Seeking Alpha, GuruFocus, roic.ai, Insider Monkey found",
+   "marketbeat.com robots.txt: /earnings/ not disallowed; terms page: no explicit ban on automated access found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/now/now_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-23-servicenow-inc-stock/",
+  "audio_url": "",
+  "tos_note": "Terms page has no explicit ban on automated access/copying found; robots.txt allows /earnings/",
+  "searches": [
+   "investor.servicenow.com robots.txt (crawl-delay 10) and events-and-presentations page: no transcripts listed",
+   "investor.servicenow.com feed/Event.svc/GetEventList: empty list",
+   "www.servicenow.com robots.txt: 403 Access Denied",
+   "web search '<quarter> ServiceNow earnings call transcript': MarketBeat, Seeking Alpha, GuruFocus, roic.ai, Insider Monkey found",
+   "marketbeat.com robots.txt: /earnings/ not disallowed; terms page: no explicit ban on automated access found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/now/now_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-23-servicenow-inc-stock/",
+  "audio_url": "",
+  "tos_note": "Terms page has no explicit ban on automated access/copying found; robots.txt allows /earnings/",
+  "searches": [
+   "investor.servicenow.com robots.txt (crawl-delay 10) and events-and-presentations page: no transcripts listed",
+   "investor.servicenow.com feed/Event.svc/GetEventList: empty list",
+   "www.servicenow.com robots.txt: 403 Access Denied",
+   "web search '<quarter> ServiceNow earnings call transcript': MarketBeat, Seeking Alpha, GuruFocus, roic.ai, Insider Monkey found",
+   "marketbeat.com robots.txt: /earnings/ not disallowed; terms page: no explicit ban on automated access found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/now/now_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-29-servicenow-inc-stock/",
+  "audio_url": "",
+  "tos_note": "Terms page has no explicit ban on automated access/copying found; robots.txt allows /earnings/",
+  "searches": [
+   "investor.servicenow.com robots.txt (crawl-delay 10) and events-and-presentations page: no transcripts listed",
+   "investor.servicenow.com feed/Event.svc/GetEventList: empty list",
+   "www.servicenow.com robots.txt: 403 Access Denied",
+   "web search '<quarter> ServiceNow earnings call transcript': MarketBeat, Seeking Alpha, GuruFocus, roic.ai, Insider Monkey found",
+   "marketbeat.com robots.txt: /earnings/ not disallowed; terms page: no explicit ban on automated access found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/now/now_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-28-servicenow-inc-stock/",
+  "audio_url": "",
+  "tos_note": "Terms page has no explicit ban on automated access/copying found; robots.txt allows /earnings/",
+  "searches": [
+   "investor.servicenow.com robots.txt (crawl-delay 10) and events-and-presentations page: no transcripts listed",
+   "investor.servicenow.com feed/Event.svc/GetEventList: empty list",
+   "www.servicenow.com robots.txt: 403 Access Denied",
+   "web search '<quarter> ServiceNow earnings call transcript': MarketBeat, Seeking Alpha, GuruFocus, roic.ai, Insider Monkey found",
+   "marketbeat.com robots.txt: /earnings/ not disallowed; terms page: no explicit ban on automated access found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/now/now_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-22-servicenow-inc-stock/",
+  "audio_url": "",
+  "tos_note": "Terms page has no explicit ban on automated access/copying found; robots.txt allows /earnings/",
+  "searches": [
+   "investor.servicenow.com robots.txt (crawl-delay 10) and events-and-presentations page: no transcripts listed",
+   "investor.servicenow.com feed/Event.svc/GetEventList: empty list",
+   "www.servicenow.com robots.txt: 403 Access Denied",
+   "web search '<quarter> ServiceNow earnings call transcript': MarketBeat, Seeking Alpha, GuruFocus, roic.ai, Insider Monkey found",
+   "marketbeat.com robots.txt: /earnings/ not disallowed; terms page: no explicit ban on automated access found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/now/now_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-22-servicenow-inc-stock/",
+  "audio_url": "",
+  "tos_note": "Terms page has no explicit ban on automated access/copying found; robots.txt allows /earnings/",
+  "searches": [
+   "investor.servicenow.com robots.txt (crawl-delay 10) and events-and-presentations page: no transcripts listed",
+   "investor.servicenow.com feed/Event.svc/GetEventList: empty list",
+   "www.servicenow.com robots.txt: 403 Access Denied",
+   "web search '<quarter> ServiceNow earnings call transcript': MarketBeat, Seeking Alpha, GuruFocus, roic.ai, Insider Monkey found",
+   "marketbeat.com robots.txt: /earnings/ not disallowed; terms page: no explicit ban on automated access found"
+  ]
+ }
+]

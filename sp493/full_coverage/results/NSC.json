@@ -1,0 +1,318 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Norfolk Southern is a long-listed NYSE company (S&P 500 member since 1957; earnings transcripts on IR site back to 2015); CIK 0000702165."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/nsc/NSC_2022_Q1_official_text.md",
+  "source_publisher": "Norfolk Southern IR (vendor transcript PDF)",
+  "source_url": "https://norfolksouthern.investorroom.com/image/1q2022-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no restriction found; robots.txt absent",
+  "searches": [
+   "Official IR PDF downloaded and text-extracted with pdftotext; header confirms Norfolk Southern"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-26",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://norfolksouthern.investorroom.com/image/3q2022_earnings_call_podcast.mp3",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "Official PDF https://norfolksouthern.investorroom.com/image/3q2022_earnings_call_transcript.pdf exists but is an image-only scan (21 pages, no text layer); no OCR tool available, so not saved. Needs OCR (requires_review) or audio transcription.",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/nsc/NSC_2022_Q4_official_text.md",
+  "source_publisher": "Norfolk Southern IR (vendor transcript PDF)",
+  "source_url": "https://norfolksouthern.investorroom.com/image/NSC%20Q4%202022%20Earnings%20Call%20Transcript%20-%20For%20Web.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no restriction found; robots.txt absent",
+  "searches": [
+   "Official IR PDF downloaded and text-extracted with pdftotext; header confirms Norfolk Southern"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/nsc/NSC_2023_Q1_official_text.md",
+  "source_publisher": "Norfolk Southern IR (vendor transcript PDF)",
+  "source_url": "https://norfolksouthern.investorroom.com/image/NSC%20-%20Q1%202023%20Earnings%20Call%20Transcript%20for%20Web%20-%2004.26.23.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no restriction found; robots.txt absent",
+  "searches": [
+   "Official IR PDF downloaded and text-extracted with pdftotext; header confirms Norfolk Southern"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/nsc/NSC_2023_Q2_official_text.md",
+  "source_publisher": "Norfolk Southern IR (vendor transcript PDF)",
+  "source_url": "https://norfolksouthern.investorroom.com/image/Q2%202023%20Earnings%20Call%20Transcript%20-%2007.27.23.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no restriction found; robots.txt absent",
+  "searches": [
+   "Official IR PDF downloaded and text-extracted with pdftotext; header confirms Norfolk Southern"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/nsc/NSC_2023_Q3_official_text.md",
+  "source_publisher": "Norfolk Southern IR (vendor transcript PDF)",
+  "source_url": "https://norfolksouthern.investorroom.com/image/NSC+-+Q3+2023+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no restriction found; robots.txt absent",
+  "searches": [
+   "Official IR PDF downloaded and text-extracted with pdftotext; header confirms Norfolk Southern"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/nsc/NSC_2023_Q4_official_text.md",
+  "source_publisher": "Norfolk Southern IR (vendor transcript PDF)",
+  "source_url": "https://norfolksouthern.investorroom.com/download/NSC+Q4+2023+Earnings+Call+-+01.26.24.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no restriction found; robots.txt absent",
+  "searches": [
+   "Official IR PDF downloaded and text-extracted with pdftotext; header confirms Norfolk Southern"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/nsc/NSC_2024_Q1_official_text.md",
+  "source_publisher": "Norfolk Southern IR (vendor transcript PDF)",
+  "source_url": "https://norfolksouthern.investorroom.com/image/Norfolk+Southern+Corporation_Earnings+Call_2024-04-24_English.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; no restriction found; robots.txt absent",
+  "searches": [
+   "Official IR PDF downloaded and text-extracted with pdftotext; header confirms Norfolk Southern"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://norfolksouthern.investorroom.com/image/37127-240725213821.mp3",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 117: webcast only (app.webinar.net/raJ8j3ojYLW), no transcript link",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-22",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://norfolksouthern.investorroom.com/image/82552-241022142106.mp3",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 118: webcast only, no transcript",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-29",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://norfolksouthern.investorroom.com/image/Q4+2024+Earnings+Call+Audio.mp3",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 121: webcast only, no transcript",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://norfolksouthern.investorroom.com/image/07185-250423140254.mp3",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 122: webcast only, no transcript",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-29",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 127 (America's First Transcontinental Railroad, 2025-07-29) is a merger announcement, no Q2 2025 earnings call event found on IR site; StockAnalysis list also shows only 'M&A Announcement' for Jul 29, 2025. Possibly no standalone earnings call held; needs review.",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://app.webinar.net/Jrg3lg5jKL9",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 129: webcast page only (webinar.net), no transcript or direct audio",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-29",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://app.webinar.net/K1bVjGrzBGY",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 130: webcast page only, no transcript or direct audio",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-24",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://norfolksouthern.investorroom.com/image/55333-260424134810.mp3",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 131: webcast only, no transcript",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://norfolksouthern.investorroom.com/image/97020-260723150129.mp3",
+  "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
+  "searches": [
+   "IR event item 132: webcast only, no transcript",
+   "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
+   "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
+   "equibles.com : terms forbid scraping, not used",
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+  ]
+ }
+]

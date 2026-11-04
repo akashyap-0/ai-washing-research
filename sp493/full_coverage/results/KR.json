@@ -1,0 +1,108 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Kroger is a long-listed NYSE company (S&P 500 member since 1957)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-06-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/kr/KR_FY25_Q1_official_text.md",
+  "source_publisher": "The Kroger Co. IR (FactSet CallStreet corrected transcript)",
+  "source_url": "https://s202.q4cdn.com/463742399/files/doc_financials/2025/q1/CORRECTED-TRANSCRIPT-The-Kroger-Co-KR-US-Q1-2025-Earnings-Call-20-June-2025-10-00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR file; no ToS issue",
+  "searches": [
+   "web search for corrected transcript PDF on s202.q4cdn.com found official URL; downloaded and verified header names The Kroger Co. (KR)",
+   "ir.kroger.com events page is JS-rendered; robots.txt allows (crawl-delay 10)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-09-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/kr/KR_FY25_Q2_official_text.md",
+  "source_publisher": "The Kroger Co. IR (FactSet CallStreet corrected transcript)",
+  "source_url": "https://s202.q4cdn.com/463742399/files/doc_financials/2025/q2/CORRECTED-TRANSCRIPT_-The-Kroger-Co-KR-US-Q2-2025-Earnings-Call-11-September-2025-10_00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR file; no ToS issue",
+  "searches": [
+   "web search for corrected transcript PDF on s202.q4cdn.com found official URL; downloaded and verified header names The Kroger Co. (KR)",
+   "ir.kroger.com events page is JS-rendered; robots.txt allows (crawl-delay 10)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-12-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/kr/KR_FY25_Q3_official_text.md",
+  "source_publisher": "The Kroger Co. IR (FactSet CallStreet corrected transcript)",
+  "source_url": "https://s202.q4cdn.com/463742399/files/doc_financials/2025/q3/CORRECTED-TRANSCRIPT-The-Kroger-Co-KR-US-Q3-2025-Earnings-Call-4-December-2025-10-00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR file; no ToS issue",
+  "searches": [
+   "web search for corrected transcript PDF on s202.q4cdn.com found official URL; downloaded and verified header names The Kroger Co. (KR)",
+   "ir.kroger.com events page is JS-rendered; robots.txt allows (crawl-delay 10)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2026-03-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/kr/KR_FY25_Q4_official_text.md",
+  "source_publisher": "The Kroger Co. IR (FactSet CallStreet corrected transcript)",
+  "source_url": "https://s202.q4cdn.com/463742399/files/doc_financials/2025/q4/CORRECTED-TRANSCRIPT-The-Kroger-Co-KR-US-Q4-2025-Earnings-Call-5-March-2026-8-00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR file; no ToS issue",
+  "searches": [
+   "web search for corrected transcript PDF on s202.q4cdn.com found official URL; downloaded and verified header names The Kroger Co. (KR)",
+   "ir.kroger.com events page is JS-rendered; robots.txt allows (crawl-delay 10)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-06-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/kr/KR_FY26_Q1_official_text.md",
+  "source_publisher": "The Kroger Co. IR (FactSet CallStreet corrected transcript)",
+  "source_url": "https://s202.q4cdn.com/463742399/files/doc_financials/2026/q1/CORRECTED-TRANSCRIPT-The-Kroger-Co-KR-US-Q1-2026-Earnings-Call-18-June-2026-8-00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR file; no ToS issue",
+  "searches": [
+   "web search for corrected transcript PDF on s202.q4cdn.com found official URL; downloaded and verified header names The Kroger Co. (KR)",
+   "ir.kroger.com events page is JS-rendered; robots.txt allows (crawl-delay 10)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-09-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/kr/KR_FY26_Q2_official_text.md",
+  "source_publisher": "The Kroger Co. IR (FactSet CallStreet corrected transcript)",
+  "source_url": "https://s202.q4cdn.com/463742399/files/content_files/CORRECTED-TRANSCRIPT-The-Kroger-Co-KR-US-Q2-2026-Earnings-Call-11-September-2026-8-00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR file; no ToS issue",
+  "searches": [
+   "web search for corrected transcript PDF on s202.q4cdn.com found official URL; downloaded and verified header names The Kroger Co. (KR)",
+   "ir.kroger.com events page is JS-rendered; robots.txt allows (crawl-delay 10)"
+  ]
+ }
+]

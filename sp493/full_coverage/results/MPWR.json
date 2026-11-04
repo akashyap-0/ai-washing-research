@@ -1,0 +1,318 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "MPS IPO on Nasdaq Nov 2004; in S&P 500 since 2021-02-12 per universe.csv; 10-K filings for FY2020 exist."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2022_Q2_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q2_2022_MPS_Earnings_Webinar_Transcript_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q2_2022_MPS_Earnings_Webinar_Transcript_FINAL.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2022_Q3_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q3_2022_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q3_2022_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2022_Q4_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q4_2022_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q4_2022_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit scraping ban but 'access only through the interface provided' - judged ambiguous, not used; Seeking Alpha/Investing.com/GuruFocus not used (restrictive terms, paywall/login); roic.ai returned 403; bullfincher page showed no transcript text, terms page 404",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "probed 12+ filename variants on media.monolithicpower.com/investor-relations/events/ for Q1_2023 (Q#_YYYY_MPS_Earnings_Webinar_Transcript[_FINAL|_Final|-FINAL], MPS_Q#_YYYY_Earnings_Call_Transcript, MPS_EarningsCall_Q#_YYYY_Final, etc.): all served HTML fallback, no PDF",
+   "secondary transcripts exist (Seeking Alpha, GuruFocus, MarketBeat, Investing.com, Quartr) but were not used per ToS/gating; no official audio URL found (IR replay is on JS page, archived 1 year)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-31",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit scraping ban but 'access only through the interface provided' - judged ambiguous, not used; Seeking Alpha/Investing.com/GuruFocus not used (restrictive terms, paywall/login); roic.ai returned 403; bullfincher page showed no transcript text, terms page 404",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "probed 12+ filename variants on media.monolithicpower.com/investor-relations/events/ for Q2_2023 (Q#_YYYY_MPS_Earnings_Webinar_Transcript[_FINAL|_Final|-FINAL], MPS_Q#_YYYY_Earnings_Call_Transcript, MPS_EarningsCall_Q#_YYYY_Final, etc.): all served HTML fallback, no PDF",
+   "secondary transcripts exist (Seeking Alpha, GuruFocus, MarketBeat, Investing.com, Quartr) but were not used per ToS/gating; no official audio URL found (IR replay is on JS page, archived 1 year)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2023_Q3_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q3_2023_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q3_2023_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-07",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit scraping ban but 'access only through the interface provided' - judged ambiguous, not used; Seeking Alpha/Investing.com/GuruFocus not used (restrictive terms, paywall/login); roic.ai returned 403; bullfincher page showed no transcript text, terms page 404",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "probed 12+ filename variants on media.monolithicpower.com/investor-relations/events/ for Q4_2023 (Q#_YYYY_MPS_Earnings_Webinar_Transcript[_FINAL|_Final|-FINAL], MPS_Q#_YYYY_Earnings_Call_Transcript, MPS_EarningsCall_Q#_YYYY_Final, etc.): all served HTML fallback, no PDF",
+   "secondary transcripts exist (Seeking Alpha, GuruFocus, MarketBeat, Investing.com, Quartr) but were not used per ToS/gating; no official audio URL found (IR replay is on JS page, archived 1 year)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2024_Q1_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q1_2024_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q1_2024_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit scraping ban but 'access only through the interface provided' - judged ambiguous, not used; Seeking Alpha/Investing.com/GuruFocus not used (restrictive terms, paywall/login); roic.ai returned 403; bullfincher page showed no transcript text, terms page 404",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "probed 12+ filename variants on media.monolithicpower.com/investor-relations/events/ for Q2_2024 (Q#_YYYY_MPS_Earnings_Webinar_Transcript[_FINAL|_Final|-FINAL], MPS_Q#_YYYY_Earnings_Call_Transcript, MPS_EarningsCall_Q#_YYYY_Final, etc.): all served HTML fallback, no PDF",
+   "secondary transcripts exist (Seeking Alpha, GuruFocus, MarketBeat, Investing.com, Quartr) but were not used per ToS/gating; no official audio URL found (IR replay is on JS page, archived 1 year)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit scraping ban but 'access only through the interface provided' - judged ambiguous, not used; Seeking Alpha/Investing.com/GuruFocus not used (restrictive terms, paywall/login); roic.ai returned 403; bullfincher page showed no transcript text, terms page 404",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "probed 12+ filename variants on media.monolithicpower.com/investor-relations/events/ for Q3_2024 (Q#_YYYY_MPS_Earnings_Webinar_Transcript[_FINAL|_Final|-FINAL], MPS_Q#_YYYY_Earnings_Call_Transcript, MPS_EarningsCall_Q#_YYYY_Final, etc.): all served HTML fallback, no PDF",
+   "secondary transcripts exist (Seeking Alpha, GuruFocus, MarketBeat, Investing.com, Quartr) but were not used per ToS/gating; no official audio URL found (IR replay is on JS page, archived 1 year)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2024_Q4_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q4_2024_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q4_2024_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2025_Q1_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q1_2025_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q1_2025_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2025_Q2_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q2_2025_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q2_2025_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2025_Q3_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q3_2025_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q3_2025_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2025_Q4_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/Q4_2025_MPS_Earnings_Webinar_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/Q4_2025_MPS_Earnings_Webinar_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mpwr/MPWR_2026_Q1_official_text.md",
+  "source_publisher": "Monolithic Power Systems investor relations (PDF)",
+  "source_url": "https://media.monolithicpower.com/investor-relations/events/MPS_Q1_2026_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR PDF; robots.txt of media host not restrictive for this path; no ToS ban found",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "fetched https://media.monolithicpower.com/investor-relations/events/MPS_Q1_2026_Earnings_Call_Transcript.pdf: real PDF, names MPWR"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit scraping ban but 'access only through the interface provided' - judged ambiguous, not used; Seeking Alpha/Investing.com/GuruFocus not used (restrictive terms, paywall/login); roic.ai returned 403; bullfincher page showed no transcript text, terms page 404",
+  "searches": [
+   "web search: MPS transcript PDFs; found official PDFs on media.monolithicpower.com/investor-relations/events/",
+   "IR site www.monolithicpower.com/en/investors is a JS single-page app (no scrapeable index); investors.monolithicpower.com does not resolve",
+   "probed 12+ filename variants on media.monolithicpower.com/investor-relations/events/ for Q2_2026 (Q#_YYYY_MPS_Earnings_Webinar_Transcript[_FINAL|_Final|-FINAL], MPS_Q#_YYYY_Earnings_Call_Transcript, MPS_EarningsCall_Q#_YYYY_Final, etc.): all served HTML fallback, no PDF",
+   "secondary transcripts exist (Seeking Alpha, GuruFocus, MarketBeat, Investing.com, Quartr) but were not used per ToS/gating; no official audio URL found (IR replay is on JS page, archived 1 year)"
+  ]
+ }
+]

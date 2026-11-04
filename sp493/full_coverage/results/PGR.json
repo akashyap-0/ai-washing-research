@@ -1,0 +1,167 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Progressive (CIK 80661) NYSE-listed for decades; added to S&P 500 1997-08-04 per firm_brief"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found",
+  "searches": [
+   "WebFetch investors.progressive.com/financials/quarterly-earnings, /events, /financial-results, /financial-news-releases: listings load dynamically, no event/transcript links visible",
+   "Event.svc GetEventList via curl: HTTP 405",
+   "robots.txt checked (crawl-delay 10, allow all)",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat.com/stocks/NYSE/PGR/earnings: lists transcript only for Q2 2026"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found",
+  "searches": [
+   "WebFetch investors.progressive.com/financials/quarterly-earnings, /events, /financial-results, /financial-news-releases: listings load dynamically, no event/transcript links visible",
+   "Event.svc GetEventList via curl: HTTP 405",
+   "robots.txt checked (crawl-delay 10, allow all)",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat.com/stocks/NYSE/PGR/earnings: lists transcript only for Q2 2026"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found",
+  "searches": [
+   "WebFetch investors.progressive.com/financials/quarterly-earnings, /events, /financial-results, /financial-news-releases: listings load dynamically, no event/transcript links visible",
+   "Event.svc GetEventList via curl: HTTP 405",
+   "robots.txt checked (crawl-delay 10, allow all)",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat.com/stocks/NYSE/PGR/earnings: lists transcript only for Q2 2026"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found",
+  "searches": [
+   "WebFetch investors.progressive.com/financials/quarterly-earnings, /events, /financial-results, /financial-news-releases: listings load dynamically, no event/transcript links visible",
+   "Event.svc GetEventList via curl: HTTP 405",
+   "robots.txt checked (crawl-delay 10, allow all)",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat.com/stocks/NYSE/PGR/earnings: lists transcript only for Q2 2026"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found",
+  "searches": [
+   "WebFetch investors.progressive.com/financials/quarterly-earnings, /events, /financial-results, /financial-news-releases: listings load dynamically, no event/transcript links visible",
+   "Event.svc GetEventList via curl: HTTP 405",
+   "robots.txt checked (crawl-delay 10, allow all)",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat.com/stocks/NYSE/PGR/earnings: lists transcript only for Q2 2026"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found",
+  "searches": [
+   "WebFetch investors.progressive.com/financials/quarterly-earnings, /events, /financial-results, /financial-news-releases: listings load dynamically, no event/transcript links visible",
+   "Event.svc GetEventList via curl: HTTP 405",
+   "robots.txt checked (crawl-delay 10, allow all)",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat.com/stocks/NYSE/PGR/earnings: lists transcript only for Q2 2026"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found",
+  "searches": [
+   "WebFetch investors.progressive.com/financials/quarterly-earnings, /events, /financial-results, /financial-news-releases: listings load dynamically, no event/transcript links visible",
+   "Event.svc GetEventList via curl: HTTP 405",
+   "robots.txt checked (crawl-delay 10, allow all)",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat.com/stocks/NYSE/PGR/earnings: lists transcript only for Q2 2026"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-15",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-15-the-progressive-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms Section 6: do not access other than via its interface, do not copy; Section 7.4 no reproduce/copy. No explicit word 'scraping'; treated as forbidding copying",
+  "searches": [
+   "WebFetch investors.progressive.com/financials/quarterly-earnings, /events, /financial-results, /financial-news-releases: listings load dynamically, no event/transcript links visible",
+   "Event.svc GetEventList via curl: HTTP 405",
+   "robots.txt checked (crawl-delay 10, allow all)",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat.com/stocks/NYSE/PGR/earnings: lists transcript only for Q2 2026",
+   "MarketBeat Q2 2026 investor-event transcript page shows ~85 min truncated at Q&A ('Content truncated'); not saved because terms restrict copying and transcript is incomplete"
+  ]
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "PPG listed on NYSE long before 2021; S&P 500 member since 1957"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "not checked",
+  "searches": [
+   "investor.ppg.com/events-and-presentations -> 404",
+   "investor.ppg.com home -> no transcript or events links visible",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat earnings list (via WebFetch) starts at Q4 2024; 2023 Q1 page not checked"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-30",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-29-ppg-industries-inc-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
+  "searches": [
+   "investor.ppg.com/events-and-presentations -> 404",
+   "investor.ppg.com home -> no transcript or events links visible",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat earnings list page shows report page for this quarter",
+   "marketbeat report page appears to contain full transcript (prepared remarks + Q&A), call 2025-04-30, but WebFetch gives only a model summary, not verbatim text; not saved; speaker labels reportedly inconsistent"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-30",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-29-ppg-industries-inc-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
+  "searches": [
+   "investor.ppg.com/events-and-presentations -> 404",
+   "investor.ppg.com home -> no transcript or events links visible",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat earnings list page shows report page for this quarter"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-28-ppg-industries-inc-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
+  "searches": [
+   "investor.ppg.com/events-and-presentations -> 404",
+   "investor.ppg.com home -> no transcript or events links visible",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat earnings list page shows report page for this quarter"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-28",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-27-ppg-industries-inc-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
+  "searches": [
+   "investor.ppg.com/events-and-presentations -> 404",
+   "investor.ppg.com home -> no transcript or events links visible",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat earnings list page shows report page for this quarter"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-28-ppg-industries-inc-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
+  "searches": [
+   "investor.ppg.com/events-and-presentations -> 404",
+   "investor.ppg.com home -> no transcript or events links visible",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat earnings list page shows report page for this quarter"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-28-ppg-industries-inc-stock/",
+  "audio_url": "",
+  "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
+  "searches": [
+   "investor.ppg.com/events-and-presentations -> 404",
+   "investor.ppg.com home -> no transcript or events links visible",
+   "WebSearch budget exhausted; no further web searches possible",
+   "marketbeat earnings list page shows report page for this quarter"
+  ]
+ }
+]

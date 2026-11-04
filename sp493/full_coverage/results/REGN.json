@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Regeneron IPO'd on Nasdaq in April 1991 and was added to the S&P 500 on 2013-05-01 (per universe file); public throughout the 2021-2026 window."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-4-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8177 words)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-4-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~7923 words)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-3-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8973 words)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-3-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8811 words)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-3-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8838 words)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-4-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~9125 words)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-3-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8394 words)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-2-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~9372 words)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-2-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8990 words)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-2-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8503 words)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-1-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8881 words)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-31-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8812 words)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-4-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~9018 words)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-29-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8579 words)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-1-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~9475 words)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-28-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~10007 words)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-30-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~9539 words)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-29-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8468 words)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/regn/REGN_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-30-regeneron-pharmaceuticals-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction without license but contain no explicit ban on automated or scripted access; robots.txt does not disallow /earnings/reports/. Fetched at >=4.5s spacing, no login used.",
+  "searches": [
+   "investor.regeneron.com events page and robots.txt: HTTP 403 Access Denied (Akamai) for scripted fetch, not bypassed",
+   "WebSearch budget exhausted (no web search run)",
+   "marketbeat.com/earnings/reports/ date-pattern probe found transcript page with full prepared remarks and Q&A (~8636 words)"
+  ]
+ }
+]

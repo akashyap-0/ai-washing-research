@@ -1,0 +1,132 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Palo Alto Networks IPO on NYSE 2012-07-20 (now Nasdaq); SEC CIK 0001327567 filings predate 2021; S&P 500 member since 2023-06-20."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2021-11-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/panw/PANW_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-11-18-palo-alto-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; Sec.6 'not access by any means other than through the interface', Sec.7 bars commercial resale/bulk redistribution; robots.txt allows /earnings/reports/. Fetched one page at a time at >=5 s.",
+  "searches": [
+   "investors.paloaltonetworks.com quarterly-results: HTTP 403 to fetch; no official transcript found",
+   "web search 'Palo Alto Networks earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, allmind (summary only)",
+   "fetched MarketBeat page https://www.marketbeat.com/earnings/reports/2021-11-18-palo-alto-networks-inc-stock/: full presentation and Q&A present, company name verified"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-05-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/panw/PANW_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-20-palo-alto-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; Sec.6 'not access by any means other than through the interface', Sec.7 bars commercial resale/bulk redistribution; robots.txt allows /earnings/reports/. Fetched one page at a time at >=5 s.",
+  "searches": [
+   "investors.paloaltonetworks.com quarterly-results: HTTP 403 to fetch; no official transcript found",
+   "web search 'Palo Alto Networks earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, allmind (summary only)",
+   "fetched MarketBeat page https://www.marketbeat.com/earnings/reports/2025-5-20-palo-alto-networks-inc-stock/: full presentation and Q&A present, company name verified"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-08-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/panw/PANW_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-18-palo-alto-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; Sec.6 'not access by any means other than through the interface', Sec.7 bars commercial resale/bulk redistribution; robots.txt allows /earnings/reports/. Fetched one page at a time at >=5 s.",
+  "searches": [
+   "investors.paloaltonetworks.com quarterly-results: HTTP 403 to fetch; no official transcript found",
+   "web search 'Palo Alto Networks earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, allmind (summary only)",
+   "fetched MarketBeat page https://www.marketbeat.com/earnings/reports/2025-8-18-palo-alto-networks-inc-stock/: full presentation and Q&A present, company name verified"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-11-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/panw/PANW_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-20-palo-alto-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; Sec.6 'not access by any means other than through the interface', Sec.7 bars commercial resale/bulk redistribution; robots.txt allows /earnings/reports/. Fetched one page at a time at >=5 s.",
+  "searches": [
+   "investors.paloaltonetworks.com quarterly-results: HTTP 403 to fetch; no official transcript found",
+   "web search 'Palo Alto Networks earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, allmind (summary only)",
+   "fetched MarketBeat page https://www.marketbeat.com/earnings/reports/2025-11-20-palo-alto-networks-inc-stock/: full presentation and Q&A present, company name verified"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-02-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/panw/PANW_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-18-palo-alto-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; Sec.6 'not access by any means other than through the interface', Sec.7 bars commercial resale/bulk redistribution; robots.txt allows /earnings/reports/. Fetched one page at a time at >=5 s.",
+  "searches": [
+   "investors.paloaltonetworks.com quarterly-results: HTTP 403 to fetch; no official transcript found",
+   "web search 'Palo Alto Networks earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, allmind (summary only)",
+   "fetched MarketBeat page https://www.marketbeat.com/earnings/reports/2026-2-18-palo-alto-networks-inc-stock/: full presentation and Q&A present, company name verified"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-06-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/panw/PANW_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-6-2-palo-alto-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; Sec.6 'not access by any means other than through the interface', Sec.7 bars commercial resale/bulk redistribution; robots.txt allows /earnings/reports/. Fetched one page at a time at >=5 s.",
+  "searches": [
+   "investors.paloaltonetworks.com quarterly-results: HTTP 403 to fetch; no official transcript found",
+   "web search 'Palo Alto Networks earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, allmind (summary only)",
+   "fetched MarketBeat page https://www.marketbeat.com/earnings/reports/2026-6-2-palo-alto-networks-inc-stock/: full presentation and Q&A present, company name verified"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-09-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/panw/PANW_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-9-1-palo-alto-networks-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; Sec.6 'not access by any means other than through the interface', Sec.7 bars commercial resale/bulk redistribution; robots.txt allows /earnings/reports/. Fetched one page at a time at >=5 s.",
+  "searches": [
+   "investors.paloaltonetworks.com quarterly-results: HTTP 403 to fetch; no official transcript found",
+   "web search 'Palo Alto Networks earnings call transcript' found MarketBeat, Seeking Alpha, Insider Monkey, allmind (summary only)",
+   "fetched MarketBeat page https://www.marketbeat.com/earnings/reports/2026-9-1-palo-alto-networks-inc-stock/: full presentation and Q&A present, company name verified"
+  ]
+ }
+]

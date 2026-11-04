@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Mettler-Toledo has been NYSE-listed since its 1997 IPO; S&P 500 member since 2016-09-06 (universe.csv); 10-K filings pre-2021."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "2022-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY21_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-10-mettler-toledo-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-5-mettler-toledo-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-28-mettler-toledo-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-3-mettler-toledo-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2023-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-9-mettler-toledo-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-4-mettler-toledo-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-27-mettler-toledo-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-11-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-9-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/993795210",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-8-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/649504643",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-9-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/714707195",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-1-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/358838127",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-7-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/878423277",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2025-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-13-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/837672156",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/433974328",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-31-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/599973921",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-6-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/947194320",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-6-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/153678915",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-7-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/552628487",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mtd/MTD_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-31-mettler-toledo-international-inc-stock/",
+  "audio_url": "https://events.q4inc.com/attendee/388246849",
+  "tos_note": "MarketBeat TOS: no explicit ban on automated access found; bars commercial resale/reproduction without license; robots.txt does not disallow earnings pages; used at 5s pace for non-commercial research",
+  "searches": [
+   "investor.mt.com FinancialReport feed: no transcript documents for any quarter (only press release, webcast link, presentation, 10-Q)",
+   "investor.mt.com events page is JS rendered; robots crawl-delay 10 honored",
+   "marketbeat.com earnings report page fetched; transcript section extracted"
+  ]
+ }
+]

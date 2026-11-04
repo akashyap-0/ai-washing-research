@@ -1,0 +1,114 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Eli Lilly and Company is a long-listed NYSE company (S&P 500 member since 1970-12-31 per universe.csv); public well before 2021."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lly/LLY_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://roic.ai/quote/LLY/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms is JS-rendered; robots.txt allows crawling)",
+  "searches": [
+   "WebSearch: Eli Lilly Q1 2025 earnings call transcript -> gurufocus, seekingalpha, roic.ai, insidermonkey, marketbeat, alphaspread listed",
+   "curl/WebFetch investor.lilly.com (robots.txt, /events-and-presentations) -> HTTP 403 Access Denied (Akamai); no official transcript accessible",
+   "roic.ai/robots.txt allows crawling; roic.ai/terms is JS-rendered and not retrievable (terms not found)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lly/LLY_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://roic.ai/quote/LLY/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms is JS-rendered; robots.txt allows crawling)",
+  "searches": [
+   "WebSearch: Eli Lilly Q1 2025 earnings call transcript -> gurufocus, seekingalpha, roic.ai, insidermonkey, marketbeat, alphaspread listed",
+   "curl/WebFetch investor.lilly.com (robots.txt, /events-and-presentations) -> HTTP 403 Access Denied (Akamai); no official transcript accessible",
+   "roic.ai/robots.txt allows crawling; roic.ai/terms is JS-rendered and not retrievable (terms not found)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lly/LLY_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://roic.ai/quote/LLY/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms is JS-rendered; robots.txt allows crawling)",
+  "searches": [
+   "WebSearch: Eli Lilly Q1 2025 earnings call transcript -> gurufocus, seekingalpha, roic.ai, insidermonkey, marketbeat, alphaspread listed",
+   "curl/WebFetch investor.lilly.com (robots.txt, /events-and-presentations) -> HTTP 403 Access Denied (Akamai); no official transcript accessible",
+   "roic.ai/robots.txt allows crawling; roic.ai/terms is JS-rendered and not retrievable (terms not found)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lly/LLY_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://roic.ai/quote/LLY/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms is JS-rendered; robots.txt allows crawling)",
+  "searches": [
+   "WebSearch: Eli Lilly Q1 2025 earnings call transcript -> gurufocus, seekingalpha, roic.ai, insidermonkey, marketbeat, alphaspread listed",
+   "curl/WebFetch investor.lilly.com (robots.txt, /events-and-presentations) -> HTTP 403 Access Denied (Akamai); no official transcript accessible",
+   "roic.ai/robots.txt allows crawling; roic.ai/terms is JS-rendered and not retrievable (terms not found)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lly/LLY_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://roic.ai/quote/LLY/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms is JS-rendered; robots.txt allows crawling)",
+  "searches": [
+   "WebSearch: Eli Lilly Q1 2025 earnings call transcript -> gurufocus, seekingalpha, roic.ai, insidermonkey, marketbeat, alphaspread listed",
+   "curl/WebFetch investor.lilly.com (robots.txt, /events-and-presentations) -> HTTP 403 Access Denied (Akamai); no official transcript accessible",
+   "roic.ai/robots.txt allows crawling; roic.ai/terms is JS-rendered and not retrievable (terms not found)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lly/LLY_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://roic.ai/quote/LLY/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms is JS-rendered; robots.txt allows crawling)",
+  "searches": [
+   "WebSearch: Eli Lilly Q1 2025 earnings call transcript -> gurufocus, seekingalpha, roic.ai, insidermonkey, marketbeat, alphaspread listed",
+   "curl/WebFetch investor.lilly.com (robots.txt, /events-and-presentations) -> HTTP 403 Access Denied (Akamai); no official transcript accessible",
+   "roic.ai/robots.txt allows crawling; roic.ai/terms is JS-rendered and not retrievable (terms not found)"
+  ]
+ }
+]

@@ -1,0 +1,331 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Micron Technology (CIK 0000723125) has been Nasdaq-listed since 1984; S&P 500 member since 1994-09-27 (firm_brief)."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY21_Q2",
+  "call_date": "2021-03-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY21_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-3-30-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2021-3-30-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY21_Q3",
+  "call_date": "2021-06-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY21_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-6-29-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2021-6-29-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "2021-09-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY21_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-9-29-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2021-9-29-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2021-12-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://www.roic.ai/quote/MU/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms (/tos) bar scraping beyond the access granted by plan and redistribution/resale; no blanket ban on viewing pages; robots.txt allows; 2 pages fetched at human pace",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.roic.ai/quote/MU/transcripts/2022-year/1-quarter : full call transcript",
+   "marketbeat.com page for this date holds only the sell-side post-earnings analyst callback (not the main call; not saved); main call taken from roic.ai instead"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-03-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-3-30-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-3-30-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-06-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://www.roic.ai/quote/MU/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms (/tos) bar scraping beyond the access granted by plan and redistribution/resale; no blanket ban on viewing pages; robots.txt allows; 2 pages fetched at human pace",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.roic.ai/quote/MU/transcripts/2022-year/3-quarter : full call transcript",
+   "marketbeat.com page for this date holds only the sell-side post-earnings analyst callback (not the main call; not saved); main call taken from roic.ai instead"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-09-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-9-29-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-9-29-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-12-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-12-21-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-12-21-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-03-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-3-28-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-3-28-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-06-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-6-28-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-6-28-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-09-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-9-27-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-9-27-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-12-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-12-20-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-12-20-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-03-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-3-20-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-3-20-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-06-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-6-26-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-6-26-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-06-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-6-25-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-6-25-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-09-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-9-23-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-9-23-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-12-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-12-17-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-12-17-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-03-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-3-18-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-3-18-micron-technology-inc-stock/ : full call transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-06-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mu/MU_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-6-24-micron-technology-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit reselling/commercial reproduction and code copying of Services; no explicit ban on automated access found; robots.txt does not disallow the page",
+  "searches": [
+   "investors.micron.com Event.svc GetEventList: only 'Post Earnings Analyst Call' events, no transcript attachments; IR site has no transcripts",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-6-24-micron-technology-inc-stock/ : full call transcript"
+  ]
+ }
+]

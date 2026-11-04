@@ -1,0 +1,367 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Marriott International (MAR) listed on NYSE/Nasdaq for decades; S&P 500 member since 1998-05-29"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-15-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-2-15-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-4-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-5-4-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-2-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-8-2-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-3-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-11-3-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-14-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-2-14-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-2-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-5-2-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-1-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-8-1-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-2-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-11-2-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-13-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-2-13-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-1-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-5-1-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-31-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-7-31-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-4-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-11-4-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-11-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-2-11-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-6-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-5-6-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-5-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-8-5-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-4-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-11-4-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-10-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-2-10-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-6-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. ",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-5-6-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mar/MAR_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (credited Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-3-marriott-international-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms forbid commercial resale/reproduction only; no explicit ban on automated access; robots.txt allows /earnings/reports/. Final speaker turn is the CEO rather than operator close; page may omit closing",
+  "searches": [
+   "WebSearch Marriott earnings call transcript -> marketbeat, roic.ai, equibles, alphastreet, gurufocus, bullfincher",
+   "marriott.gcs-web.com IR pages and static-files PDF: HTTP 403 Akamai block to scripted and fetch access; not bypassed",
+   "roic.ai: 403, ToS unreadable, not used",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-8-3-marriott-international-inc-stock/ politely (5s gap) and extracted speaker turns"
+  ]
+ }
+]

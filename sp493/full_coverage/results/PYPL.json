@@ -1,0 +1,125 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "PayPal Holdings began trading on Nasdaq 2015-07-20 after eBay spin-off; S&P 500 member since 2015-07-20 (firm_brief); IR site has earnings transcripts from 2018."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2022",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pypl/PYPL_2022_Q1_official_text.md",
+  "source_publisher": "PayPal Investor Relations",
+  "source_url": "https://s205.q4cdn.com/875401827/files/doc_financials/2022/q1/PYPL-Q1-2022-Analyst-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows crawling (Crawl-delay 10 honored)",
+  "searches": [
+   "investor.pypl.com Event.svc GetEventList feed: event attachment lists transcript PDF",
+   "downloaded PDF, verified PayPal named in first lines"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2025",
+  "call_date": "2025-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pypl/PYPL_2025_Q1_official_text.md",
+  "source_publisher": "PayPal Investor Relations",
+  "source_url": "https://s205.q4cdn.com/875401827/files/doc_financials/2025/q1/PYPL-Holdings_Q1-2025-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows crawling (Crawl-delay 10 honored)",
+  "searches": [
+   "investor.pypl.com Event.svc GetEventList feed: event attachment lists transcript PDF",
+   "downloaded PDF, verified PayPal named in first lines"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2025",
+  "call_date": "2025-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pypl/PYPL_2025_Q2_official_text.md",
+  "source_publisher": "PayPal Investor Relations",
+  "source_url": "https://s205.q4cdn.com/875401827/files/doc_financials/2025/q2/CORRECTED-TRANSCRIPT_-PayPal-Holdings-Inc-PYPL-US-Q2-2025-Earnings-Call-29-July-2025-8_00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows crawling (Crawl-delay 10 honored)",
+  "searches": [
+   "investor.pypl.com Event.svc GetEventList feed: event attachment lists transcript PDF",
+   "downloaded PDF, verified PayPal named in first lines"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2025",
+  "call_date": "2025-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pypl/PYPL_2025_Q3_official_text.md",
+  "source_publisher": "PayPal Investor Relations",
+  "source_url": "https://s205.q4cdn.com/875401827/files/doc_financials/2025/q3/CORRECTED-TRANSCRIPT_-PayPal-Holdings-Inc-PYPL-US-Q3-2025-Earnings-Call-28-October-2025-8_00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows crawling (Crawl-delay 10 honored)",
+  "searches": [
+   "investor.pypl.com Event.svc GetEventList feed: event attachment lists transcript PDF",
+   "downloaded PDF, verified PayPal named in first lines"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2025",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pypl/PYPL_2025_Q4_official_text.md",
+  "source_publisher": "PayPal Investor Relations",
+  "source_url": "https://s205.q4cdn.com/875401827/files/doc_financials/2025/q4/PayPal-4Q-25-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows crawling (Crawl-delay 10 honored)",
+  "searches": [
+   "investor.pypl.com Event.svc GetEventList feed: event attachment lists transcript PDF",
+   "downloaded PDF, verified PayPal named in first lines"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2026",
+  "call_date": "2026-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pypl/PYPL_2026_Q1_official_text.md",
+  "source_publisher": "PayPal Investor Relations",
+  "source_url": "https://s205.q4cdn.com/875401827/files/doc_financials/2026/q1/Paypal-1Q-26-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows crawling (Crawl-delay 10 honored)",
+  "searches": [
+   "investor.pypl.com Event.svc GetEventList feed: event attachment lists transcript PDF",
+   "downloaded PDF, verified PayPal named in first lines"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2026",
+  "call_date": "2026-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pypl/PYPL_2026_Q2_official_text.md",
+  "source_publisher": "PayPal Investor Relations",
+  "source_url": "https://s205.q4cdn.com/875401827/files/doc_financials/2026/q2/PYPL-2Q-26-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows crawling (Crawl-delay 10 honored)",
+  "searches": [
+   "investor.pypl.com Event.svc GetEventList feed: event attachment lists transcript PDF",
+   "downloaded PDF, verified PayPal named in first lines"
+  ]
+ }
+]

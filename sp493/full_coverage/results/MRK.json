@@ -1,0 +1,108 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Merck & Co. is a long-listed NYSE company (S&P 500 member since 1957-03-04 per universe.csv)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mrk/MRK_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MRK/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returns page-not-found; robots.txt allows crawling)",
+  "searches": [
+   "roic.ai MRK transcript page fetched (HTTP 200, full operator/management/Q&A text; speaker and call date match Merck)",
+   "Merck IR site not probed; Merck does not publish transcripts on IR (webcast only); roic.ai transcript used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mrk/MRK_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MRK/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returns page-not-found; robots.txt allows crawling)",
+  "searches": [
+   "roic.ai MRK transcript page fetched (HTTP 200, full operator/management/Q&A text; speaker and call date match Merck)",
+   "Merck IR site not probed; Merck does not publish transcripts on IR (webcast only); roic.ai transcript used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mrk/MRK_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MRK/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returns page-not-found; robots.txt allows crawling)",
+  "searches": [
+   "roic.ai MRK transcript page fetched (HTTP 200, full operator/management/Q&A text; speaker and call date match Merck)",
+   "Merck IR site not probed; Merck does not publish transcripts on IR (webcast only); roic.ai transcript used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mrk/MRK_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MRK/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returns page-not-found; robots.txt allows crawling)",
+  "searches": [
+   "roic.ai MRK transcript page fetched (HTTP 200, full operator/management/Q&A text; speaker and call date match Merck)",
+   "Merck IR site not probed; Merck does not publish transcripts on IR (webcast only); roic.ai transcript used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mrk/MRK_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MRK/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returns page-not-found; robots.txt allows crawling)",
+  "searches": [
+   "roic.ai MRK transcript page fetched (HTTP 200, full operator/management/Q&A text; speaker and call date match Merck)",
+   "Merck IR site not probed; Merck does not publish transcripts on IR (webcast only); roic.ai transcript used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mrk/MRK_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MRK/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returns page-not-found; robots.txt allows crawling)",
+  "searches": [
+   "roic.ai MRK transcript page fetched (HTTP 200, full operator/management/Q&A text; speaker and call date match Merck)",
+   "Merck IR site not probed; Merck does not publish transcripts on IR (webcast only); roic.ai transcript used"
+  ]
+ }
+]

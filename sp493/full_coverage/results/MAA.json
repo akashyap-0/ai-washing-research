@@ -1,0 +1,405 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "MAA (CIK 0000912595) listed on NYSE since its Feb 1994 IPO; added to S&P 500 2016-12-02 (firm_brief); 10-K filings and ir.maac.com earnings archive back to 2007."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "4Q21",
+  "call_date": "2022-02-03",
+  "audio_url": "",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2021_Q4_4Q21_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2021/q4/MAA.ER.4Q21.Conference-Call-Script.Final.pdf"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "1Q22",
+  "call_date": "2022-04-28",
+  "audio_url": "",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q1_1Q22_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2022/q1/MAA.1Q22.ER-Conference-Call-Script.Final.pdf"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2Q22",
+  "call_date": "2022-07-27",
+  "audio_url": "",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q2_2Q22_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2022/q2/MAA.2Q22.Earnings-Conference-Call.Prepared-Comments.pdf"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "3Q22",
+  "call_date": "2022-10-27",
+  "audio_url": "",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q3_3Q22_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_events/2022/3Q22/MAA.3Q22.Earnings-Conference-Call.Prepared-Comments.pdf"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "4Q22",
+  "call_date": "2023-02-02",
+  "audio_url": "",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q4_4Q22_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_events/2023/MAA.4Q22-Conference-Call-Prepared-Comments.Final.pdf"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "1Q23",
+  "call_date": "2023-04-27",
+  "audio_url": "",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q1_1Q23_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_downloads/2023/MAA-1Q23-Conference-Call-Prepared-Comments-Final.pdf"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2Q23",
+  "call_date": "2023-07-27",
+  "audio_url": "",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q2_2Q23_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2023/q2/MAA-2Q23-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "3Q23",
+  "call_date": "2023-10-26",
+  "audio_url": "https://events.q4inc.com/attendee/912638570",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q3_3Q23_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2023/q3/MAA-3Q23-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "4Q23",
+  "call_date": "2024-02-08",
+  "audio_url": "https://events.q4inc.com/attendee/222015630",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q4_4Q23_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2023/q4/MAA-4Q23-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "1Q24",
+  "call_date": "2024-05-02",
+  "audio_url": "https://events.q4inc.com/attendee/979329840",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": ""
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2Q24",
+  "call_date": "2024-08-01",
+  "audio_url": "https://events.q4inc.com/attendee/394031829",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q2_2Q24_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2024/q2/MAA-2Q24-Earnings-Conference-Call-Prepared-Comments.pdf"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "3Q24",
+  "call_date": "2024-10-31",
+  "audio_url": "https://events.q4inc.com/attendee/906766144",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q3_3Q24_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2024/q3/MAA-3Q24-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "4Q24",
+  "call_date": "2025-02-06",
+  "audio_url": "https://events.q4inc.com/attendee/945007324",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q4_4Q24_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2024/q4/MAA-4Q24-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "1Q25",
+  "call_date": "2025-05-01",
+  "audio_url": "https://events.q4inc.com/attendee/843349594",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q1_1Q25_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2025/q1/MAA-1Q25-Earnings-Conference-Call-Prepared-Comments.pdf"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2Q25",
+  "call_date": "2025-07-31",
+  "audio_url": "https://events.q4inc.com/attendee/923148582",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q2_2Q25_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2025/q2/MAA-2Q25-Earnings-Conference-Call-Prepared-Comments.pdf"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "3Q25",
+  "call_date": "2025-10-30",
+  "audio_url": "https://events.q4inc.com/attendee/912873977",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q3_3Q25_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2025/q3/MAA-3Q25-Earnings-Conference-Call-Prepared-Comments.pdf"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "4Q25",
+  "call_date": "2026-02-05",
+  "audio_url": "https://events.q4inc.com/attendee/682819864",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q4_4Q25_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2025/q4/MAA-Transcript-EarningsConferenceCall-4Q25.pdf"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "1Q26",
+  "call_date": "2026-04-30",
+  "audio_url": "https://events.q4inc.com/attendee/577328544",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2026_Q1_1Q26_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_events/2026/MAA-1Q26-Earnings-Conference-Call-Prepared-Comments.pdf"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2Q26",
+  "call_date": "2026-07-30",
+  "audio_url": "https://events.q4inc.com/attendee/965720796",
+  "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
+  "searches": [
+   "ir.maac.com robots.txt: Crawl-delay 10, Allow /; used 10s spacing",
+   "ir.maac.com Q4 feed Event.svc/GetEventList (all years): 'Earnings Call Transcript' events link only to Prepared Comments / Conference Call Script PDFs (no Q&A) for 2021Q4-2026Q2",
+   "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
+   "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
+   "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+  ],
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2026_Q2_2Q26_official_text.md",
+  "source_publisher": "MAA IR (ir.maac.com)",
+  "source_url": "https://ir.maac.com/files/doc_financials/2026/q2/MAA-2Q26-Earnings-Conference-Call-Prepared-Comments.pdf"
+ }
+]

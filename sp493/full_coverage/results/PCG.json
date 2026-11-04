@@ -1,0 +1,338 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "PG&E Corporation (CIK 1004980) is a long-listed NYSE issuer; SEC filings predate 2021; IR feed lists the Q4 2020 call in Feb 2021."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "FQ1 2023",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pcg/PCG_2023_Q1_official_text.md",
+  "source_publisher": "PG&E Corporation Investor Relations",
+  "source_url": "https://s21.q4cdn.com/673114418/files/doc_events/2023/05/1/pge-corporation_earnings-call_2023-05-04_english.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR file; robots.txt allows",
+  "searches": [
+   "investor.pgecorp.com Event.svc GetEventList feed: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "FQ2 2023",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pcg/PCG_2023_Q2_official_text.md",
+  "source_publisher": "PG&E Corporation Investor Relations",
+  "source_url": "https://s21.q4cdn.com/673114418/files/doc_events/2023/07/1/pge-corporation_earnings-call_2023-07-27_english.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR file; robots.txt allows",
+  "searches": [
+   "investor.pgecorp.com Event.svc GetEventList feed: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "FQ3 2023",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pcg/PCG_2023_Q3_official_text.md",
+  "source_publisher": "PG&E Corporation Investor Relations",
+  "source_url": "https://s21.q4cdn.com/673114418/files/doc_events/2023/10/1/pge-corporation-q3-23-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR file; robots.txt allows",
+  "searches": [
+   "investor.pgecorp.com Event.svc GetEventList feed: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "FQ4 2023",
+  "call_date": "2024-02-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pcg/PCG_2023_Q4_official_text.md",
+  "source_publisher": "PG&E Corporation Investor Relations",
+  "source_url": "https://s21.q4cdn.com/673114418/files/doc_events/2024/02/1/pge-corporation_earnings-call_2024-02-22_english.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR file; robots.txt allows",
+  "searches": [
+   "investor.pgecorp.com Event.svc GetEventList feed: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "FQ1 2024",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/pcg/PCG_2024_Q1_official_text.md",
+  "source_publisher": "PG&E Corporation Investor Relations",
+  "source_url": "https://s21.q4cdn.com/673114418/files/doc_events/2024/04/1/pge-corporation_earnings-call_2024-04-25_english.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR file; robots.txt allows",
+  "searches": [
+   "investor.pgecorp.com Event.svc GetEventList feed: Transcript PDF attached to event"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-10",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-28",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-28",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-27",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-23",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-07",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-13",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-12",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not found (secondary sites not reached)",
+  "searches": [
+   "investor.pgecorp.com robots.txt checked (Allow /, crawl-delay 10)",
+   "investor.pgecorp.com Event.svc GetEventList feed 2021-2026: no transcript attachment for this call (only press release, presentation, 10-K/10-Q)",
+   "WebSearch 'PG&E Corporation PCG earnings call transcript' for this quarter: NOT performed, session web-search budget exhausted; secondary sources (MarketBeat, StockAnalysis, roic.ai, Investing.com, StockTitan, Quartr, AlphaStreet) remain unchecked. Official webcast links are on24/webinar.net/q4inc event pages, not direct media URLs."
+  ]
+ }
+]

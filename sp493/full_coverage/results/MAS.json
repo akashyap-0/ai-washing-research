@@ -1,0 +1,330 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Masco (MAS) is an S&P 500 member since 1981-06-30 and files SEC reports under CIK 0000062996; listed on NYSE long before 2021."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2023_Q1_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2023/04/1/MAS-Q1-2023-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2023_Q2_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2023/07/1/MAS-Q2-2023-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2023_Q3_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2023/10/1/MAS-Q3-2023-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2023_Q4_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2024/02/1/MAS-Q4-2023-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2024_Q1_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2024/04/1/MAS-Q1-2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2024_Q2_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2024/07/1/MAS-Q2-2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2024_Q3_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2024/10/1/MAS-Q3-2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-11",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2024_Q4_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2025/02/1/MAS-Q4-2024-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2025_Q1_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2025/04/1/MAS-Q1-2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2025_Q2_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2025/07/1/MAS-Q2-2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2025_Q3_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_events/2025/10/MAS-Q3-2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2025_Q4_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_earnings/2025/q4/transcript/MAS-Q4-2025-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2026_Q1_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_earnings/2026/q1/transcript/MAS-Q1-2026-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/mas/MAS_2026_Q2_official_text.md",
+  "source_publisher": "Masco IR (FactSet CallStreet)",
+  "source_url": "https://s21.q4cdn.com/596588259/files/doc_earnings/2026/q2/transcript/MAS-Q2-2026-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official company IR site; robots.txt allows all, crawl-delay 10s respected",
+  "searches": [
+   "investor.masco.com Q4 Event.svc GetEventList year feed: Transcript attachment found"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mas/MAS_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-8-masco-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; single requests 5s+ apart",
+  "searches": [
+   "investor.masco.com Event.svc feed 2022: event listed for 2022-02-08 call with only a Presentation attachment, no transcript or webcast link",
+   "s21.q4cdn.com doc_events listing checked via feed; no transcript",
+   "Secondary sites (MarketBeat, StockAnalysis, etc.) not searched in depth; Fool already pulled/not used",
+   "web search \"Masco MAS 2021_Q4 earnings call transcript\": MarketBeat, Seeking Alpha, GuruFocus, Yahoo/Quartr listed",
+   "marketbeat.com report page 2022-2-8: full transcript with Q&A saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mas/MAS_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-27-masco-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; single requests 5s+ apart",
+  "searches": [
+   "investor.masco.com Event.svc feed 2022: event listed for 2022-04-27 call with only a Presentation attachment, no transcript or webcast link",
+   "s21.q4cdn.com doc_events listing checked via feed; no transcript",
+   "Secondary sites (MarketBeat, StockAnalysis, etc.) not searched in depth; Fool already pulled/not used",
+   "web search \"Masco MAS 2022_Q1 earnings call transcript\": MarketBeat, Seeking Alpha, GuruFocus, Yahoo/Quartr listed",
+   "marketbeat.com report page 2022-4-27: full transcript with Q&A saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mas/MAS_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-28-masco-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; single requests 5s+ apart",
+  "searches": [
+   "investor.masco.com Event.svc feed 2022: event listed for 2022-07-28 call with only a Presentation attachment, no transcript or webcast link",
+   "s21.q4cdn.com doc_events listing checked via feed; no transcript",
+   "Secondary sites (MarketBeat, StockAnalysis, etc.) not searched in depth; Fool already pulled/not used",
+   "web search \"Masco MAS 2022_Q2 earnings call transcript\": MarketBeat, Seeking Alpha, GuruFocus, Yahoo/Quartr listed",
+   "marketbeat.com report page 2022-7-28: full transcript with Q&A saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mas/MAS_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-26-masco-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; single requests 5s+ apart",
+  "searches": [
+   "investor.masco.com Event.svc feed 2022: event listed for 2022-10-26 call with only a Presentation attachment, no transcript or webcast link",
+   "s21.q4cdn.com doc_events listing checked via feed; no transcript",
+   "Secondary sites (MarketBeat, StockAnalysis, etc.) not searched in depth; Fool already pulled/not used",
+   "web search \"Masco MAS 2022_Q3 earnings call transcript\": MarketBeat, Seeking Alpha, GuruFocus, Yahoo/Quartr listed",
+   "marketbeat.com report page 2022-10-26: full transcript with Q&A saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mas/MAS_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-9-masco-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/; single requests 5s+ apart",
+  "searches": [
+   "investor.masco.com Event.svc feed 2023: event listed for 2023-02-09 call with only a Presentation attachment, no transcript or webcast link",
+   "s21.q4cdn.com doc_events listing checked via feed; no transcript",
+   "Secondary sites (MarketBeat, StockAnalysis, etc.) not searched in depth; Fool already pulled/not used",
+   "web search \"Masco MAS 2022_Q4 earnings call transcript\": MarketBeat, Seeking Alpha, GuruFocus, Yahoo/Quartr listed",
+   "marketbeat.com report page 2023-2-9: full transcript with Q&A saved"
+  ]
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Lennar has been NYSE-listed for decades; added to S&P 500 2005-10-04 (universe file)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-06-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/len/LEN_FY25_Q2_official_text.md",
+  "source_publisher": "Lennar Corporation IR",
+  "source_url": "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/reports-and-presentations/q2-2025-len-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR PDF; curl got Cloudflare 403 so fetched via WebFetch tool only; no secondary sites used",
+  "searches": [
+   "web search 'Lennar earnings call transcript' found IR PDF URLs",
+   "fetched investors.lennar.com/earnings index listing transcript PDFs",
+   "fetched PDF; text first lines name LENNAR CORP with matching date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-09-19",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/len/LEN_FY25_Q3_official_text.md",
+  "source_publisher": "Lennar Corporation IR",
+  "source_url": "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/reports-and-presentations/len-q3-25-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR PDF; curl got Cloudflare 403 so fetched via WebFetch tool only; no secondary sites used",
+  "searches": [
+   "web search 'Lennar earnings call transcript' found IR PDF URLs",
+   "fetched investors.lennar.com/earnings index listing transcript PDFs",
+   "fetched PDF; text first lines name LENNAR CORP with matching date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-12-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/len/LEN_FY25_Q4_official_text.md",
+  "source_publisher": "Lennar Corporation IR",
+  "source_url": "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/reports-and-presentations/len-q4-25-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR PDF; curl got Cloudflare 403 so fetched via WebFetch tool only; no secondary sites used",
+  "searches": [
+   "web search 'Lennar earnings call transcript' found IR PDF URLs",
+   "fetched investors.lennar.com/earnings index listing transcript PDFs",
+   "fetched PDF; text first lines name LENNAR CORP with matching date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-03-13",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/len/LEN_FY26_Q1_official_text.md",
+  "source_publisher": "Lennar Corporation IR",
+  "source_url": "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/reports-and-presentations/q1-2026-len-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR PDF; curl got Cloudflare 403 so fetched via WebFetch tool only; no secondary sites used",
+  "searches": [
+   "web search 'Lennar earnings call transcript' found IR PDF URLs",
+   "fetched investors.lennar.com/earnings index listing transcript PDFs",
+   "fetched PDF; text first lines name LENNAR CORP with matching date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-06-12",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/len/LEN_FY26_Q2_official_text.md",
+  "source_publisher": "Lennar Corporation IR",
+  "source_url": "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/reports-and-presentations/q2-26-len-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR PDF; curl got Cloudflare 403 so fetched via WebFetch tool only; no secondary sites used",
+  "searches": [
+   "web search 'Lennar earnings call transcript' found IR PDF URLs",
+   "fetched investors.lennar.com/earnings index listing transcript PDFs",
+   "fetched PDF; text first lines name LENNAR CORP with matching date"
+  ]
+ }
+]

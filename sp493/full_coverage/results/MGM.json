@@ -1,0 +1,108 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "MGM Resorts International (NYSE: MGM, CIK 789570) has been listed since 1986 (as MGM Grand); S&P 500 member since 2017-07-26 per universe.csv."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mgm/MGM_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MGM/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returned 404); robots.txt allows crawling (Allow: /)",
+  "searches": [
+   "fetched https://www.roic.ai/quote/MGM/transcripts/2025-year/1-quarter ; full prepared remarks and Q&A present; ",
+   "investors.mgmresorts.com not fetchable (WebFetch blocked; curl returned 301); official transcript not located"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mgm/MGM_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MGM/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returned 404); robots.txt allows crawling (Allow: /)",
+  "searches": [
+   "fetched https://www.roic.ai/quote/MGM/transcripts/2025-year/2-quarter ; full prepared remarks and Q&A present; ",
+   "investors.mgmresorts.com not fetchable (WebFetch blocked; curl returned 301); official transcript not located"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mgm/MGM_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MGM/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returned 404); robots.txt allows crawling (Allow: /)",
+  "searches": [
+   "fetched https://www.roic.ai/quote/MGM/transcripts/2025-year/3-quarter ; full prepared remarks and Q&A present; ",
+   "investors.mgmresorts.com not fetchable (WebFetch blocked; curl returned 301); official transcript not located"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mgm/MGM_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MGM/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returned 404); robots.txt allows crawling (Allow: /)",
+  "searches": [
+   "fetched https://www.roic.ai/quote/MGM/transcripts/2025-year/4-quarter ; full prepared remarks and Q&A present; Call date per roic.ai page is 2026-02-05; the existing Fool LLM fallback lists 2026-02-11; verify.",
+   "investors.mgmresorts.com not fetchable (WebFetch blocked; curl returned 301); official transcript not located"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mgm/MGM_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MGM/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returned 404); robots.txt allows crawling (Allow: /)",
+  "searches": [
+   "fetched https://www.roic.ai/quote/MGM/transcripts/2026-year/1-quarter ; full prepared remarks and Q&A present; ",
+   "investors.mgmresorts.com not fetchable (WebFetch blocked; curl returned 301); official transcript not located"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mgm/MGM_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MGM/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (roic.ai/terms returned 404); robots.txt allows crawling (Allow: /)",
+  "searches": [
+   "fetched https://www.roic.ai/quote/MGM/transcripts/2026-year/2-quarter ; full prepared remarks and Q&A present; ",
+   "investors.mgmresorts.com not fetchable (WebFetch blocked; curl returned 301); official transcript not located"
+  ]
+ }
+]

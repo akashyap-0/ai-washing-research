@@ -1,0 +1,386 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "NRG Energy (CIK 1013871) is an established NYSE company, added to S&P 500 2010-01-29; Fool 2021 transcripts already held."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-24-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2022-2-24-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (118 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-6-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2022-5-6-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (112 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-4-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2022-8-4-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (102 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-7-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2022-11-7-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (131 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-16-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2023-2-16-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (96 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-4-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2023-5-4-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (41 speaker blocks) Shorter page text than other quarters but starts with operator intro, includes Q&A and closing."
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-8-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2023-8-8-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (89 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-2-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2023-11-2-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (97 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-28-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2024-2-28-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (101 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-7-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2024-5-7-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (112 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-8-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2024-8-8-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (118 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-8-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2024-11-8-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (113 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-26-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2025-2-26-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (125 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-12-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2025-5-12-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (103 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-6-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2025-8-6-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (97 speaker blocks) Shorter page text than other quarters but starts with operator intro, includes Q&A and closing."
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-6-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2025-11-6-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (142 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-24-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2026-2-24-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (168 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-6-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2026-5-6-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (129 speaker blocks)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-4-nrg-energy-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
+  "searches": [
+   "investors.nrg.com robots.txt and events page via curl: 403 Access Denied (Akamai), not bypassed; static-files PDF also 403",
+   "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
+   "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
+   "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2026-8-4-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (134 speaker blocks)"
+  ]
+ }
+]

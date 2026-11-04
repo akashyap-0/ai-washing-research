@@ -1,0 +1,125 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Regions Financial Corp (NYSE: RF) added to S&P 500 1998-08-28; listed since 1971/2004 merger; IR event archive lists calls from 2017."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/rf/RF_2023_Q1_official_text.md",
+  "source_publisher": "Regions IR (S&P Global transcript PDF)",
+  "source_url": "https://s202.q4cdn.com/476346942/files/doc_events/2023/04/Regions-Financial-Corporation_Earnings-Call_2023-04-21_English.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "ir.regions.com Event.svc/GetEventList feed: earnings call event lists transcript attachment",
+   "downloaded PDF, verified company/period in header"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/rf/RF_2025_Q1_official_text.md",
+  "source_publisher": "Regions IR (S&P Global transcript PDF)",
+  "source_url": "https://s202.q4cdn.com/476346942/files/doc_financials/2025/q1/RF-1Q25-Earnings-Release_Final-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "ir.regions.com Event.svc/GetEventList feed: earnings call event lists transcript attachment",
+   "downloaded PDF, verified company/period in header"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/rf/RF_2025_Q2_official_text.md",
+  "source_publisher": "Regions IR (S&P Global transcript PDF)",
+  "source_url": "https://s202.q4cdn.com/476346942/files/doc_financials/2025/q2/2Q25-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "ir.regions.com Event.svc/GetEventList feed: earnings call event lists transcript attachment",
+   "downloaded PDF, verified company/period in header"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/rf/RF_2025_Q3_official_text.md",
+  "source_publisher": "Regions IR (S&P Global transcript PDF)",
+  "source_url": "https://s202.q4cdn.com/476346942/files/doc_financials/2025/q3/3Q25_Earnings_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "ir.regions.com Event.svc/GetEventList feed: earnings call event lists transcript attachment",
+   "downloaded PDF, verified company/period in header"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-16",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/rf/RF_2025_Q4_official_text.md",
+  "source_publisher": "Regions IR (S&P Global transcript PDF)",
+  "source_url": "https://s202.q4cdn.com/476346942/files/doc_financials/2025/q4/4Q25-Earnings-Transcript_For-Website.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "ir.regions.com Event.svc/GetEventList feed: earnings call event lists transcript attachment",
+   "downloaded PDF, verified company/period in header"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/rf/RF_2026_Q1_official_text.md",
+  "source_publisher": "Regions IR (S&P Global transcript PDF)",
+  "source_url": "https://s202.q4cdn.com/476346942/files/doc_events/2026/Apr/17/1Q26-Earnings-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "ir.regions.com Event.svc/GetEventList feed: earnings call event lists transcript attachment",
+   "downloaded PDF, verified company/period in header"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-17",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/rf/RF_2026_Q2_official_text.md",
+  "source_publisher": "Regions IR (S&P Global transcript PDF)",
+  "source_url": "https://s202.q4cdn.com/476346942/files/doc_financials/2026/q2/2Q26-Transcript_Website.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "ir.regions.com Event.svc/GetEventList feed: earnings call event lists transcript attachment",
+   "downloaded PDF, verified company/period in header"
+  ]
+ }
+]

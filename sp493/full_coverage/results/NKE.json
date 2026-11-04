@@ -1,0 +1,138 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Nike (CIK 0000320187) IPO 1980; S&P 500 member since 1988-11-30; fiscal year ends May 31.",
+  "searches_other_sites": [
+   "insidermonkey.com: terms forbid automated access (robot/spider); not used",
+   "allmind.ai: terms forbid scraping; not used",
+   "pdf.dfcfw.com: third-party repost, not used",
+   "seekingalpha.com: not fetched"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-03-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nke/NKE_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-3-21-nike-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (only bans commercial resale/reproduction); robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "nike investors.nike.com events page: no transcripts or webcast links on listing",
+   "websearch marketbeat nike transcript: found per-quarter transcript pages",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-3-21-nike-inc-stock/ ok full call text"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-09-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nke/NKE_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-9-28-nike-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (only bans commercial resale/reproduction); robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "nike investors.nike.com events page: no transcripts or webcast links on listing",
+   "websearch marketbeat nike transcript: found per-quarter transcript pages",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-9-28-nike-inc-stock/ ok full call text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-06-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nke/NKE_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-6-26-nike-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (only bans commercial resale/reproduction); robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "nike investors.nike.com events page: no transcripts or webcast links on listing",
+   "websearch marketbeat nike transcript: found per-quarter transcript pages",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-6-26-nike-inc-stock/ ok full call text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-09-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nke/NKE_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-9-30-nike-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (only bans commercial resale/reproduction); robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "nike investors.nike.com events page: no transcripts or webcast links on listing",
+   "websearch marketbeat nike transcript: found per-quarter transcript pages",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-9-30-nike-inc-stock/ ok full call text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-12-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nke/NKE_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-12-18-nike-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (only bans commercial resale/reproduction); robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "nike investors.nike.com events page: no transcripts or webcast links on listing",
+   "websearch marketbeat nike transcript: found per-quarter transcript pages",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-12-18-nike-inc-stock/ ok full call text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-03-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nke/NKE_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-3-31-nike-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (only bans commercial resale/reproduction); robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "nike investors.nike.com events page: no transcripts or webcast links on listing",
+   "websearch marketbeat nike transcript: found per-quarter transcript pages",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-3-31-nike-inc-stock/ ok full call text"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-06-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nke/NKE_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-6-30-nike-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access found (only bans commercial resale/reproduction); robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "nike investors.nike.com events page: no transcripts or webcast links on listing",
+   "websearch marketbeat nike transcript: found per-quarter transcript pages",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-6-30-nike-inc-stock/ ok full call text"
+  ]
+ }
+]

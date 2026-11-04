@@ -1,0 +1,111 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Lowe's NYSE-listed for decades; S&P 500 member since 1984-02-29"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-05-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/low/LOW_FY25_Q1_official_text.md",
+  "source_publisher": "Lowe's IR (corporate.lowes.com), Refinitiv/LSEG edited transcript PDF",
+  "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-05/low-q1-2025-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; no robots/ToS ban found on file; curl got 403 bot-block so fetched via WebFetch tool only",
+  "searches": [
+   "WebSearch Lowe's transcript -> found corporate.lowes.com PDF",
+   "WebFetch corporate.lowes.com events page lists transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-08-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/low/LOW_FY25_Q2_official_text.md",
+  "source_publisher": "Lowe's IR (corporate.lowes.com), Refinitiv/LSEG edited transcript PDF",
+  "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/low-usq-transcript-2025-08-20.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; no robots/ToS ban found on file; curl got 403 bot-block so fetched via WebFetch tool only",
+  "searches": [
+   "WebSearch Lowe's transcript -> found corporate.lowes.com PDF",
+   "WebFetch corporate.lowes.com events page lists transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-11-19",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/low/LOW_FY25_Q3_official_text.md",
+  "source_publisher": "Lowe's IR (corporate.lowes.com), Refinitiv/LSEG edited transcript PDF",
+  "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/low-usq-transcript-2025-11-19.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; no robots/ToS ban found on file; curl got 403 bot-block so fetched via WebFetch tool only",
+  "searches": [
+   "WebSearch Lowe's transcript -> found corporate.lowes.com PDF",
+   "WebFetch corporate.lowes.com events page lists transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-02-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/low/LOW_FY26_Q4_official_text.md",
+  "source_publisher": "Lowe's IR (corporate.lowes.com), Refinitiv/LSEG edited transcript PDF",
+  "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/2026-02/low-usq-transcript_2026-02-25.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; no robots/ToS ban found on file; curl got 403 bot-block so fetched via WebFetch tool only",
+  "searches": [
+   "WebSearch Lowe's transcript -> found corporate.lowes.com PDF",
+   "WebFetch corporate.lowes.com events page lists transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-05-20",
+  "outcome": "audio_available",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "Lowe's IR",
+  "source_url": "https://corporate.lowes.com/investors/news-events/events-presentations",
+  "audio_url": "https://app.webinar.net/4bYd3Dd352j",
+  "tos_note": "terms not found for secondary sites; Insider Monkey terms forbid automated access (not used)",
+  "searches": [
+   "IR events page: Q1 2026 entry has webcast, no transcript link",
+   "guessed PDF URL variants (2026-05/low-usq-transcript-2026-05-20.pdf, _ variant, root) -> 404",
+   "WebSearch corporate.lowes.com Q1 2026 transcript -> none",
+   "insidermonkey.com terms forbid automated access",
+   "marketbeat earnings page checked, no transcript link confirmed"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q2",
+  "call_date": "2026-08-19",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/low/LOW_FY27_Q2_official_text.md",
+  "source_publisher": "Lowe's IR (corporate.lowes.com), Refinitiv/LSEG edited transcript PDF",
+  "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/low-usq-transcript-2026-08-19.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; no robots/ToS ban found on file; curl got 403 bot-block so fetched via WebFetch tool only",
+  "searches": [
+   "WebSearch Lowe's transcript -> found corporate.lowes.com PDF",
+   "WebFetch corporate.lowes.com events page lists transcript"
+  ]
+ }
+]

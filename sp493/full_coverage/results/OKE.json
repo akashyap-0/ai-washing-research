@@ -1,0 +1,117 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "ONEOK listed on NYSE long before 2021 (S&P 500 member since 2010-03-15 per brief; CIK 0001039684)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/oke/OKE_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-29-oneok-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "WebSearch OKE transcript: found marketbeat page",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-4-29-oneok-inc-stock/ : full prepared remarks and Q&A",
+   "Oneok IR (ir.oneok.com) events page lists webcast links only, no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: see other slots; Insider Monkey terms forbid robots/spiders so not used; Seeking Alpha and Investing.com not used (gated/ToS)",
+  "searches": [
+   "fetched marketbeat.com earnings reports 2025-8-3/4/5 oneok page: no transcript section (summary only)",
+   "WebSearch 'ONEOK (OKE) Q2 2025 earnings call transcript': hits Seeking Alpha, Insider Monkey, Investing.com, AlphaStreet, allmind (opening only), fool.com (excluded)",
+   "insidermonkey.com terms forbid automated access: logged, not used",
+   "old-vers-news.alphastreet.com ?p=244537: connection failed/blocked (403 on news.alphastreet.com)",
+   "ir.oneok.com events page: Q2 2025 call has presentation only, no webcast or transcript; ir.oneok.com direct curl 403",
+   "WebSearch IR webcast replay: no replay link found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/oke/OKE_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-29-oneok-inc-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=iQyhWUMH",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "WebSearch OKE transcript: found marketbeat page",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-10-29-oneok-inc-stock/ : full prepared remarks and Q&A",
+   "Oneok IR (ir.oneok.com) events page lists webcast links only, no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/oke/OKE_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-23-oneok-inc-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=8uCF4LwH",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "WebSearch OKE transcript: found marketbeat page",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-2-23-oneok-inc-stock/ : full prepared remarks and Q&A",
+   "Oneok IR (ir.oneok.com) events page lists webcast links only, no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/oke/OKE_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-29-oneok-inc-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=1bF093VI",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "WebSearch OKE transcript: found marketbeat page",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-4-29-oneok-inc-stock/ : full prepared remarks and Q&A",
+   "Oneok IR (ir.oneok.com) events page lists webcast links only, no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/oke/OKE_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-4-oneok-inc-stock/",
+  "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=2mvomN9y",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "WebSearch OKE transcript: found marketbeat page",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-8-4-oneok-inc-stock/ : full prepared remarks and Q&A",
+   "Oneok IR (ir.oneok.com) events page lists webcast links only, no transcripts"
+  ]
+ }
+]

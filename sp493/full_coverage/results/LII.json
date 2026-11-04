@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Lennox (NYSE: LII) has been listed since its 1999 IPO; 3 Fool transcripts exist for 2021 Q1-Q3 and ROIC lists calls back to 2007."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2021_Q4",
+  "call_date": "2022-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2022_Q1",
+  "call_date": "2022-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2022_Q2",
+  "call_date": "2022-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2022-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2022_Q3",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2022_Q4",
+  "call_date": "2023-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2023_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2023_Q3",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2023_Q4",
+  "call_date": "2024-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2024_Q1",
+  "call_date": "2024-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2024_Q2",
+  "call_date": "2024-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2024_Q3",
+  "call_date": "2024-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2024_Q4",
+  "call_date": "2025-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2025_Q2",
+  "call_date": "2025-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY2025_Q3",
+  "call_date": "2025-10-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY2025_Q4",
+  "call_date": "2026-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lii/LII_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/LII/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; used one page at a time, 6s apart, no login",
+  "searches": [
+   "web search: Lennox LII earnings call transcript (found roic.ai, gurufocus paywalled, insidermonkey, alphastreet, allmind)",
+   "investor.lennox.com robots.txt and static-file/node PDF URLs returned Akamai 403 Access Denied to scripted client; not bypassed",
+   "roic.ai page fetched, full prepared remarks and Q&A present"
+  ]
+ }
+]

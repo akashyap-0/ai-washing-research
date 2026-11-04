@@ -1,0 +1,312 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Paychex (CIK 0000723531) IPO'd 1983 and has been in the S&P 500 since 1998-10-01 (universe brief); listed on Nasdaq throughout 2021-2026."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2022-12-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-12-22-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-12-22-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-03-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-3-29-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-3-29-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-06-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-6-29-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-6-29-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-09-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-9-27-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-9-27-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2023-12-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-12-21-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-12-21-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-04-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-2-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-4-2-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-06-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-6-26-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-6-26-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-10-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-1-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-10-1-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2024-12-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-12-19-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-12-19-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-03-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-3-26-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-3-26-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-06-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-6-25-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-6-25-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-09-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-9-30-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-9-30-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-12-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-12-19-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-12-19-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-03-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-3-25-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-3-25-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-06-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/payx/PAYX_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-6-24-paychex-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms prohibit resale/commercial reproduction; no explicit ban on automated access found; robots.txt allowed",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-6-24-paychex-inc-stock/: full transcript present"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "terms not applicable",
+  "searches": [
+   "investor.paychex.com home, /news-events/presentations, /news-events/ir-calendar fetched: no transcript links (0 'transcript' hits)",
+   "web search 'Paychex earnings call transcript fiscal 2023 Q3': results were seekingalpha, insidermonkey, gurufocus, equibles",
+   "seekingalpha.com, insidermonkey.com: not used (Insider Monkey terms forbid robots/scraping/copying; Seeking Alpha not accessed); equibles.com returned Cloudflare challenge, not bypassed",
+   "marketbeat.com/earnings/reports/2021-6-28, 6-29, 6-30, 7-1-paychex-inc-stock: pages exist but no transcript section",
+   "web search for FY21 Q4 call blocked by search budget; not completed",
+   "Fool already pulled for this firm; FY21 Q4 not held"
+  ]
+ }
+]

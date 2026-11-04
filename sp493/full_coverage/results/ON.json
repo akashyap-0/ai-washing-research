@@ -1,0 +1,294 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "ON Semiconductor (Nasdaq: ON) has been listed since its 2000 IPO; SEC filer CIK 0001097864 with 10-Ks for FY2020 and earlier; call history on roic.ai goes back to 2007."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 FY2022",
+  "call_date": "2022-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2022-year/3-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 FY2022",
+  "call_date": "2023-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2022-year/4-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 FY2023",
+  "call_date": "2023-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2023-year/1-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 FY2023",
+  "call_date": "2023-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2023-year/2-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 FY2023",
+  "call_date": "2023-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2023-year/3-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 FY2023",
+  "call_date": "2024-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2023-year/4-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 FY2024",
+  "call_date": "2024-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2024-year/1-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 FY2024",
+  "call_date": "2024-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2024-year/2-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 FY2024",
+  "call_date": "2024-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2024-year/3-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 FY2024",
+  "call_date": "2025-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2024-year/4-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 FY2025",
+  "call_date": "2025-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2025-year/1-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 FY2025",
+  "call_date": "2025-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2025-year/2-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 FY2025",
+  "call_date": "2025-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2025-year/3-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 FY2025",
+  "call_date": "2026-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2025-year/4-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 FY2026",
+  "call_date": "2026-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2026-year/1-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 FY2026",
+  "call_date": "2026-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/on/ON_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://roic.ai/quote/ON/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows; fetched 1 page per 6s without login",
+  "searches": [
+   "web search onsemi transcript quarter -> found roic.ai page",
+   "fetched https://roic.ai/quote/ON/transcripts/2026-year/2-quarter: full prepared remarks + Q&A",
+   "investor.onsemi.com returned Access Denied (403) to scripted requests incl. robots.txt and event feed; not bypassed; onsemi.com events page lists no transcripts"
+  ]
+ }
+]

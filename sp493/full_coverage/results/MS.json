@@ -1,0 +1,450 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Morgan Stanley IPO'd 1986; S&P 500 member since 1993-07-29 per universe file; CIK 0000895421."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2021_Q2",
+  "call_date": "2021-07-15",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-19",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-17",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-19",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-18",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-18",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-11",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "Existing Fool LLM fallback remains only fallback"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-15",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-15",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "Existing Fool LLM fallback remains only fallback"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-15",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "Existing Fool LLM fallback remains only fallback"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-15",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "audio_url": "",
+  "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
+  "searches": [
+   "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
+   "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
+   "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "Existing Fool LLM fallback remains only fallback"
+  ],
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+ }
+]
