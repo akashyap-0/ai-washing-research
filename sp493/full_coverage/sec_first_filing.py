@@ -6,6 +6,7 @@ Otherwise the earliest filing date, and the first 424B4/S-1 prospectus date, bou
 """
 import csv
 import json
+import os
 import time
 from pathlib import Path
 
@@ -14,7 +15,9 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent.parent
 CACHE = ROOT / "cache" / "sp493_sources" / "sec"
 CACHE.mkdir(parents=True, exist_ok=True)
-UA = "Advik Kashyap ai-washing-research kashviral76@gmail.com"
+UA = os.environ.get("SEC_USER_AGENT", "")   # "Name project email": set in the environment, not in the repo
+if not UA:
+    raise SystemExit("set SEC_USER_AGENT to 'Name project email' first (SEC requires a contact)")
 
 rows = []
 for u in csv.DictReader(open(ROOT / "sp493/universe.csv", encoding="utf-8")):
