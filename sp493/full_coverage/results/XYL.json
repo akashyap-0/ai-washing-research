@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Xylem has been NYSE-listed since its October 2011 spin-off from ITT (S&P 500 since 2011-11-01 per universe file)."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-04",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "Date also matches gurufocus listing 'May 04, 2022 / 01:00PM GMT'"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-01",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/xyl/XYL_2022_Q4_official_text.md",
+  "source_publisher": "Xylem Inc. via SEC EDGAR (Form 425; transcript text by Refinitiv StreetEvents)",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1524472/000119312523027316/d451359d425.htm",
+  "audio_url": "",
+  "tos_note": "Company-filed public SEC document (Form 425, filed by Xylem). sec.gov rejected the study User-Agent ('Undeclared Automated Tool') and asks for a declared UA, so it was fetched with the project's declared SEC User-Agent from sp493/full_coverage/sec_first_filing.py at 4.5 s spacing. The text carries a Refinitiv StreetEvents copyright line; the company republished it in its SEC filing.",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472): Form 425 filed 2023-02-08 by Xylem (subject company Evoqua) reproduces the full call: 'FEBRUARY 07, 2023 / 2:00PM, XYL.N - Q4 2022 Xylem Inc Earnings Call'",
+   "Downloaded and converted to text (visible text, one block per line); passed checks (company name, >1,500 words, main quarterly earnings call with prepared remarks and Q&A, date matches slot and the 8-K Item 2.02 date)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/xyl/XYL_2023_Q1_official_text.md",
+  "source_publisher": "Xylem Inc. via SEC EDGAR (Form 425; transcript text by Refinitiv StreetEvents)",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1524472/000119312523136326/d351077d425.htm",
+  "audio_url": "",
+  "tos_note": "Company-filed public SEC document (Form 425, filed by Xylem). sec.gov rejected the study User-Agent ('Undeclared Automated Tool') and asks for a declared UA, so it was fetched with the project's declared SEC User-Agent from sp493/full_coverage/sec_first_filing.py at 4.5 s spacing. The text carries a Refinitiv StreetEvents copyright line; the company republished it in its SEC filing.",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472): Form 425 filed 2023-05-05 by Xylem (subject company Evoqua) reproduces the full call: 'MAY 04, 2023 / 1:00PM, XYL.N - Q1 2023 Xylem Inc. Earnings Call'",
+   "Downloaded and converted to text (visible text, one block per line); passed checks (company name, >1,500 words, main quarterly earnings call with prepared remarks and Q&A, date matches slot and the 8-K Item 2.02 date)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-02",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-31",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-06",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-02",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "Date also matches gurufocus listing 'Q1 2024 Xylem Inc Earnings Call Transcript May 02, 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "Date also matches Seeking Alpha listing 'July 30, 2024 9:00 AM ET'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-31",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2024_Q3.md remains the only copy; no official or usable verbatim replacement found"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-04",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-29",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2025_Q4.md remains the only copy; no official or usable verbatim replacement found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2026_Q1.md remains the only copy; no official or usable verbatim replacement found"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-28",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
+  "searches": [
+   "www.xylem.com/en-us/investors/{events,presentations,financial-information}/ (robots allows /en-us/): pages embed iframes from xyleminc.gcs-web.com; xyleminc.gcs-web.com/ir-event-calendar and /news-events/presentations return HTTP 403 Access Denied (Akamai) to the study UA and to WebFetch - not bypassed; investors.xylem.com does not resolve",
+   "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
+   "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
+   "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+  ]
+ }
+]

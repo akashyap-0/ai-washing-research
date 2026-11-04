@@ -1,0 +1,167 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Wells Fargo & Company (CIK 0000072971) has been NYSE-listed for decades; added to the S&P 500 1976-06-30 per sp493/universe.csv; SEC submissions history runs back to 1994."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
+  "searches": [
+   "www.wellsfargo.com robots.txt: /about/investor-relations/ not disallowed",
+   "wellsfargo.com/about/investor-relations/quarterly-earnings/: per quarter only news release, presentation and quarterly supplement PDFs; no transcript, no webcast archive link",
+   "wellsfargo.com/about/investor-relations/events/: conference appearances only; earnings calls not listed",
+   "Earnings release https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/first-quarter-2023-earnings.pdf: call 2023-04-14 10:00 a.m. ET; webcast https://metroconnectionsvbooth.com/wf1Qearnings0423; replay only through April 28 (expired). Replay window long past; no open official audio",
+   "SEC 8-K 0000072971-23-000083 (items 2.02/7.01/9.01) filed 2023-04-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
+   "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
+   "WebSearch 'Wells Fargo Q1 2023 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-4-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,002 words). Not saved per brief; requires terms review (see tos_note)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-11",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
+  "searches": [
+   "www.wellsfargo.com robots.txt: /about/investor-relations/ not disallowed",
+   "wellsfargo.com/about/investor-relations/quarterly-earnings/: per quarter only news release, presentation and quarterly supplement PDFs; no transcript, no webcast archive link",
+   "wellsfargo.com/about/investor-relations/events/: conference appearances only; earnings calls not listed",
+   "Earnings release https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/first-quarter-2025-earnings.pdf: call 2025-04-11 10:00 a.m. ET; webcast https://metroconnections-events.com/wf1Qearnings25; replay only through April 25 (expired). Replay window long past; no open official audio",
+   "SEC 8-K 0000072971-25-000101 (items 2.02/7.01/9.01) filed 2025-04-11: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
+   "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
+   "WebSearch 'Wells Fargo Q1 2025 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-4-11-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,448 words). Not saved per brief; requires terms review (see tos_note)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-15",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
+  "searches": [
+   "www.wellsfargo.com robots.txt: /about/investor-relations/ not disallowed",
+   "wellsfargo.com/about/investor-relations/quarterly-earnings/: per quarter only news release, presentation and quarterly supplement PDFs; no transcript, no webcast archive link",
+   "wellsfargo.com/about/investor-relations/events/: conference appearances only; earnings calls not listed",
+   "Earnings release https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/second-quarter-2025-earnings.pdf: call 2025-07-15 10:00 a.m. ET; webcast https://metroconnections-events.com/wf2Qearnings25; replay only through July 29 (expired). Replay window long past; no open official audio",
+   "SEC 8-K 0000072971-25-000170 (items 2.02/7.01/9.01) filed 2025-07-15: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
+   "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
+   "WebSearch 'Wells Fargo Q2 2025 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-7-15-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,077 words). Not saved per brief; requires terms review (see tos_note)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
+  "searches": [
+   "www.wellsfargo.com robots.txt: /about/investor-relations/ not disallowed",
+   "wellsfargo.com/about/investor-relations/quarterly-earnings/: per quarter only news release, presentation and quarterly supplement PDFs; no transcript, no webcast archive link",
+   "wellsfargo.com/about/investor-relations/events/: conference appearances only; earnings calls not listed",
+   "Earnings release https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/third-quarter-2025-earnings.pdf: call 2025-10-14 10:00 a.m. ET; webcast https://metroconnections-events.com/wf3Qearnings25; replay only through October 28 (expired). Replay window long past; no open official audio",
+   "SEC 8-K 0000072971-25-000239 (items 2.02/7.01/9.01) filed 2025-10-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
+   "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
+   "WebSearch 'Wells Fargo Q3 2025 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-10-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,020 words). Not saved per brief; requires terms review (see tos_note)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
+  "searches": [
+   "www.wellsfargo.com robots.txt: /about/investor-relations/ not disallowed",
+   "wellsfargo.com/about/investor-relations/quarterly-earnings/: per quarter only news release, presentation and quarterly supplement PDFs; no transcript, no webcast archive link",
+   "wellsfargo.com/about/investor-relations/events/: conference appearances only; earnings calls not listed",
+   "Earnings release https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/fourth-quarter-2025-earnings.pdf: call 2026-01-14 10:00 a.m. ET; webcast https://metroconnections-events.com/wf4qearnings25; replay only through January 28 (expired). Replay window long past; no open official audio",
+   "SEC 8-K 0000072971-26-000009 (items 2.02/7.01/9.01) filed 2026-01-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
+   "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
+   "WebSearch 'Wells Fargo Q4 2025 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-1-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,878 words). Not saved per brief; requires terms review (see tos_note)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
+  "searches": [
+   "www.wellsfargo.com robots.txt: /about/investor-relations/ not disallowed",
+   "wellsfargo.com/about/investor-relations/quarterly-earnings/: per quarter only news release, presentation and quarterly supplement PDFs; no transcript, no webcast archive link",
+   "wellsfargo.com/about/investor-relations/events/: conference appearances only; earnings calls not listed",
+   "Earnings release https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/first-quarter-2026-earnings.pdf: call 2026-04-14 10:00 a.m. ET; webcast https://metroconnections-events.com/wf1Qearnings26; replay only through April 28 (expired). Replay window long past; no open official audio",
+   "SEC 8-K 0000072971-26-000213 (items 2.02/7.01/9.01) filed 2026-04-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
+   "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
+   "WebSearch 'Wells Fargo Q1 2026 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-4-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,917 words). Not saved per brief; requires terms review (see tos_note)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-14",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
+  "searches": [
+   "www.wellsfargo.com robots.txt: /about/investor-relations/ not disallowed",
+   "wellsfargo.com/about/investor-relations/quarterly-earnings/: per quarter only news release, presentation and quarterly supplement PDFs; no transcript, no webcast archive link",
+   "wellsfargo.com/about/investor-relations/events/: conference appearances only; earnings calls not listed",
+   "Earnings release https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/second-quarter-2026-earnings.pdf: call 2026-07-14 10:00 a.m. ET; webcast https://metroconnections-events.com/wf2Qearnings26; replay only through July 28 (expired). Checked https://metroconnections-events.com/wf2Qearnings26: redirects to registration-closed page, no replay",
+   "SEC 8-K 0000072971-26-000288 (items 2.02/7.01/9.01) filed 2026-07-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
+   "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
+   "WebSearch 'Wells Fargo Q2 2026 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-7-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,978 words). Not saved per brief; requires terms review (see tos_note)"
+  ]
+ }
+]

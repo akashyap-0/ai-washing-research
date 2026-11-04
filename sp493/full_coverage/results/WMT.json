@@ -1,0 +1,114 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Walmart is an established NYSE-listed company (added to S&P 500 1982-08-31 per universe file); SEC submissions show filings predating 2021."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-05-15",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmt/WMT_FY26_Q1_official_text.md",
+  "source_publisher": "Walmart Investor Relations (FactSet CallStreet corrected transcript)",
+  "source_url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/938/9953/transcript_management_call/Q1+2026+Earnings+Call.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (stock.walmart.com) disallows only /form-submit",
+  "searches": [
+   "stock.walmart.com/robots.txt: Disallow /form-submit only",
+   "stock.walmart.com/financial-information/financial-results: block 'Q1 2026 / Quarter Ended Apr 30, 2025' lists 'Transcript - Management Call' PDF (separate buy-side follow-up call transcript ignored); downloaded and pdftotext-extracted; title page reads Earnings Call dated 2025-05-15",
+   "stock.walmart.com/feed/FinancialReport.svc/GetFinancialReportList: 404 (site not on Q4 feed)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-08-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmt/WMT_FY26_Q2_official_text.md",
+  "source_publisher": "Walmart Investor Relations (FactSet CallStreet corrected transcript)",
+  "source_url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/938/9959/transcript_management_call/Q2+2026+Earnings+Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (stock.walmart.com) disallows only /form-submit",
+  "searches": [
+   "stock.walmart.com/robots.txt: Disallow /form-submit only",
+   "stock.walmart.com/financial-information/financial-results: block 'Q2 2026 / Quarter Ended Jul 31, 2025' lists 'Transcript - Management Call' PDF (separate buy-side follow-up call transcript ignored); downloaded and pdftotext-extracted; title page reads Earnings Call dated 2025-08-21",
+   "stock.walmart.com/feed/FinancialReport.svc/GetFinancialReportList: 404 (site not on Q4 feed)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2025-11-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmt/WMT_FY26_Q3_official_text.md",
+  "source_publisher": "Walmart Investor Relations (FactSet CallStreet corrected transcript)",
+  "source_url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/938/9966/transcript_management_call/Earnings+Transcript+%28FY26+Q3%29.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (stock.walmart.com) disallows only /form-submit",
+  "searches": [
+   "stock.walmart.com/robots.txt: Disallow /form-submit only",
+   "stock.walmart.com/financial-information/financial-results: block 'Q3 2026 / Quarter Ended Oct 31, 2025' lists 'Transcript - Management Call' PDF (separate buy-side follow-up call transcript ignored); downloaded and pdftotext-extracted; title page reads Earnings Call dated 2025-11-20",
+   "stock.walmart.com/feed/FinancialReport.svc/GetFinancialReportList: 404 (site not on Q4 feed)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-02-19",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmt/WMT_FY26_Q4_official_text.md",
+  "source_publisher": "Walmart Investor Relations (FactSet CallStreet corrected transcript)",
+  "source_url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/938/9972/transcript_management_call/Earnings+Transcript+%28FY26+Q4%29.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (stock.walmart.com) disallows only /form-submit",
+  "searches": [
+   "stock.walmart.com/robots.txt: Disallow /form-submit only",
+   "stock.walmart.com/financial-information/financial-results: block 'FY 2026 / Fiscal Year Ended Jan 31, 2026' lists 'Transcript - Management Call' PDF (separate buy-side follow-up call transcript ignored); downloaded and pdftotext-extracted; title page reads Earnings Call dated 2026-02-19",
+   "stock.walmart.com/feed/FinancialReport.svc/GetFinancialReportList: 404 (site not on Q4 feed)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-05-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmt/WMT_FY27_Q1_official_text.md",
+  "source_publisher": "Walmart Investor Relations (FactSet CallStreet corrected transcript)",
+  "source_url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/938/9995/transcript_management_call/Earnings+Transcript+%28FY27+Q1%29.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (stock.walmart.com) disallows only /form-submit",
+  "searches": [
+   "stock.walmart.com/robots.txt: Disallow /form-submit only",
+   "stock.walmart.com/financial-information/financial-results: block 'Q1 2027 / Quarter Ended Apr 30, 2026' lists 'Transcript - Management Call' PDF (separate buy-side follow-up call transcript ignored); downloaded and pdftotext-extracted; title page reads Earnings Call dated 2026-05-21",
+   "stock.walmart.com/feed/FinancialReport.svc/GetFinancialReportList: 404 (site not on Q4 feed)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q2",
+  "call_date": "2026-08-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/wmt/WMT_FY27_Q2_official_text.md",
+  "source_publisher": "Walmart Investor Relations (FactSet CallStreet corrected transcript)",
+  "source_url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/938/9996/transcript_management_call/Earnings+Transcript+%28FY27+Q2%29.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR site; robots.txt (stock.walmart.com) disallows only /form-submit",
+  "searches": [
+   "stock.walmart.com/robots.txt: Disallow /form-submit only",
+   "stock.walmart.com/financial-information/financial-results: block 'Q2 2027 / Quarter Ended Jul 31, 2026' lists 'Transcript - Management Call' PDF (separate buy-side follow-up call transcript ignored); downloaded and pdftotext-extracted; title page reads Earnings Call dated 2026-08-20",
+   "stock.walmart.com/feed/FinancialReport.svc/GetFinancialReportList: 404 (site not on Q4 feed)"
+  ]
+ }
+]

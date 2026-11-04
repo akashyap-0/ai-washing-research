@@ -1,0 +1,330 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "West Pharmaceutical Services is a long-established NYSE-listed company (S&P 500 since 2020-05-22 per universe file); SEC submissions show filings predating 2021 (CIK 0000105770)."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-27",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2022-10-27 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2022-year/3-quarter: HTTP 200, full call text openly in HTML (~6685 words of page text, 11 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q3 FY2022 Earnings Call Transcript - October 27, 2022'"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-16",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2023-02-16 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2022-year/4-quarter: HTTP 200, full call text openly in HTML (~7383 words of page text, 14 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q4 FY2022 Earnings Call Transcript - February 16, 2023'",
+   "8-K report date 2023-02-15 but EX-99.1 is datelined 'Exton, PA, February 16, 2023' and says the call is at 9:00 a.m. ET 'today': call date 2023-02-16"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2023-04-27 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2023-year/1-quarter: HTTP 200, full call text openly in HTML (~6286 words of page text, 9 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q1 FY2023 Earnings Call Transcript - April 27, 2023'"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2023-07-27 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2023-year/2-quarter: HTTP 200, full call text openly in HTML (~6798 words of page text, 11 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q2 FY2023 Earnings Call Transcript - July 27, 2023'"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-26",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2023-10-26 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2023-year/3-quarter: HTTP 200, full call text openly in HTML (~5912 words of page text, 8 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q3 FY2023 Earnings Call Transcript - November 10, 2023'",
+   "roic.ai title date (November 10, 2023) conflicts with the SEC release: 8-K EX-99.1 dated October 26, 2023 says 'Conference Call Scheduled for 9 a.m. EDT Today'; call date taken from the SEC release"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-15",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2024-02-15 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2023-year/4-quarter: HTTP 200, full call text openly in HTML (~8639 words of page text, 14 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q4 FY2023 Earnings Call Transcript - February 15, 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-25",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2024-04-25 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2024-year/1-quarter: HTTP 200, full call text openly in HTML (~6025 words of page text, 12 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q1 FY2024 Earnings Call Transcript - April 25, 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-25",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2024-07-25 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2024-year/2-quarter: HTTP 200, full call text openly in HTML (~9520 words of page text, 12 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q2 FY2024 Earnings Call Transcript - July 25, 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-24",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2024-10-24 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2024-year/3-quarter: HTTP 200, full call text openly in HTML (~7034 words of page text, 13 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q3 FY2024 Earnings Call Transcript - October 24, 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-13",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2025-02-13 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2024-year/4-quarter: HTTP 200, full call text openly in HTML (~9366 words of page text, 12 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q4 FY2024 Earnings Call Transcript - February 13, 2025'"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2025-04-24 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2025-year/1-quarter: HTTP 200, full call text openly in HTML (~9635 words of page text, 16 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q1 FY2025 Earnings Call Transcript - April 24, 2025'"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2025-07-24 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2025-year/2-quarter: HTTP 200, full call text openly in HTML (~7679 words of page text, 21 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q2 FY2025 Earnings Call Transcript - July 24, 2025'"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2025-10-23 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2025-year/3-quarter: HTTP 200, full call text openly in HTML (~8465 words of page text, 18 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q3 FY2025 Earnings Call Transcript - October 23, 2025'"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-12",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2026-02-12 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2025-year/4-quarter: HTTP 200, full call text openly in HTML (~8955 words of page text, 15 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q4 FY2025 Earnings Call Transcript - February 12, 2026'",
+   "existing fallback sp493/earnings_calls_fool_llm/wst/wst_2025_Q4.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2026-04-23 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2026-year/1-quarter: HTTP 200, full call text openly in HTML (~8726 words of page text, 19 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q1 FY2026 Earnings Call Transcript - April 23, 2026'",
+   "existing fallback sp493/earnings_calls_fool_llm/wst/wst_2026_Q1.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "source_url": "https://www.roic.ai/quote/WST/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched.",
+  "searches": [
+   "investor.westpharma.com robots.txt fetched (Drupal defaults, Allow); every page (/, /news-events/events, /financial-information/quarterly-results) returns Akamai 'Access Denied' 403 to the declared research User-Agent, and WebFetch also 403: not bypassed, so whether WST posts official transcripts could not be checked",
+   "WebSearch 'West Pharmaceutical Services earnings call transcript pdf investor.westpharma.com' and 'site:investor.westpharma.com transcript': no company-hosted transcript found; hits only roic.ai, marketbeat.com, seekingalpha.com, insidermonkey.com, gurufocus.com, investing.com, alphastreet, stockanalysis.com, pulse.bot (Fool-derived), reportify.cn",
+   "data.sec.gov submissions CIK0000105770: 8-K Item 2.02 filed 2026-07-23 (earnings release; WST holds the call the same morning)",
+   "SEC 8-K exhibits (EX-99.1 release + slide deck) checked for Q3 2023 and Q4 2022: press release and presentation only, no transcript; releases state webcast replay is available on the IR site for only 30 days (e.g. Q4 2022 webcast edge.media-server.com/mmc/p/p2xjj2i9), so no openly available official audio for this past call",
+   "roic.ai https://www.roic.ai/quote/WST/transcripts/2026-year/2-quarter: HTTP 200, full call text openly in HTML (~8988 words of page text, 15 'Operator' turns, Q&A present); page title 'West Pharmaceutical Services, Inc. (WST) Q2 FY2026 Earnings Call Transcript - July 23, 2026'"
+  ]
+ }
+]
