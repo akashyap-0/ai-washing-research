@@ -1,0 +1,401 @@
+unit_id,dataset,firm,ticker,sector,period,calendar_quarter,group,primary_term,matched_terms,filter_kind,stratum,stratum_N,stratum_n,weight,mag7_unapproved_pre2022_extra_source
+mag7:microsoft_FY23_Q4:0041,mag7,microsoft,MSFT,Information Technology,post,2023Q2,BROAD,intelligent (other uses) [added],analytics | intelligent (other uses) [added],out,post|mag7|BROAD|intelligent (other uses) [added],16,1,16.0,False
+sp493:tgt_FY21_Q4:0219,sp493,TGT,TGT,Consumer Staples,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:spgi_2021_Q4:0434,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:now_2024_Q1:0180,sp493,NOW,NOW,Information Technology,post,2024Q1,SPECIFIC,natural language (not NLP) [added],natural language (not NLP) [added],out,post|sp493|SPECIFIC|natural language (not NLP) [added],5,3,1.6666666666666667,False
+sp493:tsn_FY22_Q1:0097,sp493,TSN,TSN,Consumer Staples,pre,2021Q4,SPECIFIC,advanced analytics,advanced analytics | analytics,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:ctsh_2022_Q2:0028,sp493,CTSH,CTSH,Information Technology,pre,2022Q2,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:cof_2022_Q3:0122,sp493,COF,COF,Financials,pre,2022Q3,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:ibm_2022_Q3:0048,sp493,IBM,IBM,Information Technology,pre,2022Q3,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:hca_2022_Q4:0238,sp493,HCA,HCA,Health Care,post,2022Q4,BROAD,big data,analytics | big data,out,post|sp493|BROAD|big data,9,5,1.8,False
+mag7:nvidia_FY23_Q1:0252,mag7,nvidia,NVDA,Information Technology,pre,2022Q1,BROAD,predictive (other uses) [added],automation/automate(d) | predictive (other uses) [added],auto,pre|mag7|BROAD|predictive (other uses) [added],1,1,1.0,True
+sp493:ptc_FY22_Q3:0434,sp493,PTC,PTC,Information Technology,pre,2022Q2,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:veev_FY24_Q1:0187,sp493,VEEV,VEEV,Health Care,post,2023Q1,BROAD,bot(s),bot(s),out,post|sp493|BROAD|bot(s),18,5,3.6,False
+mag7:alphabet_2023_Q3:0117,mag7,alphabet,GOOGL,Communication Services,post,2023Q3,SPECIFIC,conversational interface/commerce/platform,conversational interface/commerce/platform,out,post|mag7|SPECIFIC|conversational interface/commerce/platform,5,1,5.0,False
+sp493:ko_2021_Q4:0080,sp493,KO,KO,Consumer Staples,pre,2021Q4,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:lmt_2022_Q3:0124,sp493,LMT,LMT,Industrials,pre,2022Q3,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:syy_FY22_Q4:0250,sp493,SYY,SYY,Consumer Staples,pre,2022Q2,BROAD,intelligent (other uses) [added],data-driven | intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:wdc_FY23_Q1:0274,sp493,WDC,WDC,Information Technology,pre,2022Q3,BROAD,big data,big data,infra,pre|sp493|BROAD|big data,4,4,1.0,False
+sp493:bmy_2024_Q2:0489,sp493,BMY,BMY,Health Care,post,2024Q2,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,post|sp493|BROAD|predictive (other uses) [added],23,5,4.6,False
+sp493:tgt_FY22_Q1:0525,sp493,TGT,TGT,Consumer Staples,pre,2022Q1,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:tsn_FY22_Q3:0084,sp493,TSN,TSN,Consumer Staples,pre,2022Q2,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:lmt_2021_Q4:0434,sp493,LMT,LMT,Industrials,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+mag7:meta_2022_Q2:0368,mag7,meta,META,Communication Services,pre,2022Q2,BROAD,personalize/personalization,personalize/personalization,out,pre|mag7|BROAD|personalize/personalization,19,3,6.333333333333333,False
+sp493:ppl_2022_Q2:0078,sp493,PPL,PPL,Utilities,pre,2022Q2,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:akam_2022_Q2:0275,sp493,AKAM,AKAM,Information Technology,pre,2022Q2,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:adbe_FY21_Q4:0250,sp493,ADBE,ADBE,Information Technology,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:pgr_2022_Q4:0564,sp493,PGR,PGR,Financials,post,2022Q4,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,post|sp493|BROAD|predictive (other uses) [added],23,5,4.6,False
+sp493:crm_FY23_Q4:0148,sp493,CRM,CRM,Information Technology,post,2022Q4,BROAD,intelligent (other uses) [added],automation/automate(d) | intelligent (other uses) [added],auto,post|sp493|BROAD|intelligent (other uses) [added],59,4,14.75,False
+sp493:cfg_2022_Q1:0057,sp493,CFG,CFG,Financials,pre,2022Q1,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:unh_2022_Q1:0039,sp493,UNH,UNH,Health Care,pre,2022Q1,SPECIFIC,advanced analytics,advanced analytics | analytics,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:jbl_FY22_Q4:0038,sp493,JBL,JBL,Information Technology,pre,2022Q3,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:payx_FY22_Q2:0415,sp493,PAYX,PAYX,Industrials,pre,2021Q4,SPECIFIC,predictive analytics,predictive analytics,out,pre|sp493|SPECIFIC|predictive analytics,8,8,1.0,False
+sp493:pgr_2024_Q4:0248,sp493,PGR,PGR,Financials,post,2024Q4,SPECIFIC,machine vision,machine vision,out,post|sp493|SPECIFIC|machine vision,6,2,3.0,False
+mag7:alphabet_2022_Q3:0081,mag7,alphabet,GOOGL,Communication Services,pre,2022Q3,BROAD,analytics,analytics | automation/automate(d),auto,pre|mag7|BROAD|analytics,14,3,4.666666666666667,False
+mag7:alphabet_2021_Q4:0121,mag7,alphabet,GOOGL,Communication Services,pre,2021Q4,BROAD,automation/automate(d),automation/automate(d),auto,pre|mag7|BROAD|automation/automate(d),37,3,12.333333333333334,True
+sp493:nke_FY22_Q2:0142,sp493,NKE,NKE,Consumer Discretionary,pre,2021Q4,SPECIFIC,advanced analytics,advanced analytics | analytics,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:ffiv_FY22_Q1:0281,sp493,FFIV,FFIV,Information Technology,pre,2021Q4,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:mgm_2022_Q1:0024,sp493,MGM,MGM,Consumer Discretionary,pre,2022Q1,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:dxcm_2021_Q4:0424,sp493,DXCM,DXCM,Health Care,pre,2021Q4,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:uber_2023_Q3:0122,sp493,UBER,UBER,Industrials,post,2023Q3,SPECIFIC,"ML (bare, upper case) [added]","ML (bare, upper case) [added]",out,"post|sp493|SPECIFIC|ML (bare, upper case) [added]",6,2,3.0,False
+sp493:mgm_2021_Q4:0057,sp493,MGM,MGM,Consumer Discretionary,pre,2021Q4,SPECIFIC,advanced analytics,advanced analytics | analytics,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:fdx_FY23_Q3:0135,sp493,FDX,FDX,Industrials,post,2023Q1,SPECIFIC,anomaly detection [added],anomaly detection [added] | predictive (other uses) [added],out,post|sp493|SPECIFIC|anomaly detection [added],3,3,1.0,False
+sp493:adbe_FY21_Q4:0184,sp493,ADBE,ADBE,Information Technology,pre,2021Q4,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:ba_2021_Q4:0550,sp493,BA,BA,Industrials,pre,2021Q4,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:ctsh_2022_Q1:0019,sp493,CTSH,CTSH,Information Technology,pre,2022Q1,SPECIFIC,intelligent automation/assistant/agent/search/ops,intelligent automation/assistant/agent/search/ops | automation/automate(d) | intelligent (other uses) [added],auto,pre|sp493|SPECIFIC|intelligent automation/assistant/agent/search/ops,5,5,1.0,False
+sp493:spgi_2022_Q1:0420,sp493,SPGI,SPGI,Financials,pre,2022Q1,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added] | automation/automate(d),auto,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:anet_2022_Q2:0055,sp493,ANET,ANET,Information Technology,pre,2022Q2,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+sp493:hca_2022_Q4:0241,sp493,HCA,HCA,Health Care,post,2022Q4,BROAD,big data,big data,out,post|sp493|BROAD|big data,9,5,1.8,False
+sp493:spgi_2021_Q4:0436,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+mag7:tesla_2023_Q2:0223,mag7,tesla,TSLA,Consumer Discretionary,post,2023Q2,BROAD,bot(s),bot(s),auto,post|mag7|BROAD|bot(s),8,1,8.0,False
+sp493:akam_2022_Q1:0548,sp493,AKAM,AKAM,Information Technology,pre,2022Q1,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:nsc_2021_Q4:0411,sp493,NSC,NSC,Industrials,pre,2021Q4,SPECIFIC,predictive analytics,predictive analytics | analytics | automation/automate(d),auto,pre|sp493|SPECIFIC|predictive analytics,8,8,1.0,False
+sp493:crm_FY24_Q4:0339,sp493,CRM,CRM,Information Technology,post,2023Q4,SPECIFIC,conversational interface/commerce/platform,conversational interface/commerce/platform,out,post|sp493|SPECIFIC|conversational interface/commerce/platform,4,3,1.3333333333333333,False
+sp493:intu_FY23_Q1:0310,sp493,INTU,INTU,Information Technology,pre,2022Q3,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:anet_2021_Q4:0067,sp493,ANET,ANET,Information Technology,pre,2021Q4,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:spgi_2021_Q4:0676,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:wmt_FY25_Q3:0086,sp493,WMT,WMT,Consumer Staples,post,2024Q3,SPECIFIC,conversational interface/commerce/platform,conversational interface/commerce/platform,out,post|sp493|SPECIFIC|conversational interface/commerce/platform,4,3,1.3333333333333333,False
+sp493:wm_2022_Q1:0553,sp493,WM,WM,Industrials,pre,2022Q1,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+mag7:microsoft_FY22_Q3:0286,mag7,microsoft,MSFT,Information Technology,pre,2022Q1,BROAD,analytics,analytics,out,pre|mag7|BROAD|analytics,14,3,4.666666666666667,False
+mag7:alphabet_2021_Q4:0361,mag7,alphabet,GOOGL,Communication Services,pre,2021Q4,SPECIFIC,conversational interface/commerce/platform,conversational interface/commerce/platform,out,pre|mag7|SPECIFIC|conversational interface/commerce/platform,1,1,1.0,True
+sp493:ups_2022_Q1:0051,sp493,UPS,UPS,Industrials,pre,2022Q1,SPECIFIC,advanced analytics,advanced analytics | analytics,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:adbe_FY24_Q4:0188,sp493,ADBE,ADBE,Information Technology,post,2024Q4,BROAD,personalize/personalization,personalize/personalization,out,post|sp493|BROAD|personalize/personalization,255,4,63.75,False
+sp493:cof_2022_Q3:0209,sp493,COF,COF,Financials,pre,2022Q3,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:now_2023_Q4:0097,sp493,NOW,NOW,Information Technology,post,2023Q4,SPECIFIC,intelligent automation/assistant/agent/search/ops,intelligent automation/assistant/agent/search/ops | automation/automate(d) | intelligent (other uses) [added],auto,post|sp493|SPECIFIC|intelligent automation/assistant/agent/search/ops,2,2,1.0,False
+sp493:ups_2022_Q3:0058,sp493,UPS,UPS,Industrials,pre,2022Q3,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:ffiv_FY22_Q1:0066,sp493,FFIV,FFIV,Information Technology,pre,2021Q4,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:mdt_FY23_Q1:0472,sp493,MDT,MDT,Health Care,pre,2022Q2,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:anet_2024_Q4:0060,sp493,ANET,ANET,Information Technology,post,2024Q4,BROAD,data-driven,data-driven,out,post|sp493|BROAD|data-driven,59,5,11.8,False
+sp493:hca_2022_Q1:0434,sp493,HCA,HCA,Health Care,pre,2022Q1,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:a_FY22_Q1:0057,sp493,A,A,Health Care,pre,2021Q4,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:syy_FY22_Q4:0385,sp493,SYY,SYY,Consumer Staples,pre,2022Q2,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:isrg_2022_Q3:0310,sp493,ISRG,ISRG,Health Care,pre,2022Q3,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:pgr_2023_Q2:0164,sp493,PGR,PGR,Financials,post,2023Q2,SPECIFIC,predictive model(s/ing),predictive model(s/ing),out,post|sp493|SPECIFIC|predictive model(s/ing),5,3,1.6666666666666667,False
+mag7:alphabet_2025_Q4:0443,mag7,alphabet,GOOGL,Communication Services,post,2025Q4,SPECIFIC,"ML (bare, upper case) [added]","ML (bare, upper case) [added]",infra,"post|mag7|SPECIFIC|ML (bare, upper case) [added]",2,1,2.0,False
+mag7:tesla_2025_Q1:0384,mag7,tesla,TSLA,Consumer Discretionary,post,2025Q1,SPECIFIC,advanced analytics,advanced analytics | analytics,out,post|mag7|SPECIFIC|advanced analytics,1,1,1.0,False
+sp493:csco_FY22_Q2:0512,sp493,CSCO,CSCO,Information Technology,pre,2021Q4,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:crm_FY23_Q1:0077,sp493,CRM,CRM,Information Technology,pre,2022Q1,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:orcl_FY25_Q1:0273,sp493,ORCL,ORCL,Information Technology,post,2024Q3,BROAD,automation/automate(d),automation/automate(d),auto,post|sp493|BROAD|automation/automate(d),763,4,190.75,False
+sp493:well_2022_Q1:0210,sp493,WELL,WELL,Real Estate,pre,2022Q1,SPECIFIC,predictive analytics,predictive analytics | analytics,out,pre|sp493|SPECIFIC|predictive analytics,8,8,1.0,False
+sp493:fitb_2021_Q4:0046,sp493,FITB,FITB,Financials,pre,2021Q4,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:jpm_2021_Q4:0781,sp493,JPM,JPM,Financials,pre,2021Q4,BROAD,big data,big data,out,pre|sp493|BROAD|big data,4,4,1.0,False
+sp493:ibm_2021_Q4:0507,sp493,IBM,IBM,Information Technology,pre,2021Q4,SPECIFIC,digital labor/worker [added],digital labor/worker [added] | bot(s),out,pre|sp493|SPECIFIC|digital labor/worker [added],1,1,1.0,False
+sp493:pgr_2024_Q4:0304,sp493,PGR,PGR,Financials,post,2024Q4,SPECIFIC,machine vision,machine vision,out,post|sp493|SPECIFIC|machine vision,6,2,3.0,False
+sp493:pgr_2021_Q4:0556,sp493,PGR,PGR,Financials,pre,2021Q4,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:spgi_2021_Q4:0162,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,robotic process automation / RPA,cognitive (non-clinical) [narrowed] | robotic process automation / RPA | automation/automate(d),auto,pre|sp493|SPECIFIC|robotic process automation / RPA,5,5,1.0,False
+sp493:ddog_2022_Q1:0056,sp493,DDOG,DDOG,Information Technology,pre,2022Q1,SPECIFIC,anomaly detection [added],anomaly detection [added],out,pre|sp493|SPECIFIC|anomaly detection [added],2,2,1.0,False
+sp493:adbe_FY21_Q4:0272,sp493,ADBE,ADBE,Information Technology,pre,2021Q4,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:dg_FY21_Q4:0174,sp493,DG,DG,Consumer Staples,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:msci_2023_Q2:0115,sp493,MSCI,MSCI,Financials,post,2023Q2,BROAD,analytics,analytics,out,post|sp493|BROAD|analytics,311,4,77.75,False
+mag7:nvidia_FY23_Q1:0198,mag7,nvidia,NVDA,Information Technology,pre,2022Q1,SPECIFIC,recommender system/engine [added],recommender system/engine [added],out,pre|mag7|SPECIFIC|recommender system/engine [added],5,5,1.0,True
+sp493:ddog_2022_Q3:0070,sp493,DDOG,DDOG,Information Technology,pre,2022Q3,BROAD,intelligent (other uses) [added],automation/automate(d) | intelligent (other uses) [added],auto,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:lmt_2022_Q3:0345,sp493,LMT,LMT,Industrials,pre,2022Q3,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:spgi_2021_Q4:0438,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:ddog_2022_Q2:0073,sp493,DDOG,DDOG,Information Technology,pre,2022Q2,BROAD,digital transformation,digital transformation,infra,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:ci_2022_Q1:0358,sp493,CI,CI,Health Care,pre,2022Q1,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:ibm_2021_Q4:0421,sp493,IBM,IBM,Information Technology,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:abnb_2022_Q2:0055,sp493,ABNB,ABNB,Consumer Discretionary,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:payx_FY22_Q2:0035,sp493,PAYX,PAYX,Industrials,pre,2021Q4,SPECIFIC,predictive analytics,predictive analytics,out,pre|sp493|SPECIFIC|predictive analytics,8,8,1.0,False
+sp493:adsk_FY23_Q2:0113,sp493,ADSK,ADSK,Information Technology,pre,2022Q2,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+mag7:meta_2022_Q3:0019,mag7,meta,META,Communication Services,pre,2022Q3,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,False
+mag7:nvidia_FY25_Q2:0254,mag7,nvidia,NVDA,Information Technology,post,2024Q2,SPECIFIC,data science / data scientist,data science / data scientist,out,post|mag7|SPECIFIC|data science / data scientist,3,1,3.0,False
+sp493:ddog_2022_Q3:0038,sp493,DDOG,DDOG,Information Technology,pre,2022Q3,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+sp493:now_2023_Q3:0194,sp493,NOW,NOW,Information Technology,post,2023Q3,BROAD,digital transformation,digital transformation,out,post|sp493|BROAD|digital transformation,137,4,34.25,False
+mag7:microsoft_FY22_Q4:0038,mag7,microsoft,MSFT,Information Technology,pre,2022Q2,BROAD,intelligent (other uses) [added],analytics | intelligent (other uses) [added],out,pre|mag7|BROAD|intelligent (other uses) [added],4,4,1.0,False
+sp493:spgi_2021_Q4:0430,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:tgt_FY21_Q4:0053,sp493,TGT,TGT,Consumer Staples,pre,2021Q4,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+mag7:nvidia_FY26_Q3:0247,mag7,nvidia,NVDA,Information Technology,post,2025Q3,SPECIFIC,recommender system/engine [added],recommender system/engine [added],out,post|mag7|SPECIFIC|recommender system/engine [added],14,1,14.0,False
+sp493:akam_2022_Q2:0219,sp493,AKAM,AKAM,Information Technology,pre,2022Q2,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:spgi_2021_Q4:0728,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,data science / data scientist,data science / data scientist | named pre-2022 AI brand: Einstein/Watson/Kensho [added] | analytics,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:nflx_2022_Q3:0079,sp493,NFLX,NFLX,Communication Services,pre,2022Q3,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+mag7:nvidia_FY23_Q3:0120,mag7,nvidia,NVDA,Information Technology,pre,2022Q3,NO_TERM,(none),,infra,pre|mag7|NO_TERM,7604,10,760.4,True
+sp493:csco_FY22_Q3:0063,sp493,CSCO,CSCO,Information Technology,pre,2022Q1,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:sna_2022_Q2:0070,sp493,SNA,SNA,Industrials,pre,2022Q2,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:adsk_FY22_Q4:0241,sp493,ADSK,ADSK,Information Technology,pre,2021Q4,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:bmy_2022_Q2:0063,sp493,BMY,BMY,Health Care,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:gild_2021_Q4:0446,sp493,GILD,GILD,Health Care,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:adbe_FY21_Q4:0284,sp493,ADBE,ADBE,Information Technology,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:ctsh_2021_Q4:0048,sp493,CTSH,CTSH,Information Technology,pre,2021Q4,SPECIFIC,intelligent automation/assistant/agent/search/ops,intelligent automation/assistant/agent/search/ops | automation/automate(d) | digital transformation | intelligent (other uses) [added],auto,pre|sp493|SPECIFIC|intelligent automation/assistant/agent/search/ops,5,5,1.0,False
+sp493:msci_2024_Q3:0390,sp493,MSCI,MSCI,Financials,post,2024Q3,BROAD,analytics,analytics,out,post|sp493|BROAD|analytics,311,4,77.75,False
+sp493:crm_FY24_Q4:0680,sp493,CRM,CRM,Information Technology,post,2023Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,post|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],91,2,45.5,False
+sp493:anet_2021_Q4:0052,sp493,ANET,ANET,Information Technology,pre,2021Q4,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+sp493:crm_FY23_Q1:0326,sp493,CRM,CRM,Information Technology,pre,2022Q1,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:ibm_2022_Q1:0146,sp493,IBM,IBM,Information Technology,pre,2022Q1,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added],out,pre|sp493|SPECIFIC|AIOps / MLOps [added],7,7,1.0,False
+sp493:spgi_2021_Q4:0440,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:payx_FY23_Q1:0790,sp493,PAYX,PAYX,Industrials,pre,2022Q3,SPECIFIC,speech/voice/image/facial/pattern recognition,speech/voice/image/facial/pattern recognition,out,pre|sp493|SPECIFIC|speech/voice/image/facial/pattern recognition,2,2,1.0,False
+sp493:isrg_2023_Q2:0201,sp493,ISRG,ISRG,Health Care,post,2023Q2,BROAD,big data,big data,out,post|sp493|BROAD|big data,9,5,1.8,False
+sp493:payx_FY23_Q1:0048,sp493,PAYX,PAYX,Industrials,pre,2022Q3,SPECIFIC,speech/voice/image/facial/pattern recognition,speech/voice/image/facial/pattern recognition,out,pre|sp493|SPECIFIC|speech/voice/image/facial/pattern recognition,2,2,1.0,False
+sp493:cinf_2024_Q2:0146,sp493,CINF,CINF,Financials,post,2024Q2,SPECIFIC,predictive analytics,predictive analytics | analytics,out,post|sp493|SPECIFIC|predictive analytics,4,3,1.3333333333333333,False
+sp493:fdx_FY23_Q2:0116,sp493,FDX,FDX,Industrials,post,2022Q4,SPECIFIC,anomaly detection [added],anomaly detection [added],out,post|sp493|SPECIFIC|anomaly detection [added],3,3,1.0,False
+sp493:ffiv_FY22_Q1:0275,sp493,FFIV,FFIV,Information Technology,pre,2021Q4,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+mag7:microsoft_FY23_Q1:0087,mag7,microsoft,MSFT,Information Technology,pre,2022Q3,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|mag7|BROAD|intelligent (other uses) [added],4,4,1.0,False
+mag7:microsoft_FY22_Q2:0230,mag7,microsoft,MSFT,Information Technology,pre,2021Q4,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,False
+sp493:omc_2021_Q4:0033,sp493,OMC,OMC,Communication Services,pre,2021Q4,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:wmt_FY25_Q4:0590,sp493,WMT,WMT,Consumer Staples,post,2024Q4,BROAD,automation/automate(d),automation/automate(d),auto,post|sp493|BROAD|automation/automate(d),763,4,190.75,False
+sp493:ibm_2021_Q4:0344,sp493,IBM,IBM,Information Technology,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+mag7:microsoft_FY22_Q2:0039,mag7,microsoft,MSFT,Information Technology,pre,2021Q4,BROAD,big data,analytics | big data,out,pre|mag7|BROAD|big data,2,2,1.0,False
+sp493:anet_2022_Q3:0066,sp493,ANET,ANET,Information Technology,pre,2022Q3,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+mag7:meta_2025_Q2:0421,mag7,meta,META,Communication Services,post,2025Q2,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,post|mag7|SPECIFIC|cognitive (non-clinical) [narrowed],2,1,2.0,False
+sp493:now_2023_Q3:0120,sp493,NOW,NOW,Information Technology,post,2023Q3,BROAD,intelligent (other uses) [added],digital transformation | intelligent (other uses) [added],out,post|sp493|BROAD|intelligent (other uses) [added],59,4,14.75,False
+sp493:fdx_FY22_Q3:0065,sp493,FDX,FDX,Industrials,pre,2022Q1,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+mag7:tesla_2022_Q3:0392,mag7,tesla,TSLA,Consumer Discretionary,pre,2022Q3,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,True
+sp493:nke_FY22_Q3:0306,sp493,NKE,NKE,Consumer Discretionary,pre,2022Q1,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+mag7:apple_FY22_Q2:0137,mag7,apple,AAPL,Information Technology,pre,2022Q1,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,True
+sp493:lmt_2024_Q3:0136,sp493,LMT,LMT,Industrials,post,2024Q3,BROAD,digital transformation,digital transformation,out,post|sp493|BROAD|digital transformation,137,4,34.25,False
+mag7:tesla_2021_Q4:0196,mag7,tesla,TSLA,Consumer Discretionary,pre,2021Q4,BROAD,bot(s),bot(s),out,pre|mag7|BROAD|bot(s),4,4,1.0,True
+sp493:tdg_FY22_Q1:0074,sp493,TDG,TDG,Industrials,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:spgi_2022_Q3:0354,sp493,SPGI,SPGI,Financials,pre,2022Q3,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+mag7:microsoft_FY23_Q1:0036,mag7,microsoft,MSFT,Information Technology,pre,2022Q3,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|mag7|BROAD|intelligent (other uses) [added],4,4,1.0,False
+sp493:cvs_2021_Q4:0087,sp493,CVS,CVS,Health Care,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:sjm_FY22_Q3:0126,sp493,SJM,SJM,Consumer Staples,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:orcl_FY22_Q2:0287,sp493,ORCL,ORCL,Information Technology,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:now_2023_Q4:0262,sp493,NOW,NOW,Information Technology,post,2023Q4,SPECIFIC,natural language (not NLP) [added],natural language (not NLP) [added],out,post|sp493|SPECIFIC|natural language (not NLP) [added],5,3,1.6666666666666667,False
+sp493:adbe_FY21_Q4:0088,sp493,ADBE,ADBE,Information Technology,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:msci_2022_Q1:0281,sp493,MSCI,MSCI,Financials,pre,2022Q1,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:dg_FY23_Q1:0220,sp493,DG,DG,Consumer Staples,post,2023Q1,SPECIFIC,data science / data scientist,data science / data scientist,out,post|sp493|SPECIFIC|data science / data scientist,15,2,7.5,False
+sp493:otis_2022_Q4:0352,sp493,OTIS,OTIS,Industrials,post,2022Q4,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,post|sp493|BROAD|predictive (other uses) [added],23,5,4.6,False
+sp493:orcl_FY22_Q2:0158,sp493,ORCL,ORCL,Information Technology,pre,2021Q4,SPECIFIC,virtual/digital/voice assistant,virtual/digital/voice assistant,out,pre|sp493|SPECIFIC|virtual/digital/voice assistant,3,3,1.0,False
+sp493:ctsh_2022_Q2:0035,sp493,CTSH,CTSH,Information Technology,pre,2022Q2,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+mag7:nvidia_FY23_Q3:0280,mag7,nvidia,NVDA,Information Technology,pre,2022Q3,SPECIFIC,recommender system/engine [added],recommender system/engine [added],out,pre|mag7|SPECIFIC|recommender system/engine [added],5,5,1.0,True
+sp493:msci_2022_Q3:0492,sp493,MSCI,MSCI,Financials,pre,2022Q3,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:cnc_2022_Q3:0284,sp493,CNC,CNC,Health Care,pre,2022Q3,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:orcl_FY24_Q3:0121,sp493,ORCL,ORCL,Information Technology,post,2024Q1,SPECIFIC,virtual/digital/voice assistant,virtual/digital/voice assistant | automation/automate(d),auto,post|sp493|SPECIFIC|virtual/digital/voice assistant,8,2,4.0,False
+sp493:anet_2022_Q2:0078,sp493,ANET,ANET,Information Technology,pre,2022Q2,BROAD,predictive (other uses) [added],data-driven | predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:ibm_2022_Q1:0044,sp493,IBM,IBM,Information Technology,pre,2022Q1,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added] | automation/automate(d),auto,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:spgi_2022_Q1:0799,sp493,SPGI,SPGI,Financials,pre,2022Q1,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:fdx_FY24_Q1:0494,sp493,FDX,FDX,Industrials,post,2023Q3,BROAD,data-driven,data-driven,out,post|sp493|BROAD|data-driven,59,5,11.8,False
+mag7:microsoft_FY23_Q2:0060,mag7,microsoft,MSFT,Information Technology,post,2022Q4,SPECIFIC,robotic process automation / RPA,robotic process automation / RPA | automation/automate(d),auto,post|mag7|SPECIFIC|robotic process automation / RPA,1,1,1.0,False
+sp493:unh_2021_Q4:0445,sp493,UNH,UNH,Health Care,pre,2021Q4,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:cof_2024_Q3:0317,sp493,COF,COF,Financials,post,2024Q3,BROAD,data-driven,data-driven,infra,post|sp493|BROAD|data-driven,59,5,11.8,False
+sp493:veev_FY25_Q4:0623,sp493,VEEV,VEEV,Health Care,post,2024Q4,BROAD,bot(s),bot(s),out,post|sp493|BROAD|bot(s),18,5,3.6,False
+sp493:ttwo_FY22_Q3:0112,sp493,TTWO,TTWO,Communication Services,pre,2021Q4,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+mag7:microsoft_FY23_Q2:0065,mag7,microsoft,MSFT,Information Technology,post,2022Q4,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,post|mag7|BROAD|predictive (other uses) [added],1,1,1.0,False
+sp493:ibm_2021_Q4:0156,sp493,IBM,IBM,Information Technology,pre,2021Q4,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added],out,pre|sp493|SPECIFIC|AIOps / MLOps [added],7,7,1.0,False
+mag7:meta_2022_Q1:0085,mag7,meta,META,Communication Services,pre,2022Q1,BROAD,automation/automate(d),automation/automate(d),auto,pre|mag7|BROAD|automation/automate(d),37,3,12.333333333333334,False
+sp493:akam_2021_Q4:0046,sp493,AKAM,AKAM,Information Technology,pre,2021Q4,BROAD,bot(s),automation/automate(d) | bot(s),auto,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:rmd_FY22_Q2:0173,sp493,RMD,RMD,Health Care,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:now_2021_Q4:0454,sp493,NOW,NOW,Information Technology,pre,2021Q4,SPECIFIC,robotic process automation / RPA,robotic process automation / RPA,out,pre|sp493|SPECIFIC|robotic process automation / RPA,5,5,1.0,False
+sp493:crm_FY24_Q3:0430,sp493,CRM,CRM,Information Technology,post,2023Q3,BROAD,automation/automate(d),automation/automate(d),auto,post|sp493|BROAD|automation/automate(d),763,4,190.75,False
+sp493:anet_2022_Q4:0111,sp493,ANET,ANET,Information Technology,post,2022Q4,BROAD,big data,big data,out,post|sp493|BROAD|big data,9,5,1.8,False
+sp493:zts_2022_Q2:0419,sp493,ZTS,ZTS,Health Care,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:spgi_2024_Q4:0159,sp493,SPGI,SPGI,Financials,post,2024Q4,BROAD,analytics,analytics,out,post|sp493|BROAD|analytics,311,4,77.75,False
+sp493:crm_FY24_Q4:0284,sp493,CRM,CRM,Information Technology,post,2023Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,post|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],91,2,45.5,False
+sp493:crm_FY24_Q4:0408,sp493,CRM,CRM,Information Technology,post,2023Q4,SPECIFIC,conversational interface/commerce/platform,conversational interface/commerce/platform,out,post|sp493|SPECIFIC|conversational interface/commerce/platform,4,3,1.3333333333333333,False
+sp493:ibm_2021_Q4:0346,sp493,IBM,IBM,Information Technology,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:ctsh_2021_Q4:0017,sp493,CTSH,CTSH,Information Technology,pre,2021Q4,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+mag7:nvidia_FY23_Q1:0325,mag7,nvidia,NVDA,Information Technology,pre,2022Q1,SPECIFIC,natural language (not NLP) [added],natural language (not NLP) [added],out,pre|mag7|SPECIFIC|natural language (not NLP) [added],2,2,1.0,True
+sp493:mrna_2022_Q2:0046,sp493,MRNA,MRNA,Health Care,pre,2022Q2,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:crm_FY25_Q4:0605,sp493,CRM,CRM,Information Technology,post,2024Q4,SPECIFIC,digital labor/worker [added],digital labor/worker [added],out,post|sp493|SPECIFIC|digital labor/worker [added],25,2,12.5,False
+sp493:ibm_2022_Q1:0065,sp493,IBM,IBM,Information Technology,pre,2022Q1,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added] | automation/automate(d),auto,pre|sp493|SPECIFIC|AIOps / MLOps [added],7,7,1.0,False
+mag7:meta_2021_Q4:0057,mag7,meta,META,Communication Services,pre,2021Q4,BROAD,personalize/personalization,personalize/personalization,out,pre|mag7|BROAD|personalize/personalization,19,3,6.333333333333333,False
+sp493:wm_2022_Q3:0092,sp493,WM,WM,Industrials,pre,2022Q3,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+mag7:microsoft_FY22_Q3:0034,mag7,microsoft,MSFT,Information Technology,pre,2022Q1,BROAD,automation/automate(d),automation/automate(d),auto,pre|mag7|BROAD|automation/automate(d),37,3,12.333333333333334,False
+sp493:ibm_2021_Q4:0369,sp493,IBM,IBM,Information Technology,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:now_2021_Q4:0466,sp493,NOW,NOW,Information Technology,pre,2021Q4,SPECIFIC,robotic process automation / RPA,robotic process automation / RPA,out,pre|sp493|SPECIFIC|robotic process automation / RPA,5,5,1.0,False
+sp493:spgi_2021_Q4:0433,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:mrvl_FY22_Q4:0430,sp493,MRVL,MRVL,Information Technology,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:nke_FY22_Q4:0158,sp493,NKE,NKE,Consumer Discretionary,pre,2022Q2,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:akam_2022_Q2:0481,sp493,AKAM,AKAM,Information Technology,pre,2022Q2,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+mag7:nvidia_FY23_Q1:0321,mag7,nvidia,NVDA,Information Technology,pre,2022Q1,SPECIFIC,recommender system/engine [added],recommender system/engine [added],out,pre|mag7|SPECIFIC|recommender system/engine [added],5,5,1.0,True
+sp493:uber_2023_Q3:0104,sp493,UBER,UBER,Industrials,post,2023Q3,SPECIFIC,"ML (bare, upper case) [added]","ML (bare, upper case) [added]",out,"post|sp493|SPECIFIC|ML (bare, upper case) [added]",6,2,3.0,False
+sp493:cnc_2023_Q3:0086,sp493,CNC,CNC,Health Care,post,2023Q3,SPECIFIC,predictive model(s/ing),predictive model(s/ing),out,post|sp493|SPECIFIC|predictive model(s/ing),5,3,1.6666666666666667,False
+sp493:pgr_2021_Q4:0228,sp493,PGR,PGR,Financials,pre,2021Q4,SPECIFIC,advanced analytics,advanced analytics | analytics,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:spgi_2021_Q4:0097,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:wmt_FY24_Q4:0085,sp493,WMT,WMT,Consumer Staples,post,2023Q4,BROAD,intelligent (other uses) [added],automation/automate(d) | intelligent (other uses) [added],auto,post|sp493|BROAD|intelligent (other uses) [added],59,4,14.75,False
+sp493:ffiv_FY22_Q3:0246,sp493,FFIV,FFIV,Information Technology,pre,2022Q2,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:ppl_2022_Q2:0061,sp493,PPL,PPL,Utilities,pre,2022Q2,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:ibm_2022_Q3:0131,sp493,IBM,IBM,Information Technology,pre,2022Q3,SPECIFIC,advanced analytics,advanced analytics | analytics,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:wdc_FY22_Q4:0076,sp493,WDC,WDC,Information Technology,pre,2022Q2,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+mag7:microsoft_FY23_Q1:0053,mag7,microsoft,MSFT,Information Technology,pre,2022Q3,BROAD,analytics,analytics,out,pre|mag7|BROAD|analytics,14,3,4.666666666666667,False
+sp493:ibm_2024_Q1:0185,sp493,IBM,IBM,Information Technology,post,2024Q1,SPECIFIC,anomaly detection [added],anomaly detection [added],out,post|sp493|SPECIFIC|anomaly detection [added],3,3,1.0,False
+sp493:cnc_2022_Q1:0094,sp493,CNC,CNC,Health Care,pre,2022Q1,BROAD,big data,big data,out,pre|sp493|BROAD|big data,4,4,1.0,False
+sp493:wm_2022_Q1:0525,sp493,WM,WM,Industrials,pre,2022Q1,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:ibm_2022_Q1:0064,sp493,IBM,IBM,Information Technology,pre,2022Q1,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added],out,pre|sp493|SPECIFIC|AIOps / MLOps [added],7,7,1.0,False
+sp493:ctsh_2022_Q1:0291,sp493,CTSH,CTSH,Information Technology,pre,2022Q1,SPECIFIC,intelligent automation/assistant/agent/search/ops,intelligent automation/assistant/agent/search/ops | automation/automate(d) | intelligent (other uses) [added],auto,pre|sp493|SPECIFIC|intelligent automation/assistant/agent/search/ops,5,5,1.0,False
+sp493:mgm_2021_Q4:0049,sp493,MGM,MGM,Consumer Discretionary,pre,2021Q4,SPECIFIC,advanced analytics,advanced analytics | analytics,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+mag7:meta_2026_Q1:0403,mag7,meta,META,Communication Services,post,2026Q1,BROAD,personalize/personalization,personalize/personalization,out,post|mag7|BROAD|personalize/personalization,36,1,36.0,False
+sp493:ups_2024_Q3:0293,sp493,UPS,UPS,Industrials,post,2024Q3,BROAD,automation/automate(d),automation/automate(d),auto,post|sp493|BROAD|automation/automate(d),763,4,190.75,False
+sp493:now_2023_Q2:0094,sp493,NOW,NOW,Information Technology,post,2023Q2,SPECIFIC,intelligent automation/assistant/agent/search/ops,intelligent automation/assistant/agent/search/ops | automation/automate(d) | intelligent (other uses) [added],auto,post|sp493|SPECIFIC|intelligent automation/assistant/agent/search/ops,2,2,1.0,False
+sp493:gild_2024_Q2:0374,sp493,GILD,GILD,Health Care,post,2024Q2,BROAD,data-driven,data-driven,out,post|sp493|BROAD|data-driven,59,5,11.8,False
+sp493:mtb_2022_Q2:0220,sp493,MTB,MTB,Financials,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+mag7:nvidia_FY23_Q1:0320,mag7,nvidia,NVDA,Information Technology,pre,2022Q1,SPECIFIC,recommender system/engine [added],recommender system/engine [added],out,pre|mag7|SPECIFIC|recommender system/engine [added],5,5,1.0,True
+sp493:now_2024_Q2:0108,sp493,NOW,NOW,Information Technology,post,2024Q2,SPECIFIC,robotic process automation / RPA,robotic process automation / RPA | automation/automate(d),auto,post|sp493|SPECIFIC|robotic process automation / RPA,1,1,1.0,False
+sp493:ctsh_2021_Q4:0050,sp493,CTSH,CTSH,Information Technology,pre,2021Q4,SPECIFIC,intelligent automation/assistant/agent/search/ops,intelligent automation/assistant/agent/search/ops | automation/automate(d) | intelligent (other uses) [added],auto,pre|sp493|SPECIFIC|intelligent automation/assistant/agent/search/ops,5,5,1.0,False
+mag7:microsoft_FY22_Q3:0237,mag7,microsoft,MSFT,Information Technology,pre,2022Q1,BROAD,digital transformation,digital transformation,out,pre|mag7|BROAD|digital transformation,9,4,2.25,False
+sp493:ibm_2023_Q2:0039,sp493,IBM,IBM,Information Technology,post,2023Q2,SPECIFIC,predictive maintenance,predictive maintenance | automation/automate(d),auto,post|sp493|SPECIFIC|predictive maintenance,4,3,1.3333333333333333,False
+sp493:now_2021_Q4:0467,sp493,NOW,NOW,Information Technology,pre,2021Q4,SPECIFIC,robotic process automation / RPA,robotic process automation / RPA,out,pre|sp493|SPECIFIC|robotic process automation / RPA,5,5,1.0,False
+sp493:orcl_FY23_Q1:0119,sp493,ORCL,ORCL,Information Technology,pre,2022Q3,SPECIFIC,virtual/digital/voice assistant,virtual/digital/voice assistant,out,pre|sp493|SPECIFIC|virtual/digital/voice assistant,3,3,1.0,False
+sp493:biib_2021_Q4:0057,sp493,BIIB,BIIB,Health Care,pre,2021Q4,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+sp493:bby_FY21_Q4:0365,sp493,BBY,BBY,Consumer Discretionary,pre,2021Q4,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:cnc_2022_Q1:0089,sp493,CNC,CNC,Health Care,pre,2022Q1,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:crm_FY23_Q2:0028,sp493,CRM,CRM,Information Technology,pre,2022Q2,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+mag7:alphabet_2022_Q4:0228,mag7,alphabet,GOOGL,Communication Services,post,2022Q4,BROAD,digital transformation,digital transformation,out,post|mag7|BROAD|digital transformation,2,2,1.0,False
+sp493:akam_2022_Q1:0051,sp493,AKAM,AKAM,Information Technology,pre,2022Q1,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:adbe_FY21_Q4:0561,sp493,ADBE,ADBE,Information Technology,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:ddog_2022_Q1:0055,sp493,DDOG,DDOG,Information Technology,pre,2022Q1,SPECIFIC,anomaly detection [added],anomaly detection [added] | automation/automate(d),auto,pre|sp493|SPECIFIC|anomaly detection [added],2,2,1.0,False
+sp493:ptc_FY25_Q1:0040,sp493,PTC,PTC,Information Technology,post,2024Q4,BROAD,digital transformation,digital transformation,out,post|sp493|BROAD|digital transformation,137,4,34.25,False
+sp493:wm_2022_Q1:0395,sp493,WM,WM,Industrials,pre,2022Q1,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:mpwr_2021_Q4:0031,sp493,MPWR,MPWR,Information Technology,pre,2021Q4,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:cinf_2024_Q1:0230,sp493,CINF,CINF,Financials,post,2024Q1,SPECIFIC,predictive analytics,predictive analytics | analytics,out,post|sp493|SPECIFIC|predictive analytics,4,3,1.3333333333333333,False
+sp493:wdc_FY22_Q4:0476,sp493,WDC,WDC,Information Technology,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:ibm_2022_Q4:0499,sp493,IBM,IBM,Information Technology,post,2022Q4,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added],out,post|sp493|SPECIFIC|AIOps / MLOps [added],8,2,4.0,False
+sp493:spgi_2021_Q4:0092,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:spgi_2022_Q1:0632,sp493,SPGI,SPGI,Financials,pre,2022Q1,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:ctsh_2022_Q1:0055,sp493,CTSH,CTSH,Information Technology,pre,2022Q1,SPECIFIC,intelligent automation/assistant/agent/search/ops,intelligent automation/assistant/agent/search/ops | automation/automate(d) | intelligent (other uses) [added],auto,pre|sp493|SPECIFIC|intelligent automation/assistant/agent/search/ops,5,5,1.0,False
+sp493:ibm_2022_Q3:0378,sp493,IBM,IBM,Information Technology,pre,2022Q3,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:ffiv_FY22_Q3:0068,sp493,FFIV,FFIV,Information Technology,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:omc_2021_Q4:0067,sp493,OMC,OMC,Communication Services,pre,2021Q4,BROAD,predictive (other uses) [added],data-driven | predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:crm_FY24_Q2:0517,sp493,CRM,CRM,Information Technology,post,2023Q2,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,post|sp493|BROAD|predictive (other uses) [added],23,5,4.6,False
+mag7:microsoft_FY22_Q2:0117,mag7,microsoft,MSFT,Information Technology,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|mag7|BROAD|data-driven,1,1,1.0,False
+mag7:microsoft_FY23_Q1:0074,mag7,microsoft,MSFT,Information Technology,pre,2022Q3,BROAD,personalize/personalization,personalize/personalization,out,pre|mag7|BROAD|personalize/personalization,19,3,6.333333333333333,False
+mag7:meta_2024_Q1:0168,mag7,meta,META,Communication Services,post,2024Q1,SPECIFIC,speech/voice/image/facial/pattern recognition,speech/voice/image/facial/pattern recognition,out,post|mag7|SPECIFIC|speech/voice/image/facial/pattern recognition,3,1,3.0,False
+sp493:well_2022_Q1:0151,sp493,WELL,WELL,Real Estate,pre,2022Q1,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:adbe_FY21_Q4:0549,sp493,ADBE,ADBE,Information Technology,pre,2021Q4,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+mag7:microsoft_FY22_Q3:0066,mag7,microsoft,MSFT,Information Technology,pre,2022Q1,BROAD,digital transformation,digital transformation,out,pre|mag7|BROAD|digital transformation,9,4,2.25,False
+mag7:microsoft_FY23_Q2:0074,mag7,microsoft,MSFT,Information Technology,post,2022Q4,BROAD,analytics,analytics,out,post|mag7|BROAD|analytics,27,1,27.0,False
+sp493:spgi_2021_Q4:0091,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+mag7:microsoft_FY23_Q4:0081,mag7,microsoft,MSFT,Information Technology,post,2023Q2,BROAD,data-driven,data-driven,out,post|mag7|BROAD|data-driven,1,1,1.0,False
+sp493:fdx_FY24_Q1:0032,sp493,FDX,FDX,Industrials,post,2023Q3,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,post|sp493|BROAD|intelligent (other uses) [added],59,4,14.75,False
+sp493:anet_2022_Q1:0036,sp493,ANET,ANET,Information Technology,pre,2022Q1,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+sp493:spgi_2022_Q1:0038,sp493,SPGI,SPGI,Financials,pre,2022Q1,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added] | automation/automate(d),auto,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:ibm_2022_Q1:0338,sp493,IBM,IBM,Information Technology,pre,2022Q1,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:lmt_2021_Q4:0035,sp493,LMT,LMT,Industrials,pre,2021Q4,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+mag7:microsoft_FY23_Q1:0043,mag7,microsoft,MSFT,Information Technology,pre,2022Q3,SPECIFIC,"ML (bare, upper case) [added]","ML (bare, upper case) [added]",out,"pre|mag7|SPECIFIC|ML (bare, upper case) [added]",2,2,1.0,False
+sp493:ppl_2022_Q2:0064,sp493,PPL,PPL,Utilities,pre,2022Q2,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:axp_2022_Q2:0316,sp493,AXP,AXP,Financials,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:ko_2022_Q1:0144,sp493,KO,KO,Consumer Staples,pre,2022Q1,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:spgi_2021_Q4:0442,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:syy_FY22_Q2:0630,sp493,SYY,SYY,Consumer Staples,pre,2021Q4,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:abnb_2024_Q3:0417,sp493,ABNB,ABNB,Consumer Discretionary,post,2024Q3,BROAD,personalize/personalization,personalize/personalization,out,post|sp493|BROAD|personalize/personalization,255,4,63.75,False
+sp493:ge_2022_Q3:0271,sp493,GE,GE,Industrials,pre,2022Q3,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:anet_2023_Q4:0056,sp493,ANET,ANET,Information Technology,post,2023Q4,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,post|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],16,2,8.0,False
+sp493:msci_2021_Q4:0107,sp493,MSCI,MSCI,Financials,pre,2021Q4,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:otis_2022_Q4:0035,sp493,OTIS,OTIS,Industrials,post,2022Q4,SPECIFIC,predictive maintenance,predictive maintenance,out,post|sp493|SPECIFIC|predictive maintenance,4,3,1.3333333333333333,False
+sp493:csco_FY22_Q4:0176,sp493,CSCO,CSCO,Information Technology,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+mag7:tesla_2021_Q4:0224,mag7,tesla,TSLA,Consumer Discretionary,pre,2021Q4,BROAD,bot(s),bot(s),auto,pre|mag7|BROAD|bot(s),4,4,1.0,True
+mag7:alphabet_2024_Q3:0094,mag7,alphabet,GOOGL,Communication Services,post,2024Q3,SPECIFIC,virtual/digital/voice assistant,virtual/digital/voice assistant,out,post|mag7|SPECIFIC|virtual/digital/voice assistant,1,1,1.0,False
+sp493:a_FY22_Q1:0060,sp493,A,A,Health Care,pre,2021Q4,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:hst_2022_Q2:0400,sp493,HST,HST,Real Estate,pre,2022Q2,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:omc_2022_Q2:0097,sp493,OMC,OMC,Communication Services,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:crm_FY25_Q2:0493,sp493,CRM,CRM,Information Technology,post,2024Q2,BROAD,analytics,analytics | automation/automate(d),auto,post|sp493|BROAD|analytics,311,4,77.75,False
+sp493:wm_2022_Q2:0005,sp493,WM,WM,Industrials,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:gm_2021_Q4:0366,sp493,GM,GM,Consumer Discretionary,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:orcl_FY22_Q3:0414,sp493,ORCL,ORCL,Information Technology,pre,2022Q1,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:now_2024_Q2:0328,sp493,NOW,NOW,Information Technology,post,2024Q2,SPECIFIC,predictive maintenance,predictive maintenance | advanced analytics | analytics,out,post|sp493|SPECIFIC|predictive maintenance,4,3,1.3333333333333333,False
+sp493:qcom_FY22_Q4:0197,sp493,QCOM,QCOM,Information Technology,pre,2022Q3,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:veev_FY25_Q4:0591,sp493,VEEV,VEEV,Health Care,post,2024Q4,BROAD,bot(s),bot(s),out,post|sp493|BROAD|bot(s),18,5,3.6,False
+sp493:spgi_2021_Q4:0161,sp493,SPGI,SPGI,Financials,pre,2021Q4,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:anet_2024_Q4:0069,sp493,ANET,ANET,Information Technology,post,2024Q4,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added] | predictive (other uses) [added],out,post|sp493|SPECIFIC|AIOps / MLOps [added],8,2,4.0,False
+sp493:mpwr_2021_Q4:0290,sp493,MPWR,MPWR,Information Technology,pre,2021Q4,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:nke_FY22_Q4:0106,sp493,NKE,NKE,Consumer Discretionary,pre,2022Q2,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:anet_2022_Q4:0398,sp493,ANET,ANET,Information Technology,post,2022Q4,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,post|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],16,2,8.0,False
+sp493:a_FY22_Q3:0148,sp493,A,A,Health Care,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:jpm_2022_Q3:0044,sp493,JPM,JPM,Financials,pre,2022Q3,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+mag7:microsoft_FY22_Q3:0065,mag7,microsoft,MSFT,Information Technology,pre,2022Q1,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,False
+sp493:cvs_2021_Q4:0090,sp493,CVS,CVS,Health Care,pre,2021Q4,SPECIFIC,advanced analytics,advanced analytics | analytics | personalize/personalization,out,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:payx_FY22_Q3:0274,sp493,PAYX,PAYX,Industrials,pre,2022Q1,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:a_FY22_Q1:0061,sp493,A,A,Health Care,pre,2021Q4,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:ddog_2023_Q2:0059,sp493,DDOG,DDOG,Information Technology,post,2023Q2,SPECIFIC,natural language (not NLP) [added],natural language (not NLP) [added],out,post|sp493|SPECIFIC|natural language (not NLP) [added],5,3,1.6666666666666667,False
+sp493:pgr_2022_Q3:0278,sp493,PGR,PGR,Financials,pre,2022Q3,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:anet_2022_Q2:0060,sp493,ANET,ANET,Information Technology,pre,2022Q2,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+sp493:ci_2022_Q3:0070,sp493,CI,CI,Health Care,pre,2022Q3,SPECIFIC,predictive analytics,predictive analytics,out,pre|sp493|SPECIFIC|predictive analytics,8,8,1.0,False
+mag7:microsoft_FY25_Q1:0055,mag7,microsoft,MSFT,Information Technology,post,2024Q3,SPECIFIC,natural language (not NLP) [added],natural language (not NLP) [added],out,post|mag7|SPECIFIC|natural language (not NLP) [added],6,1,6.0,False
+sp493:uber_2022_Q1:0095,sp493,UBER,UBER,Industrials,pre,2022Q1,SPECIFIC,"ML (bare, upper case) [added]","ML (bare, upper case) [added]",out,"pre|sp493|SPECIFIC|ML (bare, upper case) [added]",1,1,1.0,False
+sp493:cop_2022_Q1:0079,sp493,COP,COP,Energy,pre,2022Q1,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:crm_FY23_Q3:0170,sp493,CRM,CRM,Information Technology,pre,2022Q3,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:crm_FY23_Q2:0121,sp493,CRM,CRM,Information Technology,pre,2022Q2,SPECIFIC,virtual/digital/voice assistant,virtual/digital/voice assistant,out,pre|sp493|SPECIFIC|virtual/digital/voice assistant,3,3,1.0,False
+sp493:akam_2022_Q2:0032,sp493,AKAM,AKAM,Information Technology,pre,2022Q2,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:jpm_2021_Q4:0386,sp493,JPM,JPM,Financials,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+mag7:nvidia_FY23_Q3:0153,mag7,nvidia,NVDA,Information Technology,pre,2022Q3,SPECIFIC,recommender system/engine [added],recommender system/engine [added],out,pre|mag7|SPECIFIC|recommender system/engine [added],5,5,1.0,True
+sp493:isrg_2022_Q1:0264,sp493,ISRG,ISRG,Health Care,pre,2022Q1,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:spgi_2022_Q2:0050,sp493,SPGI,SPGI,Financials,pre,2022Q2,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:ffiv_FY22_Q3:0034,sp493,FFIV,FFIV,Information Technology,pre,2022Q2,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+mag7:tesla_2021_Q4:0222,mag7,tesla,TSLA,Consumer Discretionary,pre,2021Q4,BROAD,bot(s),bot(s),out,pre|mag7|BROAD|bot(s),4,4,1.0,True
+sp493:xyz_2022_Q2:0283,sp493,XYZ,XYZ,Financials,pre,2022Q2,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:payx_FY22_Q2:0034,sp493,PAYX,PAYX,Industrials,pre,2021Q4,SPECIFIC,predictive analytics,predictive analytics | analytics,out,pre|sp493|SPECIFIC|predictive analytics,8,8,1.0,False
+sp493:cinf_2023_Q4:0281,sp493,CINF,CINF,Financials,post,2023Q4,SPECIFIC,predictive model(s/ing),predictive model(s/ing),out,post|sp493|SPECIFIC|predictive model(s/ing),5,3,1.6666666666666667,False
+sp493:el_FY22_Q4:0034,sp493,EL,EL,Consumer Staples,pre,2022Q2,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:now_2021_Q4:0222,sp493,NOW,NOW,Information Technology,pre,2021Q4,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+mag7:microsoft_FY23_Q2:0061,mag7,microsoft,MSFT,Information Technology,post,2022Q4,BROAD,automation/automate(d),automation/automate(d),auto,post|mag7|BROAD|automation/automate(d),57,1,57.0,False
+sp493:msci_2024_Q2:0041,sp493,MSCI,MSCI,Financials,post,2024Q2,BROAD,personalize/personalization,personalize/personalization,out,post|sp493|BROAD|personalize/personalization,255,4,63.75,False
+sp493:pgr_2021_Q4:0223,sp493,PGR,PGR,Financials,pre,2021Q4,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:slb_2022_Q1:0160,sp493,SLB,SLB,Energy,pre,2022Q1,NO_TERM,(none),,infra,pre|sp493|NO_TERM,183724,40,4593.1,False
+mag7:microsoft_FY22_Q2:0084,mag7,microsoft,MSFT,Information Technology,pre,2021Q4,BROAD,bot(s),bot(s),out,pre|mag7|BROAD|bot(s),4,4,1.0,False
+sp493:biib_2022_Q1:0478,sp493,BIIB,BIIB,Health Care,pre,2022Q1,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+sp493:syf_2022_Q3:0065,sp493,SYF,SYF,Financials,pre,2022Q3,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:now_2022_Q2:0508,sp493,NOW,NOW,Information Technology,pre,2022Q2,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:veev_FY25_Q4:0219,sp493,VEEV,VEEV,Health Care,post,2024Q4,BROAD,bot(s),bot(s),out,post|sp493|BROAD|bot(s),18,5,3.6,False
+sp493:nee_2021_Q4:0251,sp493,NEE,NEE,Utilities,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:crm_FY22_Q4:0241,sp493,CRM,CRM,Information Technology,pre,2021Q4,SPECIFIC,predictive analytics,predictive analytics | named pre-2022 AI brand: Einstein/Watson/Kensho [added] | analytics,out,pre|sp493|SPECIFIC|predictive analytics,8,8,1.0,False
+sp493:phm_2021_Q4:0251,sp493,PHM,PHM,Consumer Discretionary,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:lulu_FY22_Q2:0181,sp493,LULU,LULU,Consumer Discretionary,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:ibm_2022_Q2:0136,sp493,IBM,IBM,Information Technology,pre,2022Q2,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added] | named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|AIOps / MLOps [added],7,7,1.0,False
+sp493:bby_FY25_Q3:0319,sp493,BBY,BBY,Consumer Discretionary,post,2024Q3,SPECIFIC,virtual/digital/voice assistant,virtual/digital/voice assistant,out,post|sp493|SPECIFIC|virtual/digital/voice assistant,8,2,4.0,False
+sp493:unh_2022_Q1:0070,sp493,UNH,UNH,Health Care,pre,2022Q1,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:jpm_2022_Q1:0222,sp493,JPM,JPM,Financials,pre,2022Q1,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:pld_2022_Q3:0097,sp493,PLD,PLD,Real Estate,pre,2022Q3,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:nke_FY22_Q2:0140,sp493,NKE,NKE,Consumer Discretionary,pre,2021Q4,SPECIFIC,advanced analytics,advanced analytics | analytics | automation/automate(d),auto,pre|sp493|SPECIFIC|advanced analytics,10,10,1.0,False
+sp493:etn_2022_Q2:0544,sp493,ETN,ETN,Industrials,pre,2022Q2,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|sp493|BROAD|intelligent (other uses) [added],26,15,1.7333333333333334,False
+sp493:anet_2022_Q3:0615,sp493,ANET,ANET,Information Technology,pre,2022Q3,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+mag7:alphabet_2021_Q4:0120,mag7,alphabet,GOOGL,Communication Services,pre,2021Q4,SPECIFIC,"ML (bare, upper case) [added]","ML (bare, upper case) [added]",out,"pre|mag7|SPECIFIC|ML (bare, upper case) [added]",2,2,1.0,True
+mag7:tesla_2022_Q2:0157,mag7,tesla,TSLA,Consumer Discretionary,pre,2022Q2,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,True
+sp493:sna_2021_Q4:0414,sp493,SNA,SNA,Industrials,pre,2021Q4,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+mag7:microsoft_FY22_Q3:0249,mag7,microsoft,MSFT,Information Technology,pre,2022Q1,BROAD,digital transformation,automation/automate(d) | digital transformation,auto,pre|mag7|BROAD|digital transformation,9,4,2.25,False
+sp493:msci_2022_Q2:0063,sp493,MSCI,MSCI,Financials,pre,2022Q2,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:msci_2022_Q2:0361,sp493,MSCI,MSCI,Financials,pre,2022Q2,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:pgr_2022_Q4:0117,sp493,PGR,PGR,Financials,post,2022Q4,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,post|sp493|BROAD|predictive (other uses) [added],23,5,4.6,False
+sp493:hpe_FY22_Q3:0053,sp493,HPE,HPE,Information Technology,pre,2022Q2,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:coin_2022_Q2:0252,sp493,COIN,COIN,Financials,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:well_2022_Q1:0113,sp493,WELL,WELL,Real Estate,pre,2022Q1,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+sp493:ddog_2022_Q4:0277,sp493,DDOG,DDOG,Information Technology,post,2022Q4,BROAD,digital transformation,digital transformation,out,post|sp493|BROAD|digital transformation,137,4,34.25,False
+mag7:meta_2022_Q2:0483,mag7,meta,META,Communication Services,pre,2022Q2,BROAD,big data,big data,out,pre|mag7|BROAD|big data,2,2,1.0,False
+sp493:adbe_FY21_Q4:0115,sp493,ADBE,ADBE,Information Technology,pre,2021Q4,BROAD,predictive (other uses) [added],personalize/personalization | predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:tmus_2023_Q3:0540,sp493,TMUS,TMUS,Communication Services,post,2023Q3,BROAD,data-driven,data-driven,out,post|sp493|BROAD|data-driven,59,5,11.8,False
+sp493:qcom_FY22_Q2:0040,sp493,QCOM,QCOM,Information Technology,pre,2022Q1,BROAD,automation/automate(d),automation/automate(d),auto,pre|sp493|BROAD|automation/automate(d),433,14,30.928571428571427,False
+sp493:ibm_2022_Q3:0127,sp493,IBM,IBM,Information Technology,pre,2022Q3,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added],out,pre|sp493|SPECIFIC|AIOps / MLOps [added],7,7,1.0,False
+sp493:nee_2024_Q4:0044,sp493,NEE,NEE,Utilities,post,2024Q4,SPECIFIC,predictive analytics,predictive analytics | analytics,out,post|sp493|SPECIFIC|predictive analytics,4,3,1.3333333333333333,False
+mag7:nvidia_FY22_Q4:0298,mag7,nvidia,NVDA,Information Technology,pre,2021Q4,SPECIFIC,natural language (not NLP) [added],natural language (not NLP) [added],out,pre|mag7|SPECIFIC|natural language (not NLP) [added],2,2,1.0,True
+sp493:spgi_2022_Q2:0049,sp493,SPGI,SPGI,Financials,pre,2022Q2,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:orcl_FY25_Q1:0439,sp493,ORCL,ORCL,Information Technology,post,2024Q3,SPECIFIC,speech/voice/image/facial/pattern recognition,speech/voice/image/facial/pattern recognition,out,post|sp493|SPECIFIC|speech/voice/image/facial/pattern recognition,1,1,1.0,False
+sp493:bby_FY23_Q4:0046,sp493,BBY,BBY,Consumer Discretionary,post,2022Q4,BROAD,bot(s),bot(s),out,post|sp493|BROAD|bot(s),18,5,3.6,False
+sp493:jkhy_FY22_Q2:0481,sp493,JKHY,JKHY,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+mag7:alphabet_2022_Q2:0073,mag7,alphabet,GOOGL,Communication Services,pre,2022Q2,BROAD,digital transformation,digital transformation,out,pre|mag7|BROAD|digital transformation,9,4,2.25,False
+sp493:lh_2022_Q2:0268,sp493,LH,LH,Health Care,pre,2022Q2,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:spgi_2021_Q4:0095,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added] | automation/automate(d),auto,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+mag7:meta_2021_Q4:0316,mag7,meta,META,Communication Services,pre,2021Q4,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,False
+sp493:cost_FY24_Q1:0234,sp493,COST,COST,Consumer Staples,post,2023Q4,BROAD,personalize/personalization,personalize/personalization,out,post|sp493|BROAD|personalize/personalization,255,4,63.75,False
+sp493:dltr_FY22_Q2:0071,sp493,DLTR,DLTR,Consumer Staples,pre,2022Q2,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:rmd_FY22_Q3:0072,sp493,RMD,RMD,Health Care,pre,2022Q1,BROAD,big data,big data,out,pre|sp493|BROAD|big data,4,4,1.0,False
+mag7:microsoft_FY23_Q2:0058,mag7,microsoft,MSFT,Information Technology,post,2022Q4,BROAD,digital transformation,digital transformation,out,post|mag7|BROAD|digital transformation,2,2,1.0,False
+sp493:pgr_2022_Q4:0271,sp493,PGR,PGR,Financials,post,2022Q4,BROAD,big data,big data,out,post|sp493|BROAD|big data,9,5,1.8,False
+sp493:payx_FY23_Q1:0741,sp493,PAYX,PAYX,Industrials,pre,2022Q3,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+mag7:apple_FY22_Q4:0375,mag7,apple,AAPL,Information Technology,pre,2022Q3,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,True
+mag7:microsoft_FY22_Q2:0045,mag7,microsoft,MSFT,Information Technology,pre,2021Q4,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|mag7|SPECIFIC|cognitive (non-clinical) [narrowed],1,1,1.0,False
+sp493:ibm_2023_Q2:0041,sp493,IBM,IBM,Information Technology,post,2023Q2,SPECIFIC,digital labor/worker [added],digital labor/worker [added] | named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,post|sp493|SPECIFIC|digital labor/worker [added],25,2,12.5,False
+sp493:well_2021_Q4:0043,sp493,WELL,WELL,Real Estate,pre,2021Q4,SPECIFIC,predictive analytics,predictive analytics | analytics,out,pre|sp493|SPECIFIC|predictive analytics,8,8,1.0,False
+sp493:spgi_2021_Q4:0086,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:ibm_2022_Q3:0533,sp493,IBM,IBM,Information Technology,pre,2022Q3,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+mag7:microsoft_FY22_Q4:0061,mag7,microsoft,MSFT,Information Technology,pre,2022Q2,BROAD,intelligent (other uses) [added],intelligent (other uses) [added],out,pre|mag7|BROAD|intelligent (other uses) [added],4,4,1.0,False
+sp493:adm_2022_Q1:0272,sp493,ADM,ADM,Consumer Staples,pre,2022Q1,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:syf_2023_Q2:0047,sp493,SYF,SYF,Financials,post,2023Q2,SPECIFIC,advanced analytics,advanced analytics | analytics,out,post|sp493|SPECIFIC|advanced analytics,7,2,3.5,False
+sp493:anet_2021_Q4:0050,sp493,ANET,ANET,Information Technology,pre,2021Q4,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],out,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False
+sp493:bby_FY24_Q4:0077,sp493,BBY,BBY,Consumer Discretionary,post,2023Q4,SPECIFIC,advanced analytics,advanced analytics | analytics,out,post|sp493|SPECIFIC|advanced analytics,7,2,3.5,False
+sp493:syf_2022_Q2:0139,sp493,SYF,SYF,Financials,pre,2022Q2,BROAD,predictive (other uses) [added],predictive (other uses) [added],out,pre|sp493|BROAD|predictive (other uses) [added],16,15,1.0666666666666667,False
+sp493:hpe_FY22_Q3:0070,sp493,HPE,HPE,Information Technology,pre,2022Q2,SPECIFIC,AIOps / MLOps [added],AIOps / MLOps [added],out,pre|sp493|SPECIFIC|AIOps / MLOps [added],7,7,1.0,False
+sp493:spgi_2021_Q4:0096,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:ppl_2021_Q4:0052,sp493,PPL,PPL,Utilities,pre,2021Q4,BROAD,analytics,analytics,out,pre|sp493|BROAD|analytics,227,14,16.214285714285715,False
+sp493:ffiv_FY22_Q1:0062,sp493,FFIV,FFIV,Information Technology,pre,2021Q4,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:dg_FY22_Q1:0162,sp493,DG,DG,Consumer Staples,pre,2022Q1,BROAD,data-driven,data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:dash_2021_Q4:0136,sp493,DASH,DASH,Consumer Discretionary,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:akam_2022_Q2:0213,sp493,AKAM,AKAM,Information Technology,pre,2022Q2,BROAD,bot(s),bot(s),out,pre|sp493|BROAD|bot(s),14,14,1.0,False
+sp493:spgi_2023_Q2:0539,sp493,SPGI,SPGI,Financials,post,2023Q2,SPECIFIC,data science / data scientist,data science / data scientist,out,post|sp493|SPECIFIC|data science / data scientist,15,2,7.5,False
+sp493:fdx_FY22_Q2:0008,sp493,FDX,FDX,Industrials,pre,2021Q4,NO_TERM,(none),,out,pre|sp493|NO_TERM,183724,40,4593.1,False
+sp493:cost_FY22_Q4:0409,sp493,COST,COST,Consumer Staples,pre,2022Q3,SPECIFIC,data science / data scientist,data science / data scientist,out,pre|sp493|SPECIFIC|data science / data scientist,11,11,1.0,False
+mag7:microsoft_FY25_Q3:0278,mag7,microsoft,MSFT,Information Technology,post,2025Q1,BROAD,big data,big data,infra,post|mag7|BROAD|big data,1,1,1.0,False
+mag7:alphabet_2022_Q3:0215,mag7,alphabet,GOOGL,Communication Services,pre,2022Q3,NO_TERM,(none),,out,pre|mag7|NO_TERM,7604,10,760.4,False
+sp493:anet_2021_Q4:0061,sp493,ANET,ANET,Information Technology,pre,2021Q4,BROAD,data-driven,digital transformation | data-driven,out,pre|sp493|BROAD|data-driven,29,15,1.9333333333333333,False
+sp493:adm_2022_Q1:0267,sp493,ADM,ADM,Consumer Staples,pre,2022Q1,BROAD,personalize/personalization,personalize/personalization,out,pre|sp493|BROAD|personalize/personalization,143,15,9.533333333333333,False
+sp493:crm_FY23_Q2:0123,sp493,CRM,CRM,Information Technology,pre,2022Q2,SPECIFIC,robotic process automation / RPA,robotic process automation / RPA | automation/automate(d) | predictive (other uses) [added],auto,pre|sp493|SPECIFIC|robotic process automation / RPA,5,5,1.0,False
+sp493:spgi_2021_Q4:0441,sp493,SPGI,SPGI,Financials,pre,2021Q4,SPECIFIC,named pre-2022 AI brand: Einstein/Watson/Kensho [added],named pre-2022 AI brand: Einstein/Watson/Kensho [added],out,pre|sp493|SPECIFIC|named pre-2022 AI brand: Einstein/Watson/Kensho [added],28,28,1.0,False
+sp493:lmt_2022_Q2:0414,sp493,LMT,LMT,Industrials,pre,2022Q2,BROAD,digital transformation,digital transformation,out,pre|sp493|BROAD|digital transformation,190,15,12.666666666666666,False
+sp493:anet_2022_Q3:0061,sp493,ANET,ANET,Information Technology,pre,2022Q3,SPECIFIC,cognitive (non-clinical) [narrowed],cognitive (non-clinical) [narrowed],infra,pre|sp493|SPECIFIC|cognitive (non-clinical) [narrowed],10,10,1.0,False

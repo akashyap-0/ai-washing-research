@@ -10,3 +10,6 @@ output/
 derived/
 models/
 .venv/
+
+# regenerable sentence cache from analysis_calls/10_old_vernacular.py (32 MB)
+analysis_calls/out_vernacular/units_cache.csv.gz
