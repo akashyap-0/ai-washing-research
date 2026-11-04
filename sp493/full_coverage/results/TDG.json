@@ -1,0 +1,294 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "TransDigm Group IPO on NYSE March 2006 (TDG); in S&P 500 since 2016-06-03 per universe file; files 10-K/10-Q/8-K with SEC (CIK 0001260221) throughout 2021-2026."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-11-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-10-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-11-10-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-7-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-2-7-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-9-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-5-9-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-08-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-8-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-8-8-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-11-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-9-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-11-9-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-6-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-2-6-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-7-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-5-7-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-6-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-8-6-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-7-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-11-7-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-4-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-2-4-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-6-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-5-6-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-5-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-8-5-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-11-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-12-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-11-12-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-3-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-2-3-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-5-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-5-5-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-4-transdigm-group-incorporated-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat Terms of Use: forbids resale/commercial reproduction without licence; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/. Transcript content provided by Quartr.",
+  "searches": [
+   "transdigm.com/investors returned HTTP 403 to automated fetch; TDG IR site not readable",
+   "web search: TransDigm TDG earnings call transcript (found Seeking Alpha, GuruFocus, InsiderMonkey, MarketBeat; used MarketBeat)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-8-4-transdigm-group-incorporated-stock/: full prepared remarks and Q&A present"
+  ]
+ }
+]

@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Verisk IPO'd on Nasdaq 2009-10-07 (VRSK); added to S&P 500 2015-10-08; IR site has call transcripts from 2018 onward."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2021_Q4_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2021/q4/CORRECTED-TRANSCRIPT-Verisk-Analytics,-Inc.(VRSK-US),-Q4-2021-Earnings-Call,-23-February-2022-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2022_Q1_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2022/q1/CORRECTED-TRANSCRIPT-Verisk-Analytics,-Inc.(VRSK-US),-Q1-2022-Earnings-Call,-4-May-2022-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2022_Q2_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2022/q2/CORRECTED-TRANSCRIPT-Verisk-Analytics,-Inc.(VRSK-US),-Q2-2022-Earnings-Call,-3-August-2022-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2022_Q3_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2022/q3/CORRECTED-TRANSCRIPT-Verisk-Analytics,-Inc.(VRSK-US),-Q3-2022-Earnings-Call,-2-November-2022-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-03-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2022_Q4_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2022/q4/CORRECTED-TRANSCRIPT-Verisk-Analytics,-Inc.(VRSK-US),-Q4-2022-Earnings-Call,-1-March-2023-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2023_Q1_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2023/q1/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q1-2023-Earnings-Call-3-May-2023-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2023_Q2_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2023/q2/CORRECTED-TRANSCRIPT_-Verisk-Analytics-Inc-VRSK-US-Q2-2023-Earnings-Call-2-August-2023-8_30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2023_Q3_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2023/q3/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q3-2023-Earnings-Call-1-November-2023-8-00-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2023_Q4_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2023/q4/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q4-2023-Earnings-Call-21-February-2024-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2024_Q1_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2024/q1/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q1-2024-Earnings-Call-1-May-2024-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2024_Q2_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2024/q2/CORRECTED-TRANSCRIPT_-Verisk-Analytics-Inc-VRSK-US-Q2-2024-Earnings-Call-31-July-2024-8_30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2024_Q3_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2024/q3/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q3-2024-Earnings-Call-30-October-2024-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2024_Q4_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2024/q4/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q4-2024-Earnings-Call-26-February-2025-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2025_Q1_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2025/q1/CORRECTED-TRANSCRIPT_-Verisk-Analytics-Inc-VRSK-US-Q1-2025-Earnings-Call-7-May-2025-8_30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2025_Q2_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2025/q2/CORRECTED-TRANSCRIPT_-Verisk-Analytics-Inc-VRSK-US-Q2-2025-Earnings-Call-30-July-2025-8_30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2025_Q3_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2025/q3/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q3-2025-Earnings-Call-29-October-2025-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-18",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2025_Q4_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2025/q4/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q4-2025-Earnings-Call-18-February-2026-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2026_Q1_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2026/q1/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q1-2026-Earnings-Call-29-April-2026-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vrsk/VRSK_2026_Q2_official_text.md",
+  "source_publisher": "Verisk IR (FactSet CallStreet PDF)",
+  "source_url": "https://s29.q4cdn.com/767340216/files/doc_financials/2026/q2/CORRECTED-TRANSCRIPT-Verisk-Analytics-Inc-VRSK-US-Q2-2026-Earnings-Call-29-July-2026-8-30-AM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "official IR site; robots.txt allows (Crawl-delay 10 observed)",
+  "searches": [
+   "https://investor.verisk.com/financials/quarterly-results/default.aspx: lists transcript PDF",
+   "web search 'Verisk VRSK earnings call transcript': pointed to q4cdn IR PDFs"
+  ]
+ }
+]

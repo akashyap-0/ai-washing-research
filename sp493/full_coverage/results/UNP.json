@@ -1,0 +1,386 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Union Pacific is a long-listed NYSE company; added to S&P 500 1957-03-04"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
+  "searches": [
+   "curl www.up.com/robots.txt ok; www.up.com/investor/events/index.htm -> 403 to curl, 302 to investor.unionpacific.com",
+   "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
+   "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
+   "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+  ]
+ }
+]

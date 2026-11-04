@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Teradyne (CIK 97210) is a long-listed NASDAQ company (S&P 500 member since 2020-09-21); SEC submissions show filings from 2015 (first_public_evidence.csv)."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4_2021",
+  "call_date": "2022-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q4_2021_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-1-26-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-1-26-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1_2022",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q1_2022_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-26-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-4-26-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2_2022",
+  "call_date": "2022-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q2_2022_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-26-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-7-26-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3_2022",
+  "call_date": "2022-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q3_2022_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-25-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2022-10-25-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4_2022",
+  "call_date": "2023-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q4_2022_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-25-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-1-25-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1_2023",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q1_2023_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-26-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-4-26-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2_2023",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q2_2023_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-26-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-7-26-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3_2023",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q3_2023_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-25-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2023-10-25-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4_2023",
+  "call_date": "2024-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q4_2023_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-1-30-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-1-30-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1_2024",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q1_2024_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-24-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-4-24-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2_2024",
+  "call_date": "2024-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q2_2024_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-24-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-7-24-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3_2024",
+  "call_date": "2024-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q3_2024_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-23-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2024-10-23-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4_2024",
+  "call_date": "2025-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q4_2024_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-29-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-1-29-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1_2025",
+  "call_date": "2025-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q1_2025_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-28-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-4-28-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2_2025",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q2_2025_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-29-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-7-29-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3_2025",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q3_2025_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-29-teradyne-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-10-29-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4_2025",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q4_2025_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-3-teradyne-inc-stock/",
+  "audio_url": "https://event.on24.com/wcc/r/5198489/8731865D8A1396A7521FDB6F115F2A2F",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-2-3-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1_2026",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q1_2026_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-29-teradyne-inc-stock/",
+  "audio_url": "https://event.on24.com/wcc/r/5305718/3D1278F9E0C466D6D7400F274D36953D",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-4-29-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2_2026",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ter/TER_Q2_2026_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-29-teradyne-inc-stock/",
+  "audio_url": "https://event.on24.com/wcc/r/5396098/3532E4C2500643B422E72D648287D5D8",
+  "tos_note": "MarketBeat TOS: no resale/commercial reproduction or bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
+  "searches": [
+   "investors.teradyne.com IR calendar/event pages: only prepared-remarks PDFs (partial) for 2024Q2 onward, none before; official full call text not provided",
+   "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-7-29-teradyne-inc-stock/: full transcript incl. Q&A, saved"
+  ]
+ }
+]

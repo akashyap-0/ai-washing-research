@@ -1,0 +1,278 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Verizon Communications Inc. (NYSE: VZ, CIK 0000732712) has been listed since the 1983 Bell System divestiture (S&P 500 member since 1983-11-30 per firm brief); all 2021 Q1-2026 Q2 quarters are eligible."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021 Q4",
+  "call_date": "2022-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2021_Q4_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/system/files/NjhnQWpUVGlJNkpSQWE5REF4RThqSUMxcUIzQjMyeXVtYVVzbGFweHlqQT06OlZKfX4ffWoocxs3EhBEZzw.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/4q-2021-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022 Q1",
+  "call_date": "2022-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2022_Q1_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2022-06/VZ1Q-220422-Transcript-cl.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/1q-2022-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022 Q2",
+  "call_date": "2022-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2022_Q2_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2022-08/VZ-Transcript-2022Q2-cl_0.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/2q-2022-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022 Q3",
+  "call_date": "2022-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2022_Q3_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2022-11/VZ3Q2022-Transcript-1020rv.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/3q-2022-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022 Q4",
+  "call_date": "2023-01-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2022_Q4_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/system/files/2022Q4-VZ-Transcript-012423cl.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/4q-2022-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023 Q1",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2023_Q1_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2023-05/1Q23-VZ-Transcript-042523a.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/1q-2023-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023 Q2",
+  "call_date": "2023-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2023_Q2_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/system/files/L1hLVXpQeStWUFBzV056bWpmWHNUeWdqTHhNcWFndHVZRjc1U3pZUmErcz06OgVDMQoJegIFWRMiDx8ndhg.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/2q-2023-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023 Q3",
+  "call_date": "2023-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2023_Q3_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2023-10/VZ_3Q23_Transcript_3.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/3q-2023-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023 Q4",
+  "call_date": "2024-01-23",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2023_Q4_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2024-01/4Q23_VZ_Earnings_Transcript_012324.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/4q-2023-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024 Q1",
+  "call_date": "2024-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2024_Q1_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2024-04/Transcript_VZ_1Q24_042224.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/1q-2024-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024 Q2",
+  "call_date": "2024-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2024_Q2_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2024-07/2Q24_Transcript_VZ_072224_0.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/2q-2024-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025 Q1",
+  "call_date": "2025-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2025_Q1_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2025-05/1q25_vz_earnings_webcast_transcript_0.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/1q-2025-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025 Q2",
+  "call_date": "2025-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2025_Q2_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2025-07/vz2q25_earnings_transcript_072125.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/2q-2025-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025 Q3",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2025_Q3_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2025-10/vz_3q25_transcript_102925.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/3q-2025-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025 Q4",
+  "call_date": "2026-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2025_Q4_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2026-02/vz_4q25_transcript_013026r.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/4q-2025-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026 Q1",
+  "call_date": "2026-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2026_Q1_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2026-06/vz_1q26_transcript_042726rm.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/1q-2026-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026 Q2",
+  "call_date": "2026-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/vz/VZ_2026_Q2_official_text.md",
+  "source_publisher": "Verizon Investor Relations (LSEG/Refinitiv StreetEvents PDF)",
+  "source_url": "https://www.verizon.com/about/sites/default/files/2026-08/vz_2q2026_transcript_072426rm.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt does not disallow /about/investors or /about/sites/files paths",
+  "searches": [
+   "checked https://www.verizon.com/about/investors/quarterly-reports/2q-2026-earnings-conference-call-webcast: 'Webcast Transcript' PDF link present; downloaded and verified first lines name Verizon Communications"
+  ]
+ }
+]

@@ -1,0 +1,294 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Roper Technologies (CIK 0000882835) is an S&P 500 member since 2009-12-23 and has filed with the SEC for decades (NYSE-listed until moving to Nasdaq in 2023); firm_brief shows added to S&P 500 2009-12-23"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-26-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2022-10-26-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 53905 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-27-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-1-27-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 62868 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-27-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-4-27-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 54684 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-21-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-7-21-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 51538 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-25-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2023-10-25-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 68526 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-1-31-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-1-31-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 65676 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-26-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-4-26-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 57071 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-24-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-7-24-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 45894 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-23-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2024-10-23-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 65071 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-30-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-1-30-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 64917 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-28-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-4-28-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 61038 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-21-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-7-21-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 64320 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-23-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2025-10-23-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 65076 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-27-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-1-27-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 73785 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-23-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-4-23-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 69776 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rop/ROP_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-23-roper-technologies-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/reproduction without a license but contain no explicit ban on automated/scripted access; robots.txt does not disallow /earnings/reports/; fetched one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "GET https://www.marketbeat.com/earnings/reports/2026-7-23-roper-technologies-inc-stock/: HTTP 200, full transcript (prepared remarks + Q&A, 73141 chars)",
+   "ropertech.com/investors and ir.ropertech.com: HTTP 403 / unreachable for scripted client; not bypassed; Roper IR does not appear to publish transcripts",
+   "WebSearch 'Roper Technologies earnings call transcript Q3 2022 ROP': seekingalpha (gated, not used), marketbeat, allmind, statementdog, reportify"
+  ]
+ }
+]

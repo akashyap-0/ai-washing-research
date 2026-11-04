@@ -1,0 +1,310 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "SJM listed on NYSE long before 2021 (S&P 500 member since 2008-11-06 per universe.csv; 10-K filings by CIK 0000091419 predate 2021)."
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2022-11-21",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY23_Q2_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_events/2022/11/SJM_FY23_Q2_Prepared_Remarks_Transcript.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_events/2022/11/FY23-Q2-Q-A-Webcast.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-02-28",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY23_Q3_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_events/2023/02/The-J-M-Smucker-Co-FY23-Q3-Prepared-Remarks-Transcript.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_events/2023/02/The-J-M-Smucker-Co-FY23-Q3-Earnings-Q-A.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-06-06",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY23_Q4_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_events/2023/06/The-J-M-Smucker-Co-FY23-Q4-Earnings-Prepared-Management-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_events/2023/06/The-J-M-Smucker-Co-FY23-Q4-Q-A.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-08-29",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY24_Q1_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_events/2023/08/29/The-J-M-Smucker-Co-FY24-Q1-Earnings-Prepared-Management-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_events/2023/08/29/The-J-M-Smucker-Co-FY24-Q1-Q-A-Webcast.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2023-12-05",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY24_Q2_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2024/q2/The-J-M-Smucker-Co-FY24-Q2-Earnings-Prepared-Remarks-Transcript.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_events/2023/12/The-J-M-Smucker-Co-FY24-Q2-Q-A.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-02-27",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY24_Q3_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2024/q3/The-J-M-Smucker-Co-FY24-Q3-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2024/q3/The-J-M-Smucker-Co-FY24-Q3-Q-A-Webcast-Replay.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-06-06",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY24_Q4_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2024/q4/The-J-M-Smucker-Co-FY24-Q4-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2024/q4/The-J-M-Smucker-Co-FY24-Q4-Earnings-Q-A-Replay.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-08-28",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY25_Q1_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2025/q1/The-J-M-Smucker-Co-FY25-Q1-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2025/q1/The-J-M-Smucker-Co-FY25-Q1-Earnings-Replay.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2024-11-26",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY25_Q2_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2025/q2/The-J-M-Smucker-Co-FY25-Q2-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-02-27",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY25_Q3_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2025/q3/The-J-M-Smucker-Co-FY25-Q3-Earnings-Prepared-Remarks-_-Final.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2025/q3/The-J-M-Smucker-Co-FY25-Q3-Earnings-Q-A.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-06-10",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY25_Q4_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2025/q4/The-J-M-Smucker-Co-FY25-Q4-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2025/q4/The-J-M-Smucker-Co-FY25-Q4-Earnings-Q-A.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-08-27",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY26_Q1_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2026/q1/The-J-M-Smucker-Co-FY26-Q1-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2026/q1/The-J-M-Smucker-Company_250827.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-11-25",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY26_Q2_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2026/q2/The-J-M-Smucker-Co-FY26-Q2-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2026/q2/The-J-M-Smucker-Co-FY26-Q2-Earnings-Q-A.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-02-26",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY26_Q3_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2026/q3/The-J-M-Smucker-Co-FY26-Q3-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2026/q3/The-J-M-Smucker-Co-FY26-Q3-Q-A-Webcast.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-06-09",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY26_Q4_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2026/q4/The-J-M-Smucker-Co-FY26-Q4-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2026/q4/The-J-M-Smucker-Co-FY26-Q4-Earnings-Q-A-Replay.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-08-26",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/sjm/SJM_FY27_Q1_official_text.md",
+  "source_publisher": "The J. M. Smucker Company IR",
+  "source_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2027/q1/The-J-M-Smucker-Co-FY27-Q1-Earnings-Prepared-Remarks.pdf",
+  "audio_url": "https://s203.q4cdn.com/703080298/files/doc_financials/2027/q1/The-J-M-Smucker-Co-Q-A-Replay.mp3",
+  "tos_note": "company IR site; robots.txt allows all with crawl-delay 10 (respected)",
+  "searches": [
+   "investors.jmsmucker.com/feed/Event.svc/GetEventList (Q4 feed): lists Prepared Remarks transcript PDF and Q&A Replay audio for this call; no Q&A transcript attached",
+   "roic.ai /quote/SJM/transcripts: page text appears to hold prepared remarks only; roic.ai TOS section 8 bans scraping beyond plan access, so not used",
+   "insidermonkey.com: terms of use explicitly ban robots/spiders/data mining; not used",
+   "web search: Seeking Alpha, Investing.com, MarketBeat, GuruFocus, CapEdge, AlphaStreet list full or prepared-remarks transcripts; not pulled (Seeking Alpha terms page not retrievable, Investing.com terms fetched but inconclusive, budget bounded); MarketBeat page is prepared remarks with AI summary"
+  ]
+ }
+]

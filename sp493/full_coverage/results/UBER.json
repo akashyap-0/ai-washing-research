@@ -1,0 +1,109 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Uber IPO on NYSE May 2019 (10-K/SEC filings; fiscal year 2021 10-Qs filed as public company)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/uber/UBER_2025_Q1_official_text.md",
+  "source_publisher": "Uber IR (FactSet CallStreet PDF on q4cdn)",
+  "source_url": "https://s23.q4cdn.com/407969754/files/doc_events/2025/May/07/uber-q1-25-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR file, openly served; no ToS restriction encountered",
+  "searches": [
+   "web search 'Uber Q1 2025 earnings call transcript' found official q4cdn PDF",
+   "https://s23.q4cdn.com/407969754/files/doc_events/2025/May/07/uber-q1-25-earnings-call-transcript.pdf downloaded HTTP 200, 17/14 pages, text names Uber"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/uber/UBER_2025_Q2_official_text.md",
+  "source_publisher": "Uber IR (FactSet CallStreet PDF on q4cdn)",
+  "source_url": "https://s23.q4cdn.com/407969754/files/doc_events/2025/Aug/06/uber-q2-25-earnings-call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR file, openly served; no ToS restriction encountered",
+  "searches": [
+   "web search 'Uber Q2 2025 earnings call transcript' found official q4cdn PDF",
+   "https://s23.q4cdn.com/407969754/files/doc_events/2025/Aug/06/uber-q2-25-earnings-call-transcript.pdf downloaded HTTP 200, 17/14 pages, text names Uber"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/uber/UBER_2025_Q3_official_text.md",
+  "source_publisher": "Uber IR (FactSet CallStreet PDF on q4cdn)",
+  "source_url": "https://s23.q4cdn.com/407969754/files/doc_financials/2025/q3/Uber-Q3-25-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR file, openly served; no ToS restriction encountered",
+  "searches": [
+   "web search 'Uber Q3 2025 earnings call transcript' found official q4cdn PDF",
+   "https://s23.q4cdn.com/407969754/files/doc_financials/2025/q3/Uber-Q3-25-Earnings-Call-Transcript.pdf downloaded HTTP 200, 17/14 pages, text names Uber"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/uber/UBER_2025_Q4_official_text.md",
+  "source_publisher": "Uber IR (FactSet CallStreet PDF on q4cdn)",
+  "source_url": "https://s23.q4cdn.com/407969754/files/doc_financials/2025/q4/Uber-Q4-25-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR file, openly served; no ToS restriction encountered",
+  "searches": [
+   "web search 'Uber Q4 2025 earnings call transcript' found official q4cdn PDF",
+   "https://s23.q4cdn.com/407969754/files/doc_financials/2025/q4/Uber-Q4-25-Earnings-Call-Transcript.pdf downloaded HTTP 200, 17/14 pages, text names Uber"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/uber/UBER_2026_Q1_official_text.md",
+  "source_publisher": "Uber IR (FactSet CallStreet PDF on q4cdn)",
+  "source_url": "https://s23.q4cdn.com/407969754/files/doc_financials/2026/q1/Uber-Q1-26-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR file, openly served; no ToS restriction encountered",
+  "searches": [
+   "web search 'Uber Q1 2026 earnings call transcript' found official q4cdn PDF",
+   "https://s23.q4cdn.com/407969754/files/doc_financials/2026/q1/Uber-Q1-26-Earnings-Call-Transcript.pdf downloaded HTTP 200, 17/14 pages, text names Uber"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "secondary sites (Benzinga, platformaeronaut, allmind) not used; not ToS-reviewed, seen as truncated/partial",
+  "searches": [
+   "guessed q4cdn URLs doc_financials/2026/q2/Uber-Q2-26-Earnings-Call-Transcript.pdf (and case/doc_events variants): 404",
+   "investor.uber.com/news-events/events/default.aspx: 404; investor.uber.com/financials: no links in capture",
+   "web search 'Uber Q2 2026 earnings call transcript August 5 2026': only third-party partial/truncated transcripts (benzinga.com/node/62237933, transcripts.platformaeronaut.com, allmind.ai); official PDF not yet found; retry later"
+  ]
+ }
+]

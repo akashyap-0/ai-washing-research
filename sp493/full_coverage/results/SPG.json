@@ -1,0 +1,114 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Simon Property Group IPO'd Dec 1993 on NYSE; added to S&P 500 2002-06-26 (universe file)."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/spg/SPG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript powered by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-12-simon-property-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction; no explicit ban on automated access found; robots.txt permits path",
+  "searches": [
+   "investors.simon.com events page: HTTP 403",
+   "web search for transcript: found MarketBeat (transcript powered by Quartr) page with full text",
+   "fetched page via curl, extracted transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/spg/SPG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/SPG/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "terms not found (terms page 404); robots.txt allows all",
+  "searches": [
+   "investors.simon.com events page: HTTP 403",
+   "web search for transcript: found roic.ai page with full text",
+   "fetched page via curl, extracted transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q3",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/spg/SPG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript powered by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-3-simon-property-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction; no explicit ban on automated access found; robots.txt permits path",
+  "searches": [
+   "investors.simon.com events page: HTTP 403",
+   "web search for transcript: found MarketBeat (transcript powered by Quartr) page with full text",
+   "fetched page via curl, extracted transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": "Q4",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/spg/SPG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript powered by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-2-simon-property-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction; no explicit ban on automated access found; robots.txt permits path",
+  "searches": [
+   "investors.simon.com events page: HTTP 403",
+   "web search for transcript: found MarketBeat (transcript powered by Quartr) page with full text",
+   "fetched page via curl, extracted transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q1",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/spg/SPG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript powered by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-11-simon-property-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction; no explicit ban on automated access found; robots.txt permits path",
+  "searches": [
+   "investors.simon.com events page: HTTP 403",
+   "web search for transcript: found MarketBeat (transcript powered by Quartr) page with full text",
+   "fetched page via curl, extracted transcript"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": "Q2",
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/spg/SPG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript powered by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-10-simon-property-group-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: bar commercial resale/reproduction; no explicit ban on automated access found; robots.txt permits path",
+  "searches": [
+   "investors.simon.com events page: HTTP 403",
+   "web search for transcript: found MarketBeat (transcript powered by Quartr) page with full text",
+   "fetched page via curl, extracted transcript"
+  ]
+ }
+]

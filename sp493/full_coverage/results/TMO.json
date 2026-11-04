@@ -1,0 +1,132 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Thermo Fisher (TMO) added to S&P 500 2004-08-03; NYSE-listed long before 2021 (CIK 0000097745)."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tmo/tmo_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/TMO/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at /terms or /terms-of-service; robots.txt allows all; terms not found",
+  "searches": [
+   "ir.thermofisher.com Event.svc GetEventList: only current events (Investor Day, ASM, Q3 2026 call), no archived call transcripts",
+   "web search 'Thermo Fisher earnings call transcript 2025 Q2': roic.ai, marketbeat, insidermonkey, alphastreet",
+   "fetched https://www.roic.ai/quote/TMO/transcripts/2023-year/1-quarter: full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tmo/tmo_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/TMO/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at /terms or /terms-of-service; robots.txt allows all; terms not found",
+  "searches": [
+   "ir.thermofisher.com Event.svc GetEventList: only current events (Investor Day, ASM, Q3 2026 call), no archived call transcripts",
+   "web search 'Thermo Fisher earnings call transcript 2025 Q2': roic.ai, marketbeat, insidermonkey, alphastreet",
+   "fetched https://www.roic.ai/quote/TMO/transcripts/2025-year/1-quarter: full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tmo/tmo_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/TMO/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at /terms or /terms-of-service; robots.txt allows all; terms not found",
+  "searches": [
+   "ir.thermofisher.com Event.svc GetEventList: only current events (Investor Day, ASM, Q3 2026 call), no archived call transcripts",
+   "web search 'Thermo Fisher earnings call transcript 2025 Q2': roic.ai, marketbeat, insidermonkey, alphastreet",
+   "fetched https://www.roic.ai/quote/TMO/transcripts/2025-year/2-quarter: full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tmo/tmo_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/TMO/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at /terms or /terms-of-service; robots.txt allows all; terms not found",
+  "searches": [
+   "ir.thermofisher.com Event.svc GetEventList: only current events (Investor Day, ASM, Q3 2026 call), no archived call transcripts",
+   "web search 'Thermo Fisher earnings call transcript 2025 Q2': roic.ai, marketbeat, insidermonkey, alphastreet",
+   "fetched https://www.roic.ai/quote/TMO/transcripts/2025-year/3-quarter: full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tmo/tmo_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/TMO/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at /terms or /terms-of-service; robots.txt allows all; terms not found",
+  "searches": [
+   "ir.thermofisher.com Event.svc GetEventList: only current events (Investor Day, ASM, Q3 2026 call), no archived call transcripts",
+   "web search 'Thermo Fisher earnings call transcript 2025 Q2': roic.ai, marketbeat, insidermonkey, alphastreet",
+   "fetched https://www.roic.ai/quote/TMO/transcripts/2025-year/4-quarter: full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tmo/tmo_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/TMO/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at /terms or /terms-of-service; robots.txt allows all; terms not found",
+  "searches": [
+   "ir.thermofisher.com Event.svc GetEventList: only current events (Investor Day, ASM, Q3 2026 call), no archived call transcripts",
+   "web search 'Thermo Fisher earnings call transcript 2025 Q2': roic.ai, marketbeat, insidermonkey, alphastreet",
+   "fetched https://www.roic.ai/quote/TMO/transcripts/2026-year/1-quarter: full transcript with Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tmo/tmo_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/TMO/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai terms page not found at /terms or /terms-of-service; robots.txt allows all; terms not found",
+  "searches": [
+   "ir.thermofisher.com Event.svc GetEventList: only current events (Investor Day, ASM, Q3 2026 call), no archived call transcripts",
+   "web search 'Thermo Fisher earnings call transcript 2025 Q2': roic.ai, marketbeat, insidermonkey, alphastreet",
+   "fetched https://www.roic.ai/quote/TMO/transcripts/2026-year/2-quarter: full transcript with Q&A"
+  ]
+ }
+]

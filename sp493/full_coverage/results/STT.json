@@ -1,0 +1,385 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "State Street (CIK 0000093751) is an S&P 500 member since 2003-03-14 and long NYSE-listed; IR events feed shows earnings calls from 2015."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2021-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2021_Q3",
+  "call_date": "2021-10-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2021-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2022-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-22",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page",
+   "Main 2025-01-17 call not found; roic page is the Jan 22 continuation Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stt/STT_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai",
+  "source_url": "https://roic.ai/quote/STT/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos, updated 2026-04-07) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://investors.statestreet.com events feed (Event.svc/GetEventList): 127 events, earnings-call entries list only release/presentation/financial tables, no transcript or captions; robots.txt allows (crawl-delay 10)",
+   "web search: State Street Q3 2025 earnings call transcript -> roic.ai, insidermonkey, alphastreet, gurufocus (login)",
+   "roic.ai robots.txt allows; fetched transcript page"
+  ]
+ }
+]

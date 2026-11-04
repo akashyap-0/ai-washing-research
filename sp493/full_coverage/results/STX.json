@@ -1,0 +1,140 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Seagate (CIK 1137789) listed long before 2021 (S&P 500 member since 2012-07-02; SEC filings visible from 2019 in first_public_evidence.csv)."
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/stx/STX_FY23_Q3_official_text.md",
+  "source_publisher": "Seagate IR (FactSet CallStreet PDF)",
+  "source_url": "https://s24.q4cdn.com/101481333/files/doc_downloads/2023/04/CORRECTED-TRANSCRIPT_-Seagate-Technology-Holdings-Plc-STX-US-Q3-2023-Earnings-Call-20-April-2023-9_00-FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "investors.seagate.com Event.svc GetEventList feed: Transcript attachment for this call, downloaded and verified company name"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/stx/STX_FY23_Q4_official_text.md",
+  "source_publisher": "Seagate IR (FactSet CallStreet PDF)",
+  "source_url": "https://s24.q4cdn.com/101481333/files/doc_financials/2023/q4/CORRECTED-TRANSCRIPT_-Seagate-Technology-Holdings-Plc-STX-US-Q4-2023-Earnings-Call-26-July-2023-4_30-PM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "investors.seagate.com Event.svc GetEventList feed: Transcript attachment for this call, downloaded and verified company name"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/stx/STX_FY25_Q3_official_text.md",
+  "source_publisher": "Seagate IR (FactSet CallStreet PDF)",
+  "source_url": "https://s24.q4cdn.com/101481333/files/doc_financials/2025/q3/CORRECTED-TRANSCRIPT_-Seagate-Technology-Holdings-Plc-STX-US-Q3-2025-Earnings-Call-29-April-2025-5_00-PM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "investors.seagate.com Event.svc GetEventList feed: Transcript attachment for this call, downloaded and verified company name"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/stx/STX_FY25_Q4_official_text.md",
+  "source_publisher": "Seagate IR (FactSet CallStreet PDF)",
+  "source_url": "https://s24.q4cdn.com/101481333/files/doc_financials/2025/q4/CORRECTED-TRANSCRIPT_-Seagate-Technology-Holdings-Plc-STX-US-Q4-2025-Earnings-Call-29-July-2025-5_00-PM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "investors.seagate.com Event.svc GetEventList feed: Transcript attachment for this call, downloaded and verified company name"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/stx/STX_FY26_Q1_official_text.md",
+  "source_publisher": "Seagate IR (FactSet CallStreet PDF)",
+  "source_url": "https://s24.q4cdn.com/101481333/files/doc_financials/2026/q1/CORRECTED-TRANSCRIPT_-Seagate-Technology-Holdings-Plc-STX-US-Q1-2026-Earnings-Call-28-October-2025-5_00-PM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "investors.seagate.com Event.svc GetEventList feed: Transcript attachment for this call, downloaded and verified company name"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/stx/STX_FY26_Q3_official_text.md",
+  "source_publisher": "Seagate IR (FactSet CallStreet PDF)",
+  "source_url": "https://s24.q4cdn.com/101481333/files/doc_financials/2026/q3/CORRECTED-TRANSCRIPT_-Seagate-Technology-Holdings-Plc-STX-US-Q3-2026-Earnings-Call-28-April-2026-5_00-PM-ET.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "investors.seagate.com Event.svc GetEventList feed: Transcript attachment for this call, downloaded and verified company name"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/stx/STX_FY26_Q4_official_text.md",
+  "source_publisher": "Seagate IR (FactSet CallStreet PDF)",
+  "source_url": "https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/STX-US-CORRECTED-TRANSCRIPT-Seagate-Technology-Holdings-PlcSTXUS-Q4-2026-Earnings-Call-28-ET-PM-27-07-2026-2026-07-27-0.pdf",
+  "audio_url": "",
+  "tos_note": "Official IR PDF; robots.txt allows crawling (Crawl-delay 10)",
+  "searches": [
+   "investors.seagate.com Event.svc GetEventList feed: Transcript attachment for this call, downloaded and verified company name"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-01-27",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "https://events.q4inc.com/attendee/668454022",
+  "tos_note": "stocklight.com returned 403 (not used); investing.com transcripts are AI-condensed and not used; marketbeat page is a shell; terms not reviewed",
+  "searches": [
+   "investors.seagate.com Event.svc feed: event 2026-01-27 lists only News Release and Supplemental, no Transcript",
+   "SEC 8-K 0001137789-26-000016 file list: only press release, no transcript exhibit",
+   "web search 'Seagate fiscal Q2 2026 earnings call transcript January 27 2026': bitcoinminingstock.io/allinvestview.com partial/paywalled; statementdog is a Chinese summary",
+   "marketbeat.com/earnings/reports/2026-1-27-seagate-technology-plc-stock/: shell, no transcript text",
+   "investing.com 'Earnings call transcript: Seagate Q2 2026' pages: AI-written condensed recaps, not verbatim",
+   "stocklight.com earnings-transcripts: HTTP 403",
+   "Webcast landing page events.q4inc.com/attendee/668454022 is a JS app (3.7KB); direct audio/captions not confirmed"
+  ]
+ }
+]

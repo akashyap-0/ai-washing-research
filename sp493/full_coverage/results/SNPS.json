@@ -1,0 +1,371 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Synopsys (CIK 0000883241) has been Nasdaq-listed as SNPS since its 1992 IPO; in S&P 500 since 2017-03-16 (universe.csv)."
+ },
+ {
+  "note": "stockanalysis.com (Quartr transcripts) skipped: terms of use explicitly prohibit bots/scripts/scrapers; seekingalpha/investing/marketscreener/insidermonkey not needed since MarketBeat covered all slots",
+  "audio_note": "Official webcasts are via events.q4inc.com attendee registration pages; no openly available direct audio URLs verified, not recorded"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2022-02-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-16-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2022-2-16-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-05-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-18-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2022-5-18-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-08-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-17-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2022-8-17-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-11-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-30-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2022-11-30-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-02-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-15-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2023-2-15-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-05-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-17-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2023-5-17-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-08-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-16-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2023-8-16-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-11-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-29-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2023-11-29-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-02-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-21-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2024-2-21-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-05-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-22-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2024-5-22-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-08-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-8-21-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2024-8-21-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-12-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-12-4-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2024-12-4-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-02-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-26-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2025-2-26-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-05-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-28-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2025-5-28-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-09-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-9-9-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2025-9-9-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-12-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-12-10-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2025-12-10-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-25-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2026-2-25-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-05-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-27-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2026-5-27-synopsys-inc-stock/: full transcript, saved"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-08-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/snps/SNPS_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-26-synopsys-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms) read: no explicit ban on automated access found; prohibit resale/commercial reproduction without licence (used for internal research corpus); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investor.synopsys.com Event.svc/GetEventList feed: earnings events list webcast links only (events.q4inc.com / wsw.com registration), no transcripts or captions",
+   "web search \"Synopsys SNPS earnings call transcript\"; found MarketBeat, Seeking Alpha, MarketScreener, StockAnalysis, Insider Monkey",
+   "stockanalysis.com: terms forbid automated access, not used",
+   "marketbeat.com report page https://www.marketbeat.com/earnings/reports/2026-8-26-synopsys-inc-stock/: full transcript, saved"
+  ]
+ }
+]

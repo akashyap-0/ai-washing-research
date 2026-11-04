@@ -1,0 +1,161 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Tyson Foods listed on NYSE since 1960s; S&P 500 member since 2005-08-10; SEC filer CIK 0000100493"
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/tsn/TSN_FY22_Q2_official_text.md",
+  "source_publisher": "Tyson Foods Investor Relations",
+  "source_url": "https://s203.q4cdn.com/483587180/files/doc_financials/2022/q2/2Q22-Earnings-Call-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official IR PDF",
+  "searches": [
+   "WebSearch Tyson Q2 2022 transcript: found official q4cdn PDF/DOCX; downloaded PDF, pdftotext, header names Tyson Foods"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-05-05",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "",
+  "source_publisher": "Bullfincher (public page, truncated)",
+  "source_url": "https://bullfincher.io/companies/tyson-foods/earnings-call/fy2025-q2",
+  "audio_url": "",
+  "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
+  "searches": [
+   "WebFetch ir.tyson.com home/presentations/resource-center: event archive loads dynamically, no transcript links in static HTML; quarterly-results and events URLs 404",
+   "Probed s203.q4cdn.com/483587180/files/doc_financials/<yr>/<q>/<n>Q<yy>-Earnings-Call-transcript.pdf for FY25 Q2-Q4 and FY26 Q1: all 404 (official transcripts appear to have stopped after 2022)",
+   "Event.svc feed probe not run (blocked by permission classifier)",
+   "stockanalysis.com (Quartr-sourced full text exists) NOT used: terms-of-use 'Automated access' section forbids bots/scripts/scrapers",
+   "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
+   "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
+   "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
+   "bullfincher Q2 FY25 page: public text cuts off mid-Q&A (blur lock, 'Sign in to download transcript'); not saved; login not attempted (JS auth)",
+   "investing.com ng transcript exists (url: ng.investing.com/news/transcripts/earnings-call-transcript-tyson-foods-q2-2025-eps-beats-stock-drops-9-93CH-1899254), not fetched, terms not reviewed"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-08-04",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "none retrievable",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
+  "searches": [
+   "WebFetch ir.tyson.com home/presentations/resource-center: event archive loads dynamically, no transcript links in static HTML; quarterly-results and events URLs 404",
+   "Probed s203.q4cdn.com/483587180/files/doc_financials/<yr>/<q>/<n>Q<yy>-Earnings-Call-transcript.pdf for FY25 Q2-Q4 and FY26 Q1: all 404 (official transcripts appear to have stopped after 2022)",
+   "Event.svc feed probe not run (blocked by permission classifier)",
+   "stockanalysis.com (Quartr-sourced full text exists) NOT used: terms-of-use 'Automated access' section forbids bots/scripts/scrapers",
+   "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
+   "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
+   "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-11-10",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "none retrievable",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
+  "searches": [
+   "WebFetch ir.tyson.com home/presentations/resource-center: event archive loads dynamically, no transcript links in static HTML; quarterly-results and events URLs 404",
+   "Probed s203.q4cdn.com/483587180/files/doc_financials/<yr>/<q>/<n>Q<yy>-Earnings-Call-transcript.pdf for FY25 Q2-Q4 and FY26 Q1: all 404 (official transcripts appear to have stopped after 2022)",
+   "Event.svc feed probe not run (blocked by permission classifier)",
+   "stockanalysis.com (Quartr-sourced full text exists) NOT used: terms-of-use 'Automated access' section forbids bots/scripts/scrapers",
+   "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
+   "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
+   "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-02",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "none retrievable",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
+  "searches": [
+   "WebFetch ir.tyson.com home/presentations/resource-center: event archive loads dynamically, no transcript links in static HTML; quarterly-results and events URLs 404",
+   "Probed s203.q4cdn.com/483587180/files/doc_financials/<yr>/<q>/<n>Q<yy>-Earnings-Call-transcript.pdf for FY25 Q2-Q4 and FY26 Q1: all 404 (official transcripts appear to have stopped after 2022)",
+   "Event.svc feed probe not run (blocked by permission classifier)",
+   "stockanalysis.com (Quartr-sourced full text exists) NOT used: terms-of-use 'Automated access' section forbids bots/scripts/scrapers",
+   "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
+   "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
+   "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-05-04",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "none retrievable",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
+  "searches": [
+   "WebFetch ir.tyson.com home/presentations/resource-center: event archive loads dynamically, no transcript links in static HTML; quarterly-results and events URLs 404",
+   "Probed s203.q4cdn.com/483587180/files/doc_financials/<yr>/<q>/<n>Q<yy>-Earnings-Call-transcript.pdf for FY25 Q2-Q4 and FY26 Q1: all 404 (official transcripts appear to have stopped after 2022)",
+   "Event.svc feed probe not run (blocked by permission classifier)",
+   "stockanalysis.com (Quartr-sourced full text exists) NOT used: terms-of-use 'Automated access' section forbids bots/scripts/scrapers",
+   "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
+   "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
+   "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-08-03",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "none retrievable",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
+  "searches": [
+   "WebFetch ir.tyson.com home/presentations/resource-center: event archive loads dynamically, no transcript links in static HTML; quarterly-results and events URLs 404",
+   "Probed s203.q4cdn.com/483587180/files/doc_financials/<yr>/<q>/<n>Q<yy>-Earnings-Call-transcript.pdf for FY25 Q2-Q4 and FY26 Q1: all 404 (official transcripts appear to have stopped after 2022)",
+   "Event.svc feed probe not run (blocked by permission classifier)",
+   "stockanalysis.com (Quartr-sourced full text exists) NOT used: terms-of-use 'Automated access' section forbids bots/scripts/scrapers",
+   "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
+   "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
+   "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+  ]
+ }
+]

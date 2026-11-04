@@ -1,0 +1,102 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Qualcomm (CIK 0000804328) listed on Nasdaq since 1991; S&P 500 member since 1999-07-22 per firm brief."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/qcom/QCOM_FY25_Q2_official_text.md",
+  "source_publisher": "Qualcomm Investor Relations",
+  "source_url": "https://s204.q4cdn.com/645488518/files/doc_events/2025/Apr/30/QCOM_Q2FY25EC_Transcript_5-1-25.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "investor.qualcomm.com Q4 Event.svc GetEventList year=2025/2026: event lists Transcript attachment for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/qcom/QCOM_FY25_Q3_official_text.md",
+  "source_publisher": "Qualcomm Investor Relations",
+  "source_url": "https://s204.q4cdn.com/645488518/files/doc_events/2025/Jul/30/Q3FY25-Earnings-Call-Transcript_7-30-25_Final.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "investor.qualcomm.com Q4 Event.svc GetEventList year=2025/2026: event lists Transcript attachment for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/qcom/QCOM_FY25_Q4_official_text.md",
+  "source_publisher": "Qualcomm Investor Relations",
+  "source_url": "https://s204.q4cdn.com/645488518/files/doc_events/2025/Nov/05/Q4FY25-Earnings-Call-Transcript_11-6-25_Final.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "investor.qualcomm.com Q4 Event.svc GetEventList year=2025/2026: event lists Transcript attachment for this call"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/qcom/QCOM_FY26_Q1_official_text.md",
+  "source_publisher": "Qualcomm Investor Relations",
+  "source_url": "https://s204.q4cdn.com/645488518/files/doc_events/2026/Feb/04/Q1FY26-Earnings-Call-Transcript_2-5-26_Final.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "investor.qualcomm.com Q4 Event.svc GetEventList year=2025/2026: event lists Transcript attachment for this call"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/qcom/QCOM_FY26_Q2_official_text.md",
+  "source_publisher": "Qualcomm Investor Relations",
+  "source_url": "https://s204.q4cdn.com/645488518/files/doc_events/2026/Apr/29/Q2FY26-Earnings-Call-Transcript_4-30-26_Final.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "investor.qualcomm.com Q4 Event.svc GetEventList year=2025/2026: event lists Transcript attachment for this call"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/qcom/QCOM_FY26_Q3_official_text.md",
+  "source_publisher": "Qualcomm Investor Relations",
+  "source_url": "https://s204.q4cdn.com/645488518/files/doc_financials/2026/q3/Q3FY26_Earnings_Call-Transcript_7-30-26_FINAL.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR; robots.txt allows, crawl-delay 10s respected",
+  "searches": [
+   "investor.qualcomm.com Q4 Event.svc GetEventList year=2025/2026: event lists Transcript attachment for this call"
+  ]
+ }
+]

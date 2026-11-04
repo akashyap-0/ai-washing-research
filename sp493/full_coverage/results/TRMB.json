@@ -1,0 +1,336 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Trimble (Nasdaq: TRMB) has been listed since its 1990 IPO; 10-K filings and earnings releases predate 2021; added to S&P 500 on 2021-01-21."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-09",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Secondary sources with full text forbid automated access/copying (see searches).",
+  "searches": [
+   "investor.trimble.com GetEventList: event lists only presentation/summary, no transcript or prepared remarks",
+   "web search 'Trimble TRMB 2021_Q4 earnings call transcript': hits only on gated or scraping-forbidden sites",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Secondary sources with full text forbid automated access/copying (see searches).",
+  "searches": [
+   "investor.trimble.com GetEventList: event lists only presentation/summary, no transcript or prepared remarks",
+   "web search 'Trimble TRMB 2022_Q1 earnings call transcript': hits only on gated or scraping-forbidden sites",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Secondary sources with full text forbid automated access/copying (see searches).",
+  "searches": [
+   "investor.trimble.com GetEventList: event lists only presentation/summary, no transcript or prepared remarks",
+   "web search 'Trimble TRMB 2022_Q2 earnings call transcript': hits only on gated or scraping-forbidden sites",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-11-02",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2022_Q3_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_presentations/2022/11/Trimble-Q3-22-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-08",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2022_Q4_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_presentations/2023/02/Trimble-Q4-22-Conference-Call-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-03",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2023_Q1_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_presentations/2023/05/Trimble-Q1-23-Conference-Call-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2023_Q2_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_presentations/2023/08/Trimble-Second-Quarter-2023-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-01",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Secondary sources with full text forbid automated access/copying (see searches).",
+  "searches": [
+   "investor.trimble.com GetEventList: event has no transcript or prepared-remarks attachment",
+   "web search 'Trimble TRMB 2023_Q3 earnings call transcript': hits only on gated or scraping-forbidden sites",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-12",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Secondary sources with full text forbid automated access/copying (see searches).",
+  "searches": [
+   "investor.trimble.com GetEventList: event has no transcript or prepared-remarks attachment",
+   "web search 'Trimble TRMB 2023_Q4 earnings call transcript': hits only on gated or scraping-forbidden sites",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-05-03",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2024_Q1_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_downloads/2024/05/Trimble-Q1-24-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-08-06",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2024_Q2_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_events/2024/Aug/06/trimble-q2-24-prepared-remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-11-06",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2024_Q3_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_events/2024/11/Trimble-Q3-24-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-19",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2024_Q4_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_financials/2024/q4/Trimble-Q4-24-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-07",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Secondary sources with full text forbid automated access/copying (see searches).",
+  "searches": [
+   "investor.trimble.com GetEventList: event lists only presentation/summary, no transcript or prepared remarks",
+   "web search 'Trimble TRMB 2025_Q1 earnings call transcript': hits only on gated or scraping-forbidden sites",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-06",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2025_Q2_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_events/2025/Aug/06/Trimble-Q2-25-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-05",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Secondary sources with full text forbid automated access/copying (see searches).",
+  "searches": [
+   "investor.trimble.com GetEventList: event lists only presentation/summary, no transcript or prepared remarks",
+   "web search 'Trimble TRMB 2025_Q3 earnings call transcript': hits only on gated or scraping-forbidden sites",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-10",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2025_Q4_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_financials/2025/q4/Trimble-Q4-25-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-06",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2026_Q1_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_financials/2026/q1/Trimble-Q1-26-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-12",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
+  "file": "sp493/full_coverage/raw/official_text/trmb/TRMB_2026_Q2_official_text.md",
+  "source_publisher": "Trimble Inc. investor relations",
+  "source_url": "https://s202.q4cdn.com/922416715/files/doc_financials/2026/q2/Trimble-Q2-26-Prepared-Remarks.pdf",
+  "audio_url": "",
+  "tos_note": "Trimble IR (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored).",
+  "searches": [
+   "investor.trimble.com feed/Event.svc/GetEventList: event lists only prepared remarks PDF, presentation, financial summary; webcast link is events.q4inc.com registration page (no direct audio)",
+   "secondary sites checked and rejected: insidermonkey.com: terms forbid robots/scraping/copying; seekingalpha.com: not used (transcripts gated/terms restrict copying); investing.com: terms prohibit storing/reproducing site data without written permission; allmind.ai: terms prohibit scraping/data mining; equibles.com: terms prohibit scraping/crawling; marketbeat.com: no transcript page found in search; roic.ai: HTTP 403; gurufocus.com: transcript text paywalled; reportify.cn/statementdog.com: aggregators, not used"
+  ]
+ }
+]

@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "SEC submissions show SBA Communications (CIK 0001034054) filings from at least 2014-03-27; IPO 1999; S&P 500 member since 2017-09-01"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-25-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2022-2-25-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q4 2021'"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-22-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2022-4-22-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q1 2022'"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-29-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2022-7-29-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q2 2022'"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-28-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2022-10-28-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q3 2022'"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-20-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2023-2-20-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q4 2022'"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-28-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2023-4-28-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q1 2023'"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-28-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2023-7-28-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q2 2023'"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-30-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2023-10-30-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q3 2023'"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-23-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2024-2-23-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q4 2023'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-29-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2024-4-29-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q1 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-29-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2024-7-29-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q2 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-25-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2024-10-25-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q3 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-24-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2025-2-24-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q4 2024'"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-28-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2025-4-28-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q1 2025'"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-4-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2025-8-4-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q2 2025'"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-3-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2025-11-3-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q3 2025'"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-26-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2026-2-26-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q4 2025'"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-29-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2026-4-29-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q1 2026'"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sbac/SBAC_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-3-sba-communications-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) reviewed: no explicit ban on automated access or copying found; robots.txt does not disallow /earnings/; one page at a time, 4.5 s apart, no login",
+  "searches": [
+   "curl investor.sbasite.com: host did not resolve (DNS failure)",
+   "WebSearch 'SBA Communications SBAC earnings call transcript marketbeat': marketbeat transcripts, seekingalpha, gurufocus (not used)",
+   "GET https://www.marketbeat.com/earnings/reports/2026-8-3-sba-communications-co-stock/: full transcript (prepared remarks + Q&A), page label 'SBA Communications Q2 2026'"
+  ]
+ }
+]

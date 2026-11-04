@@ -1,0 +1,114 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Target Corp (CIK 0000027419) has been NYSE-listed for decades; S&P 500 member since 1976-12-31 per firm_brief."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-05-21",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/tgt/TGT_FY25_Q1_official_text.md",
+  "source_publisher": "Target Corporation Investor Relations (Refinitiv/LSEG edited transcript PDF)",
+  "source_url": "https://corporate.target.com/getmedia/9c383747-166d-4310-b91f-cd77b7d06433/2025-May-21-TGT-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows all; no login used",
+  "searches": [
+   "https://corporate.target.com/investors -> events archive",
+   "https://corporate.target.com/investors/events-presentations/event-details-05-21-25 -> transcript PDF link found",
+   "also seen but not used (official PDF preferred): roic.ai (Q3 2025 page there contains LLM refusal text, so roic content is unreliable)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-08-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/tgt/TGT_FY25_Q2_official_text.md",
+  "source_publisher": "Target Corporation Investor Relations (Refinitiv/LSEG edited transcript PDF)",
+  "source_url": "https://corporate.target.com/getmedia/c5751599-850d-4bb0-b599-d8ac55a91156/2025-august-20-tgt-transcript.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows all; no login used",
+  "searches": [
+   "https://corporate.target.com/investors -> events archive",
+   "https://corporate.target.com/investors/events-presentations/event-details-08-20-25 -> transcript PDF link found",
+   "also seen but not used (official PDF preferred): roic.ai (Q3 2025 page there contains LLM refusal text, so roic content is unreliable)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-11-19",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/tgt/TGT_FY25_Q3_official_text.md",
+  "source_publisher": "Target Corporation Investor Relations (Refinitiv/LSEG edited transcript PDF)",
+  "source_url": "https://corporate.target.com/getmedia/1b701222-ff3c-4f65-b4b7-d0de5511f9a4/TGT-Transcript-2025-11-19.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows all; no login used",
+  "searches": [
+   "https://corporate.target.com/investors -> events archive",
+   "web search for Q3 2025 transcript surfaced corporate.target.com TGT-Transcript-2025-11-19.pdf; downloaded",
+   "also seen but not used (official PDF preferred): roic.ai (Q3 2025 page there contains LLM refusal text, so roic content is unreliable)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2026-03-03",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/tgt/TGT_FY25_Q4_official_text.md",
+  "source_publisher": "Target Corporation Investor Relations (Refinitiv/LSEG edited transcript PDF)",
+  "source_url": "https://corporate.target.com/getmedia/5cee0409-4109-4619-a932-6f445031426b/Target-Corporation-2026-Financial-Community-Meeting.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows all; no login used",
+  "searches": [
+   "https://corporate.target.com/investors -> events archive",
+   "https://corporate.target.com/investors/events-presentations/event-details-03-03-26 -> transcript PDF link found",
+   "also seen but not used (official PDF preferred): roic.ai (Q3 2025 page there contains LLM refusal text, so roic content is unreliable)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-05-20",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/tgt/TGT_FY26_Q1_official_text.md",
+  "source_publisher": "Target Corporation Investor Relations (Refinitiv/LSEG edited transcript PDF)",
+  "source_url": "https://corporate.target.com/getmedia/12a546bd-99a7-48cc-95c7-43d365d3b1f5/TGT-USQ_Transcript_2026-05-20.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows all; no login used",
+  "searches": [
+   "https://corporate.target.com/investors -> events archive",
+   "https://corporate.target.com/investors/events-presentations/event-details-05-20-26 -> transcript PDF link found",
+   "also seen but not used (official PDF preferred): roic.ai (Q3 2025 page there contains LLM refusal text, so roic content is unreliable)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-08-19",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/tgt/TGT_FY26_Q2_official_text.md",
+  "source_publisher": "Target Corporation Investor Relations (Refinitiv/LSEG edited transcript PDF)",
+  "source_url": "https://corporate.target.com/getmedia/d01cb805-63cb-4150-bae4-8d717f0d9ed3/Q2-2026-Target-Corp-Earnings-Call.pdf",
+  "audio_url": "",
+  "tos_note": "official company IR site; robots.txt allows all; no login used",
+  "searches": [
+   "https://corporate.target.com/investors -> events archive",
+   "https://corporate.target.com/investors/events-presentations/event-details-08-19-26 -> transcript PDF link found",
+   "also seen but not used (official PDF preferred): roic.ai (Q3 2025 page there contains LLM refusal text, so roic content is unreliable)"
+  ]
+ }
+]

@@ -1,0 +1,386 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Republic Services (CIK 1060391) listed on NYSE since 1998 and added to the S&P 500 on 2008-12-05 (firm_brief); files 10-K/10-Q/8-K throughout 2021-2026."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-10-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-2-10-republic-services-inc-stock/: full transcript, 9366 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-5-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-5-5-republic-services-inc-stock/: full transcript, 9149 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-4-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-8-4-republic-services-inc-stock/: full transcript, 7618 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-27-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-10-27-republic-services-inc-stock/: full transcript, 9781 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-02-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-15-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-2-15-republic-services-inc-stock/: full transcript, 9015 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-27-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-4-27-republic-services-inc-stock/: full transcript, 9746 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-31-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-7-31-republic-services-inc-stock/: full transcript, 10669 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-26-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-10-26-republic-services-inc-stock/: full transcript, 7365 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-02-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-27-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-2-27-republic-services-inc-stock/: full transcript, 8600 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-30-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-4-30-republic-services-inc-stock/: full transcript, 8021 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-24-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-7-24-republic-services-inc-stock/: full transcript, 8649 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-29-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-10-29-republic-services-inc-stock/: full transcript, 9379 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-13-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-2-13-republic-services-inc-stock/: full transcript, 8224 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-24-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-4-24-republic-services-inc-stock/: full transcript, 8439 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-29-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-7-29-republic-services-inc-stock/: full transcript, 8526 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-31-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-10-31-republic-services-inc-stock/: full transcript, 7759 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-17-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-2-17-republic-services-inc-stock/: full transcript, 9047 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-8-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-5-8-republic-services-inc-stock/: full transcript, 7790 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rsg/RSG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-6-republic-services-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat /terms/ bars commercial resale/reproduction without license; no explicit ban on automated access; robots.txt allows /earnings/. Used for internal research at human pace (5s gaps).",
+  "searches": [
+   "IR site investor.republicservices.com: HTTP 403 Access Denied (Akamai) even on robots.txt for a polite scripted client; not bypassed",
+   "web search: 'Republic Services RSG earnings call transcript investor relations' - no official transcript pages found; hits were stockanalysis, seekingalpha, fool, pulse.bot",
+   "SEC submissions JSON: 8-K item 2.02 dates used as call dates (calls held same afternoon)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-8-6-republic-services-inc-stock/: full transcript, 10451 words, operator open and close present",
+   "stockanalysis.com terms forbid automated access (not used); alphaspread.com terms forbid robots (not used); seekingalpha not used"
+  ]
+ }
+]

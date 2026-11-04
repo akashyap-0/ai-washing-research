@@ -1,0 +1,126 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "WDC listed on NYSE/Nasdaq for decades (S&P 500 member since 2009-07-01 per universe brief)"
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-04-30",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms forbid automated access; investing.com terms page not readable via fetch (terms not found); Seeking Alpha/StockTitan/roic.ai terms pages not retrievable",
+  "searches": [
+   "investor.wdc.com: robots.txt and events page returned 403 Access Denied (Akamai bot block) to a descriptive-UA request; not bypassed",
+   "web search: WDC earnings call transcript FY25_Q3 -> results: seekingalpha, gurufocus, fintool, allmind, reportify, itiger, insidermonkey, investing.com (full text behind login/paywall or ToS-restricted or not fetched)",
+   "insidermonkey.com: terms forbid robots/spiders/automatic retrieval and copying; terms forbid automated access, not used",
+   "Investing.com transcript fetch for FY25_Q3 returned 404 on .com; a further attempt on ng.investing.com was blocked by the harness bot-check guard, so not retried",
+   "candidate full text: insidermonkey (banned), investing.com, itiger/StreetEvents, allmind.ai"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-07-30",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms forbid automated access; investing.com terms page not readable via fetch (terms not found); Seeking Alpha/StockTitan/roic.ai terms pages not retrievable",
+  "searches": [
+   "investor.wdc.com: robots.txt and events page returned 403 Access Denied (Akamai bot block) to a descriptive-UA request; not bypassed",
+   "web search: WDC earnings call transcript FY25_Q4 -> results: seekingalpha, gurufocus, fintool, allmind, reportify, itiger, insidermonkey, investing.com (full text behind login/paywall or ToS-restricted or not fetched)",
+   "insidermonkey.com: terms forbid robots/spiders/automatic retrieval and copying; terms forbid automated access, not used",
+   "Investing.com transcript fetch for FY25_Q3 returned 404 on .com; a further attempt on ng.investing.com was blocked by the harness bot-check guard, so not retried",
+   "candidate: seekingalpha 4806548 (login/paywall), gurufocus 3020028, fintool, allmind, reportify"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-10-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms forbid automated access; investing.com terms page not readable via fetch (terms not found); Seeking Alpha/StockTitan/roic.ai terms pages not retrievable",
+  "searches": [
+   "investor.wdc.com: robots.txt and events page returned 403 Access Denied (Akamai bot block) to a descriptive-UA request; not bypassed",
+   "web search: WDC earnings call transcript FY26_Q1 -> results: seekingalpha, gurufocus, fintool, allmind, reportify, itiger, insidermonkey, investing.com (full text behind login/paywall or ToS-restricted or not fetched)",
+   "insidermonkey.com: terms forbid robots/spiders/automatic retrieval and copying; terms forbid automated access, not used",
+   "Investing.com transcript fetch for FY25_Q3 returned 404 on .com; a further attempt on ng.investing.com was blocked by the harness bot-check guard, so not retried",
+   "only Fool LLM fallback held"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-01-29",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms forbid automated access; investing.com terms page not readable via fetch (terms not found); Seeking Alpha/StockTitan/roic.ai terms pages not retrievable",
+  "searches": [
+   "investor.wdc.com: robots.txt and events page returned 403 Access Denied (Akamai bot block) to a descriptive-UA request; not bypassed",
+   "web search: WDC earnings call transcript FY26_Q2 -> results: seekingalpha, gurufocus, fintool, allmind, reportify, itiger, insidermonkey, investing.com (full text behind login/paywall or ToS-restricted or not fetched)",
+   "insidermonkey.com: terms forbid robots/spiders/automatic retrieval and copying; terms forbid automated access, not used",
+   "Investing.com transcript fetch for FY25_Q3 returned 404 on .com; a further attempt on ng.investing.com was blocked by the harness bot-check guard, so not retried",
+   "only Fool LLM fallback held"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-04-30",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms forbid automated access; investing.com terms page not readable via fetch (terms not found); Seeking Alpha/StockTitan/roic.ai terms pages not retrievable",
+  "searches": [
+   "investor.wdc.com: robots.txt and events page returned 403 Access Denied (Akamai bot block) to a descriptive-UA request; not bypassed",
+   "web search: WDC earnings call transcript FY26_Q3 -> results: seekingalpha, gurufocus, fintool, allmind, reportify, itiger, insidermonkey, investing.com (full text behind login/paywall or ToS-restricted or not fetched)",
+   "insidermonkey.com: terms forbid robots/spiders/automatic retrieval and copying; terms forbid automated access, not used",
+   "Investing.com transcript fetch for FY25_Q3 returned 404 on .com; a further attempt on ng.investing.com was blocked by the harness bot-check guard, so not retried",
+   "only Fool LLM fallback held"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "Insider Monkey terms forbid automated access; investing.com terms page not readable via fetch (terms not found); Seeking Alpha/StockTitan/roic.ai terms pages not retrievable",
+  "searches": [
+   "investor.wdc.com: robots.txt and events page returned 403 Access Denied (Akamai bot block) to a descriptive-UA request; not bypassed",
+   "web search: WDC earnings call transcript FY26_Q4 -> results: seekingalpha, gurufocus, fintool, allmind, reportify, itiger, insidermonkey, investing.com (full text behind login/paywall or ToS-restricted or not fetched)",
+   "insidermonkey.com: terms forbid robots/spiders/automatic retrieval and copying; terms forbid automated access, not used",
+   "Investing.com transcript fetch for FY25_Q3 returned 404 on .com; a further attempt on ng.investing.com was blocked by the harness bot-check guard, so not retried",
+   "no call located"
+  ]
+ }
+]

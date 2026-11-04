@@ -1,0 +1,406 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Wabtec (CIK 943452) listed on NYSE since 1995; S&P 500 member since 2019-02-27 per universe file."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-02-16",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "Official IR hosts a FactSet CallStreet transcript PDF for this call (known only for Q4 2021: https://ir.wabteccorp.com/static-files/9e30940e-34ab-4d33-9cf7-f029660460a4), but inaccessible to automated clients; manual download recommended"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-23",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-02-12",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-23",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-24",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-22",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-11",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-22",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-22",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
+  "searches": [
+   "web search 'Wabtec earnings call transcript Q4 2021 WAB': hits on ir.wabteccorp.com static-files (FactSet CallStreet PDF), roic.ai, seekingalpha, gurufocus, statementdog, allmind",
+   "ir.wabteccorp.com (robots.txt, events page, static-files PDF): HTTP 403 Akamai Access Denied for automated clients; not bypassed",
+   "wabteccorp.com/investors: 404",
+   "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
+   "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+  ]
+ }
+]

@@ -1,0 +1,388 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Waters Corp (NYSE: WAT) has filed with the SEC since the 1990s (CIK 0001000697; S&P 500 member since 2002-01-02); SEC EDGAR submissions list 8-K Item 2.02 earnings filings throughout 2021 onward."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY21 Q4",
+  "call_date": "2022-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY21_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-2-1-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2022-2-1-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22 Q1",
+  "call_date": "2022-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-3-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2022-5-3-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22 Q2",
+  "call_date": "2022-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-2-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2022-8-2-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22 Q3",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-1-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2022-11-1-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22 Q4",
+  "call_date": "2023-02-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-15-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2023-2-15-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23 Q1",
+  "call_date": "2023-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-5-9-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2023-5-9-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23 Q2",
+  "call_date": "2023-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-8-2-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2023-8-2-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23 Q3",
+  "call_date": "2023-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-7-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2023-11-7-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23 Q4",
+  "call_date": "2024-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-6-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2024-2-6-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24 Q1",
+  "call_date": "2024-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-5-7-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2024-5-7-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24 Q2",
+  "call_date": "2024-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-31-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2024-7-31-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24 Q3",
+  "call_date": "2024-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-1-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2024-11-1-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24 Q4",
+  "call_date": "2025-02-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-12-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2025-2-12-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25 Q1",
+  "call_date": "2025-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-6-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2025-5-6-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25 Q2",
+  "call_date": "2025-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-4-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2025-8-4-waters-co-stock/: full prepared remarks + Q&A",
+   "SEC 425 filings 2025-08-04 checked: press release and slide deck only, no transcript"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25 Q3",
+  "call_date": "2025-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-4-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2025-11-4-waters-co-stock/: full prepared remarks + Q&A",
+   "SEC Rule 425 filing 0001193125-25-264946 (d946051d425.htm) is an official full transcript of this call (viewed via WebFetch only; direct download blocked because SEC requires declared contact UA, SEC_USER_AGENT not set); could replace secondary copy as official_text"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25 Q4",
+  "call_date": "2026-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-9-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2026-2-9-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26 Q1",
+  "call_date": "2026-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-5-5-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2026-5-5-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26 Q2",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wat/WAT_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-4-waters-co-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (marketbeat.com/terms/) contain no explicit ban on automated/scripted access (checked for scrape/crawl/robot/bot terms); robots.txt does not disallow /earnings/; fetched one page at a time, 5 s apart, no login",
+  "searches": [
+   "https://ir.waters.com robots.txt + events-and-presentations page (Q4 platform): no transcripts",
+   "ir.waters.com feed/Event.svc/GetEventList: 10 events, no earnings-call transcripts or call audio (only investor days, JPM CEO call 2025-08-21 not an earnings call)",
+   "ir.waters.com feed/FinancialReport.svc/GetFinancialReportList: 77 reports, only press release/presentation/10-Q/highlights videos, no transcript or full-call webcast",
+   "web search: Waters WAT earnings call transcript; found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus etc.",
+   "Fetched https://www.marketbeat.com/earnings/reports/2026-8-4-waters-co-stock/: full prepared remarks + Q&A"
+  ]
+ }
+]

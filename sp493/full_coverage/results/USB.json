@@ -1,0 +1,329 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "U.S. Bancorp (CIK 0000036104) is an S&P 500 member since 1999-11-01 and long NYSE-listed (ticker USB); roic.ai lists its earnings calls back to 2007."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q4 FY2021 fetched: 134 speaker blocks, 52208 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q1 FY2022 fetched: 89 speaker blocks, 50870 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2022-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q2 FY2022 fetched: 109 speaker blocks, 52799 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q3 FY2022 fetched: 90 speaker blocks, 38712 chars"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q4 FY2022 fetched: 138 speaker blocks, 54741 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q1 FY2023 fetched: 140 speaker blocks, 52190 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q2 FY2023 fetched: 104 speaker blocks, 43992 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q3 FY2023 fetched: 86 speaker blocks, 46319 chars"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q4 FY2023 fetched: 99 speaker blocks, 44052 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q1 FY2024 fetched: 104 speaker blocks, 50235 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q2 FY2024 fetched: 139 speaker blocks, 54979 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q3 FY2024 fetched: 110 speaker blocks, 46314 chars"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q4 FY2024 fetched: 106 speaker blocks, 50251 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q1 FY2025 fetched: 99 speaker blocks, 58732 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q2 FY2025 fetched: 109 speaker blocks, 66939 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q3 FY2025 fetched: 111 speaker blocks, 54518 chars"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q4 FY2025 fetched: 99 speaker blocks, 56637 chars"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q1 FY2026 fetched: 127 speaker blocks, 63926 chars"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/usb/USB_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "roic.ai (ROIC AI)",
+  "source_url": "https://www.roic.ai/quote/USB/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling beyond the access granted by plan and unauthorized redistribution; no explicit ban on viewing public pages; robots.txt allows; pages fetched singly at 6s pace, no login",
+  "searches": [
+   "IR https://www.usbank.com (investor relations) not needed once roic.ai full text found; usbank.com robots.txt checked",
+   "roic.ai transcript page USB Q2 FY2026 fetched: 129 speaker blocks, 59302 chars"
+  ]
+ }
+]

@@ -1,0 +1,344 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "UDR (CIK 74208) is a long-listed NYSE REIT, in S&P 500 since 2016-03-07; 10-K/10-Q filings on EDGAR predate 2021."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "First Quarter 2025",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/udr/udr_2025_Q1_official_text.md",
+  "source_publisher": "UDR, Inc. Investor Relations",
+  "source_url": "https://s206.q4cdn.com/293289095/files/doc_financials/2025/q1/UDR_1Q25_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt allows; no terms restrictions encountered",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only)",
+   "Downloaded PDF, extracted with pypdf, first lines name UDR and the call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Second Quarter 2025",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/udr/udr_2025_Q2_official_text.md",
+  "source_publisher": "UDR, Inc. Investor Relations",
+  "source_url": "https://s206.q4cdn.com/293289095/files/doc_financials/2025/q2/UDR_2Q25_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt allows; no terms restrictions encountered",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only)",
+   "Downloaded PDF, extracted with pypdf, first lines name UDR and the call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Third Quarter 2025",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/udr/udr_2025_Q3_official_text.md",
+  "source_publisher": "UDR, Inc. Investor Relations",
+  "source_url": "https://s206.q4cdn.com/293289095/files/doc_financials/2025/q3/UDR_3Q25_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt allows; no terms restrictions encountered",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only)",
+   "Downloaded PDF, extracted with pypdf, first lines name UDR and the call date"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Fourth Quarter 2025",
+  "call_date": "2026-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/udr/udr_2025_Q4_official_text.md",
+  "source_publisher": "UDR, Inc. Investor Relations",
+  "source_url": "https://s206.q4cdn.com/293289095/files/doc_financials/2025/q4/UDR_4Q25_Earnings_Call_Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt allows; no terms restrictions encountered",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only)",
+   "Downloaded PDF, extracted with pypdf, first lines name UDR and the call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "First Quarter 2026",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/udr/udr_2026_Q1_official_text.md",
+  "source_publisher": "UDR, Inc. Investor Relations",
+  "source_url": "https://s206.q4cdn.com/293289095/files/doc_financials/2026/q1/UDR-1Q26-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt allows; no terms restrictions encountered",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only)",
+   "Downloaded PDF, extracted with pypdf, first lines name UDR and the call date"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Second Quarter 2026",
+  "call_date": "2026-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
+  "file": "sp493/full_coverage/raw/official_text/udr/udr_2026_Q2_official_text.md",
+  "source_publisher": "UDR, Inc. Investor Relations",
+  "source_url": "https://s206.q4cdn.com/293289095/files/doc_financials/2026/q2/UDR-2Q26-Earnings-Call-Transcript.pdf",
+  "audio_url": "",
+  "tos_note": "Company IR site; robots.txt allows; no terms restrictions encountered",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only)",
+   "Downloaded PDF, extracted with pypdf, first lines name UDR and the call date"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2022",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-26-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2022",
+  "call_date": "2022-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-26-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2022",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-10-26-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2022",
+  "call_date": "2023-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-2-6-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2023",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-26-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2023",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-26-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2023",
+  "call_date": "2023-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-10-26-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2023",
+  "call_date": "2024-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-6-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "Q1 2024",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-30-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "Q2 2024",
+  "call_date": "2024-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-30-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "Q3 2024",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-30-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2024",
+  "call_date": "2025-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/udr_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr transcript)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-5-udr-inc-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms (sec. 6) say access Services only through the interface provided and sec. 7.4 bars commercial reproduction; no explicit ban on automated access or copying for research found; robots.txt allows /earnings/. One page per 5+ s.",
+  "searches": [
+   "Checked ir.udr.com robots.txt (crawl-delay 10, allowed) and Event.svc GetEventList for 2021-2026 (no past call events archived) and FinancialReport.svc report list (transcript PDFs attached for 2025Q1-2026Q2 only); no official transcript for this quarter",
+   "Web search 'UDR Inc earnings call transcript' found Seeking Alpha (not used) and MarketBeat",
+   "Fetched MarketBeat earnings report page; transcript segments present, first segment names UDR"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "Q4 2021",
+  "call_date": "2022-02-09",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
+  "source_publisher": "",
+  "source_url": "",
+  "audio_url": "",
+  "tos_note": "MarketBeat: see other slots; StockAnalysis robots allow /stocks/; Seeking Alpha not used (terms/paywall)",
+  "searches": [
+   "ir.udr.com events/financial report feeds: no Q4 2021 transcript or webcast archive",
+   "MarketBeat https://www.marketbeat.com/earnings/reports/2022-2-8-udr-inc-stock/ transcript is for Micro Focus International (wrong company), discarded; adjacent dates redirect to same page",
+   "StockAnalysis https://stockanalysis.com/stocks/udr/transcripts/14295-q4-2021/ also shows Micro Focus content (wrong company)",
+   "Web search 'UDR Q4 2021 earnings call transcript February 9 2022' (excluding fool.com): Seeking Alpha (excerpt only, not used), roic.ai (403), reportify.cn and allmind.ai (not verified, not used)",
+   "SEC 8-K exhibits for Feb 2022 checked via search: only press release/supplemental, no transcript"
+  ]
+ }
+]

@@ -1,0 +1,366 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "UAL (CIK 100517) is a long-listed S&P 500 member (added 2015-09-03); 10-K/8-K filings on SEC EDGAR predate 2021."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2021_Q1",
+  "call_date": "2021-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2021-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2022-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-04-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-07-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-10-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-04-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ual/ual_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://www.roic.ai/quote/UAL/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC.ai /tos bars scraping 'beyond the access granted by your plan' and redistribution; no explicit ban on automated access to free-plan pages; robots.txt allows /; free pages fetched at 5s pace",
+  "searches": [
+   "ir.united.com events page: HTTP 403 Access Denied (Akamai), not bypassed; robots.txt also 403",
+   "web search 'United Airlines Holdings UAL earnings call transcript full text': Seeking Alpha/GuruFocus paywalled or partial, roic.ai full",
+   "fetched roic.ai transcript page for this quarter; full prepared remarks and Q&A present"
+  ]
+ }
+]

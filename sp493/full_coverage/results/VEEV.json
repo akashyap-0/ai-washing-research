@@ -1,0 +1,121 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Veeva IPO'd on NYSE Oct 2013; Fool transcripts exist for FY22 onward; IR events feed lists calls from 2015."
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-05-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/veev/VEEV_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/VEEV/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC AI ToS (roic.ai/tos) bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on reading free pages; robots.txt allows /quote/. One page per slot, 6s apart, no login.",
+  "searches": [
+   "https://ir.veeva.com/feed/Event.svc/GetEventList (Q4 events feed): only Press Release, Prepared Remarks PDF, Presentation attached; no transcript or captions; webcast via events.q4inc.com not openly archived",
+   "web search: Veeva Q1 FY2026 / Q3 2026 transcript -> Seeking Alpha, Investing.com, Insider Monkey, StockAnalysis, roic.ai listed",
+   "stockanalysis.com: terms of use forbid bots/scripts/scrapers; NOT used (terms forbid automated access); two pages were fetched before reading the terms and discarded",
+   "roic.ai: robots allows; full speaker-labelled transcript on public page: https://www.roic.ai/quote/VEEV/transcripts/2026-year/1-quarter"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2025-08-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/veev/VEEV_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/VEEV/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC AI ToS (roic.ai/tos) bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on reading free pages; robots.txt allows /quote/. One page per slot, 6s apart, no login.",
+  "searches": [
+   "https://ir.veeva.com/feed/Event.svc/GetEventList (Q4 events feed): only Press Release, Prepared Remarks PDF, Presentation attached; no transcript or captions; webcast via events.q4inc.com not openly archived",
+   "web search: Veeva Q1 FY2026 / Q3 2026 transcript -> Seeking Alpha, Investing.com, Insider Monkey, StockAnalysis, roic.ai listed",
+   "stockanalysis.com: terms of use forbid bots/scripts/scrapers; NOT used (terms forbid automated access); two pages were fetched before reading the terms and discarded",
+   "roic.ai: robots allows; full speaker-labelled transcript on public page: https://www.roic.ai/quote/VEEV/transcripts/2026-year/2-quarter"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2025-11-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/veev/VEEV_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/VEEV/transcripts/2026-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC AI ToS (roic.ai/tos) bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on reading free pages; robots.txt allows /quote/. One page per slot, 6s apart, no login.",
+  "searches": [
+   "https://ir.veeva.com/feed/Event.svc/GetEventList (Q4 events feed): only Press Release, Prepared Remarks PDF, Presentation attached; no transcript or captions; webcast via events.q4inc.com not openly archived",
+   "web search: Veeva Q1 FY2026 / Q3 2026 transcript -> Seeking Alpha, Investing.com, Insider Monkey, StockAnalysis, roic.ai listed",
+   "stockanalysis.com: terms of use forbid bots/scripts/scrapers; NOT used (terms forbid automated access); two pages were fetched before reading the terms and discarded",
+   "roic.ai: robots allows; full speaker-labelled transcript on public page: https://www.roic.ai/quote/VEEV/transcripts/2026-year/3-quarter"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-03-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/veev/VEEV_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/VEEV/transcripts/2026-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC AI ToS (roic.ai/tos) bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on reading free pages; robots.txt allows /quote/. One page per slot, 6s apart, no login.",
+  "searches": [
+   "https://ir.veeva.com/feed/Event.svc/GetEventList (Q4 events feed): only Press Release, Prepared Remarks PDF, Presentation attached; no transcript or captions; webcast via events.q4inc.com not openly archived",
+   "web search: Veeva Q1 FY2026 / Q3 2026 transcript -> Seeking Alpha, Investing.com, Insider Monkey, StockAnalysis, roic.ai listed",
+   "stockanalysis.com: terms of use forbid bots/scripts/scrapers; NOT used (terms forbid automated access); two pages were fetched before reading the terms and discarded",
+   "roic.ai: robots allows; full speaker-labelled transcript on public page: https://www.roic.ai/quote/VEEV/transcripts/2026-year/4-quarter"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "2026-06-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/veev/VEEV_FY27_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/VEEV/transcripts/2027-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC AI ToS (roic.ai/tos) bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on reading free pages; robots.txt allows /quote/. One page per slot, 6s apart, no login.",
+  "searches": [
+   "https://ir.veeva.com/feed/Event.svc/GetEventList (Q4 events feed): only Press Release, Prepared Remarks PDF, Presentation attached; no transcript or captions; webcast via events.q4inc.com not openly archived",
+   "web search: Veeva Q1 FY2026 / Q3 2026 transcript -> Seeking Alpha, Investing.com, Insider Monkey, StockAnalysis, roic.ai listed",
+   "stockanalysis.com: terms of use forbid bots/scripts/scrapers; NOT used (terms forbid automated access); two pages were fetched before reading the terms and discarded",
+   "roic.ai: robots allows; full speaker-labelled transcript on public page: https://www.roic.ai/quote/VEEV/transcripts/2027-year/1-quarter",
+   "FY27_Q1 source text starts mid-sentence (opening remarks missing); flagged in metadata"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q2",
+  "call_date": "2026-08-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/veev/VEEV_FY27_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI",
+  "source_url": "https://www.roic.ai/quote/VEEV/transcripts/2027-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "ROIC AI ToS (roic.ai/tos) bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on reading free pages; robots.txt allows /quote/. One page per slot, 6s apart, no login.",
+  "searches": [
+   "https://ir.veeva.com/feed/Event.svc/GetEventList (Q4 events feed): only Press Release, Prepared Remarks PDF, Presentation attached; no transcript or captions; webcast via events.q4inc.com not openly archived",
+   "web search: Veeva Q1 FY2026 / Q3 2026 transcript -> Seeking Alpha, Investing.com, Insider Monkey, StockAnalysis, roic.ai listed",
+   "stockanalysis.com: terms of use forbid bots/scripts/scrapers; NOT used (terms forbid automated access); two pages were fetched before reading the terms and discarded",
+   "roic.ai: robots allows; full speaker-labelled transcript on public page: https://www.roic.ai/quote/VEEV/transcripts/2027-year/2-quarter"
+  ]
+ }
+]

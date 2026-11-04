@@ -1,0 +1,384 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "STERIS plc (NYSE: STE) has been listed on the NYSE since 2019 (Irish redomicile; STERIS Corp earlier) and was added to the S&P 500 on 2019-12-23 per firm brief; Fool transcripts exist for 2021."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "May 19, 2021",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY21_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "August 10, 2021",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "February 9, 2022",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "May 12, 2022",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "August 3, 2022",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "November 10, 2022",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "February 9, 2023",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "May 11, 2023",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "August 2, 2023",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "November 8, 2023",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "February 8, 2024",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "May 9, 2024",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "August 7, 2024",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "November 7, 2024",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "February 6, 2025",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "May 15, 2025",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "August 7, 2025",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "November 6, 2025",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "February 5, 2026",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2026-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "May 12, 2026",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2026-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY27_Q1",
+  "call_date": "August 6, 2026",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ste/ste_FY27_Q1_secondary_verbatim.md",
+  "source_publisher": "Roic AI",
+  "source_url": "https://www.roic.ai/quote/STE/transcripts/2027-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos: forbids 'scrape, crawl, or harvest data beyond the access granted by your plan'; no explicit blanket ban on automated access; robots.txt allows /quote/ paths; free public page, no login used; fetched at 5 s intervals",
+  "searches": [
+   "investors.steris.com / sterisplc.gcs-web.com IR: 403 Access Denied to scripted fetch (not bypassed)",
+   "WebSearch STERIS earnings call transcript: SeekingAlpha (403 bot-blocked), equibles.com (Cloudflare challenge, not bypassed), alphastreet snippets only",
+   "roic.ai transcripts page: full verbatim text found, complete through operator close"
+  ]
+ }
+]

@@ -1,0 +1,348 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "Stryker has been NYSE-listed for decades (S&P 500 member since 2000-12-12 per firm_brief; SEC CIK 0000310764 files 10-K FY2021)."
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2021_Q4",
+  "call_date": "2022-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2021-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2021-year/4-quarter: full speaker-labelled transcript, 10732 words, 80 turns"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2022_Q1",
+  "call_date": "2022-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2022-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2022-year/1-quarter: full speaker-labelled transcript, 8894 words, 61 turns"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2022_Q2",
+  "call_date": "2022-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2022-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2022-year/2-quarter: full speaker-labelled transcript, 11899 words, 79 turns"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2022_Q3",
+  "call_date": "2022-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2022-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2022-year/3-quarter: full speaker-labelled transcript, 10651 words, 74 turns"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2022_Q4",
+  "call_date": "2023-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2022-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2022-year/4-quarter: full speaker-labelled transcript, 10269 words, 82 turns"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2023_Q1",
+  "call_date": "2023-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2023-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2023-year/1-quarter: full speaker-labelled transcript, 10883 words, 83 turns"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2023_Q2",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2023-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2023-year/2-quarter: full speaker-labelled transcript, 9913 words, 63 turns"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2023_Q3",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2023-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2023-year/3-quarter: full speaker-labelled transcript, 8636 words, 60 turns"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2023_Q4",
+  "call_date": "2024-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2023-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2023-year/4-quarter: full speaker-labelled transcript, 12745 words, 83 turns"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2024_Q1",
+  "call_date": "2024-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2024-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2024-year/1-quarter: full speaker-labelled transcript, 8829 words, 61 turns"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2024_Q2",
+  "call_date": "2024-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2024-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2024-year/2-quarter: full speaker-labelled transcript, 11387 words, 94 turns"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2024_Q3",
+  "call_date": "2024-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2024-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2024-year/3-quarter: full speaker-labelled transcript, 11469 words, 102 turns"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2024_Q4",
+  "call_date": "2025-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2024-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2024-year/4-quarter: full speaker-labelled transcript, 10753 words, 60 turns"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2025_Q1",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2025-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2025-year/1-quarter: full speaker-labelled transcript, 9903 words, 79 turns"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2025_Q2",
+  "call_date": "2025-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2025-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2025-year/2-quarter: full speaker-labelled transcript, 11482 words, 79 turns"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2025-year/3-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2025-year/3-quarter: full speaker-labelled transcript, 6129 words, 54 turns"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2025-year/4-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2025-year/4-quarter: full speaker-labelled transcript, 10527 words, 81 turns"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2026-year/1-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2026-year/1-quarter: full speaker-labelled transcript, 9549 words, 68 turns"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "2026_Q2",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/syk/SYK_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC.ai",
+  "source_url": "https://roic.ai/quote/SYK/transcripts/2026-year/2-quarter",
+  "audio_url": "",
+  "tos_note": "roic.ai /tos section 8 bars scraping/crawling/harvesting 'beyond the access granted by your plan' and unauthorized redistribution; no explicit ban on automated access to public pages; robots.txt allows /quote/ pages; fetched at 10s intervals",
+  "searches": [
+   "investors.stryker.com Event.svc GetEventList: Stryker earnings events list webcast links only (veracast/q4inc/on24), no transcripts or captions attached",
+   "web search 'Stryker SYK Q4 2021 earnings call transcript' / Q3 2025: roic.ai, marketbeat, equibles, insidermonkey, seekingalpha, gurufocus found",
+   "fetched https://roic.ai/quote/SYK/transcripts/2026-year/2-quarter: full speaker-labelled transcript, 8537 words, 51 turns"
+  ]
+ }
+]

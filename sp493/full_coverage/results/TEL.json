@@ -1,0 +1,388 @@
+[
+ {
+  "first_public_date": "before 2021",
+  "evidence": "TE Connectivity (CIK 0001385157) listed on NYSE since 2007 (Tyco Electronics spin-off); added to S&P 500 2011-10-17 per universe file; 10-K/8-K filings throughout 2021.",
+  "note": "Official partial script for FY23_Q2 saved at sp493/full_coverage/raw/official_text/tel/TEL_FY23_Q2_official_text.md"
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2022-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-1-26-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-1-26-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-4-27-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-4-27-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-7-27-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-7-27-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-2-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2022-11-2-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2022,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-1-25-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-1-25-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-4-26-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-4-26-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "official IR script PDF https://s25.q4cdn.com/722218489/files/doc_events/2023/04/1/TE-Connectivity-Script.pdf is prepared remarks only (saved as partial official_text)",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-7-26-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-7-26-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2023-11-1-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2023-11-1-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2023,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-01-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-1-24-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-1-24-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-4-24-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-4-24-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-24-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-7-24-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-30-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2024-10-30-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2024,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-01-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-1-22-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-1-22-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-23-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-4-23-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-23-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-7-23-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-29-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2025-10-29-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2025,
+  "calendar_quarter": 4,
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2026-01-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-21-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-1-21-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 1,
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-22-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-4-22-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ },
+ {
+  "calendar_year": 2026,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tel/TEL_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-22-te-connectivity-ltd-stock/",
+  "audio_url": "",
+  "tos_note": "MarketBeat terms: no explicit ban on automated access; bars commercial resale/reproduction (research use only); robots.txt allows /earnings/reports/",
+  "searches": [
+   "investors.te.com Event.svc GetEventList feed (113 events): no transcript attachments except Q2 FY23 prepared-remarks script PDF; others only press release/slides",
+   "robots.txt of investors.te.com allows crawling (Crawl-delay 10)",
+   "fetched https://www.marketbeat.com/earnings/reports/2026-7-22-te-connectivity-ltd-stock/: full transcript with Q&A present",
+   "stockanalysis.com skipped: terms forbid scripted access",
+   "equibles.com skipped: Cloudflare challenge (technical control)"
+  ]
+ }
+]
