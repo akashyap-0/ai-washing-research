@@ -19,3 +19,11 @@ print("files with mojibake (>=3 hits):", sum(by_tier.values()), dict(by_tier))
 print("firms:", dict(by_firm.most_common(25)))
 for n, f in sorted(rows, reverse=True)[:5]:
     print(n, f)
+# Raw files are never rewritten, so the count above stays the same; the decision for each file is in the log.
+LOG = "sp493/coverage/encoding_repair_log.csv"
+if os.path.exists(LOG):
+    import csv
+    dec = {r["file"]: r["decision"] for r in csv.DictReader(open(LOG, encoding="utf-8"))}
+    flagged = [f for _, f in rows]
+    print("flagged files with a decision in", LOG, sum(f in dec for f in flagged), "of", len(flagged), "->",
+          dict(collections.Counter(dec.get(f, "NO DECISION") for f in flagged)))

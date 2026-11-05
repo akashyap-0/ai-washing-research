@@ -306,11 +306,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY2025_Q4 (quarter ended 2025-06-30)",
   "call_date": "2025-08-14",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amcr/AMCR_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-8-14-amcor-plc-stock/",
   "audio_url": "",
   "tos_note": "Equibles: Cloudflare challenge (403), not bypassed; fool.com excluded by instruction; seekingalpha/investing.com/marketbeat/gurufocus not fetched; marketscreener repost shows excerpts only",
   "searches": [
@@ -319,7 +319,14 @@
    "amcor.com/_next/data results/presentations json: no document list",
    "equibles.com/stocks/amcr/calls/ 403 Cloudflare challenge",
    "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable"
-  ]
+  ],
+  "reconciliation": {
+   "date": "2026-11-04",
+   "previous_outcome": "unavailable_online",
+   "previous_transcript_quality": "none",
+   "previous_file": "",
+   "reason": "a complete transcript for this call exists on disk (not referenced by the log); header and body checked: Amcor named, fiscal quarter stated in the operator/CFO remarks, prepared remarks and Q&A present"
+  }
  },
  {
   "calendar_year": 2025,
@@ -343,11 +350,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY2026_Q2 (quarter ended 2025-12-31)",
   "call_date": "2026-02-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amcr/AMCR_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-3-amcor-plc-stock/",
   "audio_url": "",
   "tos_note": "Equibles: Cloudflare challenge (403), not bypassed; fool.com excluded by instruction; seekingalpha/investing.com/marketbeat/gurufocus not fetched; marketscreener repost shows excerpts only",
   "searches": [
@@ -356,7 +363,14 @@
    "amcor.com/_next/data results/presentations json: no document list",
    "equibles.com/stocks/amcr/calls/ 403 Cloudflare challenge",
    "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable"
-  ]
+  ],
+  "reconciliation": {
+   "date": "2026-11-04",
+   "previous_outcome": "unavailable_online",
+   "previous_transcript_quality": "none",
+   "previous_file": "",
+   "reason": "a complete transcript for this call exists on disk (not referenced by the log); header and body checked: Amcor named, fiscal quarter stated in the operator/CFO remarks, prepared remarks and Q&A present"
+  }
  },
  {
   "calendar_year": 2026,
