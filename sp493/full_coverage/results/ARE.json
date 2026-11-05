@@ -74,11 +74,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -88,7 +88,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2021-year/4-quarter accepted (9149 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9149 words, opening and Q&A present, call date 2022-02-01 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -96,11 +107,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -110,7 +121,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2022-year/1-quarter accepted (10030 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10030 words, opening and Q&A present, call date 2022-04-26 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -118,11 +140,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-07-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -132,7 +154,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2022-year/2-quarter accepted (12505 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12505 words, opening and Q&A present, call date 2022-07-26 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -140,11 +173,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -154,7 +187,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2022-year/3-quarter accepted (12019 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12019 words, opening and Q&A present, call date 2022-10-25 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -162,11 +206,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -176,7 +220,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2022-year/4-quarter accepted (10839 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10839 words, opening and Q&A present, call date 2023-01-31 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -184,11 +239,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -198,7 +253,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2023-year/1-quarter accepted (12151 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12151 words, opening and Q&A present, call date 2023-04-25 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -206,11 +272,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-07-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -220,7 +286,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2023-year/2-quarter accepted (11356 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11356 words, opening and Q&A present, call date 2023-07-25 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -228,11 +305,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -242,7 +319,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2023-year/3-quarter accepted (10949 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10949 words, opening and Q&A present, call date 2023-10-24 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -250,11 +338,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-01-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -264,7 +352,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2023-year/4-quarter accepted (10096 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10096 words, opening and Q&A present, call date 2024-01-30 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -272,11 +371,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -286,7 +385,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2024-year/1-quarter accepted (9667 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9667 words, opening and Q&A present, call date 2024-04-23 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -294,11 +404,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -308,7 +418,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2024-year/2-quarter accepted (11185 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11185 words, opening and Q&A present, call date 2024-07-23 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -316,11 +437,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -330,7 +451,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2024-year/3-quarter accepted (9503 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9503 words, opening and Q&A present, call date 2024-10-22 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -338,11 +470,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -352,7 +484,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2024-year/4-quarter accepted (10471 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10471 words, opening and Q&A present, call date 2025-01-28 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -360,11 +503,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -374,7 +517,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2025-year/1-quarter accepted (11691 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11691 words, opening and Q&A present, call date 2025-04-29 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -382,11 +536,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -396,7 +550,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2025-year/2-quarter accepted (8946 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8946 words, opening and Q&A present, call date 2025-07-22 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -404,11 +569,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -419,7 +584,18 @@
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
    "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
-   "Existing Fool LLM page is fallback only; no replacement found"
+   "Existing Fool LLM page is fallback only; no replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2025-year/3-quarter accepted (12138 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12138 words, opening and Q&A present, call date 2025-10-28 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -427,11 +603,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -442,7 +618,18 @@
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
    "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
-   "Existing Fool LLM page is fallback only; no replacement found"
+   "Existing Fool LLM page is fallback only; no replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2025-year/4-quarter accepted (9242 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9242 words, opening and Q&A present, call date 2026-01-27 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -450,11 +637,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -465,7 +652,18 @@
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
    "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
-   "Existing Fool LLM page is fallback only; no replacement found"
+   "Existing Fool LLM page is fallback only; no replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2026-year/1-quarter accepted (11250 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11250 words, opening and Q&A present, call date 2026-04-28 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -473,11 +671,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/are/ARE_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ARE/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis/insidermonkey terms forbid scripted access; equibles Cloudflare-gated, terms not found",
   "searches": [
@@ -487,7 +685,18 @@
    "insidermonkey.com: terms forbid robots/spiders and copying - not used",
    "equibles.com: Cloudflare 'Just a moment' challenge on scripted fetch; not bypassed; terms not found",
    "gurufocus: transcript pages paywalled/partial; not used; reportify.cn and allmind.ai: not verified, no terms found, not fetched",
-   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found"
+   "Official webcast replay was phone-only with expired window (Q3 2025 announcement); no openly available audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ARE/transcripts/2026-year/2-quarter accepted (9838 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9838 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

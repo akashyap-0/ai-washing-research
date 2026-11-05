@@ -328,11 +328,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY23_Q1",
   "call_date": "2022-08-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ntap/NTAP_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NTAP/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "alphastreet: blocked 403; marketbeat: terms prohibit copying of Services content (Sec 6/7.4)",
   "searches": [
@@ -340,7 +340,18 @@
    "news.alphastreet.com: HTTP 403 request blocked (technical control, not bypassed)",
    "marketbeat.com/earnings/reports/2022-8-24-netapp-inc-stock/: full Quartr transcript exists, but MarketBeat terms prohibit copying; not used",
    "gurufocus.com: login wall, not used",
-   "stockanalysis.com/stocks/ntap/transcripts, capedge.com, insidermonkey: listed in results, not pulled within budget"
+   "stockanalysis.com/stocks/ntap/transcripts, capedge.com, insidermonkey: listed in results, not pulled within budget",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NTAP/transcripts/2023-year/1-quarter accepted (9580 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9580 words, opening and Q&A present, call date 2022-08-24 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,18 +359,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q2",
   "call_date": "2022-11-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "NetApp Investor Relations",
-  "source_url": "https://s21.q4cdn.com/371534297/files/doc_financials/2023/q2/NTAP-Q2-FY2023-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ntap/NTAP_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NTAP/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "official PDF; unreadable text layer",
   "searches": [
    "official IR guess q4cdn doc_financials/2023/q2/NTAP-Q2-FY2023-Transcript.pdf exists (HTTP 200) but PDF text layer is garbled (broken font encoding, no usable text); not saved; OCR not available",
    "web search: NetApp Q2 2023 corrected transcript 29-Nov-2022: no other official copy found",
    "marketbeat.com/earnings/reports/2022-11-29-netapp-inc-stock/ and insidermonkey.com (11-page split) exist; MarketBeat terms prohibit copying; insidermonkey not pulled within budget",
-   "gurufocus: login wall"
+   "gurufocus: login wall",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NTAP/transcripts/2023-year/2-quarter accepted (10237 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10237 words, opening and Q&A present, call date 2022-11-29 maps to 2022 Q3); previous status requires_review"
+   }
   ]
  }
 ]

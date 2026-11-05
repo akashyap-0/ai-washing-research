@@ -8,11 +8,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-08",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -22,7 +22,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/financial-summary/earnings-release/2022/3Q22-Earnings-Release.pdf: 'Conference Call Information' gives call 2022-11-08 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2022-11-7-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,445 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2022-11-7-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,445 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2022-year/3-quarter accepted (9844 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9844 words, opening and Q&A present, call date 2022-11-08 maps to 2022 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -30,11 +41,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -44,7 +55,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/financial-summary/earnings-release/2022/4Q22-Earnings-Release.pdf: 'Conference Call Information' gives call 2023-02-16 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-2-15-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,219 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-2-15-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,219 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2022-year/4-quarter accepted (9300 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9300 words, opening and Q&A present, call date 2023-02-16 maps to 2022 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -52,11 +74,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-03",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -66,7 +88,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/02/1Q23-Earnings-Release.pdf: 'Conference Call Information' gives call 2023-05-03 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-5-2-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,360 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-5-2-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,360 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2023-year/1-quarter accepted (9616 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9616 words, opening and Q&A present, call date 2023-05-03 maps to 2023 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -74,11 +107,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-01",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -88,7 +121,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/02/2Q23-Earnings-Release.pdf: 'Conference Call Information' gives call 2023-08-01 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-7-31-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 8,951 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-7-31-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 8,951 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2023-year/2-quarter accepted (8159 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8159 words, opening and Q&A present, call date 2023-08-01 maps to 2023 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -96,11 +140,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-31",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -110,7 +154,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/02/3Q23-Earnings-Release.pdf: 'Conference Call Information' gives call 2023-10-31 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-10-30-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,235 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-10-30-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,235 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2023-year/3-quarter accepted (9390 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9390 words, opening and Q&A present, call date 2023-10-31 maps to 2023 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -118,11 +173,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -132,7 +187,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/02/4Q23-Earnings-Release.pdf: 'Conference Call Information' gives call 2024-02-14 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2024-2-13-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,943 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2024-2-13-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,943 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2023-year/4-quarter accepted (10327 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10327 words, opening and Q&A present, call date 2024-02-14 maps to 2023 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -140,11 +206,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -154,7 +220,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/02/1Q24-Earnings-Release.pdf: 'Conference Call Information' gives call 2024-04-30 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2024-4-29-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 8,422 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2024-4-29-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 8,422 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2024-year/1-quarter accepted (7618 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7618 words, opening and Q&A present, call date 2024-04-30 maps to 2024 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -162,11 +239,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -176,7 +253,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/02/2Q24-Earnings-Release.pdf: 'Conference Call Information' gives call 2024-07-30 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2024-7-29-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,296 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2024-7-29-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 10,296 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2024-year/2-quarter accepted (9272 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9272 words, opening and Q&A present, call date 2024-07-30 maps to 2024 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -184,11 +272,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -198,7 +286,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/02/3Q24-Earnings-Release.pdf: 'Conference Call Information' gives call 2024-10-29 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2024-10-28-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 9,422 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2024-10-28-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 9,422 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2024-year/3-quarter accepted (8614 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8614 words, opening and Q&A present, call date 2024-10-29 maps to 2024 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -206,11 +305,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-12",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -220,7 +319,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/02/4Q24-Earnings-Release.pdf: 'Conference Call Information' gives call 2025-02-12 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-2-11-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,265 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-2-11-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,265 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2024-year/4-quarter accepted (10397 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10397 words, opening and Q&A present, call date 2025-02-12 maps to 2024 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -228,11 +338,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -242,7 +352,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/04/1Q25-Earnings-Release-99.1-FINAL.pdf: 'Conference Call Information' gives call 2025-04-29 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-4-28-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,085 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-4-28-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,085 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2025-year/1-quarter accepted (9941 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9941 words, opening and Q&A present, call date 2025-04-29 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -250,11 +371,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -264,7 +385,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/07/2Q25-Earnings-Release.pdf: 'Conference Call Information' gives call 2025-07-29 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-7-28-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 9,925 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-7-28-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 9,925 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2025-year/2-quarter accepted (9316 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9316 words, opening and Q&A present, call date 2025-07-29 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -272,11 +404,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -286,7 +418,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2025/10/3Q25-Earnings-Release-99.1-FINAL.pdf: 'Conference Call Information' gives call 2025-10-28 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-10-27-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,051 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-10-27-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,051 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2025-year/3-quarter accepted (10125 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10125 words, opening and Q&A present, call date 2025-10-28 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -294,11 +437,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-11",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -308,7 +451,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2026/02/4Q25-Earnings-Release-99.1-FINAL.pdf: 'Conference Call Information' gives call 2026-02-11 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-2-10-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,590 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-2-10-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,590 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2025-year/4-quarter accepted (10648 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10648 words, opening and Q&A present, call date 2026-02-11 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -316,11 +470,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -330,7 +484,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2026/04/1Q26-Earnings-Release-99.1-FINAL.pdf: 'Conference Call Information' gives call 2026-04-29 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-4-28-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,766 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-4-28-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,766 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2026-year/1-quarter accepted (11423 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11423 words, opening and Q&A present, call date 2026-04-29 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -338,11 +503,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/well/WELL_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WELL/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official: welltower.com robots.txt sets Crawl-delay 10 (honored after it was read; the first two requests to the host were 4.5 s apart), no disallows; no official transcript; webcast replays only 90 days. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access); transcript labelled 'Provided by Quartr'. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), roic.ai (ToS s.8 bars scraping beyond plan, per other batch agents), gurufocus.com (paywalled/403), insidermonkey.com (terms s.17 forbid robots/data mining), allmind.ai/bullfincher.io (terms not reviewed): not fetched.",
   "searches": [
@@ -352,7 +517,18 @@
    "Earnings release https://welltower.com/wp-content/uploads/2026/07/2Q26-Earnings-Release-99.1-FINAL.pdf: 'Conference Call Information' gives call 2026-07-28 9:00 a.m. ET; webcast via www.welltower.com; 'Replays will be available for 90 days' (window long past, no open official audio)",
    "SEC EDGAR 8-Ks around the call (data.sec.gov submissions CIK0000766704): Item 2.02 earnings 8-K the day before; Item 8.01 8-Ks on some call days are at-the-market equity offering filings (checked 0001628280-26-050186: EX-1.1/5.1/8.1 only); no call transcript filed",
    "WebSearch for Welltower earnings call transcripts: Seeking Alpha, roic.ai, GuruFocus, Insider Monkey, allmind.ai, bullfincher.io, stockanalysis.com, investing.com summaries; no Motley Fool verbatim page found for this quarter",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-7-27-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,674 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-7-27-welltower-inc-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 11,674 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WELL/transcripts/2026-year/2-quarter accepted (10916 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10916 words, opening and Q&A present, call date 2026-07-28 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

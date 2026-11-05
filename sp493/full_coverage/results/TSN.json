@@ -24,11 +24,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q2",
   "call_date": "2025-05-05",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "",
-  "source_publisher": "Bullfincher (public page, truncated)",
-  "source_url": "https://bullfincher.io/companies/tyson-foods/earnings-call/fy2025-q2",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tsn/TSN_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TSN/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
   "searches": [
@@ -40,7 +40,18 @@
    "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
    "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
    "bullfincher Q2 FY25 page: public text cuts off mid-Q&A (blur lock, 'Sign in to download transcript'); not saved; login not attempted (JS auth)",
-   "investing.com ng transcript exists (url: ng.investing.com/news/transcripts/earnings-call-transcript-tyson-foods-q2-2025-eps-beats-stock-drops-9-93CH-1899254), not fetched, terms not reviewed"
+   "investing.com ng transcript exists (url: ng.investing.com/news/transcripts/earnings-call-transcript-tyson-foods-q2-2025-eps-beats-stock-drops-9-93CH-1899254), not fetched, terms not reviewed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TSN/transcripts/2025-year/2-quarter accepted (10138 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10138 words, opening and Q&A present, call date 2025-05-05 maps to 2025 Q1); previous status partial_only"
+   }
   ]
  },
  {
@@ -48,11 +59,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-08-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "none retrievable",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tsn/TSN_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TSN/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
   "searches": [
@@ -63,7 +74,18 @@
    "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
    "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
    "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
-   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TSN/transcripts/2025-year/3-quarter accepted (8959 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8959 words, opening and Q&A present, call date 2025-08-04 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -71,11 +93,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-11-10",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "none retrievable",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tsn/TSN_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TSN/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
   "searches": [
@@ -86,7 +108,18 @@
    "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
    "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
    "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
-   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TSN/transcripts/2025-year/4-quarter accepted (9742 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9742 words, opening and Q&A present, call date 2025-11-10 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -94,11 +127,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2026-02-02",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "none retrievable",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tsn/TSN_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TSN/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
   "searches": [
@@ -109,7 +142,18 @@
    "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
    "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
    "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
-   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TSN/transcripts/2026-year/1-quarter accepted (10972 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10972 words, opening and Q&A present, call date 2026-02-02 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -117,11 +161,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-05-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "none retrievable",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tsn/TSN_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TSN/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
   "searches": [
@@ -132,7 +176,18 @@
    "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
    "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
    "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
-   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TSN/transcripts/2026-year/2-quarter accepted (8922 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8922 words, opening and Q&A present, call date 2026-05-04 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -140,11 +195,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-08-03",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "none retrievable",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tsn/TSN_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TSN/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "bullfincher.io: terms page not found; robots.txt permits; transcript text truncated behind sign-in blur",
   "searches": [
@@ -155,7 +210,18 @@
    "insidermonkey.com NOT used: terms forbid robot/spider/retrieval/data mining",
    "marketbeat.com: search found no TSN transcript page; terms ambiguous, not used",
    "roic.ai/bullfincher.io/alphastreet: roic page content did not render transcript text via plain HTTP; alphastreet JS-rendered, not retrievable",
-   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26"
+   "Secondary pages exist (bullfincher, investing.com, gurufocus paywalled, alphaspread) but not retrieved/verified as complete; Fool LLM fallback only held for FY26",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TSN/transcripts/2026-year/3-quarter accepted (9624 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9624 words, opening and Q&A present, call date 2026-08-03 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

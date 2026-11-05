@@ -8,11 +8,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2022/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -20,7 +20,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2021-year/4-quarter accepted (7745 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7745 words, opening and Q&A present, call date 2022-02-23 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -28,11 +39,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-05-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2022/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -40,7 +51,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2022-year/1-quarter accepted (7820 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7820 words, opening and Q&A present, call date 2022-05-04 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -48,11 +70,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-08-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2022/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -60,7 +82,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2022-year/2-quarter accepted (6441 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6441 words, opening and Q&A present, call date 2022-08-03 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -68,11 +101,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2022/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-7-nisource-inc-stock/",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -80,7 +113,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2022-11-7-nisource-inc-stock/ accepted (15186 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (15186 words, opening and Q&A present, call date 2022-11-07 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -88,11 +132,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2023/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -100,7 +144,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2022-year/4-quarter accepted (5081 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5081 words, opening and Q&A present, call date 2023-02-22 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -108,11 +163,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2023/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -120,7 +175,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2023-year/1-quarter accepted (5322 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5322 words, opening and Q&A present, call date 2023-05-03 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -128,11 +194,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2023/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -140,7 +206,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2023-year/2-quarter accepted (8215 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8215 words, opening and Q&A present, call date 2023-08-02 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -148,11 +225,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-11-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2023/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -160,7 +237,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2023-year/3-quarter accepted (8349 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8349 words, opening and Q&A present, call date 2023-11-01 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -168,11 +256,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2024/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -180,7 +268,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2023-year/4-quarter accepted (6188 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6188 words, opening and Q&A present, call date 2024-02-21 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -188,11 +287,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2024/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -200,7 +299,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2024-year/1-quarter accepted (5579 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5579 words, opening and Q&A present, call date 2024-05-08 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -208,11 +318,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-08-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2024/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -220,7 +330,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2024-year/2-quarter accepted (7837 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7837 words, opening and Q&A present, call date 2024-08-07 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -228,11 +349,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2024/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -240,7 +361,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2024-year/3-quarter accepted (8284 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8284 words, opening and Q&A present, call date 2024-10-30 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -248,11 +380,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-12",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2025/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -260,7 +392,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2024-year/4-quarter accepted (8047 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8047 words, opening and Q&A present, call date 2025-02-12 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -268,11 +411,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2025/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -280,7 +423,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2025-year/1-quarter accepted (7669 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7669 words, opening and Q&A present, call date 2025-05-07 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -288,11 +442,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-06",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2025/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2025-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/305696875",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -300,7 +454,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2025-year/2-quarter accepted (5190 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5190 words, opening and Q&A present, call date 2025-08-06 maps to 2025 Q2); previous status audio_available"
+   }
   ]
  },
  {
@@ -308,11 +473,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2025/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -320,7 +485,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2025-year/3-quarter accepted (9299 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9299 words, opening and Q&A present, call date 2025-10-29 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -328,11 +504,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-11",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2026/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -340,7 +516,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2025-year/4-quarter accepted (5721 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5721 words, opening and Q&A present, call date 2026-02-11 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,11 +535,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2026/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -360,7 +547,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2026-year/1-quarter accepted (7202 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7202 words, opening and Q&A present, call date 2026-05-06 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -368,11 +566,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investors.nisource.com/events-and-presentations/event-details/2026/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ni/NI_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NI/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text) terms forbid bots/scripts/scrapers/bulk download: not used; seekingalpha.com not fetched (terms prohibit automated copying; not accessed)",
   "searches": [
@@ -380,7 +578,18 @@
    "investors.nisource.com robots.txt ok; Events GetEventList endpoint returned Page Not Found",
    "web search 'NiSource earnings call transcript': only seekingalpha.com and stockanalysis.com results (no official transcript)",
    "stockanalysis.com/stocks/ni/transcripts/ listing checked (lists call dates); site terms forbid automated access, so no text pulled",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NI/transcripts/2026-year/2-quarter accepted (5784 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5784 words, opening and Q&A present, call date 2026-08-05 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

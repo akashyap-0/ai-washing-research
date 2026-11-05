@@ -27,6 +27,7 @@ def _secrets():
 
 SECRETS = _secrets()
 U = {r["ticker"]: r for r in csv.DictReader(open("sp493/universe.csv", encoding="utf-8"))}
+BY_FOLDER = {r["folder"]: t for t, r in U.items()}       # e.g. folder bf-b -> ticker BF.B
 ALIASES = {"COR": {"amerisource", "amerisourcebergen", "cencora"}, "CPAY": {"fleetcor", "corpay"}, "DPZ": {"domino"},
            "DHI": {"horton"}, "GEN": {"nortonlifelock", "symantec"}, "P": {"pure storage"}, "CMCSA": {"comcast"},
            "BNY": {"mellon", "bny"}, "MRSH": {"marsh", "mclennan"}, "META": {"facebook"},
@@ -39,7 +40,7 @@ def check(files=None):
     bad, hashes, secret = [], collections.defaultdict(list), []
     for f in files:
         t = open(f, encoding="utf-8", errors="replace").read()
-        tk = f.split("/")[4].upper()
+        tk = BY_FOLDER.get(f.split("/")[4], f.split("/")[4].upper())
         _, _, body = t.partition("\n---\n")
         if not body.strip():
             bad.append((f, "no body"))

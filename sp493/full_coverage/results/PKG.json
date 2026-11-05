@@ -7,12 +7,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "unknown",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -20,19 +20,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2021-year/4-quarter accepted (10094 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10094 words, opening and Q&A present, call date 2022-01-27 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -40,19 +51,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2022-year/1-quarter accepted (5173 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5173 words, opening and Q&A present, call date 2022-04-26 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -60,19 +82,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2022-year/2-quarter accepted (8563 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8563 words, opening and Q&A present, call date 2022-07-26 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -80,19 +113,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2022-year/3-quarter accepted (5425 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5425 words, opening and Q&A present, call date 2022-10-25 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -100,19 +144,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2022-year/4-quarter accepted (9662 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9662 words, opening and Q&A present, call date 2023-01-26 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -120,19 +175,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2023-year/1-quarter accepted (5915 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5915 words, opening and Q&A present, call date 2023-04-25 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -140,19 +206,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2023-year/2-quarter accepted (6390 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6390 words, opening and Q&A present, call date 2023-07-25 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -160,19 +237,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2023-year/3-quarter accepted (6266 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6266 words, opening and Q&A present, call date 2023-10-24 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -180,19 +268,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2023-year/4-quarter accepted (7844 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7844 words, opening and Q&A present, call date 2024-01-25 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -200,19 +299,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2024-year/1-quarter accepted (7417 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7417 words, opening and Q&A present, call date 2024-04-23 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -220,7 +330,18 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2024-year/2-quarter accepted (5907 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5907 words, opening and Q&A present, call date 2024-07-24 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -228,11 +349,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -240,19 +361,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2024-year/3-quarter accepted (6281 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6281 words, opening and Q&A present, call date 2024-10-23 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -260,19 +392,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2024-year/4-quarter accepted (10039 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10039 words, opening and Q&A present, call date 2025-01-29 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -280,7 +423,18 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2025-year/1-quarter accepted (8140 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8140 words, opening and Q&A present, call date 2025-04-23 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -288,11 +442,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -300,7 +454,18 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2025-year/2-quarter accepted (6158 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6158 words, opening and Q&A present, call date 2025-07-24 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -308,11 +473,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -320,7 +485,18 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2025-year/3-quarter accepted (7638 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7638 words, opening and Q&A present, call date 2025-10-23 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -328,11 +504,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-28-packaging-co-of-america-stock/",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -340,7 +516,18 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2026-1-28-packaging-co-of-america-stock/ accepted (10366 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (10366 words, opening and Q&A present, call date 2026-01-28 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,11 +535,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -360,19 +547,30 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2026-year/1-quarter accepted (7682 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7682 words, opening and Q&A present, call date 2026-04-23 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pkg/PKG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PKG/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms bar access except via provided interface (treated as forbidding automated access); IR site blocks automated clients",
   "searches": [
@@ -380,7 +578,18 @@
    "www.packagingcorp.com robots allows all; site links to ir.packagingcorp.com only; no transcripts on corporate site",
    "WebSearch for PKG transcripts unavailable (search budget exhausted)",
    "marketbeat.com PKG earnings pages list transcripts but terms (s.6) bar access other than via provided interface; not used for saving",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PKG/transcripts/2026-year/2-quarter accepted (7320 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7320 words, opening and Q&A present, call date 2026-07-23 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

@@ -78,7 +78,38 @@ LOG_FIELDS = ["date", "phase", "ticker", "calendar_year", "calendar_quarter", "a
               "outcome", "file", "note"]
 
 
-def log_attempt(phase, tk, y, q, action, url="", http_status="", outcome="", file="", note=""):
+class _Lock:
+    """Cross-process lock (exclusive lock file) so parallel recovery jobs never interleave writes."""
+    path = ROOT / "cache" / "sp493_sources" / ".results.lock"
+
+    def __enter__(self):
+        import os
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        for _ in range(6000):
+            try:
+                self.fd = os.open(self.path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                return self
+            except FileExistsError:
+                time.sleep(0.05)
+        raise TimeoutError("results lock held for 5 minutes")
+
+    def __exit__(self, *a):
+        import os
+        os.close(self.fd)
+        os.remove(self.path)
+
+
+def log_attempt(*a, **k):
+    with _Lock():
+        _log_attempt(*a, **k)
+
+
+def update_result(*a, **k):
+    with _Lock():
+        return _update_result(*a, **k)
+
+
+def _log_attempt(phase, tk, y, q, action, url="", http_status="", outcome="", file="", note=""):
     """Append one row per source checked or status changed (never rewritten)."""
     import csv
     new = not RECOVERY_LOG.exists()
@@ -91,7 +122,7 @@ def log_attempt(phase, tk, y, q, action, url="", http_status="", outcome="", fil
                     "outcome": outcome, "file": file, "note": note})
 
 
-def update_result(tk, y, q, reason, phase, **fields):
+def _update_result(tk, y, q, reason, phase, **fields):
     """Change one results-log row (creating it if the slot had none) and append the previous values to its
     'history' list. Returns False if the row already has these values (idempotent)."""
     p = RESULTS / f"{tk}.json"
@@ -160,7 +191,7 @@ def extract_roic(page):
     blocks = re.split(r'data-cy="transcripts_call_message"', page)[1:]
     for b in blocks:
         sp = re.search(r'data-transcript-speaker-name="true"[^>]*>(.*?)</p>', b, re.S)
-        span = re.search(r'<span class="text-2sm">(.*?)</span>', b, re.S)
+        span = re.search(r'<span class="[^"]*\btext-2sm\b[^"]*">(.*?)</span>', b[sp.end():], re.S) if sp else None
         if not sp or not span:
             continue
         paras = [_text(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", span.group(1), re.S)]
@@ -170,6 +201,29 @@ def extract_roic(page):
 
 def render_roic(turns):
     return "\n".join(f"{name}\n" + "\n\n".join(paras) + "\n" for name, paras in turns).strip() + "\n"
+
+
+def extract_stockanalysis(page):
+    """stockanalysis.com transcript page -> dict(title, event_date, event_title, turns=[(speaker, role, [paras])])."""
+    title = _text((re.search(r"<title>(.*?)</title>", page, re.S) or [None, ""])[1])
+    ev = re.search(r'eventDate:"(\d{4}-\d\d-\d\d)",eventTitle:"([^"]*)"', page)
+    i = page.find('id="transcript-panel-full"')
+    turns = []
+    if i >= 0:
+        seg = page[i:]
+        for b in re.split(r'<div class="border-t border-sharp pt-5[^"]*">', seg)[1:]:
+            sp = re.search(r'<div class="text-lg font-bold[^"]*">(.*?)</div>', b, re.S)
+            if not sp:
+                continue
+            role = _text((re.search(r'<div class="text-sm italic text-muted">(.*?)</div>', b, re.S) or [None, ""])[1])
+            paras = [_text(p) for p in re.findall(r'<p class="text-default[^"]*">(.*?)</p>', b, re.S)]
+            turns.append((_text(sp.group(1)), role, [p for p in paras if p]))
+    return {"title": title, "event_date": ev.group(1) if ev else "", "event_title": ev.group(2) if ev else "",
+            "turns": turns}
+
+
+def render_stockanalysis(turns):
+    return "\n".join(f"{n}{', ' + r if r else ''}\n" + "\n\n".join(ps) + "\n" for n, r, ps in turns).strip() + "\n"
 
 
 HEADER_KEYS = ["Company", "Ticker", "CIK", "Fiscal period reported", "Calendar quarter assigned", "Call date",

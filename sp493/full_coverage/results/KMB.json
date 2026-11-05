@@ -7,18 +7,29 @@
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmb/KMB_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMB/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "no secondary site accessed",
   "searches": [
    "WebFetch investors.kimberly-clark.com/events-and-presentations: DNS not found",
    "curl/WebFetch investor.kimberly-clark.com and www.investor.kimberly-clark.com events-and-presentations: HTTP 403 Cloudflare (301 to www, then 403); not circumvented",
-   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked"
+   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMB/transcripts/2023-year/1-quarter accepted (9692 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9692 words, opening and Q&A present, call date 2023-04-25 maps to 2023 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -26,17 +37,28 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-22",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmb/KMB_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMB/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "no secondary site accessed",
   "searches": [
    "WebFetch investors.kimberly-clark.com/events-and-presentations: DNS not found",
    "curl/WebFetch investor.kimberly-clark.com and www.investor.kimberly-clark.com events-and-presentations: HTTP 403 Cloudflare (301 to www, then 403); not circumvented",
-   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked"
+   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMB/transcripts/2025-year/1-quarter accepted (7540 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7540 words, opening and Q&A present, call date 2025-04-22 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -44,17 +66,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-01",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmb/KMB_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMB/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "no secondary site accessed",
   "searches": [
    "WebFetch investors.kimberly-clark.com/events-and-presentations: DNS not found",
    "curl/WebFetch investor.kimberly-clark.com and www.investor.kimberly-clark.com events-and-presentations: HTTP 403 Cloudflare (301 to www, then 403); not circumvented",
-   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked"
+   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMB/transcripts/2025-year/2-quarter accepted (4914 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4914 words, opening and Q&A present, call date 2025-08-01 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -62,17 +95,28 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmb/KMB_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMB/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "no secondary site accessed",
   "searches": [
    "WebFetch investors.kimberly-clark.com/events-and-presentations: DNS not found",
    "curl/WebFetch investor.kimberly-clark.com and www.investor.kimberly-clark.com events-and-presentations: HTTP 403 Cloudflare (301 to www, then 403); not circumvented",
-   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked"
+   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMB/transcripts/2025-year/3-quarter accepted (5249 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5249 words, opening and Q&A present, call date 2025-10-30 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -80,17 +124,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-27",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmb/KMB_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMB/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "no secondary site accessed",
   "searches": [
    "WebFetch investors.kimberly-clark.com/events-and-presentations: DNS not found",
    "curl/WebFetch investor.kimberly-clark.com and www.investor.kimberly-clark.com events-and-presentations: HTTP 403 Cloudflare (301 to www, then 403); not circumvented",
-   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked"
+   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMB/transcripts/2025-year/4-quarter accepted (6471 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6471 words, opening and Q&A present, call date 2026-01-27 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -98,35 +153,57 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmb/KMB_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMB/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "no secondary site accessed",
   "searches": [
    "WebFetch investors.kimberly-clark.com/events-and-presentations: DNS not found",
    "curl/WebFetch investor.kimberly-clark.com and www.investor.kimberly-clark.com events-and-presentations: HTTP 403 Cloudflare (301 to www, then 403); not circumvented",
-   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked"
+   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMB/transcripts/2026-year/1-quarter accepted (6014 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6014 words, opening and Q&A present, call date 2026-04-28 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "2026-08-06",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmb/KMB_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMB/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "no secondary site accessed",
   "searches": [
    "WebFetch investors.kimberly-clark.com/events-and-presentations: DNS not found",
    "curl/WebFetch investor.kimberly-clark.com and www.investor.kimberly-clark.com events-and-presentations: HTTP 403 Cloudflare (301 to www, then 403); not circumvented",
-   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked"
+   "WebSearch for secondary transcript sources: search budget exhausted for this run, no secondary sites checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMB/transcripts/2026-year/2-quarter accepted (5621 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5621 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

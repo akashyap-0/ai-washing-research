@@ -7,12 +7,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -21,19 +21,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2021-year/4-quarter accepted (10077 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10077 words, opening and Q&A present, call date 2022-01-28 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -42,19 +53,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2022-year/1-quarter accepted (9277 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9277 words, opening and Q&A present, call date 2022-04-29 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -63,19 +85,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2022-year/2-quarter accepted (7342 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7342 words, opening and Q&A present, call date 2022-07-29 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -84,19 +117,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2022-year/3-quarter accepted (8157 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8157 words, opening and Q&A present, call date 2022-10-28 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -105,19 +149,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2022-year/4-quarter accepted (11533 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11533 words, opening and Q&A present, call date 2023-01-27 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -126,19 +181,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2023-year/1-quarter accepted (9436 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9436 words, opening and Q&A present, call date 2023-04-28 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -147,19 +213,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2023-year/2-quarter accepted (7316 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7316 words, opening and Q&A present, call date 2023-07-28 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -168,19 +245,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2023-year/3-quarter accepted (6388 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6388 words, opening and Q&A present, call date 2023-10-27 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -189,19 +277,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2023-year/4-quarter accepted (8191 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8191 words, opening and Q&A present, call date 2024-01-26 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -210,19 +309,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2024-year/1-quarter accepted (6997 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6997 words, opening and Q&A present, call date 2024-04-26 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -231,19 +341,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2024-year/2-quarter accepted (7488 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7488 words, opening and Q&A present, call date 2024-07-26 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -252,19 +373,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2024-year/3-quarter accepted (8475 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8475 words, opening and Q&A present, call date 2024-10-25 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -273,19 +405,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2024-year/4-quarter accepted (10769 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10769 words, opening and Q&A present, call date 2025-01-31 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -294,19 +437,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2025-year/1-quarter accepted (10672 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10672 words, opening and Q&A present, call date 2025-04-25 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -315,19 +469,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2025-year/2-quarter accepted (8127 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8127 words, opening and Q&A present, call date 2025-08-01 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -336,19 +501,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2025-year/3-quarter accepted (9345 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9345 words, opening and Q&A present, call date 2025-10-31 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -357,19 +533,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2025-year/4-quarter accepted (8994 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8994 words, opening and Q&A present, call date 2026-01-30 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -378,19 +565,30 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2026-year/1-quarter accepted (6181 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6181 words, opening and Q&A present, call date 2026-05-01 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cl/CL_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CL/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms explicitly forbid bots/scripts (not used); marketbeat.com: terms restrict access to its interface and copying (not used); colgate IR: 403 Akamai block",
   "searches": [
@@ -399,7 +597,18 @@
    "SEC EDGAR 8-K results show press release exhibits only, no call transcripts",
    "stockanalysis.com/stocks/cl/transcripts/ lists a transcript for this call (Quartr) but terms of use ban bots/scripts/scrapers: not used",
    "marketbeat.com terms: access only via provided interface, no copying: not used for bulk; marketbeat transcript pages seen only for recent quarters",
-   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)"
+   "Seeking Alpha, Yahoo Finance, Investing.com, MarketScreener: commercial sites whose terms generally restrict automated access; not fetched (one-page human-pace manual use is outside this automated run)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CL/transcripts/2026-year/2-quarter accepted (9863 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9863 words, opening and Q&A present, call date 2026-07-31 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

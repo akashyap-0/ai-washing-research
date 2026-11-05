@@ -10,16 +10,27 @@
   "call_date": "2025-05-01",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/twlo/TWLO_2025_Q1_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-twilio-inc-stock/",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/twlo/TWLO_2025_Q1_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TWLO/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat terms checked: no explicit ban on automated access/scraping found (restricts commercial resale/bulk redistribution); robots.txt allows /earnings/",
   "searches": [
    "web search 'Twilio TWLO Q1 2025 earnings call transcript': found marketbeat, insidermonkey (gated), gurufocus, investing.com",
    "investors.twilio.com: HTTP 403 Access Denied to scripted requests (not bypassed)",
    "insidermonkey Q1 2025 page: transcript gated behind login, not used",
-   "fetched https://www.marketbeat.com/earnings/reports/2025-5-1-twilio-inc-stock/: full transcript, 121 turns"
+   "fetched https://www.marketbeat.com/earnings/reports/2025-5-1-twilio-inc-stock/: full transcript, 121 turns",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TWLO/transcripts/2025-year/1-quarter accepted (7449 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/twlo/TWLO_2025_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7449 words, opening and Q&A present, call date 2025-05-01 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {

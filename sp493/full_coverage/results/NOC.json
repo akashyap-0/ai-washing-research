@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-22",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/noc/NOC_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NOC/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
   "searches": [
@@ -21,7 +21,18 @@
    "WebSearch 'Northrop Grumman first quarter 2025 earnings call transcript': hits on seekingalpha, marketbeat, insidermonkey, gurufocus, alphaspread; an official-site static-files Refinitiv transcript URL (investor.northropgrumman.com/static-files/5fbebc32-4dee-45f6-a2b5-80ce00d4bf39) exists but returns 403 to fetch",
    "Insider Monkey: skipped (terms forbid automated access)",
    "MarketBeat: skipped (terms restrict non-interface access)",
-   "Seeking Alpha: skipped (paywalled)"
+   "Seeking Alpha: skipped (paywalled)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NOC/transcripts/2025-year/1-quarter accepted (8237 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8237 words, opening and Q&A present, call date 2025-04-22 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -29,11 +40,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/noc/NOC_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NOC/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
   "searches": [
@@ -42,7 +53,18 @@
    "WebSearch 'Northrop Grumman Q2 2025 earnings call transcript': seekingalpha, gurufocus, insidermonkey, alphaspread, reportify; none openly retrievable",
    "Insider Monkey: skipped (terms forbid automated access)",
    "MarketBeat: skipped (terms restrict non-interface access)",
-   "Seeking Alpha: skipped (paywalled)"
+   "Seeking Alpha: skipped (paywalled)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NOC/transcripts/2025-year/2-quarter accepted (8474 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8474 words, opening and Q&A present, call date 2025-07-22 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -50,11 +72,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/noc/NOC_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NOC/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
   "searches": [
@@ -63,7 +85,18 @@
    "Not searched individually beyond general results; IR blocked",
    "Insider Monkey: skipped (terms forbid automated access)",
    "MarketBeat: skipped (terms restrict non-interface access)",
-   "Seeking Alpha: skipped (paywalled)"
+   "Seeking Alpha: skipped (paywalled)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NOC/transcripts/2025-year/3-quarter accepted (8319 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8319 words, opening and Q&A present, call date 2025-10-21 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -71,11 +104,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/noc/NOC_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NOC/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
   "searches": [
@@ -84,7 +117,18 @@
    "Not searched individually beyond general results; IR blocked",
    "Insider Monkey: skipped (terms forbid automated access)",
    "MarketBeat: skipped (terms restrict non-interface access)",
-   "Seeking Alpha: skipped (paywalled)"
+   "Seeking Alpha: skipped (paywalled)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NOC/transcripts/2025-year/4-quarter accepted (8105 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8105 words, opening and Q&A present, call date 2026-01-27 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -92,11 +136,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/noc/NOC_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NOC/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
   "searches": [
@@ -105,19 +149,30 @@
    "WebSearch Q1 2026 webcast replay: only release/date announcements; call was audio-only webcast on IR site, no direct media URL found",
    "Insider Monkey: skipped (terms forbid automated access)",
    "MarketBeat: skipped (terms restrict non-interface access)",
-   "Seeking Alpha: skipped (paywalled)"
+   "Seeking Alpha: skipped (paywalled)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NOC/transcripts/2026-year/1-quarter accepted (7765 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7765 words, opening and Q&A present, call date 2026-04-21 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/noc/NOC_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NOC/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "Insider Monkey terms Sec.1/17 explicitly forbid robots/automated retrieval and copying: terms forbid automated access; MarketBeat terms: no explicit scraping ban but Sec.6 forbids access 'by any means other than through the interface'; treated as not permitted for scripted use",
   "searches": [
@@ -126,7 +181,18 @@
    "No search evidence for a Q2 2026 call transcript; IR blocked",
    "Insider Monkey: skipped (terms forbid automated access)",
    "MarketBeat: skipped (terms restrict non-interface access)",
-   "Seeking Alpha: skipped (paywalled)"
+   "Seeking Alpha: skipped (paywalled)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NOC/transcripts/2026-year/2-quarter accepted (8013 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8013 words, opening and Q&A present, call date 2026-07-21 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

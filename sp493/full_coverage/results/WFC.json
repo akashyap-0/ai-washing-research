@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wfc/WFC_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WFC/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
   "searches": [
@@ -23,7 +23,18 @@
    "SEC 8-K 0000072971-23-000083 (items 2.02/7.01/9.01) filed 2023-04-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
    "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
    "WebSearch 'Wells Fargo Q1 2023 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-4-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,002 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2023-4-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,002 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WFC/transcripts/2023-year/1-quarter accepted (10322 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10322 words, opening and Q&A present, call date 2023-04-14 maps to 2023 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -31,11 +42,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-11",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wfc/WFC_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WFC/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
   "searches": [
@@ -46,7 +57,18 @@
    "SEC 8-K 0000072971-25-000101 (items 2.02/7.01/9.01) filed 2025-04-11: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
    "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
    "WebSearch 'Wells Fargo Q1 2025 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-4-11-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,448 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-4-11-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,448 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WFC/transcripts/2025-year/1-quarter accepted (13000 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13000 words, opening and Q&A present, call date 2025-04-11 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -54,11 +76,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wfc/WFC_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WFC/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
   "searches": [
@@ -69,7 +91,18 @@
    "SEC 8-K 0000072971-25-000170 (items 2.02/7.01/9.01) filed 2025-07-15: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
    "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
    "WebSearch 'Wells Fargo Q2 2025 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-7-15-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,077 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-7-15-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,077 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WFC/transcripts/2025-year/2-quarter accepted (11773 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11773 words, opening and Q&A present, call date 2025-07-15 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -77,11 +110,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wfc/WFC_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WFC/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
   "searches": [
@@ -92,7 +125,18 @@
    "SEC 8-K 0000072971-25-000239 (items 2.02/7.01/9.01) filed 2025-10-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
    "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
    "WebSearch 'Wells Fargo Q3 2025 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-10-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,020 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2025-10-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,020 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WFC/transcripts/2025-year/3-quarter accepted (11175 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11175 words, opening and Q&A present, call date 2025-10-14 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -100,11 +144,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wfc/WFC_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WFC/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
   "searches": [
@@ -115,7 +159,18 @@
    "SEC 8-K 0000072971-26-000009 (items 2.02/7.01/9.01) filed 2026-01-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
    "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
    "WebSearch 'Wells Fargo Q4 2025 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-1-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,878 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-1-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,878 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WFC/transcripts/2025-year/4-quarter accepted (9793 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9793 words, opening and Q&A present, call date 2026-01-14 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -123,11 +178,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wfc/WFC_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WFC/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
   "searches": [
@@ -138,7 +193,18 @@
    "SEC 8-K 0000072971-26-000213 (items 2.02/7.01/9.01) filed 2026-04-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
    "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
    "WebSearch 'Wells Fargo Q1 2026 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-4-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,917 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-4-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 13,917 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WFC/transcripts/2026-year/1-quarter accepted (12847 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12847 words, opening and Q&A present, call date 2026-04-14 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -146,11 +212,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wfc/WFC_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WFC/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official sources: wellsfargo.com robots.txt allows /about/investor-relations/ (4.5 s spacing used); no official transcript or open replay exists. Secondary: marketbeat.com robots.txt and llms.txt explicitly allow /earnings/ (Content-Signal ai-input=yes), but its Terms of Service say users agree 'not to access the Services by any means other than through the interface that is provided by MarketBeat' (ambiguous for scripted access; robots.txt also disallows */terms/* and the terms page was read once before this was noticed); transcript is labelled 'Provided by Quartr' and carries timestamps. Not saved, held for the team's terms review. seekingalpha.com (terms forbid robots/scrapers, paywalled), gurufocus.com (paywalled/403 per other batch agents), equibles.com (Cloudflare challenge), alacrastore.com (paid Thomson StreetEvents), allmind.ai/alphastreet (terms not reviewed): not fetched.",
   "searches": [
@@ -161,7 +227,18 @@
    "SEC 8-K 0000072971-26-000288 (items 2.02/7.01/9.01) filed 2026-07-14: same item pattern as the sampled 2026-07-14 8-K (0000072971-26-000288), whose exhibits are 99.1 earnings release, 99.2 quarterly supplement, 99.3 presentation and no transcript; WFC does not file call transcripts",
    "newsroom.wf.com (Q4 site, robots Crawl-delay 10) Event.svc/GetEventList: only Q4 test items, no earnings events or transcripts",
    "WebSearch 'Wells Fargo Q2 2026 earnings call transcript': Seeking Alpha, MarketBeat, GuruFocus, Equibles, AlphaStreet, allmind.ai, Alacra (Thomson StreetEvents, paid); no Motley Fool verbatim page found",
-   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-7-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,978 words). Not saved per brief; requires terms review (see tos_note)"
+   "Secondary full transcript found: https://www.marketbeat.com/earnings/reports/2026-7-14-wells-fargo-company-stock/ (MarketBeat earnings report page, 'Earnings Call Transcript Provided by Quartr', Operator opening through analyst Q&A, about 12,978 words). Not saved per brief; requires terms review (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WFC/transcripts/2026-year/2-quarter accepted (12189 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12189 words, opening and Q&A present, call date 2026-07-14 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

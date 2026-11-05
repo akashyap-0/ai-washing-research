@@ -8,10 +8,10 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2021_Q1",
   "call_date": "2021-04-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2021-year/1-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -20,7 +20,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-21-002911 filed 2021-04-29 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2021-year/1-quarter: HTTP 200, full call text openly in HTML (~7215 words of page text, 10 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2021 Earnings Call Transcript - April 29, 2021', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2021-year/1-quarter: HTTP 200, full call text openly in HTML (~7215 words of page text, 10 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2021 Earnings Call Transcript - April 29, 2021', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2021-year/1-quarter accepted (6617 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6617 words, opening and Q&A present, call date 2021-04-29 maps to 2021 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6617 words, opening and Q&A present, call date 2021-04-29 maps to 2021 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q1_secondary_verbatim_roic.md",
+    "reason": "WTW_2021_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2021_Q1_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -28,10 +55,10 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2021_Q2",
   "call_date": "2021-08-03",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2021-year/2-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -40,7 +67,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-21-005388 filed 2021-08-03 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2021-year/2-quarter: HTTP 200, full call text openly in HTML (~9003 words of page text, 16 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2021 Earnings Call Transcript - August 3, 2021', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2021-year/2-quarter: HTTP 200, full call text openly in HTML (~9003 words of page text, 16 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2021 Earnings Call Transcript - August 3, 2021', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2021-year/2-quarter accepted (8368 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8368 words, opening and Q&A present, call date 2021-08-03 maps to 2021 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8368 words, opening and Q&A present, call date 2021-08-03 maps to 2021 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q2_secondary_verbatim_roic.md",
+    "reason": "WTW_2021_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2021_Q2_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -48,10 +102,10 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2021_Q3",
   "call_date": "2021-10-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2021-year/3-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -60,7 +114,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-21-007222 filed 2021-10-28 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2021-year/3-quarter: HTTP 200, full call text openly in HTML (~8218 words of page text, 12 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2021 Earnings Call Transcript - October 28, 2021', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2021-year/3-quarter: HTTP 200, full call text openly in HTML (~8218 words of page text, 12 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2021 Earnings Call Transcript - October 28, 2021', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2021-year/3-quarter accepted (7615 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7615 words, opening and Q&A present, call date 2021-10-28 maps to 2021 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7615 words, opening and Q&A present, call date 2021-10-28 maps to 2021 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q3_secondary_verbatim_roic.md",
+    "reason": "WTW_2021_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2021_Q3_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -68,10 +149,10 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-08",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -80,7 +161,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-22-000834 filed 2022-02-08 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2021-year/4-quarter: HTTP 200, full call text openly in HTML (~9167 words of page text, 20 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2021 Earnings Call Transcript - February 8, 2022', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2021-year/4-quarter: HTTP 200, full call text openly in HTML (~9167 words of page text, 20 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2021 Earnings Call Transcript - February 8, 2022', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2021-year/4-quarter accepted (8555 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8555 words, opening and Q&A present, call date 2022-02-08 maps to 2021 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8555 words, opening and Q&A present, call date 2022-02-08 maps to 2021 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2021_Q4_secondary_verbatim_roic.md",
+    "reason": "WTW_2021_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2021_Q4_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -88,10 +196,10 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -100,7 +208,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-22-002900 filed 2022-04-28 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2022-year/1-quarter: HTTP 200, full call text openly in HTML (~7374 words of page text, 13 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2022 Earnings Call Transcript - April 28, 2022', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2022-year/1-quarter: HTTP 200, full call text openly in HTML (~7374 words of page text, 13 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2022 Earnings Call Transcript - April 28, 2022', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2022-year/1-quarter accepted (6770 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6770 words, opening and Q&A present, call date 2022-04-28 maps to 2022 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6770 words, opening and Q&A present, call date 2022-04-28 maps to 2022 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q1_secondary_verbatim_roic.md",
+    "reason": "WTW_2022_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2022_Q1_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -108,10 +243,10 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-07-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -120,7 +255,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-22-005070 filed 2022-07-28 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2022-year/2-quarter: HTTP 200, full call text openly in HTML (~9188 words of page text, 15 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2022 Earnings Call Transcript - July 28, 2022', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2022-year/2-quarter: HTTP 200, full call text openly in HTML (~9188 words of page text, 15 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2022 Earnings Call Transcript - July 28, 2022', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2022-year/2-quarter accepted (8562 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8562 words, opening and Q&A present, call date 2022-07-28 maps to 2022 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8562 words, opening and Q&A present, call date 2022-07-28 maps to 2022 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q2_secondary_verbatim_roic.md",
+    "reason": "WTW_2022_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2022_Q2_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -128,10 +290,10 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-27",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -140,7 +302,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-22-006777 filed 2022-10-27 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2022-year/3-quarter: HTTP 200, full call text openly in HTML (~8909 words of page text, 19 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2022 Earnings Call Transcript - October 27, 2022', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2022-year/3-quarter: HTTP 200, full call text openly in HTML (~8909 words of page text, 19 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2022 Earnings Call Transcript - October 27, 2022', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2022-year/3-quarter accepted (8297 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8297 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8297 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q3_secondary_verbatim_roic.md",
+    "reason": "WTW_2022_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2022_Q3_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -148,10 +337,10 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-09",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -160,7 +349,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-23-000814 filed 2023-02-09 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2022-year/4-quarter: HTTP 200, full call text openly in HTML (~9062 words of page text, 26 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2022 Earnings Call Transcript - February 9, 2023', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2022-year/4-quarter: HTTP 200, full call text openly in HTML (~9062 words of page text, 26 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2022 Earnings Call Transcript - February 9, 2023', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2022-year/4-quarter accepted (8429 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8429 words, opening and Q&A present, call date 2023-02-09 maps to 2022 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8429 words, opening and Q&A present, call date 2023-02-09 maps to 2022 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2022_Q4_secondary_verbatim_roic.md",
+    "reason": "WTW_2022_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2022_Q4_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -168,10 +384,10 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-27",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -180,7 +396,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-23-002606 filed 2023-04-27 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2023-year/1-quarter: HTTP 200, full call text openly in HTML (~8414 words of page text, 16 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2023 Earnings Call Transcript - April 27, 2023', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2023-year/1-quarter: HTTP 200, full call text openly in HTML (~8414 words of page text, 16 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2023 Earnings Call Transcript - April 27, 2023', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2023-year/1-quarter accepted (7816 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7816 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7816 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q1_secondary_verbatim_roic.md",
+    "reason": "WTW_2023_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2023_Q1_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -188,10 +431,10 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-07-27",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -200,7 +443,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-23-004693 filed 2023-07-27 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2023-year/2-quarter: HTTP 200, full call text openly in HTML (~9913 words of page text, 15 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2023 Earnings Call Transcript - July 27, 2023', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2023-year/2-quarter: HTTP 200, full call text openly in HTML (~9913 words of page text, 15 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2023 Earnings Call Transcript - July 27, 2023', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2023-year/2-quarter accepted (9309 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9309 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9309 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q2_secondary_verbatim_roic.md",
+    "reason": "WTW_2023_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2023_Q2_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -208,10 +478,10 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-26",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -220,7 +490,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-23-006425 filed 2023-10-26 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2023-year/3-quarter: HTTP 200, full call text openly in HTML (~9107 words of page text, 18 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2023 Earnings Call Transcript - October 26, 2023', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2023-year/3-quarter: HTTP 200, full call text openly in HTML (~9107 words of page text, 18 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2023 Earnings Call Transcript - October 26, 2023', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2023-year/3-quarter accepted (8493 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8493 words, opening and Q&A present, call date 2023-10-26 maps to 2023 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8493 words, opening and Q&A present, call date 2023-10-26 maps to 2023 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q3_secondary_verbatim_roic.md",
+    "reason": "WTW_2023_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2023_Q3_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -228,10 +525,10 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-06",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -240,7 +537,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-24-000597 filed 2024-02-06 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2023-year/4-quarter: HTTP 200, full call text openly in HTML (~9326 words of page text, 17 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2023 Earnings Call Transcript - February 6, 2024', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2023-year/4-quarter: HTTP 200, full call text openly in HTML (~9326 words of page text, 17 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2023 Earnings Call Transcript - February 6, 2024', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2023-year/4-quarter accepted (8711 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8711 words, opening and Q&A present, call date 2024-02-06 maps to 2023 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8711 words, opening and Q&A present, call date 2024-02-06 maps to 2023 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2023_Q4_secondary_verbatim_roic.md",
+    "reason": "WTW_2023_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2023_Q4_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -248,10 +572,10 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-25",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -260,7 +584,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-24-002205 filed 2024-04-25 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2024-year/1-quarter: HTTP 200, full call text openly in HTML (~8472 words of page text, 15 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2024 Earnings Call Transcript - April 25, 2024', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2024-year/1-quarter: HTTP 200, full call text openly in HTML (~8472 words of page text, 15 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2024 Earnings Call Transcript - April 25, 2024', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2024-year/1-quarter accepted (7879 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7879 words, opening and Q&A present, call date 2024-04-25 maps to 2024 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7879 words, opening and Q&A present, call date 2024-04-25 maps to 2024 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q1_secondary_verbatim_roic.md",
+    "reason": "WTW_2024_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2024_Q1_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -268,10 +619,10 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-25",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -280,7 +631,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-24-004118 filed 2024-07-25 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2024-year/2-quarter: HTTP 200, full call text openly in HTML (~9341 words of page text, 16 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2024 Earnings Call Transcript - July 25, 2024', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2024-year/2-quarter: HTTP 200, full call text openly in HTML (~9341 words of page text, 16 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2024 Earnings Call Transcript - July 25, 2024', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2024-year/2-quarter accepted (8740 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8740 words, opening and Q&A present, call date 2024-07-25 maps to 2024 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8740 words, opening and Q&A present, call date 2024-07-25 maps to 2024 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q2_secondary_verbatim_roic.md",
+    "reason": "WTW_2024_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2024_Q2_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -288,10 +666,10 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-31",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -300,7 +678,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-24-005916 filed 2024-10-31 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2024-year/3-quarter: HTTP 200, full call text openly in HTML (~8368 words of page text, 14 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2024 Earnings Call Transcript - October 31, 2024', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2024-year/3-quarter: HTTP 200, full call text openly in HTML (~8368 words of page text, 14 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2024 Earnings Call Transcript - October 31, 2024', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2024-year/3-quarter accepted (7748 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7748 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7748 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q3_secondary_verbatim_roic.md",
+    "reason": "WTW_2024_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2024_Q3_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -308,10 +713,10 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -320,7 +725,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-25-000589 filed 2025-02-04 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2024-year/4-quarter: HTTP 200, full call text openly in HTML (~9341 words of page text, 15 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2024 Earnings Call Transcript - February 4, 2025', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2024-year/4-quarter: HTTP 200, full call text openly in HTML (~9341 words of page text, 15 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2024 Earnings Call Transcript - February 4, 2025', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2024-year/4-quarter accepted (8736 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8736 words, opening and Q&A present, call date 2025-02-04 maps to 2024 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8736 words, opening and Q&A present, call date 2025-02-04 maps to 2024 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2024_Q4_secondary_verbatim_roic.md",
+    "reason": "WTW_2024_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2024_Q4_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -328,10 +760,10 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-24",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -340,7 +772,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-25-002453 filed 2025-04-24 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2025-year/1-quarter: HTTP 200, full call text openly in HTML (~9377 words of page text, 12 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2025 Earnings Call Transcript - April 24, 2025', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2025-year/1-quarter: HTTP 200, full call text openly in HTML (~9377 words of page text, 12 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2025 Earnings Call Transcript - April 24, 2025', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2025-year/1-quarter accepted (8779 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8779 words, opening and Q&A present, call date 2025-04-24 maps to 2025 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8779 words, opening and Q&A present, call date 2025-04-24 maps to 2025 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q1_secondary_verbatim_roic.md",
+    "reason": "WTW_2025_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2025_Q1_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -348,10 +807,10 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-31",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -360,7 +819,34 @@
    "WebSearch 'WTW Willis Towers Watson earnings call transcript pdf investors.wtwco.com' and 'WTW quarterly earnings conference call transcript site:wtwco.com': no company-hosted transcript; hits seekingalpha.com (gated) and stockanalysis.com (summary index) only",
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-25-004852 filed 2025-07-31 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
-   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2025-year/2-quarter: HTTP 200, full call text openly in HTML (~9763 words of page text, 11 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2025 Earnings Call Transcript - July 31, 2025', date matches the SEC 8-K date"
+   "roic.ai https://www.roic.ai/quote/WTW/transcripts/2025-year/2-quarter: HTTP 200, full call text openly in HTML (~9763 words of page text, 11 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2025 Earnings Call Transcript - July 31, 2025', date matches the SEC 8-K date",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2025-year/2-quarter accepted (9178 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9178 words, opening and Q&A present, call date 2025-07-31 maps to 2025 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9178 words, opening and Q&A present, call date 2025-07-31 maps to 2025 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q2_secondary_verbatim_roic.md",
+    "reason": "WTW_2025_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2025_Q2_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -368,10 +854,10 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -381,7 +867,34 @@
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-25-006785 filed 2025-10-30 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
    "roic.ai https://www.roic.ai/quote/WTW/transcripts/2025-year/3-quarter: HTTP 200, full call text openly in HTML (~8492 words of page text, 14 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q3 FY2025 Earnings Call Transcript - October 30, 2025', date matches the SEC 8-K date",
-   "existing fallback sp493/earnings_calls_fool_llm/wtw/wtw_2025_Q3.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wtw/wtw_2025_Q3.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2025-year/3-quarter accepted (7867 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7867 words, opening and Q&A present, call date 2025-10-30 maps to 2025 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7867 words, opening and Q&A present, call date 2025-10-30 maps to 2025 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q3_secondary_verbatim_roic.md",
+    "reason": "WTW_2025_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2025_Q3_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -389,10 +902,10 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-03",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -402,7 +915,34 @@
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-26-000577 filed 2026-02-03 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
    "roic.ai https://www.roic.ai/quote/WTW/transcripts/2025-year/4-quarter: HTTP 200, full call text openly in HTML (~9213 words of page text, 12 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q4 FY2025 Earnings Call Transcript - February 3, 2026', date matches the SEC 8-K date",
-   "existing fallback sp493/earnings_calls_fool_llm/wtw/wtw_2025_Q4.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wtw/wtw_2025_Q4.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2025-year/4-quarter accepted (8618 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8618 words, opening and Q&A present, call date 2026-02-03 maps to 2025 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8618 words, opening and Q&A present, call date 2026-02-03 maps to 2025 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2025_Q4_secondary_verbatim_roic.md",
+    "reason": "WTW_2025_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2025_Q4_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -410,10 +950,10 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -423,7 +963,34 @@
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-26-002866 filed 2026-04-30 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
    "roic.ai https://www.roic.ai/quote/WTW/transcripts/2026-year/1-quarter: HTTP 200, full call text openly in HTML (~9572 words of page text, 10 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q1 FY2026 Earnings Call Transcript - April 30, 2026', date matches the SEC 8-K date",
-   "existing fallback sp493/earnings_calls_fool_llm/wtw/wtw_2026_Q1.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wtw/wtw_2026_Q1.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2026-year/1-quarter accepted (8991 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8991 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2026_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8991 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2026_Q1_secondary_verbatim_roic.md",
+    "reason": "WTW_2026_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2026_Q1_secondary_verbatim.md"
+   }
   ]
  },
  {
@@ -431,10 +998,10 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI (roic.ai) - candidate secondary verbatim source, not downloaded",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/WTW/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "roic.ai: robots.txt Allow /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on automated access to free pages (ambiguous) -> candidate only, text not saved. stockanalysis.com terms-of-use 'Automated access' forbids bots/scripts/scrapers: not used. marketbeat.com terms: 'not to access the Services by any means other than through the interface provided': not used. insidermonkey.com terms forbid any robot/spider/retrieval device: not used. seekingalpha.com: subscription-gated transcripts, not fetched. Official IR site (investors.wtwco.com) Akamai-blocked to scripted access: not bypassed.",
@@ -444,7 +1011,34 @@
    "WebSearch for WTW webcast replay host (edge.media-server.com / events.q4inc.com): none found; releases point only to the blocked IR site",
    "data.sec.gov submissions: 8-K Item 2.02/7.01 accession 0001171843-26-005042 filed 2026-07-30 (earnings release; WTW holds the call at 9:00 a.m. ET the same day). Q2 2026 EX-99.1 (via WebFetch): call 'Thursday, July 30, 2026, beginning at 9:00 a.m. Eastern Time', 'An online replay will be available at investors.wtwco.com', no transcript; exhibits are only EX-99.1 release and EX-99.2 slides",
    "roic.ai https://www.roic.ai/quote/WTW/transcripts/2026-year/2-quarter: HTTP 200, full call text openly in HTML (~9121 words of page text, 8 'Operator' turns); page title 'Willis Towers Watson Public Limited Company (WTW) Q2 FY2026 Earnings Call Transcript - July 30, 2026', date matches the SEC 8-K date",
-   "existing fallback sp493/earnings_calls_fool_llm/wtw/wtw_2026_Q2.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wtw/wtw_2026_Q2.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WTW/transcripts/2026-year/2-quarter accepted (8547 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8547 words, opening and Q&A present, call date 2026-07-30 maps to 2026 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2026_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8547 words, opening and Q&A present, call date 2026-07-30 maps to 2026 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/wtw/WTW_2026_Q2_secondary_verbatim_roic.md",
+    "reason": "WTW_2026_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to WTW_2026_Q2_secondary_verbatim.md"
+   }
   ]
  }
 ]

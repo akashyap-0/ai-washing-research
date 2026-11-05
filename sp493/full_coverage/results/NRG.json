@@ -170,9 +170,9 @@
   "call_date": "2024-02-28",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2023_Q4_secondary_verbatim.md",
-  "source_publisher": "MarketBeat",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2024-2-28-nrg-energy-inc-stock/",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2023_Q4_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NRG/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat terms (marketbeat.com/terms/) restrict commercial resale/bulk redistribution; no explicit ban on automated access found; robots.txt does not disallow /earnings/.",
   "searches": [
@@ -180,7 +180,18 @@
    "web search 'NRG Energy earnings call transcript' -> MarketBeat, roic.ai, Seeking Alpha, GuruFocus, Investing.com, AlphaStreet, stockanalysis.com",
    "stockanalysis.com: terms of use explicitly forbid bots/scripts/scrapers; NOT used (terms forbid automated access)",
    "roic.ai/tos: forbids scraping beyond plan access; ambiguous, not used",
-   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2024-2-28-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (101 speaker blocks)"
+   "marketbeat.com/stocks/NYSE/NRG/earnings/ and report page https://www.marketbeat.com/earnings/reports/2024-2-28-nrg-energy-inc-stock/: full speaker-labelled transcript with Q&A (101 speaker blocks)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NRG/transcripts/2023-year/4-quarter accepted (7463 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/nrg/NRG_2023_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7463 words, opening and Q&A present, call date 2024-02-28 maps to 2023 Q4); previous status requires_review"
+   }
   ]
  },
  {

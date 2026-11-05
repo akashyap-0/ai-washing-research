@@ -7,306 +7,504 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2021-year/4-quarter accepted (10895 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10895 words, opening and Q&A present, call date 2022-02-24 maps to 2021 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2022-year/1-quarter accepted (10305 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10305 words, opening and Q&A present, call date 2022-05-05 maps to 2022 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2022-year/2-quarter accepted (9800 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9800 words, opening and Q&A present, call date 2022-08-04 maps to 2022 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2022-year/3-quarter accepted (8992 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8992 words, opening and Q&A present, call date 2022-11-03 maps to 2022 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2022-year/4-quarter accepted (7553 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7553 words, opening and Q&A present, call date 2023-02-23 maps to 2022 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2023-year/1-quarter accepted (8452 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8452 words, opening and Q&A present, call date 2023-05-04 maps to 2023 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2023-year/2-quarter accepted (9083 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9083 words, opening and Q&A present, call date 2023-08-03 maps to 2023 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2023-year/3-quarter accepted (7332 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7332 words, opening and Q&A present, call date 2023-11-02 maps to 2023 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2023-year/4-quarter accepted (7109 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7109 words, opening and Q&A present, call date 2024-02-22 maps to 2023 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2024-year/1-quarter accepted (9367 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9367 words, opening and Q&A present, call date 2024-05-02 maps to 2024 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2024-year/2-quarter accepted (7661 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7661 words, opening and Q&A present, call date 2024-08-01 maps to 2024 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2024-year/3-quarter accepted (9811 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9811 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-02-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2024-year/4-quarter accepted (8535 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8535 words, opening and Q&A present, call date 2025-02-20 maps to 2024 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2025-year/1-quarter accepted (7755 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7755 words, opening and Q&A present, call date 2025-05-01 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2025-year/2-quarter accepted (8697 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8697 words, opening and Q&A present, call date 2025-08-01 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2025-year/3-quarter accepted (8086 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8086 words, opening and Q&A present, call date 2025-10-30 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-02-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2025-year/4-quarter accepted (7200 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7200 words, opening and Q&A present, call date 2026-02-19 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pwr/PWR_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PWR/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
-   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked"
+   "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PWR/transcripts/2026-year/1-quarter accepted (9280 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9280 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {

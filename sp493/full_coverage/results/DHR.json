@@ -10,14 +10,25 @@
   "call_date": "2022-01-27",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2021_Q4_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2021_Q4_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/13110-q4-2021/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/13110-q4-2021/ re-extracted (8311 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2021_Q4_secondary_verbatim.md",
+    "reason": "saved file held 64/109 source paragraphs (coverage 0.59); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -27,14 +38,25 @@
   "call_date": "2022-04-21",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/19083-q1-2022/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/19083-q1-2022/ re-extracted (7290 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q1_secondary_verbatim.md",
+    "reason": "saved file held 57/93 source paragraphs (coverage 0.61); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -44,14 +66,25 @@
   "call_date": "2022-07-21",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/26180-q2-2022/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/26180-q2-2022/ re-extracted (8606 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q2_secondary_verbatim.md",
+    "reason": "saved file held 77/119 source paragraphs (coverage 0.65); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -61,14 +94,25 @@
   "call_date": "2022-10-20",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q3_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q3_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/27495-q3-2022/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/27495-q3-2022/ re-extracted (7982 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q3_secondary_verbatim.md",
+    "reason": "saved file held 76/158 source paragraphs (coverage 0.48); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -78,14 +122,25 @@
   "call_date": "2023-01-24",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q4_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q4_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/42570-q4-2022/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/42570-q4-2022/ re-extracted (8180 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2022_Q4_secondary_verbatim.md",
+    "reason": "saved file held 90/130 source paragraphs (coverage 0.69); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -95,14 +150,25 @@
   "call_date": "2023-04-25",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/50554-q1-2023/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/50554-q1-2023/ re-extracted (8131 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q1_secondary_verbatim.md",
+    "reason": "saved file held 74/114 source paragraphs (coverage 0.65); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -112,14 +178,25 @@
   "call_date": "2023-07-25",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/64616-q2-2023/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/64616-q2-2023/ re-extracted (7928 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q2_secondary_verbatim.md",
+    "reason": "saved file held 67/103 source paragraphs (coverage 0.65); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -129,14 +206,25 @@
   "call_date": "2023-10-24",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q3_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q3_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/85108-q3-2023/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/85108-q3-2023/ re-extracted (7073 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q3_secondary_verbatim.md",
+    "reason": "saved file held 61/91 source paragraphs (coverage 0.67); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -146,14 +234,25 @@
   "call_date": "2024-01-30",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q4_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q4_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/125695-q4-2023/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/125695-q4-2023/ re-extracted (8878 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2023_Q4_secondary_verbatim.md",
+    "reason": "saved file held 62/107 source paragraphs (coverage 0.58); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -163,14 +262,25 @@
   "call_date": "2024-04-23",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/163659-q1-2024/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/163659-q1-2024/ re-extracted (7142 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q1_secondary_verbatim.md",
+    "reason": "saved file held 66/94 source paragraphs (coverage 0.70); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -180,14 +290,25 @@
   "call_date": "2024-07-23",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/186851-q2-2024/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/186851-q2-2024/ re-extracted (7840 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q2_secondary_verbatim.md",
+    "reason": "saved file held 62/96 source paragraphs (coverage 0.65); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -197,14 +318,25 @@
   "call_date": "2024-10-22",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q3_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q3_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/214932-q3-2024/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/214932-q3-2024/ re-extracted (7695 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q3_secondary_verbatim.md",
+    "reason": "saved file held 70/104 source paragraphs (coverage 0.67); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -214,14 +346,25 @@
   "call_date": "2025-01-29",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q4_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q4_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/242097-q4-2024/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/242097-q4-2024/ re-extracted (7485 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2024_Q4_secondary_verbatim.md",
+    "reason": "saved file held 53/99 source paragraphs (coverage 0.54); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -231,14 +374,25 @@
   "call_date": "2025-04-22",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/310504-q1-2025/",
   "audio_url": "",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/310504-q1-2025/ re-extracted (8129 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q1_secondary_verbatim.md",
+    "reason": "saved file held 74/128 source paragraphs (coverage 0.58); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -248,14 +402,25 @@
   "call_date": "2025-07-22",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/337979-q2-2025/",
   "audio_url": "https://app.webinar.net/PnmrZmv4ANp",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/337979-q2-2025/ re-extracted (8407 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q2_secondary_verbatim.md",
+    "reason": "saved file held 75/120 source paragraphs (coverage 0.62); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -265,14 +430,25 @@
   "call_date": "2025-10-21",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q3_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q3_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/365446-q3-2025/",
   "audio_url": "https://app.webinar.net/WgBbGbWmkqn",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/365446-q3-2025/ re-extracted (8570 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q3_secondary_verbatim.md",
+    "reason": "saved file held 80/114 source paragraphs (coverage 0.70); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -282,14 +458,25 @@
   "call_date": "2026-01-28",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q4_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q4_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/401026-q4-2025/",
   "audio_url": "https://app.webinar.net/ZgKkx187PDm",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/401026-q4-2025/ re-extracted (8103 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2025_Q4_secondary_verbatim.md",
+    "reason": "saved file held 76/112 source paragraphs (coverage 0.68); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -299,14 +486,25 @@
   "call_date": "2026-04-21",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2026_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2026_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/547710-q1-2026/",
   "audio_url": "https://app.webinar.net/jbEQobKMPzl",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/547710-q1-2026/ re-extracted (8257 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2026_Q1_secondary_verbatim.md",
+    "reason": "saved file held 80/112 source paragraphs (coverage 0.71); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -316,14 +514,25 @@
   "call_date": "2026-07-21",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2026_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2026_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com",
   "source_url": "https://stockanalysis.com/stocks/dhr/transcripts/652123-q2-2026/",
   "audio_url": "https://app.webinar.net/PXBZEa6oOKR",
   "tos_note": "stockanalysis.com robots.txt allows /stocks/ pages; terms page not found",
   "searches": [
    "investors.danaher.com quarterly-earnings and events-presentations: only presentations/10-Q and webcast links, no transcripts",
-   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text"
+   "web search for transcripts; stockanalysis.com/stocks/dhr/transcripts/ lists the call with full text",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/dhr/transcripts/652123-q2-2026/ re-extracted (7852 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/dhr/DHR_2026_Q2_secondary_verbatim.md",
+    "reason": "saved file held 62/93 source paragraphs (coverage 0.67); replaced by a fresh extraction"
+   }
   ]
  }
 ]

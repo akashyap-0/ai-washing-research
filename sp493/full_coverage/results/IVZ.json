@@ -8,56 +8,89 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-01-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2021-year/4-quarter accepted (10169 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10169 words, opening and Q&A present, call date 2022-01-25 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2022-year/1-quarter accepted (10360 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10360 words, opening and Q&A present, call date 2022-04-26 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2022-year/2-quarter accepted (9815 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9815 words, opening and Q&A present, call date 2022-07-27 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -65,18 +98,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2022-year/3-quarter accepted (9949 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9949 words, opening and Q&A present, call date 2022-10-25 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -84,132 +128,209 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2022-year/4-quarter accepted (10194 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10194 words, opening and Q&A present, call date 2023-01-24 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2023-year/1-quarter accepted (9338 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9338 words, opening and Q&A present, call date 2023-04-25 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2023-year/2-quarter accepted (10923 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10923 words, opening and Q&A present, call date 2023-07-25 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2023-year/3-quarter accepted (10375 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10375 words, opening and Q&A present, call date 2023-10-24 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-01-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2023-year/4-quarter accepted (10304 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10304 words, opening and Q&A present, call date 2024-01-23 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2024-year/1-quarter accepted (9623 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9623 words, opening and Q&A present, call date 2024-04-23 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2024-year/2-quarter accepted (9390 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9390 words, opening and Q&A present, call date 2024-07-23 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -217,18 +338,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2024-year/3-quarter accepted (9987 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9987 words, opening and Q&A present, call date 2024-10-22 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -236,18 +368,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2024-year/4-quarter accepted (10085 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10085 words, opening and Q&A present, call date 2025-01-28 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -255,18 +398,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2025-year/1-quarter accepted (10660 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10660 words, opening and Q&A present, call date 2025-04-22 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -274,18 +428,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2025-year/2-quarter accepted (8155 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8155 words, opening and Q&A present, call date 2025-07-22 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -293,18 +458,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2025-year/3-quarter accepted (9475 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9475 words, opening and Q&A present, call date 2025-10-28 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -312,18 +488,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2025-year/4-quarter accepted (9807 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9807 words, opening and Q&A present, call date 2026-01-27 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -331,18 +518,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2026-year/1-quarter accepted (10230 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10230 words, opening and Q&A present, call date 2026-04-28 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -350,18 +548,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ivz/IVZ_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IVZ/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: 'not access the Services by any means other than through the interface provided'; treated as forbidding scripted access, not used; seekingalpha/stockanalysis terms forbid automated access",
   "searches": [
    "Fetched invesco.com/corporate/en/investor-relations/events.html and earnings-releases.html (robots allow): JS-rendered, no transcript links in HTML",
    "Old Q4 IR feed (invesco2021tf.q4web.com Event.svc GetEventList): 104 events, none dated 2021 or later, no transcripts",
    "Web search 'Invesco quarterly earnings conference call webcast replay transcript' limited to invesco.com/q4cdn/q4web: only call-details press releases, no transcripts",
-   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)"
+   "Web search for transcripts: only Seeking Alpha (terms forbid automated access), Yahoo/InsiderMonkey, GuruFocus (gated), MarketBeat (terms: no access other than through its interface; not used), pulse.bot/reportify/allmind (reposts, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IVZ/transcripts/2026-year/2-quarter accepted (9032 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9032 words, opening and Q&A present, call date 2026-07-28 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

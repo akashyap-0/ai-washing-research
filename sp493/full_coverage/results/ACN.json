@@ -69,13 +69,13 @@
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-03-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -83,20 +83,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2022-year/2-quarter accepted (9154 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9154 words, opening and Q&A present, call date 2022-03-17 maps to 2022 Q1); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-06-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -104,20 +115,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2022-year/3-quarter accepted (8537 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8537 words, opening and Q&A present, call date 2022-06-23 maps to 2022 Q2); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2022-09-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -125,20 +147,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2022-year/4-quarter accepted (8946 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8946 words, opening and Q&A present, call date 2022-09-22 maps to 2022 Q3); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-12-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -146,20 +179,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2023-year/1-quarter accepted (9059 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9059 words, opening and Q&A present, call date 2022-12-16 maps to 2022 Q4); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-03-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -167,20 +211,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2023-year/2-quarter accepted (9562 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9562 words, opening and Q&A present, call date 2023-03-23 maps to 2023 Q1); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-06-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -188,20 +243,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2023-year/3-quarter accepted (9581 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9581 words, opening and Q&A present, call date 2023-06-22 maps to 2023 Q2); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-09-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -209,20 +275,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2023-year/4-quarter accepted (9756 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9756 words, opening and Q&A present, call date 2023-09-28 maps to 2023 Q3); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-12-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -230,20 +307,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2024-year/1-quarter accepted (10227 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10227 words, opening and Q&A present, call date 2023-12-19 maps to 2023 Q4); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-03-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -251,20 +339,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2024-year/2-quarter accepted (9171 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9171 words, opening and Q&A present, call date 2024-03-21 maps to 2024 Q1); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-06-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -272,20 +371,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2024-year/3-quarter accepted (9404 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9404 words, opening and Q&A present, call date 2024-06-20 maps to 2024 Q2); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-09-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -293,20 +403,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2024-year/4-quarter accepted (9707 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9707 words, opening and Q&A present, call date 2024-09-26 maps to 2024 Q3); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-12-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -314,20 +435,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2025-year/1-quarter accepted (9277 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9277 words, opening and Q&A present, call date 2024-12-19 maps to 2024 Q4); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-03-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -335,20 +467,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2025-year/2-quarter accepted (9659 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9659 words, opening and Q&A present, call date 2025-03-20 maps to 2025 Q1); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-06-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -356,20 +499,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2025-year/3-quarter accepted (8175 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8175 words, opening and Q&A present, call date 2025-06-20 maps to 2025 Q2); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-09-25",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -377,20 +531,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2025-year/4-quarter accepted (8770 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8770 words, opening and Q&A present, call date 2025-09-25 maps to 2025 Q3); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2025-12-18",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -398,20 +563,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2026-year/1-quarter accepted (8876 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8876 words, opening and Q&A present, call date 2025-12-18 maps to 2025 Q4); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-03-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -419,20 +595,31 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2026-year/2-quarter accepted (8936 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8936 words, opening and Q&A present, call date 2026-03-19 maps to 2026 Q1); previous status requires_review"
+   }
+  ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-06-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acn/ACN_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACN/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "investor.accenture.com Cloudflare blocks scripted access (403); terms not found; stockanalysis terms page 404",
   "searches": [
@@ -440,8 +627,19 @@
    "curl official PDF investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/<yr>/<q>/accenture-<quarter>-conference-call-transcript.pdf (pattern seen in web search for Q4 FY25): HTTP 403 Cloudflare",
    "WebSearch 'Accenture earnings call transcript fiscal 2025 fourth quarter': found official IR PDF plus MarketScreener, Investing.com, Equibles, Yahoo, StockAnalysis pages; WebFetch only returns model-summarized text so verbatim save not possible",
    "sec.gov 8-K exhibit checked: earnings release exhibit, not a call transcript",
-   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)"
+   "stockanalysis.com/terms 404; marketscreener.com terms not located; no secondary source fetched at scale (budget/time bound)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACN/transcripts/2026-year/3-quarter accepted (8662 words)"
   ],
-  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access"
+  "note": "Official IR transcript PDFs very likely exist (Accenture publishes them each quarter) but are not retrievable by script; needs manual download or approved browser access",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8662 words, opening and Q&A present, call date 2026-06-18 maps to 2026 Q2); previous status requires_review"
+   }
+  ]
  }
 ]

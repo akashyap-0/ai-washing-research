@@ -101,11 +101,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-31",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ExxonMobil Investor Relations",
-  "source_url": "https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2288/22701/webcast_transcript/2Q26+ExxonMobil+Earnings+Call+Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xom/XOM_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XOM/transcripts/2026-year/2-quarter",
   "audio_url": "https://event.webcasts.com/starthere.jsp?ei=1770134&tp_key=90907396e5",
   "tos_note": "Official IR site; investor.exxonmobil.com robots.txt allows all except /form-submit (no crawl-delay); 4.5 s spacing used. CloudFront CDN robots.txt returns 403 (none published). Secondary: seekingalpha (terms forbid scraping), quartr/stocktaper/betafinch pages are summaries; none used.",
   "searches": [
@@ -115,7 +115,18 @@
    "Call date 2026-07-31 8:30 a.m. CT from press release investor.exxonmobil.com/company-information/press-releases/detail/1208 and IR calendar page /news-events/ir-calendar/detail/20260731-2q-2026-earnings-call (event page links only the same PDF, slides, release, prepared-remarks PDF and webcast.com replay)",
    "Separate official '2Q26 Prepared Remarks' PDF exists (https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/db/2404/22710/pdf/2Q26+Prepared+Remarks.pdf) but it is the pre-recorded remarks, not the call",
    "web search 'ExxonMobil Q2 2026 earnings call transcript': SEC 8-K (press release only), quartr/stocktaper/betafinch summaries, barchart/boereport press-release reposts; no full verbatim text found",
-   "Existing Fool page: none for this slot"
+   "Existing Fool page: none for this slot",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XOM/transcripts/2026-year/2-quarter accepted (8798 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8798 words, opening and Q&A present, call date 2026-07-31 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

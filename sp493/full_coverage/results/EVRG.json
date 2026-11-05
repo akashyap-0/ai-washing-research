@@ -7,12 +7,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -21,19 +21,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2021-year/4-quarter accepted (10731 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10731 words, opening and Q&A present, call date 2022-02-25 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -42,19 +53,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2022-year/1-quarter accepted (4059 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4059 words, opening and Q&A present, call date 2022-05-05 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -63,19 +85,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2022-year/2-quarter accepted (5090 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5090 words, opening and Q&A present, call date 2022-08-06 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -84,19 +117,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2022-year/3-quarter accepted (3620 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3620 words, opening and Q&A present, call date 2022-11-04 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -105,19 +149,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2022-year/4-quarter accepted (8322 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8322 words, opening and Q&A present, call date 2023-02-24 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -126,19 +181,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2023-year/1-quarter accepted (5987 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5987 words, opening and Q&A present, call date 2023-05-05 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -147,19 +213,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2023-year/2-quarter accepted (5957 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5957 words, opening and Q&A present, call date 2023-08-04 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -168,19 +245,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2023-year/3-quarter accepted (8019 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8019 words, opening and Q&A present, call date 2023-11-07 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -189,19 +277,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2023-year/4-quarter accepted (7258 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7258 words, opening and Q&A present, call date 2024-02-29 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -210,19 +309,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2024-year/1-quarter accepted (8492 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8492 words, opening and Q&A present, call date 2024-05-09 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-08-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -231,19 +341,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2024-year/2-quarter accepted (7576 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7576 words, opening and Q&A present, call date 2024-08-09 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -252,19 +373,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2024-year/3-quarter accepted (8822 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8822 words, opening and Q&A present, call date 2024-11-07 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-02-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -273,19 +405,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2024-year/4-quarter accepted (8583 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8583 words, opening and Q&A present, call date 2025-02-27 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-05-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -294,19 +437,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2025-year/1-quarter accepted (7075 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7075 words, opening and Q&A present, call date 2025-05-08 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-08-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -315,19 +469,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2025-year/2-quarter accepted (7218 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7218 words, opening and Q&A present, call date 2025-08-07 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -336,19 +501,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2025-year/3-quarter accepted (8917 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8917 words, opening and Q&A present, call date 2025-11-06 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-02-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -357,19 +533,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2025-year/4-quarter accepted (9443 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9443 words, opening and Q&A present, call date 2026-02-19 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -378,19 +565,30 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2026-year/1-quarter accepted (6864 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6864 words, opening and Q&A present, call date 2026-05-07 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/evrg/EVRG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EVRG/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat.com terms: no explicit ban on automated access found; robots allows earnings pages; body not retrievable",
   "searches": [
@@ -399,7 +597,18 @@
    "web search 'Evergy earnings call transcript Q4 2021 investors.evergy.com': no official transcript, only third-party pages",
    "marketbeat.com earnings report page (Quartr): fetched OK but transcript body not present in static HTML (JS-loaded/gated); not saved",
    "gurufocus.com and equibles.com: 403 to scripted fetch; not pursued",
-   "fool.com not used per instructions"
+   "fool.com not used per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EVRG/transcripts/2026-year/2-quarter accepted (6878 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6878 words, opening and Q&A present, call date 2026-08-06 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

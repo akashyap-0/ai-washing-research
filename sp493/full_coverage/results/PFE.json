@@ -26,38 +26,60 @@
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pfe/PFE_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PFE/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site accessed",
   "searches": [
    "WebSearch 'Pfizer first quarter 2022 earnings call transcript' -> not performed (search budget exhausted)",
    "https://www.pfizer.com/investors/presentations -> HTTP 403",
    "https://investors.pfizer.com/Investors/Events--Presentations/default.aspx -> 404",
-   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed"
+   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PFE/transcripts/2025-year/1-quarter accepted (11821 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11821 words, opening and Q&A present, call date 2025-04-29 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pfe/PFE_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PFE/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site accessed",
   "searches": [
    "WebSearch 'Pfizer first quarter 2022 earnings call transcript' -> not performed (search budget exhausted)",
    "https://www.pfizer.com/investors/presentations -> HTTP 403",
    "https://investors.pfizer.com/Investors/Events--Presentations/default.aspx -> 404",
-   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed"
+   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PFE/transcripts/2025-year/2-quarter accepted (11116 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11116 words, opening and Q&A present, call date 2025-08-05 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -65,18 +87,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pfe/PFE_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PFE/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site accessed",
   "searches": [
    "WebSearch 'Pfizer first quarter 2022 earnings call transcript' -> not performed (search budget exhausted)",
    "https://www.pfizer.com/investors/presentations -> HTTP 403",
    "https://investors.pfizer.com/Investors/Events--Presentations/default.aspx -> 404",
-   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed"
+   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PFE/transcripts/2025-year/3-quarter accepted (8541 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8541 words, opening and Q&A present, call date 2025-11-04 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -84,18 +117,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-03",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pfe/PFE_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PFE/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site accessed",
   "searches": [
    "WebSearch 'Pfizer first quarter 2022 earnings call transcript' -> not performed (search budget exhausted)",
    "https://www.pfizer.com/investors/presentations -> HTTP 403",
    "https://investors.pfizer.com/Investors/Events--Presentations/default.aspx -> 404",
-   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed"
+   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PFE/transcripts/2025-year/4-quarter accepted (10705 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10705 words, opening and Q&A present, call date 2026-02-03 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -103,18 +147,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-05",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pfe/PFE_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PFE/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site accessed",
   "searches": [
    "WebSearch 'Pfizer first quarter 2022 earnings call transcript' -> not performed (search budget exhausted)",
    "https://www.pfizer.com/investors/presentations -> HTTP 403",
    "https://investors.pfizer.com/Investors/Events--Presentations/default.aspx -> 404",
-   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed"
+   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PFE/transcripts/2026-year/1-quarter accepted (7416 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7416 words, opening and Q&A present, call date 2026-05-05 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -122,18 +177,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pfe/PFE_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PFE/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site accessed",
   "searches": [
    "WebSearch 'Pfizer first quarter 2022 earnings call transcript' -> not performed (search budget exhausted)",
    "https://www.pfizer.com/investors/presentations -> HTTP 403",
    "https://investors.pfizer.com/Investors/Events--Presentations/default.aspx -> 404",
-   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed"
+   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PFE/transcripts/2026-year/2-quarter accepted (8373 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8373 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

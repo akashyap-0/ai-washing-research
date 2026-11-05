@@ -300,11 +300,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-23",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/nsc/NSC_2026_Q2_official_machine_transcript.md",
+  "source_publisher": "NSC official recording (machine transcript)",
+  "source_url": "https://filecache.investorroom.com/mr5ir_nscorp/1427/97020-260723150129.mp3",
   "audio_url": "https://norfolksouthern.investorroom.com/image/97020-260723150129.mp3",
   "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
   "searches": [
@@ -312,7 +312,18 @@
    "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
    "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
    "equibles.com : terms forbid scraping, not used",
-   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)",
+   "recording https://filecache.investorroom.com/mr5ir_nscorp/1427/97020-260723150129.mp3 (HTTP 200, sha256 9db963d34aa8ad47...) listed at https://norfolksouthern.investorroom.com/image/97020-260723150129.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 53.0, 'words': 8139, 'wpm': 153.4, 'coverage': 0.997, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  }
 ]

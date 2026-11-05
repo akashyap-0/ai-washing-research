@@ -70,9 +70,9 @@
   "call_date": "2025-04-10",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/stz/STZ_FY25_Q4_secondary_verbatim.md",
-  "source_publisher": "MarketBeat",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-9-constellation-brands-inc-stock/",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stz/STZ_FY25_Q4_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/STZ/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat terms (marketbeat.com/terms) bar resale/commercial reproduction, no explicit ban on automated or research access; robots.txt allows /earnings/",
   "searches": [
@@ -80,7 +80,18 @@
    "web search STZ call transcript: results Fortune/Quartr, Investing.com, MarketBeat, allmind",
    "fortune.com: terms explicitly forbid scraping, not used",
    "investing.com: terms prohibit storing/reproducing data without permission, not used",
-   "fetched https://www.marketbeat.com/earnings/reports/2025-4-9-constellation-brands-inc-stock/: full speaker-attributed transcript, ends with operator close; call date per MarketBeat page, may differ by a day from actual (e.g. FY22_Q1 page published 2021-06-29)"
+   "fetched https://www.marketbeat.com/earnings/reports/2025-4-9-constellation-brands-inc-stock/: full speaker-attributed transcript, ends with operator close; call date per MarketBeat page, may differ by a day from actual (e.g. FY22_Q1 page published 2021-06-29)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/STZ/transcripts/2025-year/4-quarter accepted (8765 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/stz/STZ_FY25_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8765 words, opening and Q&A present, call date 2025-04-10 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {

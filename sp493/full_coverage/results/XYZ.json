@@ -75,11 +75,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-01",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyz/XYZ_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYZ/transcripts/2025-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/935352762",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
   "searches": [
@@ -88,7 +88,18 @@
    "investors.block.xyz/feed/Event.svc/GetEventList year=2025: earnings call listed 05/01/2025 17:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2025/Block-First-Quarter-2025-Earnings-Call/default.aspx",
    "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
    "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
-   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/1-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated May 1, 2025; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/1-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated May 1, 2025; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYZ/transcripts/2025-year/1-quarter accepted (7131 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7131 words, opening and Q&A present, call date 2025-05-01 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -96,11 +107,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-07",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyz/XYZ_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYZ/transcripts/2025-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/577935960",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
   "searches": [
@@ -109,19 +120,30 @@
    "investors.block.xyz/feed/Event.svc/GetEventList year=2025: earnings call listed 08/07/2025 17:00; no attachments; event page https://investors.block.xyz/events-and-presentations/event-details/2025/Block-Second-Quarter-2025-Earnings-Call/default.aspx",
    "web search 'Block Inc XYZ earnings call transcript site:block.xyz OR site:investors.block.xyz': no official transcript; only seekingalpha, stockanalysis, fool, investing.com, allmind",
    "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
-   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/2-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated August 7, 2025; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/2-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated August 7, 2025; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYZ/transcripts/2025-year/2-quarter accepted (7288 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7288 words, opening and Q&A present, call date 2025-08-07 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "2025-11-06",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-11-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyz/XYZ_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYZ/transcripts/2025-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/756179057",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.block.xyz robots.txt Crawl-delay 10, Allow / (honored); IR posts shareholder letters, not call transcripts. Webcast links (on24 / Q4 Inc / Brandlive) are registration-style event pages; not opened past registration, not downloaded. seekingalpha (terms forbid scrapers, paywall), stockanalysis.com (terms forbid bots), investing.com (terms/Cloudflare), fool.com (excluded) not used.",
   "searches": [
@@ -132,7 +154,18 @@
    "SEC EDGAR full-text search (done before coordinator's no-SEC rule) CIK 0001512673 2021-01-01..2026-11-01 q=transcript: only three 2021 Form 425 filings (Afterpay deal); q=\"earnings call\" transcript (8-K): 0 hits",
    "call date 2025-11-06 from IR event feed (11/06/2025 17:00) and 8-K Item 2.02 filed 2025-11-06; web search snippet (Seeking Alpha) also says call held November 6, 2025 at 5:00 PM ET; roic.ai page is dated Nov 7",
    "IR feed WebCastLink has trailing non-breaking spaces (https://events.q4inc.com/attendee/756179057%C2%A0%C2%A0); cleaned id recorded in audio_url",
-   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/3-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated November 7, 2025 (roic page date); read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/XYZ/transcripts/2025-year/3-quarter - HTTP 200, full verbatim call (operator, prepared remarks, analyst Q&A, operator close), dated November 7, 2025 (roic page date); read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYZ/transcripts/2025-year/3-quarter accepted (9753 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9753 words, opening and Q&A present, call date 2025-11-07 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {

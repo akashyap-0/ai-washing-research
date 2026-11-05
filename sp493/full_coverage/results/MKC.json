@@ -10,7 +10,7 @@
   "call_date": "2022-03-29",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY22_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY22_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/18117-q1-2022/",
   "audio_url": "",
@@ -18,7 +18,18 @@
   "searches": [
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
-   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found"
+   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/18117-q1-2022/ re-extracted (11497 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY22_Q1_secondary_verbatim.md",
+    "reason": "saved file held 109/159 source paragraphs (coverage 0.69); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -28,7 +39,7 @@
   "call_date": "2023-03-28",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY23_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY23_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/50943-q1-2023/",
   "audio_url": "",
@@ -36,7 +47,18 @@
   "searches": [
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
-   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found"
+   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/50943-q1-2023/ re-extracted (13283 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY23_Q1_secondary_verbatim.md",
+    "reason": "saved file held 123/187 source paragraphs (coverage 0.66); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -46,7 +68,7 @@
   "call_date": "2024-03-26",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY24_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY24_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/161812-q1-2024/",
   "audio_url": "",
@@ -54,7 +76,18 @@
   "searches": [
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
-   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found"
+   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/161812-q1-2024/ re-extracted (12653 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY24_Q1_secondary_verbatim.md",
+    "reason": "saved file held 87/149 source paragraphs (coverage 0.58); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -64,7 +97,7 @@
   "call_date": "2025-03-25",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/309011-q1-2025/",
   "audio_url": "",
@@ -72,7 +105,18 @@
   "searches": [
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
-   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found"
+   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/309011-q1-2025/ re-extracted (10387 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q1_secondary_verbatim.md",
+    "reason": "saved file held 60/158 source paragraphs (coverage 0.38); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -82,7 +126,7 @@
   "call_date": "2025-06-26",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/330123-q2-2025/",
   "audio_url": "",
@@ -90,7 +134,18 @@
   "searches": [
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
-   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found"
+   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/330123-q2-2025/ re-extracted (11227 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q2_secondary_verbatim.md",
+    "reason": "saved file held 64/140 source paragraphs (coverage 0.46); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -100,7 +155,7 @@
   "call_date": "2025-10-07",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q3_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q3_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/359461-q3-2025/",
   "audio_url": "",
@@ -109,7 +164,18 @@
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
    "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
-   "Fool LLM fallback exists; replaced by full transcript"
+   "Fool LLM fallback exists; replaced by full transcript",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/359461-q3-2025/ re-extracted (11091 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q3_secondary_verbatim.md",
+    "reason": "saved file held 76/123 source paragraphs (coverage 0.62); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -119,7 +185,7 @@
   "call_date": "2026-01-22",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q4_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q4_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/385419-q4-2025/",
   "audio_url": "",
@@ -128,7 +194,18 @@
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
    "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
-   "Fool LLM fallback exists; replaced by full transcript"
+   "Fool LLM fallback exists; replaced by full transcript",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/385419-q4-2025/ re-extracted (11529 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY25_Q4_secondary_verbatim.md",
+    "reason": "saved file held 57/122 source paragraphs (coverage 0.47); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -138,7 +215,7 @@
   "call_date": "2026-03-31",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY26_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY26_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/544824-q1-2026/",
   "audio_url": "",
@@ -146,7 +223,18 @@
   "searches": [
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
-   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found"
+   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/544824-q1-2026/ re-extracted (9195 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY26_Q1_secondary_verbatim.md",
+    "reason": "saved file held 71/114 source paragraphs (coverage 0.62); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -156,7 +244,7 @@
   "call_date": "2026-06-25",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY26_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY26_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr)",
   "source_url": "https://stockanalysis.com/stocks/mkc/transcripts/629048-q2-2026/",
   "audio_url": "",
@@ -164,7 +252,18 @@
   "searches": [
    "ir.mccormick.com robots.txt and events page: Akamai Access Denied/403 to scripted fetch, not bypassed",
    "web search: McCormick earnings call transcript (IR event pages list prepared-remarks transcript only, not fetchable)",
-   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found"
+   "stockanalysis.com/stocks/mkc/transcripts/ listing: full transcript found",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/mkc/transcripts/629048-q2-2026/ re-extracted (9269 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mkc/MKC_FY26_Q2_secondary_verbatim.md",
+    "reason": "saved file held 63/106 source paragraphs (coverage 0.59); replaced by a fresh extraction"
+   }
   ]
  }
 ]

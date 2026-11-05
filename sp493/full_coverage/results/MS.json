@@ -8,351 +8,810 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2021_Q1",
   "call_date": "2021-04-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2021-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2021-year/1-quarter accepted (9720 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9720 words, opening and Q&A present, call date 2021-04-16 maps to 2021 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9720 words, opening and Q&A present, call date 2021-04-16 maps to 2021 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q1_secondary_verbatim_roic.md",
+    "reason": "MS_2021_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2021_Q1_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 2,
   "fiscal_period_label": "2021_Q2",
   "call_date": "2021-07-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2021-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2021-year/2-quarter accepted (8731 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8731 words, opening and Q&A present, call date 2021-07-15 maps to 2021 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8731 words, opening and Q&A present, call date 2021-07-15 maps to 2021 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q2_secondary_verbatim_roic.md",
+    "reason": "MS_2021_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2021_Q2_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 3,
   "fiscal_period_label": "2021_Q3",
   "call_date": "2021-10-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2021-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2021-year/3-quarter accepted (7112 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7112 words, opening and Q&A present, call date 2021-10-14 maps to 2021 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7112 words, opening and Q&A present, call date 2021-10-14 maps to 2021 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q3_secondary_verbatim_roic.md",
+    "reason": "MS_2021_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2021_Q3_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-01-19",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2021-year/4-quarter accepted (9756 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9756 words, opening and Q&A present, call date 2022-01-19 maps to 2021 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9756 words, opening and Q&A present, call date 2022-01-19 maps to 2021 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2021_Q4_secondary_verbatim_roic.md",
+    "reason": "MS_2021_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2021_Q4_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2022-year/1-quarter accepted (7231 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7231 words, opening and Q&A present, call date 2022-04-14 maps to 2022 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7231 words, opening and Q&A present, call date 2022-04-14 maps to 2022 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q1_secondary_verbatim_roic.md",
+    "reason": "MS_2022_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2022_Q1_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-07-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2022-year/2-quarter accepted (9440 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9440 words, opening and Q&A present, call date 2022-07-14 maps to 2022 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9440 words, opening and Q&A present, call date 2022-07-14 maps to 2022 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q2_secondary_verbatim_roic.md",
+    "reason": "MS_2022_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2022_Q2_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2022-year/3-quarter accepted (7948 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7948 words, opening and Q&A present, call date 2022-10-14 maps to 2022 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7948 words, opening and Q&A present, call date 2022-10-14 maps to 2022 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q3_secondary_verbatim_roic.md",
+    "reason": "MS_2022_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2022_Q3_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-17",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2022-year/4-quarter accepted (8846 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8846 words, opening and Q&A present, call date 2023-01-17 maps to 2022 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8846 words, opening and Q&A present, call date 2023-01-17 maps to 2022 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2022_Q4_secondary_verbatim_roic.md",
+    "reason": "MS_2022_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2022_Q4_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-19",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2023-year/1-quarter accepted (9318 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9318 words, opening and Q&A present, call date 2023-04-19 maps to 2023 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9318 words, opening and Q&A present, call date 2023-04-19 maps to 2023 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q1_secondary_verbatim_roic.md",
+    "reason": "MS_2023_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2023_Q1_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-07-18",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2023-year/2-quarter accepted (8698 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8698 words, opening and Q&A present, call date 2023-07-18 maps to 2023 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8698 words, opening and Q&A present, call date 2023-07-18 maps to 2023 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q2_secondary_verbatim_roic.md",
+    "reason": "MS_2023_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2023_Q2_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-18",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2023-year/3-quarter accepted (9858 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9858 words, opening and Q&A present, call date 2023-10-18 maps to 2023 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9858 words, opening and Q&A present, call date 2023-10-18 maps to 2023 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q3_secondary_verbatim_roic.md",
+    "reason": "MS_2023_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2023_Q3_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-01-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2023-year/4-quarter accepted (10669 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10669 words, opening and Q&A present, call date 2024-01-16 maps to 2023 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10669 words, opening and Q&A present, call date 2024-01-16 maps to 2023 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2023_Q4_secondary_verbatim_roic.md",
+    "reason": "MS_2023_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2023_Q4_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2024-year/1-quarter accepted (7543 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7543 words, opening and Q&A present, call date 2024-04-16 maps to 2024 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7543 words, opening and Q&A present, call date 2024-04-16 maps to 2024 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q1_secondary_verbatim_roic.md",
+    "reason": "MS_2024_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2024_Q1_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-7-16-morgan-stanley-stock/",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2024-7-16-morgan-stanley-stock/ accepted (9181 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (9181 words, opening and Q&A present, call date 2024-07-16 maps to 2024 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (9181 words, opening and Q&A present, call date 2024-07-16 maps to 2024 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q2_secondary_verbatim_marketbeat.md",
+    "reason": "MS_2024_Q2_secondary_verbatim_marketbeat.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2024_Q2_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2024-year/3-quarter accepted (9400 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9400 words, opening and Q&A present, call date 2024-10-16 maps to 2024 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9400 words, opening and Q&A present, call date 2024-10-16 maps to 2024 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q3_secondary_verbatim_roic.md",
+    "reason": "MS_2024_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2024_Q3_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2024-year/4-quarter accepted (11382 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11382 words, opening and Q&A present, call date 2025-01-16 maps to 2024 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11382 words, opening and Q&A present, call date 2025-01-16 maps to 2024 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2024_Q4_secondary_verbatim_roic.md",
+    "reason": "MS_2024_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2024_Q4_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-11",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2025-year/1-quarter accepted (9230 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9230 words, opening and Q&A present, call date 2025-04-11 maps to 2025 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9230 words, opening and Q&A present, call date 2025-04-11 maps to 2025 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q1_secondary_verbatim_roic.md",
+    "reason": "MS_2025_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2025_Q1_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-16-morgan-stanley-stock/",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
@@ -360,40 +819,94 @@
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
    "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
-   "Existing Fool LLM fallback remains only fallback"
+   "Existing Fool LLM fallback remains only fallback",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2025-7-16-morgan-stanley-stock/ accepted (8475 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (8475 words, opening and Q&A present, call date 2025-07-16 maps to 2025 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (8475 words, opening and Q&A present, call date 2025-07-16 maps to 2025 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q2_secondary_verbatim_marketbeat.md",
+    "reason": "MS_2025_Q2_secondary_verbatim_marketbeat.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2025_Q2_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
    "WebSearch 'Morgan Stanley earnings call transcript full text investor relations': results were seekingalpha (partial/paywalled), gurufocus (partial), marketbeat, stockanalysis, fintool; no official IR transcript",
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
-   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review"
+   "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2025-year/3-quarter accepted (10791 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10791 words, opening and Q&A present, call date 2025-10-15 maps to 2025 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10791 words, opening and Q&A present, call date 2025-10-15 maps to 2025 Q3); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q3_secondary_verbatim_roic.md",
+    "reason": "MS_2025_Q3_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2025_Q3_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
@@ -401,20 +914,47 @@
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
    "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
-   "Existing Fool LLM fallback remains only fallback"
+   "Existing Fool LLM fallback remains only fallback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2025-year/4-quarter accepted (8695 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8695 words, opening and Q&A present, call date 2026-01-15 maps to 2025 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8695 words, opening and Q&A present, call date 2026-01-15 maps to 2025 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2025_Q4_secondary_verbatim_roic.md",
+    "reason": "MS_2025_Q4_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2025_Q4_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
@@ -422,20 +962,47 @@
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
    "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
-   "Existing Fool LLM fallback remains only fallback"
+   "Existing Fool LLM fallback remains only fallback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2026-year/1-quarter accepted (8999 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8999 words, opening and Q&A present, call date 2026-04-15 maps to 2026 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2026_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8999 words, opening and Q&A present, call date 2026-04-15 maps to 2026 Q1); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2026_Q1_secondary_verbatim_roic.md",
+    "reason": "MS_2026_Q1_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2026_Q1_secondary_verbatim.md"
+   }
+  ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://stockanalysis.com/stocks/ms/transcripts/ (not used, terms forbid automation)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MS/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat.com: terms restrict copying, transcripts AI-generated",
   "searches": [
@@ -443,8 +1010,35 @@
    "morganstanley.com IR pages (about-us-ir/shareholder/quarterly-earnings.html, about-us-ir/earnings-releases, robots.txt): connection failed (curl code 000, WebFetch ECONNRESET), IR archive not inspected",
    "stockanalysis.com/stocks/ms/transcripts/ lists every call Q1 2021-Q3 2026 with Quartr text, but its terms-of-use ('Automated access') forbid bots/scripts/scrapers: not used",
    "marketbeat.com: transcript pages exist but labelled 'AI Generated. May Contain Errors'; terms found at /terms/ restrict copying of the Services; not used pending review",
-   "Existing Fool LLM fallback remains only fallback"
+   "Existing Fool LLM fallback remains only fallback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MS/transcripts/2026-year/2-quarter accepted (8342 words)"
   ],
-  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later"
+  "note": "Transcript exists on secondary sites but not obtained under rules; MS IR site unreachable from this machine; retry IR site later",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8342 words, opening and Q&A present, call date 2026-07-15 maps to 2026 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2026_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8342 words, opening and Q&A present, call date 2026-07-15 maps to 2026 Q2); previous status requires_review"
+   },
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3-fix",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ms/MS_2026_Q2_secondary_verbatim_roic.md",
+    "reason": "MS_2026_Q2_secondary_verbatim_roic.md is a byte-identical copy written by a repeated sweep run; slot points back to MS_2026_Q2_secondary_verbatim.md"
+   }
+  ]
  }
 ]

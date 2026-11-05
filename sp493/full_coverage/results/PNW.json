@@ -8,18 +8,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2021-year/4-quarter accepted (4851 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4851 words, opening and Q&A present, call date 2022-02-25 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -27,18 +38,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-05-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2022-year/1-quarter accepted (5084 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5084 words, opening and Q&A present, call date 2022-05-04 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -46,18 +68,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-08-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2022-year/2-quarter accepted (6395 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6395 words, opening and Q&A present, call date 2022-08-03 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -65,18 +98,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2022-year/3-quarter accepted (6260 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6260 words, opening and Q&A present, call date 2022-11-03 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -84,18 +128,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2022-year/4-quarter accepted (5269 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5269 words, opening and Q&A present, call date 2023-02-27 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -103,18 +158,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2023-year/1-quarter accepted (5052 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5052 words, opening and Q&A present, call date 2023-05-04 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -122,18 +188,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2023-year/2-quarter accepted (5002 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5002 words, opening and Q&A present, call date 2023-08-03 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -141,18 +218,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-11-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2023-year/3-quarter accepted (7952 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7952 words, opening and Q&A present, call date 2023-11-02 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -160,18 +248,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2023-year/4-quarter accepted (9406 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9406 words, opening and Q&A present, call date 2024-02-27 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -179,18 +278,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2024-year/1-quarter accepted (5383 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5383 words, opening and Q&A present, call date 2024-05-02 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -198,18 +308,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-08-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2024-year/2-quarter accepted (5693 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5693 words, opening and Q&A present, call date 2024-08-01 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -217,18 +338,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-11-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2024-year/3-quarter accepted (8644 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8644 words, opening and Q&A present, call date 2024-11-06 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -236,18 +368,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-25-pinnacle-west-capital-co-stock/",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2025-2-25-pinnacle-west-capital-co-stock/ accepted (5673 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (5673 words, opening and Q&A present, call date 2025-02-25 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -255,18 +398,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2025-year/1-quarter accepted (6339 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6339 words, opening and Q&A present, call date 2025-05-01 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -274,18 +428,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2025-year/2-quarter accepted (6026 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6026 words, opening and Q&A present, call date 2025-08-06 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -293,18 +458,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2025-year/3-quarter accepted (5919 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5919 words, opening and Q&A present, call date 2025-11-03 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -312,18 +488,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2025-year/4-quarter accepted (7492 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7492 words, opening and Q&A present, call date 2026-02-25 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -331,18 +518,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2026-year/1-quarter accepted (6931 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6931 words, opening and Q&A present, call date 2026-05-04 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -350,18 +548,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnw/PNW_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNW/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used for saving)",
   "searches": [
    "pinnaclewest.com Q4 Event.svc GetEventList (all events 2020-2026): earnings events list only slide-deck PDFs and registration-gated webcast links (events.q4inc.com/on24); no transcript or caption files",
    "pinnaclewest.com/robots.txt checked (crawl-delay 10, allowed)",
    "marketbeat.com PNW earnings page: transcript link only for Q3 2026 (2026-11-03, outside range); none for this quarter",
-   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched"
+   "WebSearch for secondary transcripts unavailable: per-turn search budget exhausted, so other secondary sites (StockTitan, Quartr, Investing.com, etc.) not searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNW/transcripts/2026-year/2-quarter accepted (6492 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6492 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]
