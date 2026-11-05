@@ -290,5 +290,31 @@
    "investors.parker.com/robots.txt checked (only /form-submit disallowed); www.parker.com robots returned Access Denied",
    "Secondary-source web searches (MarketBeat, Investing.com, etc.) could not run: shared web search budget exhausted. Slot needs a follow-up secondary search."
   ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 3,
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2021-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/fool_2021/tierA/ph/ph_FY22_Q1_call2021-11-04.md",
+  "source_publisher": "The Motley Fool (verbatim layout)",
+  "source_url": "https://www.fool.com/earnings/call-transcripts/2021/11/04/parker-hannifin-corporation-ph-q3-2021-earnings-ca/",
+  "audio_url": "",
+  "tos_note": "",
+  "searches": [
+   "Fool sitemap discovery (2021 Q1-Q3 pull): Tier A page https://www.fool.com/earnings/call-transcripts/2021/11/04/parker-hannifin-corporation-ph-q3-2021-earnings-ca/; cached page sha256 29ec9320f0f1d01958fcca537fe835c04b1fa19d88f50b60d98e28b19bee5839"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-1",
+    "previous_outcome": "",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "Fool Tier A page for this slot was never written (filename collision with the 2021 Q1 call); rebuilt from the cached page as ph_FY22_Q1_call2021-11-04.md (9740 words)"
+   }
+  ]
  }
 ]

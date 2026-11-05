@@ -230,7 +230,7 @@ for rel in ORIGINAL_FLAGS:
     if firm == "amgn":
         why = "empty body (header only)" if words == 0 else f"{words}-word fragment (truncated extraction)"
         disp_rows.append((f, "no body" if words == 0 else f"short {words} words", "invalid_" + ("empty" if words == 0 else "truncated"),
-                          ev, "rejected; slot requires_review (results log corrected)"))
+                          ev, "rejected (kept on disk); slot re-fetched by recover_phase1.py as *_refetch.md"))
         REJECT[f] = why
         continue
     reason = {"cor": "company called itself AmerisourceBergen until its 2023 rename to Cencora; the checker's whole-word "
@@ -248,11 +248,12 @@ for rel in ORIGINAL_FLAGS:
 EXTRA = [
     ("sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q4_secondary_verbatim.md", "manual: stray non-transcript line",
      "contaminated", "body line 1 is an agent tool call 'default_api:view_file{AbsolutePath:/tmp/agy-runs/.../audio.mp3 ...}' "
-     "before the operator's turn; provenance of the text (publisher vs agent transcription) unclear; left unedited",
-     "rejected; slot requires_review (results log corrected)"),
+     "before the operator's turn. The re-fetched ROIC page (2026-11-04) contains the same line, so ROIC's text appears "
+     "agent-generated from audio rather than a verbatim transcript; left unedited",
+     "rejected (kept on disk); replaced by the MarketBeat/Quartr transcript (recover_phase1.py)"),
     ("sp493/full_coverage/raw/secondary_verbatim/mchp/MCHP_FY23_Q2_secondary_verbatim.md", "header: source begins mid-CFO remarks",
-     "truncated_start", "body begins mid-sentence ('Was a record $814.4 million') in the CFO's prepared remarks; operator, safe "
-     "harbor and opening remarks absent; extent unknown", "rejected; slot requires_review (results log corrected)"),
+     "truncated_start", "body begins mid-sentence ('Was a record $814.4 million') in the CFO's prepared remarks; MarketBeat's "
+     "own text starts there, and ROIC's free page shows only operator turns", "partial material; slot partial_only (recover_phase1.py)"),
     ("sp493/full_coverage/raw/official_text/tel/TEL_FY23_Q2_official_text.md", "orphan file (no log names it)",
      "partial_official_script", "official prepared-remarks script only, header says PARTIAL and points to the logged MarketBeat "
      "full transcript", "kept as an alternate; the complete MarketBeat file is canonical"),
@@ -395,6 +396,8 @@ for u in universe:
         if o and o.get("reconciliation"):
             rc = o["reconciliation"]
             notes.append(f"results log corrected {rc['date']}: was {rc['previous_outcome'] or 'absent'}; {rc['reason']}")
+        for h in (o or {}).get("history", []):
+            notes.append(f"{h['phase']} {h['date']}: was {h['previous_outcome'] or 'absent'}; {h['reason']}")
         partial = [c for c in cs if c["quality"] == "partial" and not c["problem"]]
         tierb = [c for c in cs if c["origin"] == "fool_tierB" and not c["problem"]]
         rejected = [c for c in cs if c["problem"] and c["origin"] != "fool_tierB"]
@@ -721,8 +724,10 @@ v += ["", f"## Quarantined files ({len(quar_rows)})", "",
 for q in quar_rows:
     v.append(f"| {Path(q['quarantined_file']).name} | {q['slot']} | {cell(q['problem'])} | {q['replaced_by'] or 'not replaced'} |")
 v += ["", "The 18 CMS files were re-fetched (batch 3 commit 6843c595): the raw files now hold CMS Energy text and differ in "
-      "hash from the quarantined copies. BDX FY25 Q1 was never re-fetched: its slot is `quarantined` and the results log "
-      "is corrected.", "",
+      "hash from the quarantined copies. BDX FY25 Q1 "
+      + ("was re-fetched from its MarketBeat URL by `recover_phase1.py` (new file, different hash)." if any(
+          q["replaced_by"] for q in quar_rows if "BDX" in q["quarantined_file"]) else
+         "was never re-fetched: its slot is `quarantined` and the results log is corrected."), "",
       f"## Integrity exceptions and dispositions ({len(disp_rows)} rows in `sp493/full_coverage/integrity_dispositions.csv`)", "",
       "The baseline `integrity_check.py` run flagged 35 files. Each was opened and checked by hand:", "",
       "| File | Flag | Disposition | Ledger effect |", "|---|---|---|---|"]
@@ -733,8 +738,9 @@ for f, flag, dsp, ev, eff in disp_rows:
 v += ["", "Summary: 32 of 35 flags are false positives of the name check (COR x7, CCL, COST x2, MDLZ x13, SKYD x2, "
       "SMCI x6, SNA). SNA 2025 Q1 is the right company but its source begins at the Q&A and was already logged "
       "`partial_only`. The other 3 (AMGN 2025 Q1, 2025 Q3, 2026 Q1) are invalid: empty or truncated bodies logged as "
-      "complete; the logs are corrected and the slots are `requires_review`. Aliases for COR, SMCI and SKYD were added to "
-      "the checker. The VRSN orphan rows (16) and the 19 quarantine rows are in the CSV, not repeated here.", "",
+      "complete; the logs were corrected, and the slots were then re-fetched (see Recovery changes). Aliases for COR, SMCI "
+      "and SKYD were added to the checker. The VRSN orphan rows (16) and the 19 quarantine rows are in the CSV, not "
+      "repeated here.", "",
       "## Results-log corrections", "",
       "Made by `reconcile_results.py`; each corrected row keeps its earlier values under `reconciliation`:", "",
       "- VRSN: `results/VRSN.json` written from the 16 raw file headers (its log was never saved); 16 slots `new_complete`.",
@@ -743,6 +749,21 @@ v += ["", "Summary: 32 of 35 flags are false positives of the name check (COR x7
       "- CPRT 2026 Q2 / FY26 Q4: `new_complete` -> `requires_review` (agent tool-call line inside the body).",
       "- MCHP 2022 Q3 / FY23 Q2: `new_complete` -> `requires_review` (source begins mid-sentence in the CFO's remarks).",
       "- AMCR 2025 Q2 and 2025 Q4: `unavailable_online` -> `new_complete` (complete MarketBeat files found on disk).", "",
+      "## Recovery changes (after the reconciliation)", "",
+      "Every source checked and every status change since the reconciliation is a row in "
+      "`sp493/coverage/recovery_log.csv`; each changed results row keeps its previous values in a `history` list.", ""]
+rec = rd(COV / "recovery_log.csv") if (COV / "recovery_log.csv").exists() else []
+hist = [(k, h) for k, o in sorted(results.items()) for h in o.get("history", [])]
+v += ["| Phase | Sources checked / actions logged | Status changes |", "|---|---|---|"]
+for ph in sorted({x["phase"] for x in rec} | {h["phase"] for _, h in hist}):
+    v.append(f"| {ph} | {sum(x['phase'] == ph for x in rec)} | {sum(h['phase'] == ph for _, h in hist)} |")
+v += ["", "| Slot | Phase | Was | Now | Reason |", "|---|---|---|---|---|"]
+for k, h in hist[:400]:
+    v.append(f"| {k[0]} {k[1]} Q{k[2]} | {h['phase']} | {h['previous_outcome'] or 'absent'} | {results[k]['outcome']} | "
+             f"{cell(h['reason'])[:300]} |")
+if len(hist) > 400:
+    v.append(f"| ... | | | | {len(hist) - 400} more rows in the results logs |")
+v += ["",
       f"Out-of-window log rows ignored: {', '.join(f'{k[0]} {k[1]}Q{k[2]}' for k in out_of_window) or 'none'} "
       "(plus ARES and LYB rows without a quarter, which are site notes).", "",
       "## Encoding decisions", "",

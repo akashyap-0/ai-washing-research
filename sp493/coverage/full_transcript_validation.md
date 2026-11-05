@@ -4,7 +4,7 @@ Built 2026-11-04 by `sp493/full_coverage/build_final_ledger.py` (after `reconcil
 
 ## Verdict
 
-Unclassified eligible slots: 0. Every eligible slot is classified: 8,809 have a canonical complete transcript and 1,763 carry a documented unresolved status with search evidence. **The corpus is not complete**: those 1,763 slots still need manual obtainment, transcription, the missing part, or review (see `transcripts_missing_by_quarter.md` and the queue at its end).
+Unclassified eligible slots: 0. Every eligible slot is classified: 8,817 have a canonical complete transcript and 1,755 carry a documented unresolved status with search evidence. **The corpus is not complete**: those 1,755 slots still need manual obtainment, transcription, the missing part, or review (see `transcripts_missing_by_quarter.md` and the queue at its end).
 
 ## Panel
 
@@ -24,10 +24,10 @@ The agent logs marked 208 slots `pre_ipo`. Reconciled against listing evidence: 
 |---|---|---|
 | existing_complete | secondary_verbatim | 3,658 |
 | new_complete | official_verbatim | 1,176 |
-| new_complete | secondary_verbatim | 3,975 |
-| **all complete** | | **8,809** |
+| new_complete | secondary_verbatim | 3,983 |
+| **all complete** | | **8,817** |
 
-Official text: 1,176; secondary verbatim: 7,633; official captions: 0; official machine transcripts: 0 (phase 4 transcription has not been run).
+Official text: 1,176; secondary verbatim: 7,641; official captions: 0; official machine transcripts: 0 (phase 4 transcription has not been run).
 
 ## Unresolved eligible slots by status
 
@@ -35,21 +35,21 @@ Official text: 1,176; secondary verbatim: 7,633; official captions: 0; official 
 |---|---|
 | unavailable_online | 1,114 |
 | needs_manual_obtainment | 1 |
-| partial_only | 111 |
+| partial_only | 112 |
 | audio_available | 125 |
-| requires_review | 411 |
-| quarantined | 1 |
-| **all unresolved** | **1,763** |
+| requires_review | 403 |
+| quarantined | 0 |
+| **all unresolved** | **1,755** |
 
-Of the unresolved slots, 379 have only a Fool Tier B (LLM-layout) page and 112 have partial material on disk. Across all eligible slots, 1,802 Fool Tier B pages exist; none is counted as complete (where a slot also has a complete transcript, the Tier B page is listed as an alternate).
+Of the unresolved slots, 376 have only a Fool Tier B (LLM-layout) page and 113 have partial material on disk. Across all eligible slots, 1,802 Fool Tier B pages exist; none is counted as complete (where a slot also has a complete transcript, the Tier B page is listed as an alternate).
 
 ## Coverage by quarter
 
 | Quarter | Eligible | Complete | % | Official | Secondary | Unresolved |
 |---|---|---|---|---|---|---|
 | 2021 Q1 | 474 | 457 | 96.4 | 17 | 440 | 17 |
-| 2021 Q2 | 475 | 459 | 96.6 | 12 | 447 | 16 |
-| 2021 Q3 | 475 | 461 | 97.1 | 13 | 448 | 14 |
+| 2021 Q2 | 475 | 461 | 97.1 | 12 | 449 | 14 |
+| 2021 Q3 | 475 | 462 | 97.3 | 13 | 449 | 13 |
 | 2021 Q4 | 475 | 406 | 85.5 | 29 | 377 | 69 |
 | 2022 Q1 | 476 | 403 | 84.7 | 34 | 369 | 73 |
 | 2022 Q2 | 476 | 409 | 85.9 | 29 | 380 | 67 |
@@ -62,13 +62,13 @@ Of the unresolved slots, 379 have only a Fool Tier B (LLM-layout) page and 112 h
 | 2024 Q1 | 483 | 402 | 83.2 | 50 | 352 | 81 |
 | 2024 Q2 | 484 | 402 | 83.1 | 50 | 352 | 82 |
 | 2024 Q3 | 484 | 408 | 84.3 | 44 | 364 | 76 |
-| 2024 Q4 | 484 | 406 | 83.9 | 46 | 360 | 78 |
-| 2025 Q1 | 485 | 376 | 77.5 | 96 | 280 | 109 |
+| 2024 Q4 | 484 | 407 | 84.1 | 46 | 361 | 77 |
+| 2025 Q1 | 485 | 377 | 77.7 | 96 | 281 | 108 |
 | 2025 Q2 | 485 | 372 | 76.7 | 96 | 276 | 113 |
-| 2025 Q3 | 487 | 373 | 76.6 | 98 | 275 | 114 |
+| 2025 Q3 | 487 | 374 | 76.8 | 98 | 276 | 113 |
 | 2025 Q4 | 487 | 373 | 76.6 | 93 | 280 | 114 |
-| 2026 Q1 | 487 | 371 | 76.2 | 98 | 273 | 116 |
-| 2026 Q2 | 487 | 373 | 76.6 | 95 | 278 | 114 |
+| 2026 Q1 | 487 | 372 | 76.4 | 98 | 274 | 115 |
+| 2026 Q2 | 487 | 374 | 76.8 | 95 | 279 | 113 |
 
 ## Companies with zero complete transcripts (12)
 
@@ -76,7 +76,7 @@ ED (Consolidated Edison, 22 eligible), EXE (Expand Energy, 22 eligible), GEHC (G
 
 Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 
-## Companies with incomplete coverage (173)
+## Companies with incomplete coverage (170)
 
 | Ticker | Company | Eligible | Complete | Unresolved |
 |---|---|---|---|---|
@@ -135,13 +135,13 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | DRI | Darden Restaurants | 22 | 4 | 18 |
 | CMG | Chipotle Mexican Grill | 22 | 5 | 17 |
 | PEP | PepsiCo | 22 | 5 | 17 |
-| PH | Parker Hannifin | 22 | 5 | 17 |
 | WEC | WEC Energy Group | 22 | 5 | 17 |
 | AIG | American International Group | 22 | 6 | 16 |
 | ATO | Atmos Energy | 22 | 6 | 16 |
 | JKHY | Jack Henry & Associates | 22 | 6 | 16 |
 | KEY | KeyCorp | 22 | 6 | 16 |
 | KEYS | Keysight Technologies | 22 | 6 | 16 |
+| PH | Parker Hannifin | 22 | 6 | 16 |
 | PNC | PNC Financial Services | 22 | 6 | 16 |
 | PPL | PPL Corporation | 22 | 6 | 16 |
 | PSA | Public Storage | 22 | 6 | 16 |
@@ -153,13 +153,13 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | FIS | Fidelity National Information Services | 22 | 7 | 15 |
 | GEHC | GE HealthCare | 15 | 0 | 15 |
 | XYL | Xylem Inc. | 22 | 7 | 15 |
-| AMGN | Amgen | 22 | 8 | 14 |
 | PCG | PG&E Corporation | 22 | 8 | 14 |
 | TRV | Travelers Companies (The) | 22 | 8 | 14 |
 | COHR | Coherent Corp. | 22 | 10 | 12 |
 | KIM | Kimco Realty | 22 | 10 | 12 |
 | SCHW | Charles Schwab Corporation | 22 | 10 | 12 |
 | VLTO | Veralto | 12 | 0 | 12 |
+| AMGN | Amgen | 22 | 11 | 11 |
 | ES | Eversource Energy | 22 | 11 | 11 |
 | FOXA | Fox Corporation (Class A) | 22 | 11 | 11 |
 | NSC | Norfolk Southern | 22 | 12 | 10 |
@@ -206,17 +206,13 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | GEN | Gen Digital | 22 | 20 | 2 |
 | HAL | Halliburton | 22 | 20 | 2 |
 | HAS | Hasbro | 22 | 20 | 2 |
-| JCI | Johnson Controls | 22 | 20 | 2 |
 | KHC | Kraft Heinz | 22 | 20 | 2 |
 | LHX | L3Harris | 22 | 20 | 2 |
 | NTAP | NetApp | 22 | 20 | 2 |
 | VST | Vistra Corp . | 22 | 20 | 2 |
 | AMCR | Amcor | 22 | 21 | 1 |
 | AON | Aon plc | 22 | 21 | 1 |
-| BDX | Becton Dickinson | 22 | 21 | 1 |
-| BEN | Franklin Resources | 22 | 21 | 1 |
 | BSX | Boston Scientific | 22 | 21 | 1 |
-| CPRT | Copart | 22 | 21 | 1 |
 | CSGP | CoStar Group | 22 | 21 | 1 |
 | ECHO | EchoStar | 22 | 21 | 1 |
 | ERIE | Erie Indemnity | 22 | 21 | 1 |
@@ -227,6 +223,7 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | GWW | W. W. Grainger | 22 | 21 | 1 |
 | HIG | Hartford (The) | 22 | 21 | 1 |
 | HUM | Humana | 22 | 21 | 1 |
+| JCI | Johnson Controls | 22 | 21 | 1 |
 | KKR | KKR & Co. | 22 | 21 | 1 |
 | LOW | Lowe's | 22 | 21 | 1 |
 | MCHP | Microchip Technology | 22 | 21 | 1 |
@@ -285,7 +282,7 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | AMCR | 22 | 21 | 17 | 4 | 1 | 0 | 0 |
 | AMD | 22 | 22 | 6 | 16 | 0 | 0 | 0 |
 | AME | 22 | 3 | 0 | 3 | 19 | 0 | 0 |
-| AMGN | 22 | 8 | 0 | 8 | 14 | 0 | 0 |
+| AMGN | 22 | 11 | 0 | 11 | 11 | 0 | 0 |
 | AMP | 22 | 3 | 0 | 3 | 19 | 0 | 0 |
 | AMT | 22 | 15 | 0 | 15 | 7 | 0 | 0 |
 | ANET | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
@@ -311,9 +308,9 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | BALL | 22 | 22 | 22 | 0 | 0 | 0 | 0 |
 | BAX | 22 | 20 | 0 | 20 | 2 | 0 | 0 |
 | BBY | 22 | 22 | 6 | 16 | 0 | 0 | 0 |
-| BDX | 22 | 21 | 0 | 21 | 1 | 0 | 0 |
+| BDX | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
 | BE | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
-| BEN | 22 | 21 | 0 | 21 | 1 | 0 | 0 |
+| BEN | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
 | BF.B | 22 | 2 | 0 | 2 | 20 | 0 | 0 |
 | BG | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
 | BIIB | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
@@ -366,7 +363,7 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | COR | 22 | 22 | 1 | 21 | 0 | 0 | 0 |
 | COST | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
 | CPAY | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
-| CPRT | 22 | 21 | 0 | 21 | 1 | 0 | 0 |
+| CPRT | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
 | CPT | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
 | CRH | 22 | 14 | 0 | 14 | 8 | 0 | 0 |
 | CRL | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
@@ -511,7 +508,7 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | J | 22 | 2 | 0 | 2 | 20 | 0 | 0 |
 | JBHT | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
 | JBL | 22 | 22 | 15 | 7 | 0 | 0 | 0 |
-| JCI | 22 | 20 | 5 | 15 | 2 | 0 | 0 |
+| JCI | 22 | 21 | 5 | 16 | 1 | 0 | 0 |
 | JKHY | 22 | 6 | 0 | 6 | 16 | 0 | 0 |
 | JNJ | 22 | 22 | 7 | 15 | 0 | 0 | 0 |
 | JPM | 22 | 15 | 0 | 15 | 7 | 0 | 0 |
@@ -613,7 +610,7 @@ Firms with no eligible slot at all: BRK.B, EXPD, FDXF, NVR, VYLR.
 | PFG | 22 | 3 | 0 | 3 | 19 | 0 | 0 |
 | PG | 22 | 3 | 0 | 3 | 19 | 0 | 0 |
 | PGR | 22 | 14 | 0 | 14 | 8 | 0 | 0 |
-| PH | 22 | 5 | 0 | 5 | 17 | 0 | 0 |
+| PH | 22 | 6 | 0 | 6 | 16 | 0 | 0 |
 | PHM | 22 | 22 | 0 | 22 | 0 | 0 | 0 |
 | PKG | 22 | 3 | 0 | 3 | 19 | 0 | 0 |
 | PLD | 22 | 21 | 0 | 21 | 1 | 0 | 0 |
@@ -758,7 +755,7 @@ All in `sp493/full_coverage/quarantine/` (kept locally, not committed); none is 
 
 | Quarantined file | Slot | Problem | Replaced by (different hash) |
 |---|---|---|---|
-| BDX_FY25_Q1_secondary_verbatim.md | 2024 Q4 | text is another company (cross-agent temp-file collision): Boston Scientific call | not replaced |
+| BDX_FY25_Q1_secondary_verbatim.md | 2024 Q4 | text is another company (cross-agent temp-file collision): Boston Scientific call | sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY25_Q1_secondary_verbatim.md |
 | CMS_2021_Q4_official_text.md | 2021 Q4 | text is another company (cross-agent temp-file collision): Ameren/Best Buy call | sp493/full_coverage/raw/official_text/cms/CMS_2021_Q4_official_text.md |
 | CMS_2022_Q1_official_text.md | 2022 Q1 | text is another company (cross-agent temp-file collision): Ameren/Best Buy call | sp493/full_coverage/raw/official_text/cms/CMS_2022_Q1_official_text.md |
 | CMS_2022_Q2_official_text.md | 2022 Q2 | text is another company (cross-agent temp-file collision): Ameren/Best Buy call | sp493/full_coverage/raw/official_text/cms/CMS_2022_Q2_official_text.md |
@@ -778,7 +775,7 @@ All in `sp493/full_coverage/quarantine/` (kept locally, not committed); none is 
 | CMS_2026_Q1_official_text.md | 2026 Q1 | text is another company (cross-agent temp-file collision): Ameren/Best Buy call | sp493/full_coverage/raw/official_text/cms/CMS_2026_Q1_official_text.md |
 | CMS_2026_Q2_official_text.md | 2026 Q2 | text is another company (cross-agent temp-file collision): Ameren/Best Buy call | sp493/full_coverage/raw/official_text/cms/CMS_2026_Q2_official_text.md |
 
-The 18 CMS files were re-fetched (batch 3 commit 6843c595): the raw files now hold CMS Energy text and differ in hash from the quarantined copies. BDX FY25 Q1 was never re-fetched: its slot is `quarantined` and the results log is corrected.
+The 18 CMS files were re-fetched (batch 3 commit 6843c595): the raw files now hold CMS Energy text and differ in hash from the quarantined copies. BDX FY25 Q1 was re-fetched from its MarketBeat URL by `recover_phase1.py` (new file, different hash).
 
 ## Integrity exceptions and dispositions (79 rows in `sp493/full_coverage/integrity_dispositions.csv`)
 
@@ -818,11 +815,11 @@ The baseline `integrity_check.py` run flagged 35 files. Each was opened and chec
 | SMCI_FY26_Q1_secondary_verbatim.md | company name absent from first 6,000 characters | false_positive_name_check | valid transcript; no change |
 | SMCI_FY26_Q3_secondary_verbatim.md | company name absent from first 6,000 characters | false_positive_name_check | valid transcript; no change |
 | SNA_2025_Q1_secondary_verbatim.md | company name absent from first 6,000 characters | false_positive_name_check | partial source; slot partial_only (as logged) |
-| AMGN_2025_Q1_secondary_verbatim.md | no body | invalid_empty | rejected; slot requires_review (results log corrected) |
-| AMGN_2025_Q3_secondary_verbatim.md | no body | invalid_empty | rejected; slot requires_review (results log corrected) |
-| AMGN_2026_Q1_secondary_verbatim.md | short 309 words | invalid_truncated | rejected; slot requires_review (results log corrected) |
-| CPRT_FY26_Q4_secondary_verbatim.md | manual: stray non-transcript line | contaminated | rejected; slot requires_review (results log corrected) |
-| MCHP_FY23_Q2_secondary_verbatim.md | header: source begins mid-CFO remarks | truncated_start | rejected; slot requires_review (results log corrected) |
+| AMGN_2025_Q1_secondary_verbatim.md | no body | invalid_empty | rejected (kept on disk); slot re-fetched by recover_phase1.py as *_refetch.md |
+| AMGN_2025_Q3_secondary_verbatim.md | no body | invalid_empty | rejected (kept on disk); slot re-fetched by recover_phase1.py as *_refetch.md |
+| AMGN_2026_Q1_secondary_verbatim.md | short 309 words | invalid_truncated | rejected (kept on disk); slot re-fetched by recover_phase1.py as *_refetch.md |
+| CPRT_FY26_Q4_secondary_verbatim.md | manual: stray non-transcript line | contaminated | rejected (kept on disk); replaced by the MarketBeat/Quartr transcript (recover_phase1.py) |
+| MCHP_FY23_Q2_secondary_verbatim.md | header: source begins mid-CFO remarks | truncated_start | partial material; slot partial_only (recover_phase1.py) |
 | TEL_FY23_Q2_official_text.md | orphan file (no log names it) | partial_official_script | kept as an alternate; the complete MarketBeat file is canonical |
 | AMCR_FY25_Q4_secondary_verbatim.md | orphan file (no log names it) | valid_unlogged_file | canonical (results log corrected) |
 | AMCR_FY26_Q2_secondary_verbatim.md | orphan file (no log names it) | valid_unlogged_file | canonical (results log corrected) |
@@ -831,7 +828,7 @@ The baseline `integrity_check.py` run flagged 35 files. Each was opened and chec
 | AMCR_FY26_Q1_secondary_verbatim.md | orphan file (no log names it) | valid_unlogged_file | alternate only (official transcript is canonical) |
 | AMCR_FY26_Q3_secondary_verbatim.md | orphan file (no log names it) | valid_unlogged_file | alternate only (official transcript is canonical) |
 
-Summary: 32 of 35 flags are false positives of the name check (COR x7, CCL, COST x2, MDLZ x13, SKYD x2, SMCI x6, SNA). SNA 2025 Q1 is the right company but its source begins at the Q&A and was already logged `partial_only`. The other 3 (AMGN 2025 Q1, 2025 Q3, 2026 Q1) are invalid: empty or truncated bodies logged as complete; the logs are corrected and the slots are `requires_review`. Aliases for COR, SMCI and SKYD were added to the checker. The VRSN orphan rows (16) and the 19 quarantine rows are in the CSV, not repeated here.
+Summary: 32 of 35 flags are false positives of the name check (COR x7, CCL, COST x2, MDLZ x13, SKYD x2, SMCI x6, SNA). SNA 2025 Q1 is the right company but its source begins at the Q&A and was already logged `partial_only`. The other 3 (AMGN 2025 Q1, 2025 Q3, 2026 Q1) are invalid: empty or truncated bodies logged as complete; the logs were corrected, and the slots were then re-fetched (see Recovery changes). Aliases for COR, SMCI and SKYD were added to the checker. The VRSN orphan rows (16) and the 19 quarantine rows are in the CSV, not repeated here.
 
 ## Results-log corrections
 
@@ -844,17 +841,37 @@ Made by `reconcile_results.py`; each corrected row keeps its earlier values unde
 - MCHP 2022 Q3 / FY23 Q2: `new_complete` -> `requires_review` (source begins mid-sentence in the CFO's remarks).
 - AMCR 2025 Q2 and 2025 Q4: `unavailable_online` -> `new_complete` (complete MarketBeat files found on disk).
 
+## Recovery changes (after the reconciliation)
+
+Every source checked and every status change since the reconciliation is a row in `sp493/coverage/recovery_log.csv`; each changed results row keeps its previous values in a `history` list.
+
+| Phase | Sources checked / actions logged | Status changes |
+|---|---|---|
+| recovery-1 | 12 | 9 |
+
+| Slot | Phase | Was | Now | Reason |
+|---|---|---|---|---|
+| AMGN 2025 Q1 | recovery-1 | requires_review | new_complete | earlier file empty or truncated (kept, rejected); page re-fetched and checked |
+| AMGN 2025 Q3 | recovery-1 | requires_review | new_complete | earlier file empty or truncated (kept, rejected); page re-fetched and checked |
+| AMGN 2026 Q1 | recovery-1 | requires_review | new_complete | earlier file empty or truncated (kept, rejected); page re-fetched and checked |
+| BDX 2024 Q4 | recovery-1 | requires_review | new_complete | earlier file (Boston Scientific text) is quarantined; page re-fetched and checked: BD named, first quarter fiscal 2025, prepared remarks and Q&A |
+| BEN 2021 Q2 | recovery-1 | absent | new_complete | Fool Tier A page for this slot was never written (filename collision with the 2021 Q1 call); rebuilt from the cached page as ben_FY21_Q3_call2021-08-03.md (8057 words) |
+| CPRT 2026 Q2 | recovery-1 | requires_review | new_complete | ROIC page itself contains the agent tool-call line, so its text looks agent-generated from audio (kept, rejected); MarketBeat/Quartr transcript used instead |
+| JCI 2021 Q2 | recovery-1 | absent | new_complete | Fool Tier A page for this slot was never written (filename collision with the 2021 Q1 call); rebuilt from the cached page as jci_FY21_Q3_call2021-07-30.md (10167 words) |
+| MCHP 2022 Q3 | recovery-1 | requires_review | partial_only | MarketBeat's own transcript begins mid-sentence in the CFO's prepared remarks (operator, safe harbor and opening remarks absent in the source); ROIC's free page shows only operator turns: partial |
+| PH 2021 Q3 | recovery-1 | absent | new_complete | Fool Tier A page for this slot was never written (filename collision with the 2021 Q1 call); rebuilt from the cached page as ph_FY22_Q1_call2021-11-04.md (9740 words) |
+
 Out-of-window log rows ignored: CAT 2026Q3 (plus ARES and LYB rows without a quarter, which are site notes).
 
 ## Encoding decisions
 
-`encoding_repair.py` logged 997 files in `sp493/coverage/encoding_repair_log.csv`: the 446 files `mojibake_scan.py` flags (>= 3 markers), 502 with 1-2 markers and 49 official PDF-extracted files that contain single cp1252 bytes.
+`encoding_repair.py` logged 999 files in `sp493/coverage/encoding_repair_log.csv`: the 447 files `mojibake_scan.py` flags (>= 3 markers), 503 with 1-2 markers and 49 official PDF-extracted files that contain single cp1252 bytes.
 
 Evidence: the cached MarketBeat pages for ALL 2024 Q2 and 2025 Q1 (`cache/tmp_all/mbpages2/`) contain the same mojibake sequences as the saved files, so the fault is in the published page, and the raw files faithfully copy it. Raw files were therefore left byte-identical. The repair is a separate, reproducible copy: every well-formed UTF-8-as-cp1252 sequence is decoded back (two passes where text was encoded twice). A copy is accepted only if no marker remains and the file's ASCII text is unchanged, so no word changes.
 
 | Decision | Files in scan set | All logged files |
 |---|---|---|
-| repaired_copy | 441 | 987 |
+| repaired_copy | 442 | 989 |
 | requires_review | 5 | 10 |
 
 `requires_review` files (a byte already lost as U+FFFD, or a no-break space collapsed to a space, so the original character is uncertain):
@@ -870,7 +887,7 @@ Evidence: the cached MarketBeat pages for ALL 2024 Q2 and 2025 Q1 (`cache/tmp_al
 - tmus_2026_Q1_secondary_verbatim.md: 1 marker(s) remain after deterministic decoding (U+FFFD in body: 0): a byte of the original sequence is missing (e.g. 'â€' + 'â€' for a dash) or a no-break space was saved as a plain space ('vis-Ã -vis'), so the original character cannot be recovered with certainty
 - TWLO_2025_Q1_secondary_verbatim.md: 1 marker(s) remain after deterministic decoding (U+FFFD in body: 0): a byte of the original sequence is missing (e.g. 'â€' + 'â€' for a dash) or a no-break space was saved as a plain space ('vis-Ã -vis'), so the original character cannot be recovered with certainty
 
-Among canonical complete transcripts: 967 have a repaired copy (still canonical; the ledger column `encoding_repaired_file` points to it). Encoding-`requires_review` files are never canonical.
+Among canonical complete transcripts: 969 have a repaired copy (still canonical; the ledger column `encoding_repaired_file` points to it). Encoding-`requires_review` files are never canonical.
 
 Judgment call to confirm: only the 2 ALL files could be compared with cached source bytes. For the other repaired files, the evidence is that the decoding is unambiguous and leaves the ASCII text unchanged. They stay counted as complete. If source-byte confirmation is required for every file, the affected slots are the complete rows with `encoding_status = repaired_copy`, and they would move to `requires_review` until the source pages are re-downloaded.
 
@@ -879,7 +896,7 @@ Judgment call to confirm: only the 2 ALL files could be compared with cached sou
 - Ledger rows: 10,846, one per (ticker, year, quarter); every eligible row has a coverage status.
 - Every complete row's canonical file exists, is outside `quarantine/`, does not match any quarantined file's hash, and is not a rejected file. No file is canonical for two slots.
 - Same call date on two complete slots of one firm: 0 (none).
-- Raw files on disk: 5,378. Files no results row names: 23 before this reconciliation (VRSN x16, AMCR x6, TEL FY23 Q2 partial script); 5 after it (TEL_FY23_Q2_official_text.md, AMCR_FY25_Q2_secondary_verbatim.md, AMCR_FY25_Q3_secondary_verbatim.md, AMCR_FY26_Q1_secondary_verbatim.md, AMCR_FY26_Q3_secondary_verbatim.md), all alternates. Each is classified in `integrity_dispositions.csv`.
+- Raw files on disk: 5,383. Files no results row names: 23 before this reconciliation (VRSN x16, AMCR x6, TEL FY23 Q2 partial script); 9 after it (TEL_FY23_Q2_official_text.md, AMCR_FY25_Q2_secondary_verbatim.md, AMCR_FY25_Q3_secondary_verbatim.md, AMCR_FY26_Q1_secondary_verbatim.md, AMCR_FY26_Q3_secondary_verbatim.md, AMGN_2025_Q1_secondary_verbatim.md, AMGN_2025_Q3_secondary_verbatim.md, AMGN_2026_Q1_secondary_verbatim.md, CPRT_FY26_Q4_secondary_verbatim.md), all alternates. Each is classified in `integrity_dispositions.csv`.
 - Fool Tier A files whose own header names a different call than their slot: 3 (BEN 2021 Q2, JCI 2021 Q2, PH 2021 Q3). The 2021 Q1-Q3 pull named files by Fool's fiscal label, and Fool mislabelled these pages, so each was overwritten by the 2021 Q1 call with the same label. The slots are `requires_review` with the Fool URL to re-download.
 - Results logs: 493 for 493 firms (VRSN now included).
 
@@ -889,7 +906,7 @@ Judgment call to confirm: only the 2 ALL files could be compared with cached sou
 
 ```
 $ python sp493/full_coverage/verify_claims.py  (exit 0)
-5244 new_complete rows; 0 with a missing file; 0 pointing into quarantine
+5252 new_complete rows; 0 with a missing file; 0 pointing into quarantine
 493 results logs for 493 firms; firms without a log: []
 ```
 
@@ -897,11 +914,11 @@ $ python sp493/full_coverage/verify_claims.py  (exit 0)
 
 ```
 $ python sp493/full_coverage/integrity_check.py  (exit 0)
-files 5378 {'official_text': 1273, 'secondary_verbatim': 4105}
+files 5383 {'official_text': 1273, 'secondary_verbatim': 4110}
 suspect 20
-   ('sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q1_secondary_verbatim.md', 'no body') -> invalid_empty (rejected; slot requires_review (results log corrected))
-   ('sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q3_secondary_verbatim.md', 'no body') -> invalid_empty (rejected; slot requires_review (results log corrected))
-   ('sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q1_secondary_verbatim.md', 'short 309 words') -> invalid_truncated (rejected; slot requires_review (results log corrected))
+   ('sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q1_secondary_verbatim.md', 'no body') -> invalid_empty (rejected (kept on disk); slot re-fetched by recover_phase1.py as *_refetch.md)
+   ('sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q3_secondary_verbatim.md', 'no body') -> invalid_empty (rejected (kept on disk); slot re-fetched by recover_phase1.py as *_refetch.md)
+   ('sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q1_secondary_verbatim.md', 'short 309 words') -> invalid_truncated (rejected (kept on disk); slot re-fetched by recover_phase1.py as *_refetch.md)
    ('sp493/full_coverage/raw/secondary_verbatim/ccl/CCL_FY26_Q2_secondary_verbatim.md', 'company name absent from first 6,000 characters') -> false_positive_name_check (valid transcript; no change)
    ('sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY21_Q3_secondary_verbatim.md', 'company name absent from first 6,000 characters') -> false_positive_name_check (valid transcript; no change)
    ('sp493/full_coverage/raw/secondary_verbatim/cost/COST_FY21_Q4_secondary_verbatim.md', 'company name absent from first 6,000 characters') -> false_positive_name_check (valid transcript; no change)
@@ -922,13 +939,13 @@ suspect 20
 unreviewed suspects 0
 duplicate bodies []
 credential hits in raw files []
-4068 ('new_complete', 'secondary_verbatim')
+4076 ('new_complete', 'secondary_verbatim')
 1223 ('unavailable_online', 'none')
 1176 ('new_complete', 'official_verbatim')
-405 ('requires_review', 'none')
+399 ('requires_review', 'none')
 208 ('pre_ipo', 'none')
 129 ('audio_available', 'none')
-111 ('partial_only', 'partial')
+112 ('partial_only', 'partial')
 1 ('requires_review', 'secondary_verbatim')
 1 ('requires_review', 'official_verbatim')
 1 ('requires_review', 'partial')
@@ -938,14 +955,14 @@ credential hits in raw files []
 
 ```
 $ python sp493/full_coverage/mojibake_scan.py  (exit 0)
-files with mojibake (>=3 hits): 446 {'secondary_verbatim': 446}
+files with mojibake (>=3 hits): 447 {'secondary_verbatim': 447}
 firms: {'afl': 19, 'nem': 18, 'ffiv': 16, 'incy': 15, 'mdlz': 15, 'mco': 11, 'efx': 9, 'kdp': 9, 'chd': 8, 'so': 7, 'sw': 7, 'ups': 7, 'ldos': 6, 'lulu': 6, 'mcd': 6, 'ndaq': 6, 'ntrs': 6, 'sbac': 6, 'tmus': 6, 'bxp': 5, 'es': 5, 'nxpi': 5, 'p': 5, 'payx': 5, 'phm': 5}
 139 sp493/full_coverage/raw/secondary_verbatim/kdp/KDP_2023_Q1_secondary_verbatim.md
 132 sp493/full_coverage/raw/secondary_verbatim/tdg/TDG_FY25_Q2_secondary_verbatim.md
 94 sp493/full_coverage/raw/secondary_verbatim/mdlz/MDLZ_2022_Q1_secondary_verbatim.md
 89 sp493/full_coverage/raw/secondary_verbatim/ffiv/FFIV_FY25_Q1_secondary_verbatim.md
 88 sp493/full_coverage/raw/secondary_verbatim/mdlz/MDLZ_2022_Q3_secondary_verbatim.md
-flagged files with a decision in sp493/coverage/encoding_repair_log.csv 446 of 446 -> {'repaired_copy': 441, 'requires_review': 5}
+flagged files with a decision in sp493/coverage/encoding_repair_log.csv 447 of 447 -> {'repaired_copy': 442, 'requires_review': 5}
 ```
 
 ### tests
@@ -954,7 +971,7 @@ flagged files with a decision in sp493/coverage/encoding_repair_log.csv 446 of 4
 $ python -m unittest discover -s tests  (exit 0)
 ..........s.
 ----------------------------------------------------------------------
-Ran 12 tests in 1.561s
+Ran 12 tests in 0.400s
 
 OK (skipped=1)
 ```

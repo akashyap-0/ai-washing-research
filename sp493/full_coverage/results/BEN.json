@@ -363,5 +363,31 @@
    "insidermonkey.com terms read: forbid robots/spiders/copying -> terms forbid automated access, not used",
    "marketbeat.com https://www.marketbeat.com/earnings/reports/2026-7-31-franklin-resources-inc-stock/: full call transcript (Presentation + Q&A, 8881 words, 110 speaker turns) retrieved"
   ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY21_Q3",
+  "call_date": "2021-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/fool_2021/tierA/ben/ben_FY21_Q3_call2021-08-03.md",
+  "source_publisher": "The Motley Fool (verbatim layout)",
+  "source_url": "https://www.fool.com/earnings/call-transcripts/2021/08/03/franklin-resources-inc-ben-q2-2021-earnings-call-t/",
+  "audio_url": "",
+  "tos_note": "",
+  "searches": [
+   "Fool sitemap discovery (2021 Q1-Q3 pull): Tier A page https://www.fool.com/earnings/call-transcripts/2021/08/03/franklin-resources-inc-ben-q2-2021-earnings-call-t/; cached page sha256 ce9f42d416419d85b25f499ca227f0d508a8f5be25c9fc75e9e62415db2d31c8"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-1",
+    "previous_outcome": "",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "Fool Tier A page for this slot was never written (filename collision with the 2021 Q1 call); rebuilt from the cached page as ben_FY21_Q3_call2021-08-03.md (8057 words)"
+   }
+  ]
  }
 ]
