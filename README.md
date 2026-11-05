@@ -16,12 +16,11 @@ The frozen scope, unit of analysis, denominators and what may not be claimed are
 | `build_earnings_call_canonical.py`, `earnings_calls_canonical/` | Canonical dataset (sentences, passages, call units) and Gate 4 validation |
 | `analysis_calls/`, `figures_calls/` | Exploratory analyses (time series, FinBERT tone, fine-tune, topic network) and figures |
 | `ANNOTATION_CODEBOOK.md`, `annotation_prompt.md`, `label_schema.py`, `llm_annotate.py` | Label definitions and LLM annotation tooling, reused for call labeling |
-| `EARNINGS_CALL_AI_FILTER_PROMPT.md`, `INTRO_REFERENCE.md` | Background and handoff prompts |
+| `METHODS_FACTS.md`, `PROJECT_EXPLAINED_SIMPLE.md` | Verified methods facts; plain-language overview |
+| `sp493/` | S&P 493 extension: universe, transcript collection, coverage ledger and audit (`sp493/coverage/`) |
 | `export/ai_washing_10-K.csv` | Mag 7 10-K AI sentences, used as a comparison in `analysis_calls/02_finbert_tone.py` |
 | `derived/` (git-ignored) | `annotation_complete_labeled.csv`, the SEC-passage labels used to train in `analysis_calls/03_finetune_predict.py` |
-
-The earlier SEC-filing (8-K vs 10-K) pipeline was removed from the working tree; it is still in git
-history before the cleanup commit.
+| `archive/` | Superseded material: the earlier SEC-filing (8-K vs 10-K) pipeline, its one-off scripts and docs, old status notes and handoff prompts. See `archive/README.md` |
 
 ## Setup
 

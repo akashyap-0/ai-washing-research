@@ -1,9 +1,14 @@
 import csv
 import os
+import sys
 import tempfile
 import unittest
+from pathlib import Path
 
-import aggregate_company_period as aggregate
+# The SEC-filing pipeline these tests cover now lives in archive/sec_pipeline/ (label_schema.py stays in the root).
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "archive" / "sec_pipeline"))
+
+import aggregate_company_period as aggregate  # noqa: E402
 import build_passage_dataset as passages
 import label_schema
 import merge_financial_panel as merger
