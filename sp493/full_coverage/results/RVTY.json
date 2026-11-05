@@ -104,11 +104,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-05-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-5-3-revvity-inc-stock/",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -120,7 +120,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2022-5-3-revvity-inc-stock/ accepted (10343 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (10343 words, opening and Q&A present, call date 2022-05-03 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -128,11 +139,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-08-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-8-1-revvity-inc-stock/",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -144,7 +155,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2022-8-1-revvity-inc-stock/ accepted (9868 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (9868 words, opening and Q&A present, call date 2022-08-01 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -152,11 +174,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-8-revvity-inc-stock/",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -168,7 +190,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2022-11-8-revvity-inc-stock/ accepted (9788 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (9788 words, opening and Q&A present, call date 2022-11-08 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -200,11 +233,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-11",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -216,19 +249,30 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2023-year/1-quarter accepted (9782 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9782 words, opening and Q&A present, call date 2023-05-11 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "2023-08-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -240,19 +284,30 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2023-year/2-quarter accepted (10112 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10112 words, opening and Q&A present, call date 2023-08-06 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "2023-10-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -264,7 +319,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2023-year/3-quarter accepted (9208 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9208 words, opening and Q&A present, call date 2023-11-05 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -272,11 +338,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -288,7 +354,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2023-year/4-quarter accepted (9086 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9086 words, opening and Q&A present, call date 2024-02-01 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -296,11 +373,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -312,7 +389,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2024-year/1-quarter accepted (9250 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9250 words, opening and Q&A present, call date 2024-04-29 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -320,11 +408,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -336,7 +424,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2024-year/2-quarter accepted (9470 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9470 words, opening and Q&A present, call date 2024-07-29 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -344,11 +443,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-11-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-11-4-revvity-inc-stock/",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -360,7 +459,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2024-11-4-revvity-inc-stock/ accepted (10253 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (10253 words, opening and Q&A present, call date 2024-11-04 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -368,11 +478,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -384,7 +494,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2024-year/4-quarter accepted (9820 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9820 words, opening and Q&A present, call date 2025-01-31 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -392,11 +513,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -408,7 +529,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2025-year/1-quarter accepted (8820 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8820 words, opening and Q&A present, call date 2025-04-28 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -416,11 +548,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -432,7 +564,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2025-year/2-quarter accepted (8678 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8678 words, opening and Q&A present, call date 2025-07-28 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -440,11 +583,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -456,7 +599,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2025-year/3-quarter accepted (8966 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8966 words, opening and Q&A present, call date 2025-10-27 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -464,11 +618,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -480,7 +634,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2025-year/4-quarter accepted (9043 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9043 words, opening and Q&A present, call date 2026-02-02 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -488,11 +653,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -504,7 +669,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2026-year/1-quarter accepted (8543 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8543 words, opening and Q&A present, call date 2026-05-05 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -512,11 +688,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/rvty/RVTY_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/RVTY/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com forbids automated access; equibles.com forbids scraping; investing.com prohibits storing/reproducing; others unverified/gated",
   "searches": [
@@ -528,7 +704,18 @@
    "investing.com: terms prohibit store/reproduce without written permission; not used",
    "seekingalpha.com: not fetched (terms forbid automated access; not verified by fetch); gurufocus.com: 403 on terms page, not used; capedge.com: terms not found, pages returned empty 202 challenge, not used",
    "fool.com excluded per instructions",
-   "call date from IR event list"
+   "call date from IR event list",
+   "2026-11-04 sweep: https://www.roic.ai/quote/RVTY/transcripts/2026-year/2-quarter accepted (8156 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8156 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

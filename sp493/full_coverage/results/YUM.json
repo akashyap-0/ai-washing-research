@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/yum/YUM_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/YUM/transcripts/2025-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/387138025",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.yum.com robots.txt Crawl-delay 10, Allow / (honored); IR posts no transcripts. Webcast link is a Q4 Inc event page (JS app); replay playability/registration not verified, not downloaded. seekingalpha/insidermonkey/stockanalysis not used (terms forbid automated access).",
   "searches": [
@@ -21,7 +21,18 @@
    "investors.yum.com/feed/Event.svc/GetEventList year=2025: 'Q1 2025 Yum! Brands, Inc. Earnings Conference Call' on 2025-04-30 08:15 ET; Attachments empty; WebCastLink https://events.q4inc.com/attendee/387138025",
    "data.sec.gov submissions CIK 0001041061: 8-K Item 2.02 filed 2025-04-30",
    "SEC EDGAR full-text search (efts) CIK 0001041061, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
-   "USABLE SECONDARY: https://www.roic.ai/quote/YUM/transcripts/2025-year/1-quarter - HTTP 200, full verbatim call (operator intro, prepared remarks, analyst Q&A, operator close 'concludes today's call'), dated April 30, 2025; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/YUM/transcripts/2025-year/1-quarter - HTTP 200, full verbatim call (operator intro, prepared remarks, analyst Q&A, operator close 'concludes today's call'), dated April 30, 2025; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/YUM/transcripts/2025-year/1-quarter accepted (7978 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7978 words, opening and Q&A present, call date 2025-04-30 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -29,11 +40,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-05",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/yum/YUM_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/YUM/transcripts/2025-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/959358100",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.yum.com robots.txt Crawl-delay 10, Allow / (honored); IR posts no transcripts. Webcast link is a Q4 Inc event page (JS app); replay playability/registration not verified, not downloaded. seekingalpha/insidermonkey/stockanalysis not used (terms forbid automated access).",
   "searches": [
@@ -43,7 +54,18 @@
    "data.sec.gov submissions CIK 0001041061: 8-K Item 2.02 filed 2025-08-05",
    "SEC EDGAR full-text search (efts) CIK 0001041061, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "USABLE SECONDARY: https://www.roic.ai/quote/YUM/transcripts/2025-year/2-quarter - HTTP 200, full verbatim call (operator intro, prepared remarks, analyst Q&A, operator close 'concludes today's call'), dated August 5, 2025; read in memory only, not saved",
-   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/yum/yum_2025_Q2.md); not a verbatim transcript"
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/yum/yum_2025_Q2.md); not a verbatim transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/YUM/transcripts/2025-year/2-quarter accepted (8479 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8479 words, opening and Q&A present, call date 2025-08-05 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -51,11 +73,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/yum/YUM_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/YUM/transcripts/2025-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/920694562",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.yum.com robots.txt Crawl-delay 10, Allow / (honored); IR posts no transcripts. Webcast link is a Q4 Inc event page (JS app); replay playability/registration not verified, not downloaded. seekingalpha/insidermonkey/stockanalysis not used (terms forbid automated access).",
   "searches": [
@@ -65,7 +87,18 @@
    "data.sec.gov submissions CIK 0001041061: 8-K Item 2.02 filed 2025-11-04",
    "SEC EDGAR full-text search (efts) CIK 0001041061, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "USABLE SECONDARY: https://www.roic.ai/quote/YUM/transcripts/2025-year/3-quarter - HTTP 200, full verbatim call (operator intro, prepared remarks, analyst Q&A, operator close 'concludes today's call'), dated November 4, 2025; read in memory only, not saved",
-   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/yum/yum_2025_Q3.md); not a verbatim transcript"
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/yum/yum_2025_Q3.md); not a verbatim transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/YUM/transcripts/2025-year/3-quarter accepted (7909 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7909 words, opening and Q&A present, call date 2025-11-04 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -73,11 +106,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/yum/YUM_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/YUM/transcripts/2025-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/305317120",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.yum.com robots.txt Crawl-delay 10, Allow / (honored); IR posts no transcripts. Webcast link is a Q4 Inc event page (JS app); replay playability/registration not verified, not downloaded. seekingalpha/insidermonkey/stockanalysis not used (terms forbid automated access).",
   "searches": [
@@ -87,7 +120,18 @@
    "data.sec.gov submissions CIK 0001041061: 8-K Item 2.02 filed 2026-02-04",
    "SEC EDGAR full-text search (efts) CIK 0001041061, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "USABLE SECONDARY: https://www.roic.ai/quote/YUM/transcripts/2025-year/4-quarter - HTTP 200, full verbatim call (operator intro, prepared remarks, analyst Q&A, operator close 'concludes today's call'), dated February 4, 2026; read in memory only, not saved",
-   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/yum/yum_2025_Q4.md); not a verbatim transcript"
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/yum/yum_2025_Q4.md); not a verbatim transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/YUM/transcripts/2025-year/4-quarter accepted (7696 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7696 words, opening and Q&A present, call date 2026-02-04 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -95,11 +139,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/yum/YUM_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/YUM/transcripts/2026-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/175585989",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.yum.com robots.txt Crawl-delay 10, Allow / (honored); IR posts no transcripts. Webcast link is a Q4 Inc event page (JS app); replay playability/registration not verified, not downloaded. seekingalpha/insidermonkey/stockanalysis not used (terms forbid automated access).",
   "searches": [
@@ -109,7 +153,18 @@
    "data.sec.gov submissions CIK 0001041061: 8-K Item 2.02 filed 2026-04-29",
    "SEC EDGAR full-text search (efts) CIK 0001041061, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "USABLE SECONDARY: https://www.roic.ai/quote/YUM/transcripts/2026-year/1-quarter - HTTP 200, full verbatim call (operator intro, prepared remarks, analyst Q&A, operator close 'concludes today's call'), dated April 29, 2026; read in memory only, not saved",
-   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/yum/yum_2026_Q1.md); not a verbatim transcript"
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/yum/yum_2026_Q1.md); not a verbatim transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/YUM/transcripts/2026-year/1-quarter accepted (7996 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7996 words, opening and Q&A present, call date 2026-04-29 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -117,11 +172,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/yum/YUM_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/YUM/transcripts/2026-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/264620517",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR investors.yum.com robots.txt Crawl-delay 10, Allow / (honored); IR posts no transcripts. Webcast link is a Q4 Inc event page (JS app); replay playability/registration not verified, not downloaded. seekingalpha/insidermonkey/stockanalysis not used (terms forbid automated access).",
   "searches": [
@@ -130,7 +185,18 @@
    "investors.yum.com/feed/Event.svc/GetEventList year=2026: 'Q2 2026 Yum! Brands, Inc. Earnings Conference Call' on 2026-07-30 08:15 ET; Attachments empty; WebCastLink https://events.q4inc.com/attendee/264620517",
    "data.sec.gov submissions CIK 0001041061: 8-K Item 2.02 filed 2026-07-30",
    "SEC EDGAR full-text search (efts) CIK 0001041061, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
-   "USABLE SECONDARY: https://www.roic.ai/quote/YUM/transcripts/2026-year/2-quarter - HTTP 200, full verbatim call (operator intro, prepared remarks, analyst Q&A, operator close 'concludes today's call'), dated July 30, 2026; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/YUM/transcripts/2026-year/2-quarter - HTTP 200, full verbatim call (operator intro, prepared remarks, analyst Q&A, operator close 'concludes today's call'), dated July 30, 2026; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/YUM/transcripts/2026-year/2-quarter accepted (6941 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6941 words, opening and Q&A present, call date 2026-07-30 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

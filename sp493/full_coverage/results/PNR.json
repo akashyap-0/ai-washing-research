@@ -6,13 +6,13 @@
  {
   "calendar_year": 2021,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY21_Q4",
+  "call_date": "2022-02-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY21_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -20,19 +20,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2021-year/4-quarter accepted (9642 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9642 words, opening and Q&A present, call date 2022-02-01 maps to 2021 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY22_Q1",
+  "call_date": "2022-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -40,19 +51,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2022-year/1-quarter accepted (9040 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9040 words, opening and Q&A present, call date 2022-04-21 maps to 2022 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY22_Q2",
+  "call_date": "2022-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -60,19 +82,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2022-year/2-quarter accepted (7504 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7504 words, opening and Q&A present, call date 2022-07-26 maps to 2022 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY22_Q3",
+  "call_date": "2022-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -80,19 +113,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2022-year/3-quarter accepted (8216 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8216 words, opening and Q&A present, call date 2022-10-25 maps to 2022 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY22_Q4",
+  "call_date": "2023-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -100,19 +144,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2022-year/4-quarter accepted (8124 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8124 words, opening and Q&A present, call date 2023-01-31 maps to 2022 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -120,19 +175,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2023-year/1-quarter accepted (9247 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9247 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -140,19 +206,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2023-year/2-quarter accepted (8696 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8696 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -160,19 +237,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2023-year/3-quarter accepted (9747 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9747 words, opening and Q&A present, call date 2023-10-24 maps to 2023 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2024-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -180,19 +268,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2023-year/4-quarter accepted (7345 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7345 words, opening and Q&A present, call date 2024-01-30 maps to 2023 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2024-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -200,19 +299,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2024-year/1-quarter accepted (8010 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8010 words, opening and Q&A present, call date 2024-04-23 maps to 2024 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -220,19 +330,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2024-year/2-quarter accepted (9098 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9098 words, opening and Q&A present, call date 2024-07-23 maps to 2024 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-10-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -240,19 +361,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2024-year/3-quarter accepted (9146 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9146 words, opening and Q&A present, call date 2024-10-22 maps to 2024 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2025-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -260,19 +392,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2024-year/4-quarter accepted (8891 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8891 words, opening and Q&A present, call date 2025-02-04 maps to 2024 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2025-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -280,19 +423,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2025-year/1-quarter accepted (8419 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8419 words, opening and Q&A present, call date 2025-04-22 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -300,19 +454,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2025-year/2-quarter accepted (9560 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9560 words, opening and Q&A present, call date 2025-07-22 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "2025_Q3",
+  "call_date": "2025-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -320,19 +485,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2025-year/3-quarter accepted (9521 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9521 words, opening and Q&A present, call date 2025-10-21 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "2025_Q4",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -340,19 +516,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2025-year/4-quarter accepted (9372 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9372 words, opening and Q&A present, call date 2026-02-03 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "2026_Q1",
+  "call_date": "2026-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -360,19 +547,30 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2026-year/1-quarter accepted (7282 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7282 words, opening and Q&A present, call date 2026-04-28 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnr/PNR_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNR/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site reached",
   "searches": [
@@ -380,7 +578,18 @@
    "WebFetch https://investors.pentair.com/events-and-presentations: HTTP 403",
    "curl https://investors.pentair.com/ and /robots.txt: 403 Access Denied (Akamai bot block; not bypassed)",
    "curl https://www.pentair.com/en-us/investors.html: 404",
-   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun"
+   "No secondary-source search possible: search budget exhausted; slot not exhaustively searched, needs rerun",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNR/transcripts/2026-year/2-quarter accepted (9122 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9122 words, opening and Q&A present, call date 2026-07-28 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

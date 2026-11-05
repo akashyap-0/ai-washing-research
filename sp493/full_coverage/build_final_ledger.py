@@ -157,7 +157,8 @@ enc = {r["file"]: r for r in rd(COV / "encoding_repair_log.csv")}
 fpe = {r["ticker"]: r for r in rd(FC / "first_public_evidence.csv")}
 exceptions = {norm(r["file"]): r for r in rd(FC / "integrity_exceptions.csv")}
 QUAR = sorted(norm(p) for p in glob.glob(str(FC / "quarantine" / "*.md")))
-QUAR_SHA = {sha(p): p for p in QUAR}
+DUP_QUAR = {Path(f).name for f, r in exceptions.items() if r.get("problem", "").startswith("exact duplicate")}
+QUAR_SHA = {sha(p): p for p in QUAR if Path(p).name not in DUP_QUAR}   # an exact-duplicate copy matches its kept original
 disk = sorted(norm(p) for p in glob.glob(str(FC / "raw" / "*" / "*" / "*.md")))
 
 # ---------------------------------------------------------------- eligibility
@@ -253,7 +254,8 @@ EXTRA = [
      "rejected (kept on disk); replaced by the MarketBeat/Quartr transcript (recover_phase1.py)"),
     ("sp493/full_coverage/raw/secondary_verbatim/mchp/MCHP_FY23_Q2_secondary_verbatim.md", "header: source begins mid-CFO remarks",
      "truncated_start", "body begins mid-sentence ('Was a record $814.4 million') in the CFO's prepared remarks; MarketBeat's "
-     "own text starts there, and ROIC's free page shows only operator turns", "partial material; slot partial_only (recover_phase1.py)"),
+     "own text starts there, and ROIC's text starts at the same point after a '[Technical Difficulty]' marker, so the "
+     "opening is missing from the call record", "partial material; slot partial_only (recover_phase1.py)"),
     ("sp493/full_coverage/raw/official_text/tel/TEL_FY23_Q2_official_text.md", "orphan file (no log names it)",
      "partial_official_script", "official prepared-remarks script only, header says PARTIAL and points to the logged MarketBeat "
      "full transcript", "kept as an alternate; the complete MarketBeat file is canonical"),
@@ -329,7 +331,8 @@ orphans = [f for f in disk if f not in referenced]
 for f in orphans:
     h = header(f)
     s = first_slot(h["calq"])
-    k = (f.split("/")[4].upper(), *s)
+    folder = f.split("/")[4]
+    k = (next((t for t, u in U.items() if u["folder"] == folder), folder.upper()), *s)
     part = "PARTIAL" in (h["limitation"] + body_of(f)[0]).upper()
     add(k, origin="orphan", quality="partial" if part else ("official_verbatim" if "/official_text/" in f else "secondary_verbatim"),
         file=f, publisher=h["publisher"], url=h["url"], call_date=h["call_date"], fiscal=h["fiscal"], complete=not part)
@@ -509,6 +512,22 @@ STATUS_NEXT = {
                    "integrity_check.py",
 }
 log_rows = []
+PROBE = {(x["ticker"], x["calendar_year"], x["calendar_quarter"]): x for x in rd(COV / "audio_probe.csv")}     if (COV / "audio_probe.csv").exists() else {}
+AUDIO_NEXT = {"player_page_no_media": "Manual browser download: the official webcast page plays the replay only through "
+                                      "its JavaScript player (no openly linked file); a person can open the replay and, "
+                                      "if the site offers a download, save it for local transcription",
+              "player_page_registration": "Manual browser download: the official webcast requires a registration form "
+                                          "(not submitted by automation); a person can register and save the replay",
+              "unavailable": "Official recording URL returned an error when probed; check the IR site for a moved replay"}
+
+
+def next_action(r):
+    if r["coverage_status"] == "audio_available":
+        pr = PROBE.get((r["ticker"], r["calendar_year"], r["calendar_quarter"]), {})
+        return AUDIO_NEXT.get(pr.get("kind"), STATUS_NEXT["audio_available"])
+    return STATUS_NEXT[r["coverage_status"]]
+
+
 for r in unres:
     k = (r["ticker"], r["calendar_year"], r["calendar_quarter"])
     o = results.get(k, {})
@@ -525,12 +544,82 @@ for r in unres:
                      "transcript_quality": r["transcript_quality"], "searches": " | ".join(srch),
                      "domains_checked": "; ".join(domains(srch + [r["secondary_source_url"]])),
                      "urls_checked": "; ".join(urls(srch + [o.get("source_url", ""), o.get("audio_url", ""), r["secondary_source_url"]])),
-                     "date_searched": when, "result": r["unresolved_reason"], "next_action": STATUS_NEXT[r["coverage_status"]]})
+                     "date_searched": when, "result": r["unresolved_reason"], "next_action": next_action(r)})
 with open(COV / "transcript_source_search_log.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=list(log_rows[0]), lineterminator="\n")
     w.writeheader()
     w.writerows(log_rows)
 LOG = {(x["ticker"], x["calendar_year"], x["calendar_quarter"]): x for x in log_rows}
+
+# ---------------------------------------------------------------- manual-obtainment queue (phase 4)
+GATED = re.compile(r"https?://[^\s|;,]*(seekingalpha|gurufocus|insidermonkey|bloomberg|factset|capitaliq|refinitiv|"
+                   r"tickertrends|investing\.com|equibles|alphaspread)[^\s|;,]*", re.I)
+firm_open = collections.Counter(r["ticker"] for r in unres)
+
+
+def missing_material(r):
+    s, why = r["coverage_status"], (r["unresolved_reason"] + " " + r["notes"]).lower()
+    if s in ("unavailable_online", "needs_manual_obtainment"):
+        return "entire call transcript"
+    if s == "audio_available":
+        return "text of the call (official replay exists but is not openly downloadable for transcription)"
+    if s == "partial_only":
+        if re.search(r"begins at the q&a|prepared remarks missing|begins mid|opening", why):
+            return "prepared remarks / opening (Q&A on file)"
+        if re.search(r"q&a (not included|missing|omitted|unavailable)|prepared[- ]remarks (only|script)|no q&a", why):
+            return "Q&A session (prepared remarks on file)"
+        return "missing part of the call (partial file on disk; see reason)"
+    return "human decision on the candidate file or source named in the reason"
+
+
+def action_for(r):
+    s = r["coverage_status"]
+    if s == "audio_available":
+        return "manual browser download"
+    if s in ("requires_review", "quarantined"):
+        return "human review decision"
+    if GATED.search(r["search_evidence"] + " " + r["secondary_source_url"]):
+        return "institutional database"
+    return "company IR request"
+
+
+def why_not_automated(r, act):
+    if act == "manual browser download":
+        pr = PROBE.get((r["ticker"], r["calendar_year"], r["calendar_quarter"]), {})
+        return ("official replay is served only through a registration form, which automation does not submit"
+                if pr.get("kind") == "player_page_registration" else
+                "official replay plays only inside a JavaScript webcast player with no openly linked file")
+    if act == "human review decision":
+        return "the evidence on file conflicts or a file is damaged; deciding needs a judgment, not more search"
+    if act == "institutional database":
+        return "the only sources found that list the transcript are paywalled, login-gated or forbid automated access"
+    return "no openly accessible transcript found on the official IR site, SEC filings or the open secondary sources searched"
+
+
+def best_url(r):
+    g = GATED.search(r["search_evidence"] + " " + r["secondary_source_url"])
+    lg = LOG[(r["ticker"], r["calendar_year"], r["calendar_quarter"])]
+    first = (lg["urls_checked"].split("; ") or [""])[0]
+    return r["audio_url"] or (g.group(0) if g else "") or first
+
+
+queue_rows = []
+for r in unres:
+    act = action_for(r)
+    yq = r["calendar_year"] * 10 + r["calendar_quarter"]
+    conc = firm_open[r["ticker"]] / 22                       # share of the window this firm is missing
+    score = round(2 * conc + (1 if yq >= 20224 else 0) + (0.5 if act == "manual browser download" else 0), 3)
+    queue_rows.append({"priority_score": score, "ticker": r["ticker"], "company": r["security"],
+                       "calendar_quarter": f"{r['calendar_year']} Q{r['calendar_quarter']}",
+                       "fiscal_period": r["fiscal_period_label"], "call_date": r["call_date"] or "unknown",
+                       "coverage_status": r["coverage_status"], "missing_material": missing_material(r),
+                       "best_known_url": best_url(r), "action": act, "why_not_automated": why_not_automated(r, act),
+                       "firm_unresolved_quarters": firm_open[r["ticker"]], "reason": r["unresolved_reason"]})
+queue_rows.sort(key=lambda x: (-x["priority_score"], x["ticker"], x["calendar_quarter"]))
+with open(COV / "manual_obtainment_queue.csv", "w", newline="", encoding="utf-8") as fh:
+    w = csv.DictWriter(fh, fieldnames=list(queue_rows[0]) if queue_rows else ["priority_score"], lineterminator="\n")
+    w.writeheader()
+    w.writerows(queue_rows)
 
 # ---------------------------------------------------------------- missing-by-quarter report
 by_q = collections.defaultdict(list)
@@ -620,6 +709,14 @@ for i, (tk, rs) in enumerate(queue, 1):
     qs = ", ".join(f"{r['calendar_year']}Q{r['calendar_quarter']}" for r in sorted(rs, key=lambda r: (-r['calendar_year'], -r['calendar_quarter'])))
     md.append(f"| {i} | {tk} | {cell(U[tk]['security'])} | {len(rs)} | {cc['unavailable_online'] + cc['needs_manual_obtainment']} | "
               f"{cc['partial_only']} | {cc['audio_available']} | {cc['requires_review'] + cc['quarantined']} | {qs} |")
+md += ["", "## Manual-obtainment queue by action", "",
+       "Per-slot queue with exact missing material, best known URL and priority score: "
+       "`sp493/coverage/manual_obtainment_queue.csv`. Priority score = 2 x (firm's unresolved quarters / 22) "
+       "+ 1 if the quarter is 2022 Q4 or later (post-ChatGPT period central to the research question) "
+       "+ 0.5 if an official replay exists.", "",
+       "| Action | Slots |", "|---|---|"]
+for act, n in collections.Counter(x["action"] for x in queue_rows).most_common():
+    md.append(f"| {act} | {n} |")
 (COV / "transcripts_missing_by_quarter.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
 
@@ -685,7 +782,13 @@ for (s, ql), n in sorted(qual.items()):
 v += [f"| **all complete** | | **{complete_n:,}** |", "",
       f"Official text: {sum(n for (s, ql), n in qual.items() if ql == 'official_verbatim'):,}; secondary verbatim: "
       f"{sum(n for (s, ql), n in qual.items() if ql == 'secondary_verbatim'):,}; official captions: 0; official machine "
-      "transcripts: 0 (phase 4 transcription has not been run).", "",
+      f"transcripts: {sum(n for (s, ql), n in qual.items() if ql == 'official_machine_transcript'):,} (faster-whisper "
+      "small.en on openly served official recordings; reported separately, never called verbatim).", "",
+      "Machine-transcribed calls counted as complete:", ""]
+mt = [r for r in elig if r["transcript_quality"] == "official_machine_transcript"]
+v += [f"- {r['ticker']} {r['calendar_year']} Q{r['calendar_quarter']} ({r['fiscal_period_label']}): {r['canonical_file']}"
+      for r in mt] or ["- none"]
+v += ["",
       "## Unresolved eligible slots by status", "", "| Status | Slots |", "|---|---|"]
 for s in ("unavailable_online", "needs_manual_obtainment", "partial_only", "audio_available", "requires_review", "quarantined"):
     v.append(f"| {s} | {st[s]:,} |")

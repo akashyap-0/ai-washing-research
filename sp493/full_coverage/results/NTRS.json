@@ -257,16 +257,27 @@
   "call_date": "2025-04-22",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/ntrs/ntrs_2025_Q1_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-22-northern-trust-co-stock/",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ntrs/NTRS_2025_Q1_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NTRS/transcripts/2025-year/1-quarter",
   "audio_url": "https://files.quartr.com/conference-calls/9807e-2025-04-22-11-11-18.pdf?ref=TWFya2V0QmVhdCBNZWRpYSBMTEM=",
   "tos_note": "MarketBeat terms of service reviewed: no prohibition of automated access found; robots.txt allows these pages; fetched at >=5s intervals",
   "searches": [
    "northerntrust.com IR / investor.northerntrust.com: unreachable from this machine (timeout); no transcripts found via web search",
    "roic.ai skipped: terms forbid scraping/crawling beyond plan access",
    "insidermonkey.com skipped: terms forbid robots/automatic retrieval",
-   "marketbeat.com report page fetched, full presentation+Q&A present"
+   "marketbeat.com report page fetched, full presentation+Q&A present",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NTRS/transcripts/2025-year/1-quarter accepted (9157 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ntrs/ntrs_2025_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9157 words, opening and Q&A present, call date 2025-04-22 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {

@@ -46,15 +46,26 @@
   "call_date": "2025-07-22",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/hal/HAL_2025_Q2_secondary_verbatim.md",
-  "source_publisher": "MarketBeat",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-22-halliburton-stock/",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hal/HAL_2025_Q2_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/HAL/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) read; no explicit ban on automated access or copying found; robots.txt allows the pages",
   "searches": [
    "web search 'Halliburton earnings call transcript first quarter 2023': found MarketBeat, SeekingAlpha, InsiderMonkey, capedge listings",
    "investors.halliburton.com not reachable by curl; halliburton.com/en/about-us/investors 404",
-   "fetched https://www.marketbeat.com/earnings/reports/2025-7-22-halliburton-stock/: full transcript present"
+   "fetched https://www.marketbeat.com/earnings/reports/2025-7-22-halliburton-stock/: full transcript present",
+   "2026-11-04 sweep: https://www.roic.ai/quote/HAL/transcripts/2025-year/2-quarter accepted (7891 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/hal/HAL_2025_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7891 words, opening and Q&A present, call date 2025-07-22 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -100,15 +111,26 @@
   "call_date": "2026-04-21",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/hal/HAL_2026_Q1_secondary_verbatim.md",
-  "source_publisher": "MarketBeat",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-21-halliburton-stock/",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hal/HAL_2026_Q1_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/HAL/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat Terms of Service (marketbeat.com/terms) read; no explicit ban on automated access or copying found; robots.txt allows the pages",
   "searches": [
    "web search 'Halliburton earnings call transcript first quarter 2023': found MarketBeat, SeekingAlpha, InsiderMonkey, capedge listings",
    "investors.halliburton.com not reachable by curl; halliburton.com/en/about-us/investors 404",
-   "fetched https://www.marketbeat.com/earnings/reports/2026-4-21-halliburton-stock/: full transcript present"
+   "fetched https://www.marketbeat.com/earnings/reports/2026-4-21-halliburton-stock/: full transcript present",
+   "2026-11-04 sweep: https://www.roic.ai/quote/HAL/transcripts/2026-year/1-quarter accepted (8725 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/hal/HAL_2026_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8725 words, opening and Q&A present, call date 2026-04-21 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {

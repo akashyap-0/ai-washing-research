@@ -8,11 +8,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-07",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -22,7 +22,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2022-02-07 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2021-year/4-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated February 7, 2022; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2021-year/4-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated February 7, 2022; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2021-year/4-quarter accepted (9374 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9374 words, opening and Q&A present, call date 2022-02-07 maps to 2021 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -30,11 +41,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-05-03",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -44,7 +55,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2022-05-03 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2022-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated May 3, 2022; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2022-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated May 3, 2022; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2022-year/1-quarter accepted (10700 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10700 words, opening and Q&A present, call date 2022-05-03 maps to 2022 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -52,11 +74,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-08-02",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -66,7 +88,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2022-08-02 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2022-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 2, 2022; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2022-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 2, 2022; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2022-year/2-quarter accepted (10714 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10714 words, opening and Q&A present, call date 2022-08-02 maps to 2022 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -74,11 +107,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-02",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -88,7 +121,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2022-11-02 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2022-year/3-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated November 2, 2022; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2022-year/3-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated November 2, 2022; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2022-year/3-quarter accepted (10958 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10958 words, opening and Q&A present, call date 2022-11-02 maps to 2022 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -96,11 +140,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-03",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -110,7 +154,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2023-02-03 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2022-year/4-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated February 3, 2023; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2022-year/4-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated February 3, 2023; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2022-year/4-quarter accepted (10538 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10538 words, opening and Q&A present, call date 2023-02-03 maps to 2022 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -118,11 +173,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-02",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -132,7 +187,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2023-05-02 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2023-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated May 2, 2023; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2023-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated May 2, 2023; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2023-year/1-quarter accepted (10306 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10306 words, opening and Q&A present, call date 2023-05-02 maps to 2023 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -140,11 +206,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-01",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -154,7 +220,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2023-08-01 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2023-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 1, 2023; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2023-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 1, 2023; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2023-year/2-quarter accepted (10235 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10235 words, opening and Q&A present, call date 2023-08-01 maps to 2023 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -162,11 +239,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-11-07",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -176,7 +253,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2023-11-07 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2023-year/3-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated November 7, 2023; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2023-year/3-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated November 7, 2023; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2023-year/3-quarter accepted (10882 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10882 words, opening and Q&A present, call date 2023-11-07 maps to 2023 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -184,11 +272,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-08",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -198,7 +286,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2024-02-08 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2023-year/4-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated February 8, 2024; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2023-year/4-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated February 8, 2024; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2023-year/4-quarter accepted (10923 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10923 words, opening and Q&A present, call date 2024-02-08 maps to 2023 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -206,11 +305,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-02",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -220,7 +319,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2024-05-02 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2024-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated May 2, 2024; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2024-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated May 2, 2024; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2024-year/1-quarter accepted (9235 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9235 words, opening and Q&A present, call date 2024-05-02 maps to 2024 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -228,11 +338,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-08-07",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -242,7 +352,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2024-08-07 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2024-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 7, 2024; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2024-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 7, 2024; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2024-year/2-quarter accepted (8428 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8428 words, opening and Q&A present, call date 2024-08-07 maps to 2024 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -250,11 +371,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -264,7 +385,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2024-10-30 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2024-year/3-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated October 30, 2024; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2024-year/3-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated October 30, 2024; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2024-year/3-quarter accepted (6934 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6934 words, opening and Q&A present, call date 2024-10-30 maps to 2024 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -272,11 +404,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-06",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -287,7 +419,18 @@
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
    "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2024-year/4-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated February 6, 2025; read in memory only, not saved",
-   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/zbh/zbh_2024_Q4.md); not a verbatim transcript"
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/zbh/zbh_2024_Q4.md); not a verbatim transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2024-year/4-quarter accepted (9571 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9571 words, opening and Q&A present, call date 2025-02-06 maps to 2024 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -295,11 +438,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-05",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -309,7 +452,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2025-05-05 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2025-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated May 5, 2025; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2025-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated May 5, 2025; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2025-year/1-quarter accepted (9919 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9919 words, opening and Q&A present, call date 2025-05-05 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -317,11 +471,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-07",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -331,7 +485,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2025-08-07 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2025-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 7, 2025; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2025-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 7, 2025; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2025-year/2-quarter accepted (9221 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9221 words, opening and Q&A present, call date 2025-08-07 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -339,11 +504,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-05",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -353,7 +518,18 @@
    "data.sec.gov submissions CIK 0001136869: 8-K Item 2.02 filed 2025-11-05 (results date = call date)",
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
-   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2025-year/3-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated November 5, 2025; read in memory only, not saved"
+   "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2025-year/3-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated November 5, 2025; read in memory only, not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2025-year/3-quarter accepted (8895 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8895 words, opening and Q&A present, call date 2025-11-05 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -361,11 +537,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-10",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -376,7 +552,18 @@
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
    "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2025-year/4-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated February 10, 2026; read in memory only, not saved",
-   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/zbh/zbh_2025_Q4.md); not a verbatim transcript"
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/zbh/zbh_2025_Q4.md); not a verbatim transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2025-year/4-quarter accepted (8988 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8988 words, opening and Q&A present, call date 2026-02-10 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -384,11 +571,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -399,7 +586,18 @@
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
    "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2026-year/1-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated April 28, 2026; read in memory only, not saved",
-   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/zbh/zbh_2026_Q1.md); not a verbatim transcript"
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/zbh/zbh_2026_Q1.md); not a verbatim transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2026-year/1-quarter accepted (8404 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8404 words, opening and Q&A present, call date 2026-04-28 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -407,11 +605,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-05",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/zbh/ZBH_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ZBH/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "USABLE SECONDARY (not saved, held pending terms review): roic.ai full verbatim transcript - roic.ai robots.txt allows /; /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution, no explicit ban on viewing free pages; page read in memory only at 6 s spacing, no login. Official IR (investor.zimmerbiomet.com) has no robots.txt (404); its events/webcast archive is behind a forward-looking-statements disclaimer that requires clicking 'Continue' ('I have read the above information'); not accepted, so webcast/replay links could not be seen (recorded as gated). seekingalpha (terms forbid robots/scrapers, paywall), stockanalysis.com (terms forbid bots/scripts), gurufocus (subscription prompt) not used.",
   "searches": [
@@ -422,7 +620,18 @@
    "SEC EDGAR full-text search (efts) CIK 0001136869, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript: 0 hits; no transcript exhibits",
    "web search 'site:investor.zimmerbiomet.com transcript' and 'investor.zimmerbiomet.com earnings call transcript pdf': no official transcript found; only seekingalpha, stockanalysis, roic.ai, gurufocus",
    "USABLE SECONDARY: https://www.roic.ai/quote/ZBH/transcripts/2026-year/2-quarter - HTTP 200, full verbatim call (operator welcome to 'Zimmer Biomet ... Quarter ... Earnings Conference Call', prepared remarks, analyst Q&A), dated August 5, 2026; read in memory only, not saved",
-   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/zbh/zbh_2026_Q2.md); not a verbatim transcript"
+   "Fool LLM-layout fallback page exists for this slot (sp493/earnings_calls_fool_llm/zbh/zbh_2026_Q2.md); not a verbatim transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ZBH/transcripts/2026-year/2-quarter accepted (8567 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8567 words, opening and Q&A present, call date 2026-08-05 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

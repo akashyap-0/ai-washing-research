@@ -199,12 +199,12 @@
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -216,19 +216,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2023-year/1-quarter accepted (7239 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7239 words, opening and Q&A present, call date 2023-05-02 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -240,19 +251,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2023-year/2-quarter accepted (7523 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7523 words, opening and Q&A present, call date 2023-07-28 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -264,19 +286,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2023-year/3-quarter accepted (6893 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6893 words, opening and Q&A present, call date 2023-10-27 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -288,19 +321,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2023-year/4-quarter accepted (5519 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5519 words, opening and Q&A present, call date 2024-02-08 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -312,19 +356,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2024-year/1-quarter accepted (6764 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6764 words, opening and Q&A present, call date 2024-04-26 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -336,19 +391,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2024-year/2-quarter accepted (5916 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5916 words, opening and Q&A present, call date 2024-07-26 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -360,19 +426,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2024-year/3-quarter accepted (6178 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6178 words, opening and Q&A present, call date 2024-11-01 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -384,19 +461,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2024-year/4-quarter accepted (8543 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8543 words, opening and Q&A present, call date 2025-02-05 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -408,19 +496,30 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2025-year/1-quarter accepted (6497 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6497 words, opening and Q&A present, call date 2025-05-02 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -432,7 +531,18 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2025-year/2-quarter accepted (6983 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6983 words, opening and Q&A present, call date 2025-08-01 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -440,11 +550,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -456,7 +566,18 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2025-year/3-quarter accepted (5788 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5788 words, opening and Q&A present, call date 2025-10-31 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -464,11 +585,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -480,7 +601,18 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2025-year/4-quarter accepted (5483 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5483 words, opening and Q&A present, call date 2026-02-04 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -488,11 +620,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -504,7 +636,18 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2026-year/1-quarter accepted (6897 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6897 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -512,11 +655,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-31",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trow/TROW_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TROW/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocked by 403; insidermonkey and marketbeat terms forbid automated access; others terms not found or gated",
   "searches": [
@@ -528,7 +671,18 @@
    "insidermonkey.com: Terms of Use explicitly forbid robots/spiders/copying -> terms forbid automated access; page was fetched once before reading terms, discarded, not saved",
    "marketbeat.com: TOS bars accessing Services by any means other than provided interface and reproduction -> not used",
    "seekingalpha.com, gurufocus.com: not used (Seeking Alpha transcripts show only intro to non-subscribers; gated; terms restrict automated access); fool.com excluded per instructions",
-   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used"
+   "alphastreet.com, roic.ai: terms URLs 404, terms not found; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TROW/transcripts/2026-year/2-quarter accepted (6677 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6677 words, opening and Q&A present, call date 2026-07-31 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

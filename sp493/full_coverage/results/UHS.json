@@ -332,18 +332,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-28",
-  "source_publisher": "roic.ai (ROIC AI)",
-  "source_url": "https://roic.ai/quote/UHS/transcripts/2026-year/2-quarter",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UHS/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "roic.ai ToS (https://www.roic.ai/tos) bars scraping/crawling/harvesting beyond the access granted by plan; no explicit ban on viewing public pages; robots.txt allows /; pages fetched singly at 6s pace with descriptive UA, no login",
   "searches": [
    "fetched https://roic.ai/quote/UHS/transcripts/2026-year/2-quarter: page titled 'UHS Q2 FY2026 Earnings Call Transcript - 2026-07-28'",
    "https://www.uhsinc.com/investors/ returned HTTP 301; investors.uhsinc.com unreachable (no transcript archive reached); IR site checked only briefly",
    "https://roic.ai/robots.txt allows; https://www.roic.ai/tos read",
-   "page text begins with leaked tool text ('default_api:view_file ... audio.mp3 ... Listening to audio file'), indicating an AI/machine audio transcription with artifacts and not a human verbatim transcript; not saved"
+   "page text begins with leaked tool text ('default_api:view_file ... audio.mp3 ... Listening to audio file'), indicating an AI/machine audio transcription with artifacts and not a human verbatim transcript; not saved",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UHS/transcripts/2026-year/2-quarter accepted (8172 words)"
   ],
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/uhs/UHS_2026_Q2_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8172 words, opening and Q&A present, call date 2026-07-28 maps to 2026 Q2); previous status requires_review"
+   }
+  ]
  }
 ]

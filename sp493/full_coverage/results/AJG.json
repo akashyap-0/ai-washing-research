@@ -68,18 +68,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-01-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2021-year/4-quarter accepted (9307 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9307 words, opening and Q&A present, call date 2022-01-27 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -87,37 +98,59 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2022-year/1-quarter accepted (10101 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10101 words, opening and Q&A present, call date 2022-04-28 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "2022-07-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "call_date": "2022-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2022-year/2-quarter accepted (8011 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8011 words, opening and Q&A present, call date 2022-08-01 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -125,18 +158,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2022-year/3-quarter accepted (10421 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10421 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -144,18 +188,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2022-year/4-quarter accepted (6727 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6727 words, opening and Q&A present, call date 2023-01-26 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -163,37 +218,59 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2023-year/1-quarter accepted (9244 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9244 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "2023-07-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "call_date": "2023-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2023-year/2-quarter accepted (10883 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10883 words, opening and Q&A present, call date 2023-07-28 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -201,37 +278,59 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2023-year/3-quarter accepted (8921 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8921 words, opening and Q&A present, call date 2023-10-26 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "2024-01-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "call_date": "2024-01-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2023-year/4-quarter accepted (9195 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9195 words, opening and Q&A present, call date 2024-01-26 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -239,18 +338,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2024-year/1-quarter accepted (8718 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8718 words, opening and Q&A present, call date 2024-04-25 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -258,18 +368,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2024-year/2-quarter accepted (9680 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9680 words, opening and Q&A present, call date 2024-07-25 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -277,18 +398,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2024-year/3-quarter accepted (8945 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8945 words, opening and Q&A present, call date 2024-10-24 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -296,37 +428,59 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2024-year/4-quarter accepted (9159 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9159 words, opening and Q&A present, call date 2025-01-30 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "call_date": "2025-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2025-year/1-quarter accepted (8528 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8528 words, opening and Q&A present, call date 2025-05-01 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -334,18 +488,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2025-year/2-quarter accepted (7151 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7151 words, opening and Q&A present, call date 2025-07-31 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -353,18 +518,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2025-year/3-quarter accepted (11290 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11290 words, opening and Q&A present, call date 2025-10-30 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -372,18 +548,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2025-year/4-quarter accepted (12674 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12674 words, opening and Q&A present, call date 2026-01-29 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -391,18 +578,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2026-year/1-quarter accepted (7549 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7549 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -410,18 +608,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://investor.ajg.com/events-and-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ajg/AJG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AJG/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit use/store/reproduce of content without written permission (not used); Yahoo Finance terms prohibit automated collection (not used); Seeking Alpha paywalled/terms forbid scraping (not used); investor.ajg.com robots.txt allows crawling (Crawl-delay 10)",
   "searches": [
    "fetched investor.ajg.com/feed/Event.svc/GetEventList: 77 events; no transcript attachments for any earnings call; webcast links are Q4/On24/media-server registration pages (not openly downloadable audio), no captions; call date taken from the feed",
    "web search 'Arthur J. Gallagher AJG earnings call transcript': hits seekingalpha.com (paywalled, terms forbid automated access), gurufocus.com (not saved, partial/unreviewed)",
    "web search excluding SA/fool: finance.yahoo.com, investing.com, gurufocus, sec.gov 8-K exhibits (press releases only, not transcripts); no usable open full-text source",
-   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts"
+   "SEC 8-K Ex 99.1 are earnings releases, not call transcripts",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AJG/transcripts/2026-year/2-quarter accepted (10472 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10472 words, opening and Q&A present, call date 2026-07-30 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

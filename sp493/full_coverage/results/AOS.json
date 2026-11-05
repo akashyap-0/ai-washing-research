@@ -73,12 +73,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -88,19 +88,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2021-year/4-quarter accepted (9405 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9405 words, opening and Q&A present, call date 2022-01-27 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -110,19 +121,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2022-year/1-quarter accepted (7623 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7623 words, opening and Q&A present, call date 2022-04-28 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -132,19 +154,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2022-year/2-quarter accepted (8192 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8192 words, opening and Q&A present, call date 2022-07-28 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -154,19 +187,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2022-year/3-quarter accepted (7738 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7738 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -176,19 +220,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2022-year/4-quarter accepted (7918 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7918 words, opening and Q&A present, call date 2023-01-31 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -198,19 +253,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2023-year/1-quarter accepted (6841 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6841 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -220,19 +286,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2023-year/2-quarter accepted (6724 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6724 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -242,19 +319,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2023-year/3-quarter accepted (3922 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3922 words, opening and Q&A present, call date 2023-10-26 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -264,19 +352,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2023-year/4-quarter accepted (6667 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6667 words, opening and Q&A present, call date 2024-01-30 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -286,19 +385,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2024-year/1-quarter accepted (6688 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6688 words, opening and Q&A present, call date 2024-04-25 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -308,19 +418,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2024-year/2-quarter accepted (6966 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6966 words, opening and Q&A present, call date 2024-07-23 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -330,19 +451,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2024-year/3-quarter accepted (8803 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8803 words, opening and Q&A present, call date 2024-10-22 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-01-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -352,19 +484,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2024-year/4-quarter accepted (10329 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10329 words, opening and Q&A present, call date 2025-01-30 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -374,19 +517,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2025-year/1-quarter accepted (7817 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7817 words, opening and Q&A present, call date 2025-04-29 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -396,19 +550,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2025-year/2-quarter accepted (9868 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9868 words, opening and Q&A present, call date 2025-07-24 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -418,19 +583,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2025-year/3-quarter accepted (6859 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6859 words, opening and Q&A present, call date 2025-10-28 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-01-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -440,19 +616,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2025-year/4-quarter accepted (8899 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8899 words, opening and Q&A present, call date 2026-01-29 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -462,19 +649,30 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2026-year/1-quarter accepted (6827 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6827 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aos/AOS_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AOS/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com and tickertrends.io terms forbid automated access; investing.com Cloudflare-blocked; IR site Akamai-blocked",
   "searches": [
@@ -484,7 +682,18 @@
    "stockanalysis.com/stocks/aos/transcripts/ lists all quarters but ToS section 'Automated access' forbids scripts/scrapers/bulk download: not used (index page only was read to see availability)",
    "tickertrends.io: terms-conditions forbid crawlers/bots/scrapers: not used",
    "investing.com: Cloudflare challenge (403) on transcript pages; not bypassed",
-   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none"
+   "benzinga.com: 403 on terms; only recent Q3 2026 call listed; marketbeat.com earnings page: only latest transcript listed; Gmail search for AOS transcripts: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AOS/transcripts/2026-year/2-quarter accepted (9047 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9047 words, opening and Q&A present, call date 2026-07-30 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

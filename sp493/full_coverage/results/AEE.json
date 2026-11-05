@@ -332,11 +332,11 @@
   "calendar_quarter": "Q4",
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aee/AEE_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AEE/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey.com terms (sec.17) forbid robots/scraping/copying: terms forbid automated access; not used. AlphaStreet terms page 404 (terms not found), page fetch failed",
   "searches": [
@@ -344,7 +344,18 @@
    "web search 'Ameren AEE Q4 2022 earnings call transcript': Seeking Alpha, Insider Monkey, AlphaStreet, GuruFocus hits; none retrieved",
    "insidermonkey.com: terms forbid automated access",
    "gurufocus/seekingalpha/alphastreet/marketbeat appear in search results; not fetched (terms unchecked or likely restrictive, bounded budget)",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AEE/transcripts/2022-year/4-quarter accepted (8307 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8307 words, opening and Q&A present, call date 2023-02-16 maps to 2022 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -352,11 +363,11 @@
   "calendar_quarter": "Q1",
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-06",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aee/AEE_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AEE/transcripts/2026-year/1-quarter",
   "audio_url": "https://ameren-corporation-first-quarter-2026-earnings-call.open-exchange.net/registration",
   "tos_note": "insidermonkey.com terms (sec.17) forbid robots/scraping/copying: terms forbid automated access; not used. AlphaStreet terms page 404 (terms not found), page fetch failed",
   "searches": [
@@ -364,7 +375,18 @@
    "web search 'Ameren AEE Q1 2026 earnings call transcript': Insider Monkey, Quartr, MarketBeat hits; none retrieved. Webcast requires registration; only Fool LLM fallback held",
    "insidermonkey.com: terms forbid automated access",
    "gurufocus/seekingalpha/alphastreet/marketbeat appear in search results; not fetched (terms unchecked or likely restrictive, bounded budget)",
-   "fool.com excluded per instructions"
+   "fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AEE/transcripts/2026-year/1-quarter accepted (6299 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6299 words, opening and Q&A present, call date 2026-05-06 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  }
 ]

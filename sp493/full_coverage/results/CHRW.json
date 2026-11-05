@@ -8,11 +8,11 @@
   "calendar_quarter": "Q4",
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2021-year/4-quarter",
   "audio_url": "https://event.on24.com/wcc/r/3577366/F7E0AEE79A03D51BA79EA7F379DF0D99",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -26,7 +26,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://event.on24.com/wcc/r/3577366/F7E0AEE79A03D51BA79EA7F379DF0D99"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://event.on24.com/wcc/r/3577366/F7E0AEE79A03D51BA79EA7F379DF0D99",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2021-year/4-quarter accepted (10151 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10151 words, opening and Q&A present, call date 2022-02-02 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -34,11 +45,11 @@
   "calendar_quarter": "Q1",
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2022-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/614512720",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -52,7 +63,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/614512720"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/614512720",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2022-year/1-quarter accepted (10203 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10203 words, opening and Q&A present, call date 2022-04-27 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -60,11 +82,11 @@
   "calendar_quarter": "Q2",
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-07-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2022-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/528659607",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -78,7 +100,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/528659607"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/528659607",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2022-year/2-quarter accepted (9876 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9876 words, opening and Q&A present, call date 2022-07-27 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -86,11 +119,11 @@
   "calendar_quarter": "Q3",
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2022-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/843220501",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -104,7 +137,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/843220501"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/843220501",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2022-year/3-quarter accepted (8929 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8929 words, opening and Q&A present, call date 2022-11-02 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -112,11 +156,11 @@
   "calendar_quarter": "Q4",
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2022-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/514534667",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -130,7 +174,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/514534667"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/514534667",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2022-year/4-quarter accepted (8736 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8736 words, opening and Q&A present, call date 2023-02-01 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -138,11 +193,11 @@
   "calendar_quarter": "Q1",
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2023-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/326068292",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -156,7 +211,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/326068292"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/326068292",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2023-year/1-quarter accepted (8827 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8827 words, opening and Q&A present, call date 2023-04-26 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -164,11 +230,11 @@
   "calendar_quarter": "Q2",
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2023-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/900261941",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -182,7 +248,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/900261941"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/900261941",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2023-year/2-quarter accepted (9219 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9219 words, opening and Q&A present, call date 2023-08-02 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -190,11 +267,11 @@
   "calendar_quarter": "Q3",
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-11-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2023-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/396582968",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -208,7 +285,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/396582968"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/396582968",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2023-year/3-quarter accepted (8523 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8523 words, opening and Q&A present, call date 2023-11-01 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -216,11 +304,11 @@
   "calendar_quarter": "Q4",
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-01-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2023-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/548733269",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -234,7 +322,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/548733269"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/548733269",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2023-year/4-quarter accepted (8185 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8185 words, opening and Q&A present, call date 2024-01-31 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -242,11 +341,11 @@
   "calendar_quarter": "Q1",
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2024-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/848023963",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -260,7 +359,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/848023963"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/848023963",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2024-year/1-quarter accepted (8441 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8441 words, opening and Q&A present, call date 2024-05-01 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -268,11 +378,11 @@
   "calendar_quarter": "Q2",
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2024-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/255236872",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -286,7 +396,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/255236872"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/255236872",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2024-year/2-quarter accepted (8962 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8962 words, opening and Q&A present, call date 2024-07-31 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -294,11 +415,11 @@
   "calendar_quarter": "Q3",
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2024-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/990710108",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -312,7 +433,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/990710108"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/990710108",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2024-year/3-quarter accepted (8925 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8925 words, opening and Q&A present, call date 2024-10-30 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -320,11 +452,11 @@
   "calendar_quarter": "Q4",
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2024-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/226880535",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -338,7 +470,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/226880535"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/226880535",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2024-year/4-quarter accepted (7169 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7169 words, opening and Q&A present, call date 2025-01-29 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -346,11 +489,11 @@
   "calendar_quarter": "Q1",
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2025-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/554628698",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -364,7 +507,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/554628698"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/554628698",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2025-year/1-quarter accepted (8611 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8611 words, opening and Q&A present, call date 2025-04-30 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -372,11 +526,11 @@
   "calendar_quarter": "Q2",
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2025-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/760951902",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -390,7 +544,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/760951902"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/760951902",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2025-year/2-quarter accepted (9180 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9180 words, opening and Q&A present, call date 2025-07-30 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -398,11 +563,11 @@
   "calendar_quarter": "Q3",
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2025-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/420565923",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -416,7 +581,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/420565923"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/420565923",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2025-year/3-quarter accepted (11014 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11014 words, opening and Q&A present, call date 2025-10-29 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -424,11 +600,11 @@
   "calendar_quarter": "Q4",
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2025-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/627292864",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -442,7 +618,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/627292864"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/627292864",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2025-year/4-quarter accepted (9252 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9252 words, opening and Q&A present, call date 2026-01-28 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -450,11 +637,11 @@
   "calendar_quarter": "Q1",
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2026-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/156877459",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -468,7 +655,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/156877459"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/156877459",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2026-year/1-quarter accepted (8880 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8880 words, opening and Q&A present, call date 2026-04-29 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -476,11 +674,11 @@
   "calendar_quarter": "Q2",
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/chrw/CHRW_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CHRW/transcripts/2026-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/890063544",
   "tos_note": "no secondary site used; marketbeat/insidermonkey terms forbid automated access",
   "searches": [
@@ -494,7 +692,18 @@
    "investing.com: transcripts are site-written article summaries, terms not clear; not used",
    "allmind.ai, newsquantified.com: repost/aggregator sites of dubious provenance; not used",
    "fool.com excluded per instructions",
-   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/890063544"
+   "Official webcast page listed on IR feed (Q4/On24 JS app; replay/openly-downloadable audio not verified, so not recorded as audio_available): https://events.q4inc.com/attendee/890063544",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CHRW/transcripts/2026-year/2-quarter accepted (10305 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10305 words, opening and Q&A present, call date 2026-07-29 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

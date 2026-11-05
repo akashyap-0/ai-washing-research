@@ -19,7 +19,7 @@
    "ir.microchip.com ir-calendar, sitemap, presentations: no transcripts, only webcast registration links",
    "web search 'Microchip MCHP earnings call transcript': found marketbeat, stockanalysis, seekingalpha, yahoo",
    "fetched https://www.marketbeat.com/earnings/reports/2022-11-3-microchip-technology-incorporated-stock/",
-   "2026-11-04 https://www.roic.ai/quote/MCHP/transcripts/2023-year/2-quarter: HTTP 200, 16 turns, operator lines only"
+   "2026-11-04 https://www.roic.ai/quote/MCHP/transcripts/2023-year/2-quarter: HTTP 200, 16 turns, operator lines only [CORRECTED 2026-11-04: extractor bug; page has full text, 10,232 words, starting mid-CFO after \"[Technical Difficulty]\"]"
   ],
   "notes": "source begins mid-CFO remarks",
   "reconciliation": {
@@ -36,7 +36,7 @@
     "previous_outcome": "requires_review",
     "previous_transcript_quality": "none",
     "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mchp/MCHP_FY23_Q2_secondary_verbatim.md",
-    "reason": "MarketBeat's own transcript begins mid-sentence in the CFO's prepared remarks (operator, safe harbor and opening remarks absent in the source); ROIC's free page shows only operator turns: partial"
+    "reason": "MarketBeat's own transcript begins mid-sentence in the CFO's prepared remarks (operator, safe harbor and opening remarks absent in the source); ROIC's free page shows only operator turns: partial [CORRECTED: ROIC page has full text (10,232 words) but it too starts mid-CFO after \"[Technical Difficulty]\"; the opening is missing from the call record]"
    }
   ]
  },

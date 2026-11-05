@@ -343,19 +343,30 @@
   "calendar_year": 2021,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY21_Q4",
-  "call_date": "2021-05-10",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2021-05-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gen/GEN_FY21_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-5-10-nortonlifelock-inc-stock/",
   "audio_url": "",
   "tos_note": "gurufocus not used (no ToS review); not needed",
   "searches": [
    "IR Event.svc GetEventList: 2021-05-10 'FY21 Q4 Earnings' event has only press release, slides, supplemental, investor letter, 10-K; no transcript or webcast",
    "IR FinancialReport.svc: Fourth Quarter 2021 has no transcript document",
    "IR: results were paired with 2021 Investor Day (May 10 on-demand, May 11 live Q&A); no standalone earnings call found; Investor Day excluded by rules",
-   "websearch 'NortonLifeLock Q4 fiscal 2021 earnings call transcript May 10 2021': only gurufocus/alphastreet pages labelled Q4 2021 that are the May 11 Investor Day Q&A, not an earnings call"
+   "websearch 'NortonLifeLock Q4 fiscal 2021 earnings call transcript May 10 2021': only gurufocus/alphastreet pages labelled Q4 2021 that are the May 11 Investor Day Q&A, not an earnings call",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2021-5-10-nortonlifelock-inc-stock/ accepted (12954 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (12954 words, opening and Q&A present, call date 2021-05-11 maps to 2021 Q1); previous status unavailable_online"
+   }
   ]
  }
 ]

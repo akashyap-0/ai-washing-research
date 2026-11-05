@@ -27,14 +27,25 @@
   "call_date": "2025-07-23",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2025_Q2_secondary_verbatim.md",
-  "source_publisher": "MarketBeat",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-23-hasbro-inc-stock/",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2025_Q2_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/HAS/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat terms of service reviewed: no explicit ban on automated access found; robots.txt does not disallow /earnings/reports/",
   "searches": [
    "investor.hasbro.com: HTTP 403 Access Denied (Akamai) on robots.txt and events page; not bypassed",
-   "web search for transcript; MarketBeat full transcript page fetched"
+   "web search for transcript; MarketBeat full transcript page fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/HAS/transcripts/2025-year/2-quarter accepted (9081 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2025_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9081 words, opening and Q&A present, call date 2025-07-23 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -76,10 +87,10 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-20",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "roic.ai (not used)",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/has/HAS_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/HAS/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "roic.ai TOS section 8 prohibits scraping/crawling 'beyond the access granted by your plan'; ambiguous for free pages, so not used. insidermonkey.com TOS explicitly forbids robots/automated retrieval: terms forbid automated access",
@@ -89,7 +100,18 @@
    "marketbeat 2026-5-20 redirects to stock page",
    "web search found roic.ai, insidermonkey, jbiznews, stocklight, quartr, stockanalysis pages listing a May 20 2026 transcript",
    "stockanalysis.com transcripts URL returned 301, no usable text",
-   "investor.hasbro.com 403"
+   "investor.hasbro.com 403",
+   "2026-11-04 sweep: https://www.roic.ai/quote/HAS/transcripts/2026-year/1-quarter accepted (5573 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5573 words, opening and Q&A present, call date 2026-05-20 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {

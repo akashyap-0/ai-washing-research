@@ -7,12 +7,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 1,
   "fiscal_period_label": "2021_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2021-05-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2021-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -20,7 +20,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2021-year/1-quarter accepted (8426 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8426 words, opening and Q&A present, call date 2021-05-12 maps to 2021 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -47,12 +58,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 3,
   "fiscal_period_label": "2021_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2021-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2021-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -60,19 +71,30 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2021-year/3-quarter accepted (4786 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4786 words, opening and Q&A present, call date 2021-11-04 maps to 2021 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -80,19 +102,30 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2021-year/4-quarter accepted (6437 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6437 words, opening and Q&A present, call date 2022-02-25 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -100,19 +133,30 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2022-year/1-quarter accepted (6941 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6941 words, opening and Q&A present, call date 2022-05-05 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -120,7 +164,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2022-year/2-quarter accepted (7292 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7292 words, opening and Q&A present, call date 2022-08-03 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -147,12 +202,12 @@
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -160,7 +215,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2022-year/4-quarter accepted (8447 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8447 words, opening and Q&A present, call date 2023-02-24 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -207,12 +273,12 @@
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -220,19 +286,30 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2023-year/3-quarter accepted (6559 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6559 words, opening and Q&A present, call date 2023-11-03 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -240,7 +317,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2023-year/4-quarter accepted (6879 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6879 words, opening and Q&A present, call date 2024-02-21 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -287,12 +375,12 @@
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -300,19 +388,30 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2024-year/3-quarter accepted (8914 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8914 words, opening and Q&A present, call date 2024-10-30 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-02-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -320,19 +419,30 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2024-year/4-quarter accepted (9756 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9756 words, opening and Q&A present, call date 2025-02-27 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "2025-05-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -340,7 +450,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2025-year/1-quarter accepted (8857 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8857 words, opening and Q&A present, call date 2025-04-30 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,11 +469,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -360,7 +481,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2025-year/2-quarter accepted (7374 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7374 words, opening and Q&A present, call date 2025-07-30 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -368,11 +500,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -380,7 +512,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2025-year/3-quarter accepted (8474 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8474 words, opening and Q&A present, call date 2025-10-29 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -388,11 +531,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-18",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -400,7 +543,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2025-year/4-quarter accepted (8996 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8996 words, opening and Q&A present, call date 2026-02-18 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -408,11 +562,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -420,19 +574,30 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2026-year/1-quarter accepted (7855 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7855 words, opening and Q&A present, call date 2026-04-29 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -440,7 +605,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2026-year/2-quarter accepted (9066 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9066 words, opening and Q&A present, call date 2026-07-29 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

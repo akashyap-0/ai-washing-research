@@ -65,18 +65,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY22_Q2",
   "call_date": "2022-01-19",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/12997-q2-2022/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 12997-q2-2022 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2022-year/2-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2022-year/2-quarter accepted (10309 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10309 words, opening and Q&A present, call date 2022-01-19 maps to 2021 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -84,18 +95,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY22_Q3",
   "call_date": "2022-04-20",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/19077-q3-2022/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 19077-q3-2022 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2022-year/3-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2022-year/3-quarter accepted (9621 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9621 words, opening and Q&A present, call date 2022-04-20 maps to 2022 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -103,18 +125,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY22_Q4",
   "call_date": "2022-07-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/26685-q4-2022/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 26685-q4-2022 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2022-year/4-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2022-year/4-quarter accepted (8526 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8526 words, opening and Q&A present, call date 2022-07-29 maps to 2022 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -122,18 +155,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q1",
   "call_date": "2022-10-19",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/27408-q1-2023/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 27408-q1-2023 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2023-year/1-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2023-year/1-quarter accepted (8311 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8311 words, opening and Q&A present, call date 2022-10-19 maps to 2022 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -141,18 +185,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY23_Q2",
   "call_date": "2023-01-19",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/35985-q2-2023/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 35985-q2-2023 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2023-year/2-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2023-year/2-quarter accepted (9769 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9769 words, opening and Q&A present, call date 2023-01-19 maps to 2022 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -160,18 +215,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q3",
   "call_date": "2023-04-21",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/36031-q3-2023/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 36031-q3-2023 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2023-year/3-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2023-year/3-quarter accepted (9517 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9517 words, opening and Q&A present, call date 2023-04-21 maps to 2023 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -179,18 +245,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY23_Q4",
   "call_date": "2023-07-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/36062-q4-2023/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 36062-q4-2023 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2023-year/4-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2023-year/4-quarter accepted (9409 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9409 words, opening and Q&A present, call date 2023-07-28 maps to 2023 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -198,18 +275,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY24_Q1",
   "call_date": "2023-10-18",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/66563-q1-2024/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 66563-q1-2024 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2024-year/1-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2024-year/1-quarter accepted (6391 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6391 words, opening and Q&A present, call date 2023-10-18 maps to 2023 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -217,18 +305,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY24_Q2",
   "call_date": "2024-01-23",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/112833-q2-2024/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 112833-q2-2024 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2024-year/2-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2024-year/2-quarter accepted (10688 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10688 words, opening and Q&A present, call date 2024-01-23 maps to 2023 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -236,18 +335,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY24_Q3",
   "call_date": "2024-04-19",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/147093-q3-2024/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 147093-q3-2024 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2024-year/3-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2024-year/3-quarter accepted (9430 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9430 words, opening and Q&A present, call date 2024-04-19 maps to 2024 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -255,18 +365,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY24_Q4",
   "call_date": "2024-07-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/186246-q4-2024/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 186246-q4-2024 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2024-year/4-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2024-year/4-quarter accepted (12217 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12217 words, opening and Q&A present, call date 2024-07-30 maps to 2024 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -274,18 +395,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q1",
   "call_date": "2024-10-18",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/216925-q1-2025/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2024-10-18-the-procter-gamble-company-stock/",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 216925-q1-2025 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2025-year/1-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2024-10-18-the-procter-gamble-company-stock/ accepted (10577 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (10577 words, opening and Q&A present, call date 2024-10-18 maps to 2024 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -293,18 +425,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY25_Q2",
   "call_date": "2025-01-22",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/246838-q2-2025/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 246838-q2-2025 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2025-year/2-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2025-year/2-quarter accepted (10452 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10452 words, opening and Q&A present, call date 2025-01-22 maps to 2024 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -312,18 +455,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-04-24",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/308607-q3-2025/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 308607-q3-2025 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2025-year/3-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2025-year/3-quarter accepted (9694 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9694 words, opening and Q&A present, call date 2025-04-24 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -331,18 +485,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-07-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/335909-q4-2025/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 335909-q4-2025 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2025-year/4-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2025-year/4-quarter accepted (14841 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (14841 words, opening and Q&A present, call date 2025-07-29 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -350,18 +515,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2025-10-24",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/368158-q1-2026/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 368158-q1-2026 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2026-year/1-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2026-year/1-quarter accepted (8725 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8725 words, opening and Q&A present, call date 2025-10-24 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -369,18 +545,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-01-22",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/402820-q2-2026/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 402820-q2-2026 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2026-year/2-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2026-year/2-quarter accepted (11412 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11412 words, opening and Q&A present, call date 2026-01-22 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -388,18 +575,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-04-24",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/544826-q3-2026/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 544826-q3-2026 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2026-year/3-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2026-year/3-quarter accepted (9666 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9666 words, opening and Q&A present, call date 2026-04-24 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -407,18 +605,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q4",
   "call_date": "2026-07-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "StockAnalysis.com / ROIC.ai (candidate secondary sources, not downloaded)",
-  "source_url": "https://stockanalysis.com/stocks/pg/transcripts/654098-q4-2026/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pg/PG_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PG/transcripts/2026-year/4-quarter",
   "audio_url": "",
   "searches": [
    "pginvestor.com /events-and-presentations and /event: no transcript/PDF/audio links in static HTML (webcast widget is JS; /event 404; quarterly-earnings page 404)",
    "web search 'Procter & Gamble earnings call transcript pginvestor.com': no official transcript; hits roic.ai, stockanalysis.com, seekingalpha.com (paywall-style, not fetched)",
    "stockanalysis.com transcript page 654098-q4-2026 lists a full speaker-labelled transcript and is robots-permitted, but its Terms of Use bar bots/scripts/bulk download and AI/ML training use (exempt only for robots-following crawlers/AI agents) and ban republishing in full: ambiguous, not collected",
    "roic.ai/quote/PG/transcripts/2026-year/4-quarter shows full text openly in HTML, but ROIC AI ToS section 8 bars scraping/crawling beyond plan access and redistribution: not collected",
-   "fool.com excluded by instructions"
+   "fool.com excluded by instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PG/transcripts/2026-year/4-quarter accepted (13539 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13539 words, opening and Q&A present, call date 2026-07-29 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

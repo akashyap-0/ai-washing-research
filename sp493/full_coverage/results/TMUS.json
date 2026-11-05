@@ -86,16 +86,27 @@
   "call_date": "2026-04-28",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/tmus/tmus_2026_Q1_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr-credited)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-28-t-mobile-us-inc-stock/",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/tmus/TMUS_2026_Q1_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TMUS/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat terms reviewed: no explicit ban on automated access found; robots.txt allows /earnings/ pages.",
   "searches": [
    "investor.t-mobile.com events page: HTTP 403 to fetch",
    "web search 'T-Mobile TMUS Q1 2025 earnings call transcript': found MarketBeat, Seeking Alpha, Insider Monkey, GuruFocus, Investing.com",
    "marketbeat.com robots.txt and /terms/ checked",
-   "fetched https://www.marketbeat.com/earnings/reports/2026-4-28-t-mobile-us-inc-stock/: full speaker-labelled presentation and Q&A"
+   "fetched https://www.marketbeat.com/earnings/reports/2026-4-28-t-mobile-us-inc-stock/: full speaker-labelled presentation and Q&A",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TMUS/transcripts/2026-year/1-quarter accepted (9232 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/tmus/tmus_2026_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9232 words, opening and Q&A present, call date 2026-04-28 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {

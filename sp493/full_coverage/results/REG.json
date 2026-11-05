@@ -7,342 +7,551 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2021-year/4-quarter accepted (12813 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12813 words, opening and Q&A present, call date 2022-02-11 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-05-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2022-year/1-quarter accepted (10840 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10840 words, opening and Q&A present, call date 2022-05-04 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2022-year/2-quarter accepted (10760 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10760 words, opening and Q&A present, call date 2022-08-05 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2022-year/3-quarter accepted (9188 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9188 words, opening and Q&A present, call date 2022-11-04 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2022-year/4-quarter accepted (9314 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9314 words, opening and Q&A present, call date 2023-02-10 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-05-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2023-year/1-quarter accepted (9998 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9998 words, opening and Q&A present, call date 2023-05-05 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2023-year/2-quarter accepted (9020 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9020 words, opening and Q&A present, call date 2023-08-04 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2023-year/3-quarter accepted (9071 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9071 words, opening and Q&A present, call date 2023-11-03 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2023-year/4-quarter accepted (10521 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10521 words, opening and Q&A present, call date 2024-02-09 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2024-year/1-quarter accepted (10852 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10852 words, opening and Q&A present, call date 2024-05-03 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2024-year/2-quarter accepted (7321 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7321 words, opening and Q&A present, call date 2024-08-02 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2024-year/3-quarter accepted (7793 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7793 words, opening and Q&A present, call date 2024-10-29 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2024-year/4-quarter accepted (7953 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7953 words, opening and Q&A present, call date 2025-02-07 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2025-year/1-quarter accepted (7710 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7710 words, opening and Q&A present, call date 2025-04-30 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2025-year/2-quarter accepted (8410 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8410 words, opening and Q&A present, call date 2025-07-30 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-10-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2025-year/3-quarter accepted (8203 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8203 words, opening and Q&A present, call date 2025-10-29 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2025-year/4-quarter accepted (8313 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8313 words, opening and Q&A present, call date 2026-02-06 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2026-year/1-quarter accepted (6353 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6353 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/reg/REG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/REG/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "curl investors.regencycenters.com/events-and-presentations and /robots.txt: HTTP 403 Access Denied (Akamai edge block); WebFetch same URL: 403; not bypassed",
    "WebSearch for Regency Centers transcripts: search budget exhausted for this run, no results obtained",
-   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)"
+   "WebFetch marketbeat.com/stocks/NYSE/REG/earnings/: page only links a Q2 2026 transcript (2026-07-29); no older transcripts linked; MarketBeat terms not reviewed, not saved (WebFetch gives summaries, not verbatim text)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/REG/transcripts/2026-year/2-quarter accepted (7720 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7720 words, opening and Q&A present, call date 2026-07-30 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

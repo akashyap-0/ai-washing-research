@@ -7,12 +7,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -20,19 +20,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2021-year/4-quarter accepted (7852 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7852 words, opening and Q&A present, call date 2022-02-22 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -40,19 +51,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2022-year/1-quarter accepted (8591 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8591 words, opening and Q&A present, call date 2022-05-03 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -60,19 +82,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2022-year/2-quarter accepted (9081 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9081 words, opening and Q&A present, call date 2022-08-02 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -80,19 +113,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2022-year/3-quarter accepted (8148 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8148 words, opening and Q&A present, call date 2022-11-01 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -100,19 +144,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2022-year/4-quarter accepted (7377 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7377 words, opening and Q&A present, call date 2023-02-17 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -120,19 +175,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2023-year/1-quarter accepted (5742 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5742 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -140,19 +206,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2023-year/2-quarter accepted (9013 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9013 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -160,19 +237,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2023-year/3-quarter accepted (8920 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8920 words, opening and Q&A present, call date 2023-10-26 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -180,19 +268,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2023-year/4-quarter accepted (9283 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9283 words, opening and Q&A present, call date 2024-02-20 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -200,19 +299,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2024-year/1-quarter accepted (8223 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8223 words, opening and Q&A present, call date 2024-04-30 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -220,19 +330,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2024-year/2-quarter accepted (7136 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7136 words, opening and Q&A present, call date 2024-07-30 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -240,19 +361,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2024-year/3-quarter accepted (8113 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8113 words, opening and Q&A present, call date 2024-10-28 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-02-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -260,19 +392,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2024-year/4-quarter accepted (9580 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9580 words, opening and Q&A present, call date 2025-02-20 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -280,19 +423,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2025-year/1-quarter accepted (9257 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9257 words, opening and Q&A present, call date 2025-04-24 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -300,19 +454,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2025-year/2-quarter accepted (8482 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8482 words, opening and Q&A present, call date 2025-07-24 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -320,19 +485,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2025-year/3-quarter accepted (4919 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4919 words, opening and Q&A present, call date 2025-10-23 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-02-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -340,19 +516,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2025-year/4-quarter accepted (7365 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7365 words, opening and Q&A present, call date 2026-02-19 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -360,19 +547,30 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2026-year/1-quarter accepted (7097 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7097 words, opening and Q&A present, call date 2026-04-23 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cnp/CNP_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/CNP/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site blocks automated access (Akamai 403); seekingalpha terms not used",
   "searches": [
@@ -380,7 +578,18 @@
    "WebFetch investors.centerpointenergy.com/events-and-presentations: HTTP 403",
    "web search 'CenterPoint Energy earnings conference call transcript investors.centerpointenergy.com': only seekingalpha.com and gurufocus.com results; no IR-domain hits",
    "seekingalpha.com transcripts exist in search but site terms forbid automated access/copying and content is gated; not used (not fetched)",
-   "gurufocus.com listing seen only as search hit; not fetched"
+   "gurufocus.com listing seen only as search hit; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/CNP/transcripts/2026-year/2-quarter accepted (7774 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7774 words, opening and Q&A present, call date 2026-07-28 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

@@ -7,12 +7,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -20,19 +20,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2021-year/4-quarter accepted (8666 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8666 words, opening and Q&A present, call date 2022-02-23 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -40,19 +51,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2022-year/1-quarter accepted (9456 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9456 words, opening and Q&A present, call date 2022-04-27 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -60,19 +82,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2022-year/2-quarter accepted (8937 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8937 words, opening and Q&A present, call date 2022-08-03 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -80,19 +113,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2022-year/3-quarter accepted (8211 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8211 words, opening and Q&A present, call date 2022-11-02 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -100,19 +144,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2022-year/4-quarter accepted (8575 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8575 words, opening and Q&A present, call date 2023-02-16 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -120,19 +175,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2023-year/1-quarter accepted (6447 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6447 words, opening and Q&A present, call date 2023-04-26 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -140,19 +206,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2023-year/2-quarter accepted (5687 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5687 words, opening and Q&A present, call date 2023-08-02 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -160,19 +237,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2023-year/3-quarter accepted (7219 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7219 words, opening and Q&A present, call date 2023-11-01 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -180,19 +268,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2023-year/4-quarter accepted (5133 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5133 words, opening and Q&A present, call date 2024-02-22 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -200,19 +299,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2024-year/1-quarter accepted (6660 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6660 words, opening and Q&A present, call date 2024-04-24 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -220,19 +330,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2024-year/2-quarter accepted (6707 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6707 words, opening and Q&A present, call date 2024-08-01 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -240,19 +361,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2024-year/3-quarter accepted (9168 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9168 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-02-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -260,19 +392,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2024-year/4-quarter accepted (6977 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6977 words, opening and Q&A present, call date 2025-02-18 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -280,19 +423,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2025-year/1-quarter accepted (7825 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7825 words, opening and Q&A present, call date 2025-04-29 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "2025-07-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -300,7 +454,18 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2025-year/2-quarter accepted (8389 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8389 words, opening and Q&A present, call date 2025-07-30 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -308,11 +473,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -320,7 +485,18 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2025-year/3-quarter accepted (7805 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7805 words, opening and Q&A present, call date 2025-10-29 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -328,11 +504,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-12",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -340,7 +516,18 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2025-year/4-quarter accepted (6677 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6677 words, opening and Q&A present, call date 2026-02-12 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,11 +535,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -360,19 +547,30 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2026-year/1-quarter accepted (8309 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8309 words, opening and Q&A present, call date 2026-04-29 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/etr/ETR_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ETR/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "investing.com terms prohibit storing/reproducing data; others not used",
   "searches": [
@@ -380,7 +578,18 @@
    "investors.entergy.com Q4 Event.svc GetEventList: only 6 events (Feb-Nov 2026), attachments are releases/presentations only, no transcripts or captions; no audio URL for past calls",
    "web search 'Entergy ETR earnings call transcript investor relations': results only Seeking Alpha, GuruFocus, Investing.com, Equibles (no official transcript)",
    "web search restricted to entergy.com/investors.entergy.com: only SEC 8-K releases, no transcripts",
-   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions"
+   "investing.com: has full-text transcripts but terms prohibit use, storing, reproducing data; not used. Equibles page is garbled machine transcript; Seeking Alpha/GuruFocus terms restrict scraping; not used. fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ETR/transcripts/2026-year/2-quarter accepted (5938 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5938 words, opening and Q&A present, call date 2026-07-29 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

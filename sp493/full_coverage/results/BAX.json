@@ -8,20 +8,31 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2021_Q3",
   "audio_url": "",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2021-10-28-baxter-international-inc-stock/",
   "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
-  "call_date": "2021-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
+  "call_date": "2021-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2021_Q3_secondary_verbatim.md",
   "searches": [
    "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
    "investor.baxter.com robots.txt: crawl-delay 10, respected",
    "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
    "roic.ai 2021-year/3-quarter: HTTP 404",
    "web search 'Baxter Q3 2021 earnings call transcript October 2021': results from marketbeat, gurufocus (mostly paywalled), alphaspread, alphastreet, allmind; not fetched/ToS not reviewed, so unresolved",
-   "webcast replay link on IR not captured for 2021 (event list for 2021 not checked)"
+   "webcast replay link on IR not captured for 2021 (event list for 2021 not checked)",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2021-10-28-baxter-international-inc-stock/ accepted (9049 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (9049 words, opening and Q&A present, call date 2021-10-27 maps to 2021 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -257,19 +268,30 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "audio_url": "",
-  "source_publisher": "Roic.ai",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/BAX/transcripts/2024-year/4-quarter",
   "tos_note": "roic.ai /tos (checked): bars scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free pages; robots.txt allows /; fetched 1 page per 6s with descriptive UA",
   "call_date": "2025-02-20",
-  "outcome": "requires_review",
+  "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2024_Q4_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2024_Q4_secondary_verbatim_roic.md",
   "searches": [
    "investor.baxter.com Event.svc GetEventList years 2022/2024/2026 + all-years: events carry only press release/schedules/presentation attachments and q4inc webcast links, no transcripts",
    "investor.baxter.com robots.txt: crawl-delay 10, respected",
    "web search 'Baxter International earnings call transcript': roic.ai, stockanalysis, seekingalpha, others",
    "roic.ai https://www.roic.ai/quote/BAX/transcripts/2024-year/4-quarter: full transcript, 58 speaker turns, 59611 chars",
-   "call date on roic.ai 2025-02-20 vs Fool-derived brief 2025-02-13; transcript text is complete, file saved; date conflict to confirm"
+   "call date on roic.ai 2025-02-20 vs Fool-derived brief 2025-02-13; transcript text is complete, file saved; date conflict to confirm",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BAX/transcripts/2024-year/4-quarter accepted (9997 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bax/BAX_2024_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9997 words, opening and Q&A present, call date 2025-02-20 maps to 2024 Q4); previous status requires_review"
+   }
   ]
  },
  {

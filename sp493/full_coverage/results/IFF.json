@@ -8,11 +8,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-10",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -20,7 +20,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2021-year/4-quarter accepted (9187 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9187 words, opening and Q&A present, call date 2022-02-10 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -28,11 +39,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-05-10",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -40,7 +51,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2022-year/1-quarter accepted (10500 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10500 words, opening and Q&A present, call date 2022-05-10 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -48,11 +70,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-08-09",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -60,7 +82,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2022-year/2-quarter accepted (8997 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8997 words, opening and Q&A present, call date 2022-08-09 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -68,11 +101,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -80,7 +113,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2022-year/3-quarter accepted (8849 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8849 words, opening and Q&A present, call date 2022-11-08 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -88,11 +132,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-09",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -100,7 +144,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2022-year/4-quarter accepted (10253 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10253 words, opening and Q&A present, call date 2023-02-09 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -108,11 +163,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-09",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -120,7 +175,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2023-year/1-quarter accepted (8458 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8458 words, opening and Q&A present, call date 2023-05-09 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -128,11 +194,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -140,7 +206,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2023-year/2-quarter accepted (10252 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10252 words, opening and Q&A present, call date 2023-08-08 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -148,11 +225,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-11-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -160,7 +237,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2023-year/3-quarter accepted (6540 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6540 words, opening and Q&A present, call date 2023-11-07 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -168,11 +256,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -180,7 +268,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2023-year/4-quarter accepted (9517 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9517 words, opening and Q&A present, call date 2024-02-21 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -188,11 +287,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -200,7 +299,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2024-year/1-quarter accepted (8648 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8648 words, opening and Q&A present, call date 2024-05-07 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -208,11 +318,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-08-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -220,7 +330,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2024-year/2-quarter accepted (8689 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8689 words, opening and Q&A present, call date 2024-08-07 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -228,11 +349,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-11-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -240,7 +361,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2024-year/3-quarter accepted (7314 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7314 words, opening and Q&A present, call date 2024-11-06 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -248,11 +380,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-19",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -260,7 +392,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2024-year/4-quarter accepted (9292 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9292 words, opening and Q&A present, call date 2025-02-19 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -268,11 +411,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -280,7 +423,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2025-year/1-quarter accepted (7056 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7056 words, opening and Q&A present, call date 2025-05-07 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -288,11 +442,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -300,7 +454,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2025-year/2-quarter accepted (8193 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8193 words, opening and Q&A present, call date 2025-08-06 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -308,11 +473,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -320,7 +485,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2025-year/3-quarter accepted (7959 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7959 words, opening and Q&A present, call date 2025-11-05 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -328,11 +504,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-12",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -340,7 +516,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2025-year/4-quarter accepted (8735 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8735 words, opening and Q&A present, call date 2026-02-12 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,11 +535,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -360,7 +547,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2026-year/1-quarter accepted (7048 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7048 words, opening and Q&A present, call date 2026-05-06 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -368,11 +566,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/iff/IFF_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IFF/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; equibles.com: terms not found, Cloudflare-blocked",
   "searches": [
@@ -380,7 +578,18 @@
    "web search 'IFF earnings call transcript': Seeking Alpha (paywalled/ToS not used), stockanalysis.com, equibles.com, pulse.bot, reportify.cn, fool.com (excluded)",
    "stockanalysis.com: full transcripts exist for all quarters, but terms forbid bots/scripts/scrapers: 'terms forbid automated access'; no transcript saved",
    "equibles.com: Cloudflare challenge (403) on transcript page; not bypassed; no ToS page found at /terms",
-   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated"
+   "Seeking Alpha not accessed: ToS prohibits automated access and content is gated",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IFF/transcripts/2026-year/2-quarter accepted (8012 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8012 words, opening and Q&A present, call date 2026-08-05 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

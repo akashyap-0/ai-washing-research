@@ -314,17 +314,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-26",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "ROIC AI",
-  "source_url": "https://roic.ai/quote/VST/transcripts/2025-year/4-quarter",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vst/VST_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VST/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "roic.ai Terms (roic.ai/tos) section 8 bar scraping/crawling/harvesting data beyond the access granted by the plan and redistribution/resale; no explicit ban on automated or scripted access to freely displayed pages; robots.txt allows all except /monitoring, /api/chat etc. One page fetched per request at >=5 s spacing.",
   "searches": [
    "investor.vistracorp.com/events-and-presentations (event list 2024Q3-2026Q2): webcast + presentation + press release only, no transcript or captions",
    "WebSearch 'Vistra VST earnings call transcript Q3 2025': Seeking Alpha (gated), roic.ai, MarketBeat/Quartr, Equibles, bitcoinminingstock.io (gated summary)",
-   "roic.ai page for Q4 FY2025 fetched: text is corrupted by leaked LLM prompt/scratchpad text (e.g. formatting-rule list, 'Wait, what is Eric's last name?') at the start; not saved as verbatim. Seeking Alpha/MarketBeat-Quartr not fetched."
+   "roic.ai page for Q4 FY2025 fetched: text is corrupted by leaked LLM prompt/scratchpad text (e.g. formatting-rule list, 'Wait, what is Eric's last name?') at the start; not saved as verbatim. Seeking Alpha/MarketBeat-Quartr not fetched.",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VST/transcripts/2025-year/4-quarter accepted (10058 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10058 words, opening and Q&A present, call date 2026-02-26 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {

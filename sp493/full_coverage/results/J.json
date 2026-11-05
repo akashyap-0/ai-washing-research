@@ -8,11 +8,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY21_Q3",
   "call_date": "2021-08-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY21_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2021-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -22,19 +22,30 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2021-year/3-quarter accepted (8300 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8300 words, opening and Q&A present, call date 2021-08-03 maps to 2021 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "FY22_Q1",
-  "call_date": "2022-02-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -44,7 +55,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2022-year/1-quarter accepted (8290 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8290 words, opening and Q&A present, call date 2022-02-08 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -52,11 +74,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY22_Q2",
   "call_date": "2022-05-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -66,19 +88,30 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2022-year/2-quarter accepted (8045 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8045 words, opening and Q&A present, call date 2022-05-03 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY22_Q3",
-  "call_date": "2022-08-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -88,19 +121,30 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2022-year/3-quarter accepted (8769 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8769 words, opening and Q&A present, call date 2022-08-01 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY22_Q4",
-  "call_date": "2022-11-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -110,7 +154,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2022-year/4-quarter accepted (9653 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9653 words, opening and Q&A present, call date 2022-11-21 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -118,11 +173,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY23_Q1",
   "call_date": "2023-02-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -132,19 +187,30 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2023-year/1-quarter accepted (6900 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6900 words, opening and Q&A present, call date 2023-02-07 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q2",
-  "call_date": "2023-05-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-05-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -154,19 +220,30 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2023-year/2-quarter accepted (8366 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8366 words, opening and Q&A present, call date 2023-05-09 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY23_Q3",
-  "call_date": "2023-08-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-08-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -176,7 +253,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2023-year/3-quarter accepted (8367 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8367 words, opening and Q&A present, call date 2023-08-08 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -184,11 +272,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q4",
   "call_date": "2023-11-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -198,7 +286,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2023-year/4-quarter accepted (8532 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8532 words, opening and Q&A present, call date 2023-11-21 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -206,11 +305,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY24_Q1",
   "call_date": "2024-02-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -220,7 +319,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2024-year/1-quarter accepted (6835 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6835 words, opening and Q&A present, call date 2024-02-06 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -228,11 +338,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY24_Q2",
   "call_date": "2024-05-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -242,7 +352,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2024-year/2-quarter accepted (8081 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8081 words, opening and Q&A present, call date 2024-05-07 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -250,11 +371,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY24_Q3",
   "call_date": "2024-08-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -264,19 +385,30 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2024-year/3-quarter accepted (8661 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8661 words, opening and Q&A present, call date 2024-08-06 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY24_Q4",
-  "call_date": "2024-11-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-11-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -286,7 +418,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2024-year/4-quarter accepted (7625 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7625 words, opening and Q&A present, call date 2024-11-19 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -294,11 +437,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY25_Q1",
   "call_date": "2025-02-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -308,7 +451,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2025-year/1-quarter accepted (6326 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6326 words, opening and Q&A present, call date 2025-02-04 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -316,11 +470,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q2",
   "call_date": "2025-05-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -330,7 +484,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2025-year/2-quarter accepted (8548 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8548 words, opening and Q&A present, call date 2025-05-06 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -338,11 +503,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-08-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -352,7 +517,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2025-year/3-quarter accepted (6617 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6617 words, opening and Q&A present, call date 2025-08-05 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -360,11 +536,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-11-20",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -374,7 +550,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2025-year/4-quarter accepted (6210 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6210 words, opening and Q&A present, call date 2025-11-20 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -382,11 +569,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2026-02-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -396,7 +583,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2026-year/1-quarter accepted (8234 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8234 words, opening and Q&A present, call date 2026-02-03 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -404,11 +602,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-05-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -418,7 +616,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2026-year/2-quarter accepted (7504 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7504 words, opening and Q&A present, call date 2026-05-05 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -426,11 +635,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-08-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/j/J_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/J/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis, seekingalpha, marketbeat terms forbid automated access; gurufocus terms 403",
   "searches": [
@@ -440,7 +649,18 @@
    "seekingalpha.com transcripts exist (Q1 2023-Q4 2025) but not fetched: site terms prohibit robots/scrapers",
    "marketbeat.com terms forbid robots/scrapers; gurufocus.com terms page returned 403; quartr/roic/investing: no usable transcript pages found by search",
    "web search 'Jacobs Solutions earnings call transcript' and with marketbeat/insidermonkey/investing.com: only Seeking Alpha, Fool, GuruFocus, Pulse summaries returned",
-   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit"
+   "SEC 8-K FY2025 Q4 release says call webcast at www.jacobs.com; no transcript exhibit",
+   "2026-11-04 sweep: https://www.roic.ai/quote/J/transcripts/2026-year/3-quarter accepted (6311 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6311 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

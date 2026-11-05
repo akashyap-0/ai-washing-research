@@ -1,0 +1,119 @@
+# Tanush: where the project stands (2026-11-04)
+
+Short handoff so you can pick things up without reading every log. Everything below is on the
+`sp493-full-coverage` branch, not on `main` yet.
+
+## 1. The big picture
+
+- **Mag 7 study (done, written up).** 7 firms x 19 quarters, the first write-up Prof. Schloetzer read.
+  Code and data: `filter_earnings_calls.py`, `build_earnings_call_canonical.py`, `earnings_calls/`,
+  `earnings_calls_canonical/`, `analysis_calls/`.
+- **S&P 493 extension (in progress).** The other 493 firms in the S&P 500, calendar 2021 Q1 - 2026 Q2.
+  That is 10,846 company-quarters; 10,572 are eligible (the rest are before a firm listed, or firms
+  that hold no earnings call: Berkshire, NVR, Expeditors).
+- **Prof. Schloetzer's ask (Oct 25-27).** A stratified human-coded validation sample (800-1,000 units,
+  two coders, stratified by period, transcript source, firm and filter tier) so we can report
+  precision/recall by stratum and correct the AI shares. He offered himself plus an undergrad as coders.
+  Nothing has been hand-coded yet: `earnings_calls_canonical/manual_review_sample.csv` (150 rows) is
+  blank, and the labels in `blind_annotation/` are LLM labels, not human ones.
+
+## 2. S&P 493 coverage right now
+
+9,766 of 10,572 eligible slots (92.4%) have a complete transcript:
+
+| Source | Slots |
+|---|---|
+| Motley Fool (verbatim pages only) | 3,661 |
+| MarketBeat (text from Quartr) | 2,517 |
+| ROIC | 2,186 |
+| Official company IR transcripts | 1,176 |
+| Other open secondary sites | 125 |
+| stockanalysis.com (Quartr) | 92 |
+| Machine transcripts of official call audio (faster-whisper) | 9 |
+
+806 slots are still open: 564 no open transcript found, 115 official audio we can't download
+automatically, 108 partial (e.g. Q&A missing), 16 needing a human decision, 2 quarantined
+(wrong-company pages), 1 to obtain manually. Largest gaps: ED (22 quarters), VMRK (21), then
+HSY, MAA, TRMB, UNP, WAB, WY (19 each).
+
+Note: most secondary text (MarketBeat, ROIC, stockanalysis) traces back to Quartr. That matters for
+the "source" stratum in the validation sample.
+
+## 3. Files to look at first
+
+All in `sp493/coverage/`:
+
+| File | What it is |
+|---|---|
+| `full_transcript_coverage.csv` | **The ledger.** One row per company-quarter: status, quality tier, canonical file, source URL, search evidence, notes |
+| `transcripts_missing_by_quarter.md` | Every open slot, quarter by quarter, with what was searched and why it's open |
+| `manual_obtainment_queue.csv` | Open slots ranked by priority, with the exact action needed (database, IR request, browser download, review) |
+| `full_transcript_validation.md` | Counts, every integrity problem and how it was decided, validator output |
+| `recovery_log.csv` | Every source checked and every status change since the Nov 4 reconciliation |
+| `transcript_source_search_log.csv` | Search record for each open slot |
+
+## 4. Where the transcripts live
+
+- **In the repo:** official IR texts (`sp493/full_coverage/raw/official_text/`), Fool pages
+  (`sp493/earnings_calls/`, `sp493/full_coverage/fool_2021/`), machine transcripts
+  (`sp493/full_coverage/raw/official_machine_transcript/`).
+- **Only on Advik's laptop (git-excluded on purpose):** MarketBeat / ROIC / stockanalysis texts in
+  `sp493/full_coverage/raw/secondary_verbatim/`, plus `quarantine/` and the raw page cache in `cache/`.
+  Third-party transcripts aren't republished in the repo. The ledger still lists every path; ask Advik
+  for a copy if you need the text.
+
+## 5. Rules we keep
+
+- Never edit transcript text or overwrite a raw file. Bad files go to `quarantine/` with a reason.
+- Source order: official IR text > official captions / machine transcript of official audio >
+  open secondary verbatim. Fool "Tier B" pages (LLM-written, 2025+) never count as complete.
+- No paywalls, logins or registration forms. MarketBeat, ROIC and stockanalysis.com were approved by
+  Advik on Nov 4 (one page at a time, polite rate). Sites whose terms forbid bots stay off-limits.
+- Machine transcripts are labelled `official_machine_transcript` and reported separately, never as verbatim.
+
+## 6. How to rebuild and check
+
+From the repo root (Python venv in `.venv`):
+
+```
+python sp493/full_coverage/reconcile_results.py
+python sp493/full_coverage/encoding_repair.py
+python sp493/full_coverage/build_final_ledger.py
+python sp493/full_coverage/verify_claims.py
+python sp493/full_coverage/integrity_check.py
+python sp493/full_coverage/mojibake_scan.py
+python -m unittest discover -s tests
+```
+
+The two collection jobs are paused and pick up where they stopped:
+
+```
+python sp493/full_coverage/sweep_secondary.py      # ROIC + MarketBeat, firms 81-167 left
+python sp493/full_coverage/transcribe_audio.py     # 38 official recordings left (~10-15 min each on CPU)
+```
+
+## 7. Things we found and fixed (worth knowing for the write-up)
+
+- 35 stockanalysis.com transcripts (DHR, MKC, BMY) had dropped paragraphs from an earlier extraction;
+  re-extracted from the source pages.
+- Two ROIC pages carried another company's call (CMI 2021 Q4 was Meritor; WST 2023 Q3 was Westrock
+  Coffee); quarantined and blocklisted.
+- Empty or truncated files that had been logged as complete (AMGN x3, CPRT, MCHP) were re-fetched or
+  marked partial; three Fool 2021 pages had been skipped by a filename clash and were rebuilt.
+- Garbled characters (`â€™`) are in the published MarketBeat pages themselves; raw files are left as
+  published and a repaired copy is kept separately (`sp493/coverage/encoding_repair_log.csv`).
+
+## 8. What's next
+
+1. Finish the sweep and transcription, then rebuild the reports.
+2. Spot-check one MarketBeat and one ROIC file per firm against the source (same bug class as the
+   stockanalysis one).
+3. Build the stratified validation sample for Prof. Schloetzer's coders (800-1,000 units; strata:
+   pre/post ChatGPT, source, firm, filter tier; coders blind to which keyword fired) and a short
+   coding guide.
+4. Word-based AI share (AI words / total words) as the robustness check he suggested; it also lets
+   Amazon back into the pooled series.
+5. Work the manual queue for what's left.
+
+The repo root was tidied on Nov 4: the old SEC-filing (8-K vs 10-K) pipeline and other superseded
+files are in `archive/` (see `archive/README.md`).

@@ -122,19 +122,30 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-03",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "PSA official recording (machine transcript)",
+  "source_url": "https://s1.q4cdn.com/588671402/files/doc_multimedia/2023/PSAQ223-080323.mp3",
   "audio_url": "https://investors.publicstorage.com/files/doc_multimedia/2023/PSAQ223-080323.mp3",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment; MP3 audio attached",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "recording https://s1.q4cdn.com/588671402/files/doc_multimedia/2023/PSAQ223-080323.mp3 (HTTP 200, sha256 0ba68cefc86cea2d...) listed at https://investors.publicstorage.com/files/doc_multimedia/2023/PSAQ223-080323.mp3"
   ],
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/psa/PSA_2023_Q2_official_machine_transcript.md",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 57.4, 'words': 8384, 'wpm': 146.1, 'coverage': 1.0, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
+  ]
  },
  {
   "calendar_year": 2023,

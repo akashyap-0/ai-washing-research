@@ -8,11 +8,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -20,7 +20,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2022-year/3-quarter accepted (5793 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5793 words, opening and Q&A present, call date 2022-10-14 maps to 2022 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -28,11 +39,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-18",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -40,7 +51,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2022-year/4-quarter accepted (8446 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8446 words, opening and Q&A present, call date 2023-01-18 maps to 2022 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -48,11 +70,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-14",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -60,7 +82,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2023-year/1-quarter accepted (7506 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7506 words, opening and Q&A present, call date 2023-04-14 maps to 2023 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -68,11 +101,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-07-18",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -80,7 +113,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2023-year/2-quarter accepted (6293 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6293 words, opening and Q&A present, call date 2023-07-18 maps to 2023 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -88,11 +132,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-13",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -100,7 +144,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2023-year/3-quarter accepted (7669 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7669 words, opening and Q&A present, call date 2023-10-13 maps to 2023 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -108,11 +163,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-01-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -120,7 +175,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2023-year/4-quarter accepted (9234 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9234 words, opening and Q&A present, call date 2024-01-16 maps to 2023 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -128,11 +194,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -140,7 +206,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2024-year/1-quarter accepted (7866 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7866 words, opening and Q&A present, call date 2024-04-16 maps to 2024 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -148,11 +225,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -160,7 +237,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2024-year/2-quarter accepted (8653 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8653 words, opening and Q&A present, call date 2024-07-16 maps to 2024 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -168,11 +256,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -180,7 +268,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2024-year/3-quarter accepted (7316 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7316 words, opening and Q&A present, call date 2024-10-15 maps to 2024 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -188,11 +287,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -200,7 +299,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2024-year/4-quarter accepted (7943 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7943 words, opening and Q&A present, call date 2025-01-16 maps to 2024 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -208,11 +318,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -220,7 +330,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2025-year/1-quarter accepted (7583 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7583 words, opening and Q&A present, call date 2025-04-15 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -228,11 +349,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -240,7 +361,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2025-year/2-quarter accepted (8499 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8499 words, opening and Q&A present, call date 2025-07-16 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -248,11 +380,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -260,7 +392,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2025-year/3-quarter accepted (9203 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9203 words, opening and Q&A present, call date 2025-10-15 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -268,11 +411,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-16",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -280,7 +423,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2025-year/4-quarter accepted (8360 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8360 words, opening and Q&A present, call date 2026-01-16 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -288,11 +442,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -300,7 +454,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2026-year/1-quarter accepted (8849 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8849 words, opening and Q&A present, call date 2026-04-15 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -308,11 +473,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-15",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pnc/PNC_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PNC/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
@@ -320,7 +485,18 @@
    "investor.pnc.com home: only Q3 2026 live audio webcast (choruscall), no transcripts",
    "investor.pnc.com/news-events/events-presentations/past: 68 events listed, detail pages carry only PDFs (release, slides, supplement, 10-Q), no transcript or replay (checked 2023Q2 and 2026Q2 detail pages)",
    "SEC EDGAR 8-K list: items 2.02/7.01/8.01 only, no transcript exhibits evident",
-   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched"
+   "Web search for secondary sources not run: WebSearch budget exhausted for this session; no secondary site fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PNC/transcripts/2026-year/2-quarter accepted (7597 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7597 words, opening and Q&A present, call date 2026-07-15 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

@@ -87,13 +87,14 @@ done.append(marketbeat("CPRT", 2026, 2, "FY26_Q4", "FY26 Q4 (fiscal year ends Ju
 # MCHP FY23 Q2: decision from source evidence
 roic = "https://www.roic.ai/quote/MCHP/transcripts/2023-year/2-quarter"
 st, page, _ = ft.cached_get(roic)
-n_turns = len(ft.extract_roic(page)["turns"]) if st == 200 else 0
-ft.log_attempt(PH, "MCHP", 2022, 3, "fetch ROIC (alternative)", roic, st, "operator turns only",
-               "", f"{n_turns} turns, all Operator; no management remarks on the free page")
-reason = ("MarketBeat's own transcript begins mid-sentence in the CFO's prepared remarks (operator, safe harbor and "
-          "opening remarks absent in the source); ROIC's free page shows only operator turns: partial")
+turns = ft.extract_roic(page)["turns"] if st == 200 else []
+n_words = sum(len(p.split()) for _, ps in turns for p in ps)
+ft.log_attempt(PH, "MCHP", 2022, 3, "fetch ROIC (alternative)", roic, st, "starts mid-CFO as well",
+               "", f"{len(turns)} turns, {n_words} words; text begins after a '[Technical Difficulty]' marker")
+reason = ("MarketBeat's own transcript begins mid-sentence in the CFO's prepared remarks; ROIC's text begins at the "
+          "same point after a '[Technical Difficulty]' marker, so the opening is missing from the call record: partial")
 ft.update_result("MCHP", 2022, 3, reason, PH, outcome="partial_only", transcript_quality="partial",
-                 add_searches=[f"{TODAY} {roic}: HTTP {st}, {n_turns} turns, operator lines only"])
+                 add_searches=[f"{TODAY} {roic}: HTTP {st}, {len(turns)} turns, {n_words} words, starts mid-CFO"])
 ft.log_attempt(PH, "MCHP", 2022, 3, "status decision", "", "", "partial_only",
                "sp493/full_coverage/raw/secondary_verbatim/mchp/MCHP_FY23_Q2_secondary_verbatim.md", reason)
 

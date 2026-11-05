@@ -316,17 +316,28 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2021_Q1",
   "call_date": "2021-04-22",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "The Hartford Investor Relations",
-  "source_url": "https://s203.q4cdn.com/260861639/files/doc_events/2021/04/1/The-Hartford-Financial-Services-Group-Inc-Q1-2021-Earnings-Call-Apr.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hig/HIG_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/HIG/transcripts/2021-year/1-quarter",
   "audio_url": "https://event.on24.com/wcc/r/3135314/2F58D7393DFDC234CB76EEADD1134AE8",
   "tos_note": "IR site: no terms issue",
   "searches": [
    "IR event feed lists official transcript PDF (S&P Global) but pdftotext yields only the 2-page-cover text (~2.4k chars); body pages are image-only, needs OCR",
    "marketbeat.com earnings report URLs for 2021-4-28/29/30 redirect (no page)",
-   "web search: gurufocus (paywalled), roic.ai (partial), allmind (no transcript); fool.com excluded per instructions"
+   "web search: gurufocus (paywalled), roic.ai (partial), allmind (no transcript); fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/HIG/transcripts/2021-year/1-quarter accepted (6752 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6752 words, opening and Q&A present, call date 2021-04-22 maps to 2021 Q1); previous status requires_review"
+   }
   ]
  }
 ]

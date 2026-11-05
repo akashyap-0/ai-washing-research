@@ -7,19 +7,30 @@
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ppg/PPG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PPG/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "not checked",
   "searches": [
    "investor.ppg.com/events-and-presentations -> 404",
    "investor.ppg.com home -> no transcript or events links visible",
    "WebSearch budget exhausted; no further web searches possible",
-   "marketbeat earnings list (via WebFetch) starts at Q4 2024; 2023 Q1 page not checked"
+   "marketbeat earnings list (via WebFetch) starts at Q4 2024; 2023 Q1 page not checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PPG/transcripts/2023-year/1-quarter accepted (7834 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7834 words, opening and Q&A present, call date 2023-04-21 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -27,11 +38,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-4-29-ppg-industries-inc-stock/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ppg/PPG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PPG/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
   "searches": [
@@ -39,7 +50,18 @@
    "investor.ppg.com home -> no transcript or events links visible",
    "WebSearch budget exhausted; no further web searches possible",
    "marketbeat earnings list page shows report page for this quarter",
-   "marketbeat report page appears to contain full transcript (prepared remarks + Q&A), call 2025-04-30, but WebFetch gives only a model summary, not verbatim text; not saved; speaker labels reportedly inconsistent"
+   "marketbeat report page appears to contain full transcript (prepared remarks + Q&A), call 2025-04-30, but WebFetch gives only a model summary, not verbatim text; not saved; speaker labels reportedly inconsistent",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PPG/transcripts/2025-year/1-quarter accepted (9448 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9448 words, opening and Q&A present, call date 2025-04-30 maps to 2025 Q1); previous status requires_review"
+   }
   ]
  },
  {
@@ -47,18 +69,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-7-29-ppg-industries-inc-stock/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ppg/PPG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PPG/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
   "searches": [
    "investor.ppg.com/events-and-presentations -> 404",
    "investor.ppg.com home -> no transcript or events links visible",
    "WebSearch budget exhausted; no further web searches possible",
-   "marketbeat earnings list page shows report page for this quarter"
+   "marketbeat earnings list page shows report page for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PPG/transcripts/2025-year/2-quarter accepted (8210 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8210 words, opening and Q&A present, call date 2025-07-30 maps to 2025 Q2); previous status requires_review"
+   }
   ]
  },
  {
@@ -66,18 +99,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-10-28-ppg-industries-inc-stock/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ppg/PPG_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PPG/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
   "searches": [
    "investor.ppg.com/events-and-presentations -> 404",
    "investor.ppg.com home -> no transcript or events links visible",
    "WebSearch budget exhausted; no further web searches possible",
-   "marketbeat earnings list page shows report page for this quarter"
+   "marketbeat earnings list page shows report page for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PPG/transcripts/2025-year/3-quarter accepted (9591 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9591 words, opening and Q&A present, call date 2025-10-29 maps to 2025 Q3); previous status requires_review"
+   }
   ]
  },
  {
@@ -85,18 +129,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-28",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-1-27-ppg-industries-inc-stock/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ppg/PPG_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PPG/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
   "searches": [
    "investor.ppg.com/events-and-presentations -> 404",
    "investor.ppg.com home -> no transcript or events links visible",
    "WebSearch budget exhausted; no further web searches possible",
-   "marketbeat earnings list page shows report page for this quarter"
+   "marketbeat earnings list page shows report page for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PPG/transcripts/2025-year/4-quarter accepted (10461 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10461 words, opening and Q&A present, call date 2026-01-28 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {
@@ -104,37 +159,59 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-28-ppg-industries-inc-stock/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ppg/PPG_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PPG/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
   "searches": [
    "investor.ppg.com/events-and-presentations -> 404",
    "investor.ppg.com home -> no transcript or events links visible",
    "WebSearch budget exhausted; no further web searches possible",
-   "marketbeat earnings list page shows report page for this quarter"
+   "marketbeat earnings list page shows report page for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PPG/transcripts/2026-year/1-quarter accepted (8566 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8566 words, opening and Q&A present, call date 2026-04-29 maps to 2026 Q1); previous status requires_review"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-28-ppg-industries-inc-stock/",
+  "call_date": "2026-07-29",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ppg/PPG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PPG/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms: sec 6 'not access Services by any means other than interface provided'; sec 7.4 no copying; no explicit bot/scraping ban, ambiguous",
   "searches": [
    "investor.ppg.com/events-and-presentations -> 404",
    "investor.ppg.com home -> no transcript or events links visible",
    "WebSearch budget exhausted; no further web searches possible",
-   "marketbeat earnings list page shows report page for this quarter"
+   "marketbeat earnings list page shows report page for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PPG/transcripts/2026-year/2-quarter accepted (8817 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8817 words, opening and Q&A present, call date 2026-07-29 maps to 2026 Q2); previous status requires_review"
+   }
   ]
  }
 ]

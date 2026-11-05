@@ -10,7 +10,7 @@
   "call_date": "2023-04-27",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2023_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2023_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr data)",
   "source_url": "https://stockanalysis.com/stocks/bmy/transcripts/36036-q1-2023/",
   "audio_url": "",
@@ -25,7 +25,18 @@
    "investing.com terms: prohibit storing/reproducing content without permission, skipped",
    "gurufocus.com terms page returned 403, not used",
    "seekingalpha.com not used (no accessible ToS; not needed once StockAnalysis found)",
-   "fetched https://stockanalysis.com/stocks/bmy/transcripts/36036-q1-2023/: full transcript with prepared remarks and Q&A"
+   "fetched https://stockanalysis.com/stocks/bmy/transcripts/36036-q1-2023/: full transcript with prepared remarks and Q&A",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/bmy/transcripts/36036-q1-2023/ re-extracted (10223 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2023_Q1_secondary_verbatim.md",
+    "reason": "saved file held 69/120 source paragraphs (coverage 0.57); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -35,7 +46,7 @@
   "call_date": "2025-04-24",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr data)",
   "source_url": "https://stockanalysis.com/stocks/bmy/transcripts/250125-q1-2025/",
   "audio_url": "",
@@ -50,7 +61,18 @@
    "investing.com terms: prohibit storing/reproducing content without permission, skipped",
    "gurufocus.com terms page returned 403, not used",
    "seekingalpha.com not used (no accessible ToS; not needed once StockAnalysis found)",
-   "fetched https://stockanalysis.com/stocks/bmy/transcripts/250125-q1-2025/: full transcript with prepared remarks and Q&A"
+   "fetched https://stockanalysis.com/stocks/bmy/transcripts/250125-q1-2025/: full transcript with prepared remarks and Q&A",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/bmy/transcripts/250125-q1-2025/ re-extracted (12829 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q1_secondary_verbatim.md",
+    "reason": "saved file held 104/154 source paragraphs (coverage 0.68); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -60,7 +82,7 @@
   "call_date": "2025-07-31",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr data)",
   "source_url": "https://stockanalysis.com/stocks/bmy/transcripts/312061-q2-2025/",
   "audio_url": "",
@@ -75,7 +97,18 @@
    "investing.com terms: prohibit storing/reproducing content without permission, skipped",
    "gurufocus.com terms page returned 403, not used",
    "seekingalpha.com not used (no accessible ToS; not needed once StockAnalysis found)",
-   "fetched https://stockanalysis.com/stocks/bmy/transcripts/312061-q2-2025/: full transcript with prepared remarks and Q&A"
+   "fetched https://stockanalysis.com/stocks/bmy/transcripts/312061-q2-2025/: full transcript with prepared remarks and Q&A",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/bmy/transcripts/312061-q2-2025/ re-extracted (10751 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q2_secondary_verbatim.md",
+    "reason": "saved file held 81/127 source paragraphs (coverage 0.64); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -85,7 +118,7 @@
   "call_date": "2025-10-30",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q3_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q3_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr data)",
   "source_url": "https://stockanalysis.com/stocks/bmy/transcripts/369125-q3-2025/",
   "audio_url": "",
@@ -100,7 +133,18 @@
    "investing.com terms: prohibit storing/reproducing content without permission, skipped",
    "gurufocus.com terms page returned 403, not used",
    "seekingalpha.com not used (no accessible ToS; not needed once StockAnalysis found)",
-   "fetched https://stockanalysis.com/stocks/bmy/transcripts/369125-q3-2025/: full transcript with prepared remarks and Q&A"
+   "fetched https://stockanalysis.com/stocks/bmy/transcripts/369125-q3-2025/: full transcript with prepared remarks and Q&A",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/bmy/transcripts/369125-q3-2025/ re-extracted (10651 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q3_secondary_verbatim.md",
+    "reason": "saved file held 84/171 source paragraphs (coverage 0.49); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -110,7 +154,7 @@
   "call_date": "2026-02-05",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q4_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q4_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr data)",
   "source_url": "https://stockanalysis.com/stocks/bmy/transcripts/373579-q4-2025/",
   "audio_url": "",
@@ -125,7 +169,18 @@
    "investing.com terms: prohibit storing/reproducing content without permission, skipped",
    "gurufocus.com terms page returned 403, not used",
    "seekingalpha.com not used (no accessible ToS; not needed once StockAnalysis found)",
-   "fetched https://stockanalysis.com/stocks/bmy/transcripts/373579-q4-2025/: full transcript with prepared remarks and Q&A"
+   "fetched https://stockanalysis.com/stocks/bmy/transcripts/373579-q4-2025/: full transcript with prepared remarks and Q&A",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/bmy/transcripts/373579-q4-2025/ re-extracted (10644 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2025_Q4_secondary_verbatim.md",
+    "reason": "saved file held 80/122 source paragraphs (coverage 0.66); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -135,7 +190,7 @@
   "call_date": "2026-04-30",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2026_Q1_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2026_Q1_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr data)",
   "source_url": "https://stockanalysis.com/stocks/bmy/transcripts/408485-q1-2026/",
   "audio_url": "",
@@ -150,7 +205,18 @@
    "investing.com terms: prohibit storing/reproducing content without permission, skipped",
    "gurufocus.com terms page returned 403, not used",
    "seekingalpha.com not used (no accessible ToS; not needed once StockAnalysis found)",
-   "fetched https://stockanalysis.com/stocks/bmy/transcripts/408485-q1-2026/: full transcript with prepared remarks and Q&A"
+   "fetched https://stockanalysis.com/stocks/bmy/transcripts/408485-q1-2026/: full transcript with prepared remarks and Q&A",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/bmy/transcripts/408485-q1-2026/ re-extracted (9607 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2026_Q1_secondary_verbatim.md",
+    "reason": "saved file held 78/124 source paragraphs (coverage 0.63); replaced by a fresh extraction"
+   }
   ]
  },
  {
@@ -160,7 +226,7 @@
   "call_date": "2026-07-30",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2026_Q2_secondary_verbatim.md",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2026_Q2_secondary_verbatim_refetch.md",
   "source_publisher": "StockAnalysis.com (Quartr data)",
   "source_url": "https://stockanalysis.com/stocks/bmy/transcripts/550356-q2-2026/",
   "audio_url": "",
@@ -175,7 +241,18 @@
    "investing.com terms: prohibit storing/reproducing content without permission, skipped",
    "gurufocus.com terms page returned 403, not used",
    "seekingalpha.com not used (no accessible ToS; not needed once StockAnalysis found)",
-   "fetched https://stockanalysis.com/stocks/bmy/transcripts/550356-q2-2026/: full transcript with prepared remarks and Q&A"
+   "fetched https://stockanalysis.com/stocks/bmy/transcripts/550356-q2-2026/: full transcript with prepared remarks and Q&A",
+   "2026-11-04 audit: https://stockanalysis.com/stocks/bmy/transcripts/550356-q2-2026/ re-extracted (10006 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-audit",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bmy/BMY_2026_Q2_secondary_verbatim.md",
+    "reason": "saved file held 81/122 source paragraphs (coverage 0.66); replaced by a fresh extraction"
+   }
   ]
  }
 ]

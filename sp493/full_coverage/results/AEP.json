@@ -209,17 +209,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2023_Q4_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2024-02/2023q4_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2024-02/2023q4_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2024-02/2023q4_conf_call.mp3 (HTTP 200, sha256 211f032eff970353...) listed at https://www.aep.com/newsroom/resources/earnings/2024-02/2023q4_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 60.2, 'words': 8652, 'wpm': 143.6, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 2}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -227,17 +238,28 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-30",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2024_Q1_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2024-04/2024q1_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2024-04/2024q1_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2024-04/2024q1_conf_call.mp3 (HTTP 200, sha256 d8f6adebc6e075ce...) listed at https://www.aep.com/newsroom/resources/earnings/2024-04/2024q1_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 55.1, 'words': 8170, 'wpm': 148.2, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 2}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -245,17 +267,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2024_Q2_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2024-07/2024q2_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2024-07/2024q2_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2024-07/2024q2_conf_call.mp3 (HTTP 200, sha256 f613d4f42c9e476c...) listed at https://www.aep.com/newsroom/resources/earnings/2024-07/2024q2_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 54.6, 'words': 7925, 'wpm': 145.1, 'coverage': 0.998, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -281,17 +314,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-13",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2024_Q4_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2025-02/2024q4_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2025-02/2024q4_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2025-02/2024q4_conf_call.mp3 (HTTP 200, sha256 638e2a00edb26a18...) listed at https://www.aep.com/newsroom/resources/earnings/2025-02/2024q4_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 65.7, 'words': 9757, 'wpm': 148.5, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -299,17 +343,28 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-06",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2025_Q1_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2025-05/2025q1_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2025-05/2025q1_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2025-05/2025q1_conf_call.mp3 (HTTP 200, sha256 7d81445be985e779...) listed at https://www.aep.com/newsroom/resources/earnings/2025-05/2025q1_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 63.2, 'words': 9208, 'wpm': 145.6, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -335,17 +390,28 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-29",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2025_Q3_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2025-10/2025q3_conf_call.mp3",
   "audio_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2025-10/2025q3_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2025-10/2025q3_conf_call.mp3 (HTTP 200, sha256 40f2d0b12baaa3e8...) listed at https://docs.aep.com/docs/newsroom/resources/earnings/2025-10/2025q3_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 61.2, 'words': 8937, 'wpm': 145.9, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 2}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -389,17 +455,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-30",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2026_Q2_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2026-07/2026q2_conf_call.mp3",
   "audio_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2026-07/2026q2_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2026-07/2026q2_conf_call.mp3 (HTTP 200, sha256 cc0ddff36631bd9c...) listed at https://docs.aep.com/docs/newsroom/resources/earnings/2026-07/2026q2_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 60.9, 'words': 8202, 'wpm': 134.7, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  }
 ]

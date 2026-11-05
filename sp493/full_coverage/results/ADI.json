@@ -76,12 +76,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "FY22_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY22_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -92,19 +92,30 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2022-year/1-quarter accepted (6138 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6138 words, opening and Q&A present, call date 2022-02-16 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY22_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-05-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -115,19 +126,30 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2022-year/2-quarter accepted (5902 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5902 words, opening and Q&A present, call date 2022-05-18 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY22_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -138,19 +160,30 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2022-year/3-quarter accepted (5972 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5972 words, opening and Q&A present, call date 2022-08-17 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY22_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -161,7 +194,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2022-year/4-quarter accepted (6541 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6541 words, opening and Q&A present, call date 2022-11-22 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -169,11 +213,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY23_Q1",
   "call_date": "2023-02-15",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -184,7 +228,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2023-year/1-quarter accepted (6528 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6528 words, opening and Q&A present, call date 2023-02-15 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -192,11 +247,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q2",
   "call_date": "2023-05-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -207,7 +262,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2023-year/2-quarter accepted (6589 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6589 words, opening and Q&A present, call date 2023-05-24 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -215,11 +281,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY23_Q3",
   "call_date": "2023-08-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -230,7 +296,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2023-year/3-quarter accepted (6686 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6686 words, opening and Q&A present, call date 2023-08-23 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -238,11 +315,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q4",
   "call_date": "2023-11-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -253,7 +330,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2023-year/4-quarter accepted (6316 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6316 words, opening and Q&A present, call date 2023-11-21 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -261,11 +349,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY24_Q1",
   "call_date": "2024-02-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -276,7 +364,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2024-year/1-quarter accepted (6097 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6097 words, opening and Q&A present, call date 2024-02-21 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -284,11 +383,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY24_Q2",
   "call_date": "2024-05-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -299,7 +398,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2024-year/2-quarter accepted (5824 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5824 words, opening and Q&A present, call date 2024-05-22 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -307,11 +417,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY24_Q3",
   "call_date": "2024-08-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -322,7 +432,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2024-year/3-quarter accepted (5045 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5045 words, opening and Q&A present, call date 2024-08-21 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -330,11 +451,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY24_Q4",
   "call_date": "2024-11-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -345,7 +466,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2024-year/4-quarter accepted (6508 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6508 words, opening and Q&A present, call date 2024-11-26 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -353,11 +485,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY25_Q1",
   "call_date": "2025-02-19",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -368,7 +500,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2025-year/1-quarter accepted (5519 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5519 words, opening and Q&A present, call date 2025-02-19 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -376,11 +519,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q2",
   "call_date": "2025-05-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -391,7 +534,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2025-year/2-quarter accepted (5794 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5794 words, opening and Q&A present, call date 2025-05-22 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -399,11 +553,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-08-20",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -415,7 +569,18 @@
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
    "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
-   "Fool LLM page exists as fallback only (not counted)"
+   "Fool LLM page exists as fallback only (not counted)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2025-year/3-quarter accepted (5730 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5730 words, opening and Q&A present, call date 2025-08-20 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -423,11 +588,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-11-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-25-analog-devices-inc-stock/",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -438,7 +603,18 @@
    "seekingalpha.com: terms forbid robots/scrapers/data mining: not used",
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
-   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used"
+   "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
+   "2026-11-04 sweep: https://www.marketbeat.com/earnings/reports/2025-11-25-analog-devices-inc-stock/ accepted (6434 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at MarketBeat (transcript provided by Quartr) (6434 words, opening and Q&A present, call date 2025-11-25 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -446,11 +622,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2026-02-18",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -462,7 +638,18 @@
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
    "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
-   "Fool LLM page exists as fallback only (not counted)"
+   "Fool LLM page exists as fallback only (not counted)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2026-year/1-quarter accepted (5926 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5926 words, opening and Q&A present, call date 2026-02-18 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -470,11 +657,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-05-20",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -486,7 +673,18 @@
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
    "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
-   "Fool LLM page exists as fallback only (not counted)"
+   "Fool LLM page exists as fallback only (not counted)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2026-year/2-quarter accepted (5903 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5903 words, opening and Q&A present, call date 2026-05-20 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -494,11 +692,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-08-19",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/adi/ADI_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ADI/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; seekingalpha.com: terms forbid scraping/robots; investor.analog.com blocks scripted access (403)",
   "searches": [
@@ -510,7 +708,18 @@
    "sgp.gurufocus.com transcripts index and terms: HTTP 403 (blocked): not used",
    "marketbeat.com/terms: no explicit scraping ban but 'access only through interface provided' clause; no ADI transcript found in search: not used",
    "jbiznews.com: Benzinga-API repost of FY26 Q2 only, dubious repost site: not used",
-   "Fool LLM page exists as fallback only (not counted)"
+   "Fool LLM page exists as fallback only (not counted)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ADI/transcripts/2026-year/3-quarter accepted (6391 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6391 words, opening and Q&A present, call date 2026-08-19 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]
