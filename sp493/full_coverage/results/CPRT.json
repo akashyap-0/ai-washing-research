@@ -308,11 +308,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q4",
   "call_date": "2026-09-10",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q4_secondary_verbatim.md",
-  "source_publisher": "Roic AI",
-  "source_url": "https://www.roic.ai/quote/CPRT/transcripts/2026-year/4-quarter",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q4_secondary_verbatim_marketbeat.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-9-10-copart-inc-stock/",
   "audio_url": "",
   "tos_note": "roic.ai /tos: bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on automated access to free public pages; robots.txt allows /quote/ paths",
   "searches": [
@@ -321,7 +321,8 @@
    "investors.copart.com and ir.copart.com: DNS not found; www.copart.com/investorrelations and robots.txt behind Incapsula bot challenge, not bypassed",
    "web search for Copart earnings call transcripts: only third-party aggregators (SeekingAlpha, gurufocus, insidermonkey, reportify) found; no official transcript",
    "roic.ai https://www.roic.ai/quote/CPRT/transcripts/2026-year/4-quarter -> 200, full prepared remarks and Q&A, call date 2026-09-10",
-   "NOTE: source text contains a stray non-transcript line ('default_api:view_file{...audio.mp3...}') at the start of the first Operator turn; left unedited per rules, flag for review"
+   "NOTE: source text contains a stray non-transcript line ('default_api:view_file{...audio.mp3...}') at the start of the first Operator turn; left unedited per rules, flag for review",
+   "2026-11-04 re-fetch https://www.marketbeat.com/earnings/reports/2026-9-10-copart-inc-stock/: full Quartr transcript (8380 words, 134 turns, page title 'Copart Q4 2026 Earnings Call Transcript')"
   ],
   "reconciliation": {
    "date": "2026-11-04",
@@ -329,6 +330,16 @@
    "previous_transcript_quality": "secondary_verbatim",
    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q4_secondary_verbatim.md",
    "reason": "body contains a stray agent tool-call line ('default_api:view_file ... audio.mp3') before the operator's first turn; it is unclear whether the text is the publisher's transcript or an agent transcription; left unedited"
-  }
+  },
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-1",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/cprt/CPRT_FY26_Q4_secondary_verbatim.md",
+    "reason": "ROIC page itself contains the agent tool-call line, so its text looks agent-generated from audio (kept, rejected); MarketBeat/Quartr transcript used instead"
+   }
+  ]
  }
 ]

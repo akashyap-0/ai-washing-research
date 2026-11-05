@@ -100,5 +100,31 @@
    "guessed doc_earnings/2026/q3/transcript/Q3-2026-Transcript.pdf returned 404",
    "web search for secondary transcript not performed (search budget exhausted); Fool LLM fallback page exists"
   ]
+ },
+ {
+  "calendar_year": 2021,
+  "calendar_quarter": 2,
+  "fiscal_period_label": "FY21_Q3",
+  "call_date": "2021-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/fool_2021/tierA/jci/jci_FY21_Q3_call2021-07-30.md",
+  "source_publisher": "The Motley Fool (verbatim layout)",
+  "source_url": "https://www.fool.com/earnings/call-transcripts/2021/07/30/johnson-controls-international-plc-jci-q2-2021-ear/",
+  "audio_url": "",
+  "tos_note": "",
+  "searches": [
+   "Fool sitemap discovery (2021 Q1-Q3 pull): Tier A page https://www.fool.com/earnings/call-transcripts/2021/07/30/johnson-controls-international-plc-jci-q2-2021-ear/; cached page sha256 746371d44133b3d9cd203cded4dd87a7d169fb49b1f1e46bdb7bd19cc79f941f"
+  ],
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-1",
+    "previous_outcome": "",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "Fool Tier A page for this slot was never written (filename collision with the 2021 Q1 call); rebuilt from the cached page as jci_FY21_Q3_call2021-07-30.md (10167 words)"
+   }
+  ]
  }
 ]

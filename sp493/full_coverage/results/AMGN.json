@@ -8,17 +8,18 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-01",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q1_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-amgen-inc-stock/#transcript",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q1_secondary_verbatim_refetch.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-amgen-inc-stock/",
   "audio_url": "",
   "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
   "searches": [
    "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
-   "https://www.marketbeat.com/earnings/reports/2025-5-1-amgen-inc-stock/ fetched, full transcript present"
+   "https://www.marketbeat.com/earnings/reports/2025-5-1-amgen-inc-stock/ fetched, full transcript present",
+   "2026-11-04 re-fetch https://www.marketbeat.com/earnings/reports/2025-5-1-amgen-inc-stock/: full Quartr transcript (10963 words, 136 turns, page title 'Amgen Q1 2025 Earnings Call Transcript')"
   ],
   "reconciliation": {
    "date": "2026-11-04",
@@ -26,7 +27,17 @@
    "previous_transcript_quality": "secondary_verbatim",
    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q1_secondary_verbatim.md",
    "reason": "file has a header but an empty body; re-fetch from source_url needed"
-  }
+  },
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-1",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q1_secondary_verbatim.md",
+    "reason": "earlier file empty or truncated (kept, rejected); page re-fetched and checked"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
@@ -51,17 +62,18 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q3_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-4-amgen-inc-stock/#transcript",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q3_secondary_verbatim_refetch.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-4-amgen-inc-stock/",
   "audio_url": "",
   "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
   "searches": [
    "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
-   "https://www.marketbeat.com/earnings/reports/2025-11-4-amgen-inc-stock/ fetched, full transcript present"
+   "https://www.marketbeat.com/earnings/reports/2025-11-4-amgen-inc-stock/ fetched, full transcript present",
+   "2026-11-04 re-fetch https://www.marketbeat.com/earnings/reports/2025-11-4-amgen-inc-stock/: full Quartr transcript (10499 words, 106 turns, page title 'Amgen Q3 2025 Earnings Call Transcript')"
   ],
   "reconciliation": {
    "date": "2026-11-04",
@@ -69,7 +81,17 @@
    "previous_transcript_quality": "secondary_verbatim",
    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q3_secondary_verbatim.md",
    "reason": "file has a header but an empty body; re-fetch from source_url needed"
-  }
+  },
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-1",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q3_secondary_verbatim.md",
+    "reason": "earlier file empty or truncated (kept, rejected); page re-fetched and checked"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
@@ -94,17 +116,18 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q1_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-30-amgen-inc-stock/#transcript",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q1_secondary_verbatim_refetch.md",
+  "source_publisher": "MarketBeat (transcript provided by Quartr)",
+  "source_url": "https://www.marketbeat.com/earnings/reports/2026-4-30-amgen-inc-stock/",
   "audio_url": "",
   "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
   "searches": [
    "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
-   "https://www.marketbeat.com/earnings/reports/2026-4-30-amgen-inc-stock/ fetched, full transcript present"
+   "https://www.marketbeat.com/earnings/reports/2026-4-30-amgen-inc-stock/ fetched, full transcript present",
+   "2026-11-04 re-fetch https://www.marketbeat.com/earnings/reports/2026-4-30-amgen-inc-stock/: full Quartr transcript (9726 words, 104 turns, page title 'Amgen Q1 2026 Earnings Call Transcript')"
   ],
   "reconciliation": {
    "date": "2026-11-04",
@@ -112,7 +135,17 @@
    "previous_transcript_quality": "secondary_verbatim",
    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q1_secondary_verbatim.md",
    "reason": "body is a 309-word fragment (truncated extraction); re-fetch from source_url needed"
-  }
+  },
+  "history": [
+   {
+    "date": "2026-11-04",
+    "phase": "recovery-1",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q1_secondary_verbatim.md",
+    "reason": "earlier file empty or truncated (kept, rejected); page re-fetched and checked"
+   }
+  ]
  },
  {
   "calendar_year": 2026,
