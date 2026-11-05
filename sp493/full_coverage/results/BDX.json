@@ -248,9 +248,9 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY25_Q1",
   "call_date": "2025-02-06",
-  "outcome": "new_complete",
-  "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY25_Q1_secondary_verbatim.md",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
   "source_publisher": "MarketBeat (Quartr)",
   "source_url": "https://www.marketbeat.com/earnings/reports/2025-2-5-becton-dickinson-and-company-stock/",
   "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=h72vnNtA",
@@ -261,7 +261,15 @@
    "insidermonkey.com: terms forbid robots/automated retrieval -> not used",
    "web search 'BD Becton Dickinson earnings call transcript ...': found MarketBeat, GuruFocus (gated), Reportify",
    "marketbeat.com https://www.marketbeat.com/earnings/reports/2025-2-5-becton-dickinson-and-company-stock/: full transcript found; page date label February 6, 2025"
-  ]
+  ],
+  "reconciliation": {
+   "date": "2026-11-04",
+   "previous_outcome": "new_complete",
+   "previous_transcript_quality": "secondary_verbatim",
+   "previous_file": "sp493/full_coverage/raw/secondary_verbatim/bdx/BDX_FY25_Q1_secondary_verbatim.md",
+   "reason": "claimed file was moved to sp493/full_coverage/quarantine/ (body is the Boston Scientific Q4 2024 call: cross-agent temp-file collision, see integrity_exceptions.csv); no BDX text on disk; re-fetch from source_url needed"
+  },
+  "quarantined_file": "sp493/full_coverage/quarantine/BDX_FY25_Q1_secondary_verbatim.md"
  },
  {
   "calendar_year": 2025,

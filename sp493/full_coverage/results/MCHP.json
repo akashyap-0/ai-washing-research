@@ -8,8 +8,8 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q2",
   "call_date": "2022-11-03",
-  "outcome": "new_complete",
-  "transcript_quality": "secondary_verbatim",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
   "file": "sp493/full_coverage/raw/secondary_verbatim/mchp/MCHP_FY23_Q2_secondary_verbatim.md",
   "source_publisher": "MarketBeat (Quartr)",
   "source_url": "https://www.marketbeat.com/earnings/reports/2022-11-3-microchip-technology-incorporated-stock/",
@@ -20,7 +20,14 @@
    "web search 'Microchip MCHP earnings call transcript': found marketbeat, stockanalysis, seekingalpha, yahoo",
    "fetched https://www.marketbeat.com/earnings/reports/2022-11-3-microchip-technology-incorporated-stock/"
   ],
-  "notes": "source begins mid-CFO remarks"
+  "notes": "source begins mid-CFO remarks",
+  "reconciliation": {
+   "date": "2026-11-04",
+   "previous_outcome": "new_complete",
+   "previous_transcript_quality": "secondary_verbatim",
+   "previous_file": "sp493/full_coverage/raw/secondary_verbatim/mchp/MCHP_FY23_Q2_secondary_verbatim.md",
+   "reason": "source text begins mid-sentence in the CFO's prepared remarks (operator, safe harbor and opening remarks absent); extent of missing text unknown"
+  }
  },
  {
   "calendar_year": 2022,
