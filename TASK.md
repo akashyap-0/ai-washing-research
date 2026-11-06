@@ -36,21 +36,41 @@ Tick boxes as you go and push this file with your ticks so Advik sees where you 
 - **The AI-washing measurement (`filter_earnings_calls.py`) has so far only been run on the 2,380 Fool transcripts,
   not on the full 10,477.** That is the biggest research step left (B4).
 
-### Read this before Part B
+### Getting the transcript text (do this first, about 10 minutes)
 
-The MarketBeat / ROIC / stockanalysis transcript text (about 5,600 files) is **not in GitHub on purpose**: it is
-third-party text we don't republish. It lives only on Advik's laptop under
-`sp493/full_coverage/raw/secondary_verbatim/`. Anything that reads transcript text (B1, B3, B4, B5, B6) needs that
-folder. Either:
-- run those prompts on Advik's laptop; or
-- ask Advik for a private copy of that folder (zip via Google Drive, not email to anyone else). Unzip it at the same
-  path and **never commit it**. `.git/info/exclude` is local, so add these lines to yours first:
-  ```
-  sp493/full_coverage/raw/secondary_verbatim/
-  sp493/full_coverage/quarantine/
-  sp493/full_coverage/raw_encoding_repaired/
-  sp493/full_coverage/manual_inbox/
-  ```
+The MarketBeat / ROIC / stockanalysis transcript text (about 5,600 files) is **not in this repo on purpose**. This
+repo is public, and that text is third-party material we don't republish. It is in a separate **private** repo:
+**`akashyap-0/ai-washing-transcripts`** (snapshot of Advik's laptop, 2026-11-05, 6,853 files, about 384 MB).
+Anything that reads transcript text (B1, B3, B4, B5, B6) needs it.
+
+1. Accept the GitHub invitation to `ai-washing-transcripts` (check your email or https://github.com/notifications).
+   If there's no invite, ask Advik. Backup: he has the same files as a zip (`gtown_transcripts_for_tanush.zip`) to
+   share through a restricted Google Drive link.
+2. In your clone of **this** repo, add these lines to `.git/info/exclude` **before copying anything**. That file is
+   local only, so a fresh clone doesn't have them:
+   ```
+   sp493/full_coverage/raw/secondary_verbatim/
+   sp493/full_coverage/quarantine/
+   sp493/full_coverage/raw_encoding_repaired/
+   sp493/full_coverage/manual_inbox/
+   ```
+3. Clone the private repo **next to** this one (not inside it) and copy its `sp493/` folder on top of this repo:
+   ```
+   cd ..
+   git clone https://github.com/akashyap-0/ai-washing-transcripts.git
+   cp -r ai-washing-transcripts/sp493/. ai-washing-research/sp493/
+   ```
+   On Windows PowerShell, the copy step is instead:
+   `Copy-Item -Recurse -Force ai-washing-transcripts\sp493\* ai-washing-research\sp493\`
+4. Check it worked, from this repo's root:
+   - `git status` shows **none** of those files;
+   - `python sp493/full_coverage/verify_claims.py` prints `0 with a missing file`.
+
+Rules for the private repo:
+- Keep it private. Don't fork it, and don't copy its files into this repo.
+- If you add transcripts there (for example database pulls), commit them in the private repo, never here.
+- If Advik's laptop gets newer files later (for example MarketBeat once it unblocks), he pushes a new snapshot
+  there and you `git pull` it and copy again.
 
 Rules that never change (Claude Code already follows them; you follow them by hand too):
 - No paywalls, logins we don't own, registration forms filled in by a bot, or getting around a site that blocks us
