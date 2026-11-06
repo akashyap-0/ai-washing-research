@@ -83,6 +83,8 @@ def accept(body, tk, call_date, y, q):
         alts = FORMER_NAMES.get(tk, []) + ([tk.lower()] if len(tk) >= 3 else [])
         qc["named"] = any(re.search(rf"(?<![a-z0-9]){re.escape(n)}(?![a-z0-9])", body.lower()) for n in alts)
     maps = P.calendar_quarter(call_date, fye) if call_date else None
+    if not qc["qa"]:   # analyst Q&A shown by speaker titles (MarketBeat: "Name, Analyst at Firm [hh:mm:ss]") (2026-11-05)
+        qc["qa"] = len(re.findall(r"(?mi)^[^\n]{0,60}, [^\n]{0,80}\b(analyst|equity research)\b[^\n]{0,60} at [^\n]{0,80}\[\d", body)) >= 3
     head = body[:1500]
     # stricter opening test (added 2026-11-05): the old one passed Q&A-only text because analysts say "good morning"
     has_open = bool(OPEN_RX.search(head)) and not QA_START_RX.search(body[:600])
@@ -288,7 +290,10 @@ def main():
     ap.add_argument("--tickers", default="")
     ap.add_argument("--limit-firms", type=int, default=0)
     ap.add_argument("--source", default="roic,marketbeat")
+    ap.add_argument("--cache-only", action="store_true", help="use cached pages only; send no request to any site")
     a = ap.parse_args()
+    if a.cache_only:
+        ft.polite_get = lambda url, **k: (-1, "not requested: --cache-only run", None)
     direct = {(r["ticker"], r["calendar_year"], r["calendar_quarter"])
               for r in csv.DictReader(open(ROOT / "sp493/coverage/audio_probe.csv", encoding="utf-8")) if r["kind"] == "direct_media"}
     L = [r for r in csv.DictReader(open(ROOT / "sp493/coverage/full_transcript_coverage.csv", encoding="utf-8"))

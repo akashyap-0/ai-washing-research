@@ -176,7 +176,13 @@ NO_CALL_FIRMS = {   # firms whose logs state they hold no quarterly earnings cal
     "EXPD": "Expeditors does not host earnings calls; answers written investor questions in 8-K filings",
 }
 NO_CALL_SLOTS = {("VMRK", 2026, 2): "Q2 2026 press release states no conference call was held (AvalonBay merger); "
-                                     "management presentation only"}
+                                     "management presentation only",
+                 # checked 2026-11-05: results releases say Kenvue will not host a call (pending Kimberly-Clark deal);
+                 # the 8-Ks carry the press release only, no prepared-remarks script
+                 **{("KVUE", y, q): f"no earnings call held for {y} Q{q}: the results release states Kenvue will not "
+                                    "host a quarterly conference call (pending Kimberly-Clark transaction); no prepared "
+                                    "remarks published (8-K exhibit is the press release only)"
+                    for y, q in ((2025, 4), (2026, 1), (2026, 2))}}
 NOT_YET_PUBLIC = {"VYLR"}    # listed 2026-10-01, after the window: no slot falls on or after its listing
 CEG_NOTE = ("Boundary checked 2026-11-04: CEG listed 2022-02-02; web searches found no standalone Constellation call for "
             "Q4 2021 (that quarter was reported under Exelon), so the slot stays pre_ipo")
