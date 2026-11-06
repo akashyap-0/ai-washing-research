@@ -75,9 +75,22 @@ def accept(body, tk, call_date, y, q):
     fye = int(U[tk]["fye_month"])
     qc = ft.quality(body, names_for(tk))
     maps = P.calendar_quarter(call_date, fye) if call_date else None
+    head = body[:1500]
+    # stricter opening test (added 2026-11-05): the old one passed Q&A-only text because analysts say "good morning"
+    has_open = bool(OPEN_RX.search(head)) and not QA_START_RX.search(body[:600])
     fails = [k for k, ok in (("date", maps == (y, q)), ("length", qc["ok"]), ("company", qc["named"]),
-                             ("opening", qc["opening"]), ("qa", qc["qa"])) if not ok]
+                             ("opening", qc["opening"] and has_open), ("qa", qc["qa"]),
+                             ("llm_text", not LLM_RX.search(body))) if not ok]
     return qc, maps, fails
+
+
+OPEN_RX = re.compile(r"welcome|good (morning|afternoon|day|evening)|standing by|conference call|earnings call|ladies and "
+                     r"gentlemen|listen-only|thank you for (joining|attending)|webinar|my name is|investor relations|"
+                     r"forward-looking|joining (us|me)|with me (today|on)", re.I)
+QA_START_RX = re.compile(r"(will now begin|we'll now begin|now open|begin) the question|^.{0,300}first question", re.I | re.S)
+# instruction text from a publisher's LLM post-processing leaking into the page (seen on two ROIC pages): not verbatim
+LLM_RX = re.compile(r"Identify speakers: begin each|\{thought|Every paragraph must begin with a speaker label|"
+                    r"Never output an unlabeled paragraph|Do not paraphrase, summarize, shorten")
 
 
 def header(tk, y, q, fiscal, call_date, pub, url, text_type, lim):
