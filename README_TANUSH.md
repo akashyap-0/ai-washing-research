@@ -17,24 +17,28 @@ Short handoff so you can pick things up without reading every log. Everything be
   Nothing has been hand-coded yet: `earnings_calls_canonical/manual_review_sample.csv` (150 rows) is
   blank, and the labels in `blind_annotation/` are LLM labels, not human ones.
 
-## 2. S&P 493 coverage right now
+## 2. S&P 493 coverage right now (updated 2026-11-05)
 
-9,766 of 10,572 eligible slots (92.4%) have a complete transcript:
+10,424 of 10,572 eligible slots (98.6%) have a complete transcript:
 
 | Source | Slots |
 |---|---|
 | Motley Fool (verbatim pages only) | 3,661 |
-| MarketBeat (text from Quartr) | 2,517 |
-| ROIC | 2,186 |
+| ROIC | 2,794 |
+| MarketBeat (text from Quartr) | 2,514 |
 | Official company IR transcripts | 1,176 |
 | Other open secondary sites | 125 |
-| stockanalysis.com (Quartr) | 92 |
-| Machine transcripts of official call audio (faster-whisper) | 9 |
+| stockanalysis.com (Quartr) | 124 |
+| Machine transcripts of official call audio (faster-whisper) | 30+ (job still running) |
 
-806 slots are still open: 564 no open transcript found, 115 official audio we can't download
-automatically, 108 partial (e.g. Q&A missing), 16 needing a human decision, 2 quarantined
-(wrong-company pages), 1 to obtain manually. Largest gaps: ED (22 quarters), VMRK (21), then
-HSY, MAA, TRMB, UNP, WAB, WY (19 each).
+148 slots are still open: 66 no open transcript found, 34 official audio not yet transcribed (most need a
+person to download the replay in a browser), 29 partial (e.g. opening or Q&A missing), 15 needing a human
+decision, 4 quarantined (wrong-company or AI-processed pages). Largest gaps: ED (22 quarters), L (15),
+VMRK (13), AEP (9), TROW (8), CRH and ZBRA (7).
+
+MarketBeat started blocking automated requests (Cloudflare challenge) on Nov 5, partway through the sweep.
+75 firms' MarketBeat pages were therefore never actually searched; the search log says so, and 33 open
+slots list "retry MarketBeat" as their next step. We do not get around the block; we retry once it lifts.
 
 Note: most secondary text (MarketBeat, ROIC, stockanalysis) traces back to Quartr. That matters for
 the "source" stratum in the validation sample.
@@ -85,17 +89,22 @@ python sp493/full_coverage/mojibake_scan.py
 python -m unittest discover -s tests
 ```
 
-The two collection jobs are paused and pick up where they stopped:
+Collection jobs (both resume where they stopped; the sweep is finished except the MarketBeat retry):
 
 ```
-python sp493/full_coverage/sweep_secondary.py      # ROIC + MarketBeat, firms 81-167 left
-python sp493/full_coverage/transcribe_audio.py     # 38 official recordings left (~10-15 min each on CPU)
+python sp493/full_coverage/transcribe_audio.py                          # official recordings (~10 min each on CPU)
+python sp493/full_coverage/sweep_secondary.py --source marketbeat       # only once MarketBeat stops blocking
+python sp493/full_coverage/audit_secondary.py --host marketbeat.com     # same; compares saved files to the source
 ```
 
 ## 7. Things we found and fixed (worth knowing for the write-up)
 
-- 35 stockanalysis.com transcripts (DHR, MKC, BMY) had dropped paragraphs from an earlier extraction;
-  re-extracted from the source pages.
+- 35 stockanalysis.com transcripts (DHR, MKC, BMY) and 19 ROIC transcripts (SYK) had dropped paragraphs
+  from an earlier extraction; re-extracted. Every ROIC (2,842) and stockanalysis file has now been compared
+  paragraph-by-paragraph with its source page; MarketBeat is still to do (blocked, see above).
+- Two ROIC pages (CBOE 2023 Q2, VST 2025 Q4) had a language model's transcription instructions inside the
+  text, i.e. ROIC ran them through an LLM: quarantined, not counted. Four files that started mid-call or at
+  the Q&A (AMGN x2, IRM, SNA) were downgraded to partial. Both checks now run automatically.
 - Two ROIC pages carried another company's call (CMI 2021 Q4 was Meritor; WST 2023 Q3 was Westrock
   Coffee); quarantined and blocklisted.
 - Empty or truncated files that had been logged as complete (AMGN x3, CPRT, MCHP) were re-fetched or
@@ -105,9 +114,8 @@ python sp493/full_coverage/transcribe_audio.py     # 38 official recordings left
 
 ## 8. What's next
 
-1. Finish the sweep and transcription, then rebuild the reports.
-2. Spot-check one MarketBeat and one ROIC file per firm against the source (same bug class as the
-   stockanalysis one).
+1. Finish transcription; retry MarketBeat and audit its files once it stops blocking.
+2. Decide the 15 requires_review slots (e.g. WMB Q4s: does the company hold a Q4 call at all?).
 3. Build the stratified validation sample for Prof. Schloetzer's coders (800-1,000 units; strata:
    pre/post ChatGPT, source, firm, filter tier; coders blind to which keyword fired) and a short
    coding guide.
