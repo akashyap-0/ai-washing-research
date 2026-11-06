@@ -260,6 +260,6 @@ def quality(body, names, min_words=1500):
     low = body.lower()
     words = len(body.split())
     return {"words": words, "named": any(n in low for n in names),
-            "qa": bool(re.search(r"question[- ]and[- ]answer|first question|next question|\[operator instructions\]", low)),
-            "opening": bool(re.search(r"welcome|good (morning|afternoon|day|evening)|thank you for (joining|standing by)", low[:4000])),
+            "qa": bool(re.search(r"question[- ]and[- ]answer|first question|next question|\[operator instructions\]|ask a question|your line is (now )?open|from the line of", low)),
+            "opening": bool(re.search(r"welcome|good (morning|afternoon|day|evening)|thank you for (joining|standing by)|thanks for joining|thank you all for joining", low[:4000])),
             "ok": words >= min_words}
