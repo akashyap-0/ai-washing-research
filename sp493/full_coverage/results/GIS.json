@@ -8,33 +8,55 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q3",
   "call_date": "2023-03-23",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/gis/GIS_FY23_Q3_official_text.md",
-  "source_publisher": "General Mills IR",
-  "source_url": "https://s29.q4cdn.com/993087495/files/doc_financials/2023/q3/Transcript-Final.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gis/GIS_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GIS/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "official IR site; robots allow, crawl-delay 10s respected",
   "searches": [
    "investors.generalmills.com Event.svc GetEventList feed: event lists only Transcript - Prepared Remarks PDF and prepared-remarks MP3; no Q&A transcript",
-   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget"
+   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GIS/transcripts/2023-year/3-quarter accepted (5588 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/gis/GIS_FY23_Q3_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5588 words, opening and Q&A present, call date 2023-03-23 maps to 2023 Q1); previous status partial_only"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q4",
-  "call_date": "2025-06-25",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/gis/GIS_FY25_Q4_official_text.md",
-  "source_publisher": "General Mills IR",
-  "source_url": "https://s29.q4cdn.com/993087495/files/doc_financials/2025/q4/F25-Q4-Earnings-Transcript.pdf",
+  "call_date": "2025-06-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gis/GIS_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GIS/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "official IR site; robots allow, crawl-delay 10s respected",
   "searches": [
    "investors.generalmills.com Event.svc GetEventList feed: event lists only Transcript - Prepared Remarks PDF and prepared-remarks MP3; no Q&A transcript",
-   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget"
+   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GIS/transcripts/2025-year/4-quarter accepted (6597 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/gis/GIS_FY25_Q4_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6597 words, opening and Q&A present, call date 2025-06-26 maps to 2025 Q2); previous status partial_only"
+   }
   ]
  },
  {
@@ -42,16 +64,27 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2025-09-17",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/gis/GIS_FY26_Q1_official_text.md",
-  "source_publisher": "General Mills IR",
-  "source_url": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q1/F26-Q1-Earnings-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gis/GIS_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GIS/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "official IR site; robots allow, crawl-delay 10s respected",
   "searches": [
    "investors.generalmills.com Event.svc GetEventList feed: event lists only Transcript - Prepared Remarks PDF and prepared-remarks MP3; no Q&A transcript",
-   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget"
+   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GIS/transcripts/2026-year/1-quarter accepted (7072 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/gis/GIS_FY26_Q1_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7072 words, opening and Q&A present, call date 2025-09-17 maps to 2025 Q3); previous status partial_only"
+   }
   ]
  },
  {
@@ -59,16 +92,27 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2025-12-17",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/gis/GIS_FY26_Q2_official_text.md",
-  "source_publisher": "General Mills IR",
-  "source_url": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q2/F26-Q2-Earnings-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gis/GIS_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GIS/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "official IR site; robots allow, crawl-delay 10s respected",
   "searches": [
    "investors.generalmills.com Event.svc GetEventList feed: event lists only Transcript - Prepared Remarks PDF and prepared-remarks MP3; no Q&A transcript",
-   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget"
+   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GIS/transcripts/2026-year/2-quarter accepted (3975 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/gis/GIS_FY26_Q2_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3975 words, opening and Q&A present, call date 2025-12-17 maps to 2025 Q4); previous status partial_only"
+   }
   ]
  },
  {
@@ -76,16 +120,27 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-03-18",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/gis/GIS_FY26_Q3_official_text.md",
-  "source_publisher": "General Mills IR",
-  "source_url": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q3/F26-Q3-Earnings-Transcript-For-Website.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gis/GIS_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GIS/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "official IR site; robots allow, crawl-delay 10s respected",
   "searches": [
    "investors.generalmills.com Event.svc GetEventList feed: event lists only Transcript - Prepared Remarks PDF and prepared-remarks MP3; no Q&A transcript",
-   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget"
+   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GIS/transcripts/2026-year/3-quarter accepted (6296 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/gis/GIS_FY26_Q3_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6296 words, opening and Q&A present, call date 2026-03-18 maps to 2026 Q1); previous status partial_only"
+   }
   ]
  },
  {
@@ -93,16 +148,27 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q4",
   "call_date": "2026-07-01",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/gis/GIS_FY26_Q4_official_text.md",
-  "source_publisher": "General Mills IR",
-  "source_url": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/F26-Q4-Earnings-Transcript.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gis/GIS_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GIS/transcripts/2026-year/4-quarter",
   "audio_url": "",
   "tos_note": "official IR site; robots allow, crawl-delay 10s respected",
   "searches": [
    "investors.generalmills.com Event.svc GetEventList feed: event lists only Transcript - Prepared Remarks PDF and prepared-remarks MP3; no Q&A transcript",
-   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget"
+   "web search for full transcript found Seeking Alpha, Insider Monkey, Yahoo Finance, GuruFocus, Fintool, AlphaStreet, Bullfincher listings; Insider Monkey terms forbid robot/spider/automatic retrieval so not used (Yahoo carries same Insider Monkey text); Seeking Alpha not accessed (gated); others not pursued within budget",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GIS/transcripts/2026-year/4-quarter accepted (5789 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/gis/GIS_FY26_Q4_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5789 words, opening and Q&A present, call date 2026-07-01 maps to 2026 Q2); previous status partial_only"
+   }
   ]
  }
 ]

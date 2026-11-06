@@ -7,342 +7,540 @@
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY22_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-03-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2022-year/3-quarter accepted (11658 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11658 words, opening and Q&A present, call date 2022-03-24 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY22_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-06-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2022-year/4-quarter accepted (11738 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11738 words, opening and Q&A present, call date 2022-06-23 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-09-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2023-year/1-quarter accepted (14137 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (14137 words, opening and Q&A present, call date 2022-09-23 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "FY23_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-12-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2023-year/2-quarter accepted (12345 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12345 words, opening and Q&A present, call date 2022-12-16 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-03-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2023-year/3-quarter accepted (11279 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11279 words, opening and Q&A present, call date 2023-03-23 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY23_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-06-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2023-year/4-quarter accepted (12246 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12246 words, opening and Q&A present, call date 2023-06-22 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY24_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-09-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2024-year/1-quarter accepted (12718 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12718 words, opening and Q&A present, call date 2023-09-21 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "FY24_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-12-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2024-year/2-quarter accepted (11574 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11574 words, opening and Q&A present, call date 2023-12-15 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY24_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-03-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2024-year/3-quarter accepted (9996 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9996 words, opening and Q&A present, call date 2024-03-21 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY24_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-06-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2024-year/4-quarter accepted (12790 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12790 words, opening and Q&A present, call date 2024-06-20 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-09-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2025-year/1-quarter accepted (13713 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13713 words, opening and Q&A present, call date 2024-09-19 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "FY25_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-12-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2025-year/2-quarter accepted (12122 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12122 words, opening and Q&A present, call date 2024-12-19 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-03-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2025-year/3-quarter accepted (11952 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11952 words, opening and Q&A present, call date 2025-03-20 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-06-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2025-year/4-quarter accepted (11909 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11909 words, opening and Q&A present, call date 2025-06-20 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY26_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-09-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2026-year/1-quarter accepted (10695 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10695 words, opening and Q&A present, call date 2025-09-18 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-12-18",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2026-year/2-quarter accepted (12072 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12072 words, opening and Q&A present, call date 2025-12-18 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-03-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2026-year/3-quarter accepted (11869 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11869 words, opening and Q&A present, call date 2026-03-19 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-06-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dri/DRI_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DRI/transcripts/2026-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; marketbeat: terms restrict access to its interface; others not accessible",
   "searches": [
    "investor.darden.com robots.txt allows; IR site and event pages list calls with webcast widget and slides only, no transcript or audio URL in static HTML",
    "web search 'Darden earnings call transcript investor.darden.com': no official transcripts; only Seeking Alpha, MarketBeat, StockAnalysis, MarketScreener, GuruFocus, Yahoo",
    "stockanalysis.com has full text for these calls but its terms of use forbid bots/scripts/scrapers: terms forbid automated access; not used (two pages fetched during ToS check were discarded, not saved)",
-   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)"
+   "marketbeat.com terms bar access other than via its interface and copying; treated as not usable; seekingalpha/gurufocus (subscription)/yahoo not used; marketscreener returns Access Denied; investing.com and roic.ai not fetched (no accessible transcript confirmed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DRI/transcripts/2026-year/4-quarter accepted (12326 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12326 words, opening and Q&A present, call date 2026-06-25 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

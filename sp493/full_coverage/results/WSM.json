@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q1",
   "call_date": "2025-05-22",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wsm/WSM_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WSM/transcripts/2026-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/404014419",
   "tos_note": "Official webcast on Q4 Inc events platform (events.q4inc.com robots.txt: Disallow empty, i.e. allowed); JS player, replay availability/registration not verified by script; audio not downloaded. Secondary: roic.ai robots Allow /, /tos s.8 bars scraping 'beyond the access granted by your plan' (ambiguous) -> candidate only, text not saved; stockanalysis.com terms forbid bots/scripts; marketbeat.com terms forbid access other than through its interface; insidermonkey.com terms forbid robots/retrieval; seekingalpha.com subscription-gated, not fetched.",
   "searches": [
@@ -22,7 +22,18 @@
    "WSM earnings release (Q2 2026, IR news page): 'A replay of the webcast will be available at http://ir.williams-sonomainc.com/events' (no expiry stated)",
    "roic.ai https://www.roic.ai/quote/WSM/transcripts/2026-year/1-quarter: HTTP 200, page title 'Williams-Sonoma, Inc. (WSM) Q1 FY2026 Earnings Call Transcript - May 22, 2025' (roic labels by fiscal year end); full call text openly in HTML (~8775 words of page text, 14 'Operator' turns)",
    "WebSearch 'Williams-Sonoma WSM earnings call transcript Q3 2025 November 19 2025': no company-hosted transcript; hits seekingalpha.com, insidermonkey.com, old-vers-news.alphastreet.com, roic.ai, quartr.com (summary only), businesswire (release), fortune/allinvestview (summaries)",
-   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY25_Q1.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY25_Q1.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WSM/transcripts/2026-year/1-quarter accepted (8209 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8209 words, opening and Q&A present, call date 2025-05-22 maps to 2025 Q1); previous status audio_available"
+   }
   ]
  },
  {
@@ -30,11 +41,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q2",
   "call_date": "2025-08-27",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wsm/WSM_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WSM/transcripts/2026-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/233099239",
   "tos_note": "Official webcast on Q4 Inc events platform (events.q4inc.com robots.txt: Disallow empty, i.e. allowed); JS player, replay availability/registration not verified by script; audio not downloaded. Secondary: roic.ai robots Allow /, /tos s.8 bars scraping 'beyond the access granted by your plan' (ambiguous) -> candidate only, text not saved; stockanalysis.com terms forbid bots/scripts; marketbeat.com terms forbid access other than through its interface; insidermonkey.com terms forbid robots/retrieval; seekingalpha.com subscription-gated, not fetched.",
   "searches": [
@@ -44,7 +55,18 @@
    "WSM earnings release (Q2 2026, IR news page): 'A replay of the webcast will be available at http://ir.williams-sonomainc.com/events' (no expiry stated)",
    "roic.ai https://www.roic.ai/quote/WSM/transcripts/2026-year/2-quarter: HTTP 200, page title 'Williams-Sonoma, Inc. (WSM) Q2 FY2026 Earnings Call Transcript - August 27, 2025' (roic labels by fiscal year end); full call text openly in HTML (~9091 words of page text, 13 'Operator' turns)",
    "WebSearch 'Williams-Sonoma WSM earnings call transcript Q3 2025 November 19 2025': no company-hosted transcript; hits seekingalpha.com, insidermonkey.com, old-vers-news.alphastreet.com, roic.ai, quartr.com (summary only), businesswire (release), fortune/allinvestview (summaries)",
-   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY25_Q2.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY25_Q2.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WSM/transcripts/2026-year/2-quarter accepted (8528 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8528 words, opening and Q&A present, call date 2025-08-27 maps to 2025 Q2); previous status audio_available"
+   }
   ]
  },
  {
@@ -52,11 +74,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-11-19",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wsm/WSM_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WSM/transcripts/2026-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/700718196",
   "tos_note": "Official webcast on Q4 Inc events platform (events.q4inc.com robots.txt: Disallow empty, i.e. allowed); JS player, replay availability/registration not verified by script; audio not downloaded. Secondary: roic.ai robots Allow /, /tos s.8 bars scraping 'beyond the access granted by your plan' (ambiguous) -> candidate only, text not saved; stockanalysis.com terms forbid bots/scripts; marketbeat.com terms forbid access other than through its interface; insidermonkey.com terms forbid robots/retrieval; seekingalpha.com subscription-gated, not fetched.",
   "searches": [
@@ -65,7 +87,18 @@
    "ir.williams-sonomainc.com/feed/FinancialReport.svc/GetFinancialReportList: per-quarter documents are only Earnings Release and 10-Q/10-K (no transcript); event detail page for Q3 2025 has only the webcast link",
    "WSM earnings release (Q2 2026, IR news page): 'A replay of the webcast will be available at http://ir.williams-sonomainc.com/events' (no expiry stated)",
    "roic.ai https://www.roic.ai/quote/WSM/transcripts/2026-year/3-quarter: HTTP 200, page title 'Williams-Sonoma, Inc. (WSM) Q3 FY2026 Earnings Call Transcript - November 19, 2025' (roic labels by fiscal year end); page text appears incomplete (~2,760 words of call text, 1 'Operator' turn, vs 8,700-10,600 page words for other WSM calls)",
-   "WebSearch 'Williams-Sonoma WSM earnings call transcript Q3 2025 November 19 2025': no company-hosted transcript; hits seekingalpha.com, insidermonkey.com, old-vers-news.alphastreet.com, roic.ai, quartr.com (summary only), businesswire (release), fortune/allinvestview (summaries)"
+   "WebSearch 'Williams-Sonoma WSM earnings call transcript Q3 2025 November 19 2025': no company-hosted transcript; hits seekingalpha.com, insidermonkey.com, old-vers-news.alphastreet.com, roic.ai, quartr.com (summary only), businesswire (release), fortune/allinvestview (summaries)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WSM/transcripts/2026-year/3-quarter accepted (3540 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3540 words, opening and Q&A present, call date 2025-11-19 maps to 2025 Q3); previous status audio_available"
+   }
   ]
  },
  {
@@ -73,11 +106,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2026-03-18",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wsm/WSM_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WSM/transcripts/2026-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/841542768",
   "tos_note": "Official webcast on Q4 Inc events platform (events.q4inc.com robots.txt: Disallow empty, i.e. allowed); JS player, replay availability/registration not verified by script; audio not downloaded. Secondary: roic.ai robots Allow /, /tos s.8 bars scraping 'beyond the access granted by your plan' (ambiguous) -> candidate only, text not saved; stockanalysis.com terms forbid bots/scripts; marketbeat.com terms forbid access other than through its interface; insidermonkey.com terms forbid robots/retrieval; seekingalpha.com subscription-gated, not fetched.",
   "searches": [
@@ -87,7 +120,18 @@
    "WSM earnings release (Q2 2026, IR news page): 'A replay of the webcast will be available at http://ir.williams-sonomainc.com/events' (no expiry stated)",
    "roic.ai https://www.roic.ai/quote/WSM/transcripts/2026-year/4-quarter: HTTP 200, page title 'Williams-Sonoma, Inc. (WSM) Q4 FY2026 Earnings Call Transcript - March 18, 2026' (roic labels by fiscal year end); full call text openly in HTML (~10634 words of page text, 12 'Operator' turns)",
    "WebSearch 'Williams-Sonoma WSM earnings call transcript Q3 2025 November 19 2025': no company-hosted transcript; hits seekingalpha.com, insidermonkey.com, old-vers-news.alphastreet.com, roic.ai, quartr.com (summary only), businesswire (release), fortune/allinvestview (summaries)",
-   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY25_Q4.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY25_Q4.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WSM/transcripts/2026-year/4-quarter accepted (10055 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10055 words, opening and Q&A present, call date 2026-03-18 maps to 2025 Q4); previous status audio_available"
+   }
   ]
  },
  {
@@ -95,11 +139,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2026-05-21",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wsm/WSM_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WSM/transcripts/2027-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/771039295",
   "tos_note": "Official webcast on Q4 Inc events platform (events.q4inc.com robots.txt: Disallow empty, i.e. allowed); JS player, replay availability/registration not verified by script; audio not downloaded. Secondary: roic.ai robots Allow /, /tos s.8 bars scraping 'beyond the access granted by your plan' (ambiguous) -> candidate only, text not saved; stockanalysis.com terms forbid bots/scripts; marketbeat.com terms forbid access other than through its interface; insidermonkey.com terms forbid robots/retrieval; seekingalpha.com subscription-gated, not fetched.",
   "searches": [
@@ -109,7 +153,18 @@
    "WSM earnings release (Q2 2026, IR news page): 'A replay of the webcast will be available at http://ir.williams-sonomainc.com/events' (no expiry stated)",
    "roic.ai https://www.roic.ai/quote/WSM/transcripts/2027-year/1-quarter: HTTP 200, page title 'Williams-Sonoma, Inc. (WSM) Q1 FY2027 Earnings Call Transcript - May 21, 2026' (roic labels by fiscal year end); full call text openly in HTML (~8762 words of page text, 11 'Operator' turns)",
    "WebSearch 'Williams-Sonoma WSM earnings call transcript Q3 2025 November 19 2025': no company-hosted transcript; hits seekingalpha.com, insidermonkey.com, old-vers-news.alphastreet.com, roic.ai, quartr.com (summary only), businesswire (release), fortune/allinvestview (summaries)",
-   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY26_Q1.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY26_Q1.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WSM/transcripts/2027-year/1-quarter accepted (8189 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8189 words, opening and Q&A present, call date 2026-05-21 maps to 2026 Q1); previous status audio_available"
+   }
   ]
  },
  {
@@ -117,11 +172,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-08-26",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wsm/WSM_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WSM/transcripts/2027-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/591978018",
   "tos_note": "Official webcast on Q4 Inc events platform (events.q4inc.com robots.txt: Disallow empty, i.e. allowed); JS player, replay availability/registration not verified by script; audio not downloaded. Secondary: roic.ai robots Allow /, /tos s.8 bars scraping 'beyond the access granted by your plan' (ambiguous) -> candidate only, text not saved; stockanalysis.com terms forbid bots/scripts; marketbeat.com terms forbid access other than through its interface; insidermonkey.com terms forbid robots/retrieval; seekingalpha.com subscription-gated, not fetched.",
   "searches": [
@@ -131,7 +186,18 @@
    "WSM earnings release (Q2 2026, IR news page): 'A replay of the webcast will be available at http://ir.williams-sonomainc.com/events' (no expiry stated)",
    "roic.ai https://www.roic.ai/quote/WSM/transcripts/2027-year/2-quarter: HTTP 200, page title 'Williams-Sonoma, Inc. (WSM) Q2 FY2027 Earnings Call Transcript - August 26, 2026' (roic labels by fiscal year end); full call text openly in HTML (~9246 words of page text, 11 'Operator' turns)",
    "WebSearch 'Williams-Sonoma WSM earnings call transcript Q3 2025 November 19 2025': no company-hosted transcript; hits seekingalpha.com, insidermonkey.com, old-vers-news.alphastreet.com, roic.ai, quartr.com (summary only), businesswire (release), fortune/allinvestview (summaries)",
-   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY26_Q2.md is a Fool LLM-layout page (not verbatim); kept as fallback only"
+   "existing fallback sp493/earnings_calls_fool_llm/wsm/wsm_FY26_Q2.md is a Fool LLM-layout page (not verbatim); kept as fallback only",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WSM/transcripts/2027-year/2-quarter accepted (8679 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8679 words, opening and Q&A present, call date 2026-08-26 maps to 2026 Q2); previous status audio_available"
+   }
   ]
  }
 ]

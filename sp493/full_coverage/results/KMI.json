@@ -8,18 +8,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-19",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmi/KMI_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMI/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "not used; no secondary site fetched for text",
   "searches": [
    "ir.kindermorgan.com robots.txt (Allow /, crawl-delay 10)",
    "ir.kindermorgan.com Event.svc/GetEventList year feeds 2023/2025/2026: earnings events list only a q4inc registration webcast link (https://events.q4inc.com/attendee/276236019), no transcript or captions attachments; webcast page itself has no direct media/replay URL visible",
    "WebSearch unavailable (budget exhausted), so no secondary-site search run",
-   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed"
+   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMI/transcripts/2023-year/1-quarter accepted (6011 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6011 words, opening and Q&A present, call date 2023-04-19 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -27,18 +38,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-16",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmi/KMI_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMI/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "not used; no secondary site fetched for text",
   "searches": [
    "ir.kindermorgan.com robots.txt (Allow /, crawl-delay 10)",
    "ir.kindermorgan.com Event.svc/GetEventList year feeds 2023/2025/2026: earnings events list only a q4inc registration webcast link (https://events.q4inc.com/attendee/290685108), no transcript or captions attachments; webcast page itself has no direct media/replay URL visible",
    "WebSearch unavailable (budget exhausted), so no secondary-site search run",
-   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed"
+   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMI/transcripts/2025-year/1-quarter accepted (7641 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7641 words, opening and Q&A present, call date 2025-04-16 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -46,18 +68,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-16",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmi/KMI_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMI/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "not used; no secondary site fetched for text",
   "searches": [
    "ir.kindermorgan.com robots.txt (Allow /, crawl-delay 10)",
    "ir.kindermorgan.com Event.svc/GetEventList year feeds 2023/2025/2026: earnings events list only a q4inc registration webcast link (https://events.q4inc.com/attendee/958305118), no transcript or captions attachments; webcast page itself has no direct media/replay URL visible",
    "WebSearch unavailable (budget exhausted), so no secondary-site search run",
-   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed"
+   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMI/transcripts/2025-year/2-quarter accepted (8189 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8189 words, opening and Q&A present, call date 2025-07-16 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -65,18 +98,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmi/KMI_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMI/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "not used; no secondary site fetched for text",
   "searches": [
    "ir.kindermorgan.com robots.txt (Allow /, crawl-delay 10)",
    "ir.kindermorgan.com Event.svc/GetEventList year feeds 2023/2025/2026: earnings events list only a q4inc registration webcast link (https://events.q4inc.com/attendee/456540981), no transcript or captions attachments; webcast page itself has no direct media/replay URL visible",
    "WebSearch unavailable (budget exhausted), so no secondary-site search run",
-   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed"
+   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMI/transcripts/2025-year/3-quarter accepted (7744 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7744 words, opening and Q&A present, call date 2025-10-22 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -84,18 +128,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmi/KMI_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMI/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "not used; no secondary site fetched for text",
   "searches": [
    "ir.kindermorgan.com robots.txt (Allow /, crawl-delay 10)",
    "ir.kindermorgan.com Event.svc/GetEventList year feeds 2023/2025/2026: earnings events list only a q4inc registration webcast link (https://events.q4inc.com/attendee/630677465), no transcript or captions attachments; webcast page itself has no direct media/replay URL visible",
    "WebSearch unavailable (budget exhausted), so no secondary-site search run",
-   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed"
+   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMI/transcripts/2025-year/4-quarter accepted (6312 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6312 words, opening and Q&A present, call date 2026-01-21 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -103,18 +158,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmi/KMI_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMI/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "not used; no secondary site fetched for text",
   "searches": [
    "ir.kindermorgan.com robots.txt (Allow /, crawl-delay 10)",
    "ir.kindermorgan.com Event.svc/GetEventList year feeds 2023/2025/2026: earnings events list only a q4inc registration webcast link (https://events.q4inc.com/attendee/866091806), no transcript or captions attachments; webcast page itself has no direct media/replay URL visible",
    "WebSearch unavailable (budget exhausted), so no secondary-site search run",
-   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed"
+   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMI/transcripts/2026-year/1-quarter accepted (7440 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7440 words, opening and Q&A present, call date 2026-04-22 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -122,18 +188,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kmi/KMI_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KMI/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "not used; no secondary site fetched for text",
   "searches": [
    "ir.kindermorgan.com robots.txt (Allow /, crawl-delay 10)",
    "ir.kindermorgan.com Event.svc/GetEventList year feeds 2023/2025/2026: earnings events list only a q4inc registration webcast link (https://events.q4inc.com/attendee/576286195), no transcript or captions attachments; webcast page itself has no direct media/replay URL visible",
    "WebSearch unavailable (budget exhausted), so no secondary-site search run",
-   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed"
+   "marketbeat.com KMI earnings page via WebFetch: no transcript links for this quarter; not pursued, ToS not reviewed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KMI/transcripts/2026-year/2-quarter accepted (7254 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7254 words, opening and Q&A present, call date 2026-07-22 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

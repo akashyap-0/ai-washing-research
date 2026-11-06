@@ -314,9 +314,9 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-26",
-  "outcome": "new_complete",
-  "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/vst/VST_2025_Q4_secondary_verbatim.md",
+  "outcome": "requires_review",
+  "transcript_quality": "none",
+  "file": "",
   "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/VST/transcripts/2025-year/4-quarter",
   "audio_url": "",
@@ -325,7 +325,8 @@
    "investor.vistracorp.com/events-and-presentations (event list 2024Q3-2026Q2): webcast + presentation + press release only, no transcript or captions",
    "WebSearch 'Vistra VST earnings call transcript Q3 2025': Seeking Alpha (gated), roic.ai, MarketBeat/Quartr, Equibles, bitcoinminingstock.io (gated summary)",
    "roic.ai page for Q4 FY2025 fetched: text is corrupted by leaked LLM prompt/scratchpad text (e.g. formatting-rule list, 'Wait, what is Eric's last name?') at the start; not saved as verbatim. Seeking Alpha/MarketBeat-Quartr not fetched.",
-   "2026-11-04 sweep: https://www.roic.ai/quote/VST/transcripts/2025-year/4-quarter accepted (10058 words)"
+   "2026-11-04 sweep: https://www.roic.ai/quote/VST/transcripts/2025-year/4-quarter accepted (10058 words)",
+   "https://www.roic.ai/quote/VST/transcripts/2025-year/4-quarter: rejected 2026-11-05, ROIC text contains a language model's reasoning and instructions ('{thought Let's double-check all details ...') inside the operator turn: publisher LLM output, not verbatim"
   ],
   "history": [
    {
@@ -335,8 +336,17 @@
     "previous_transcript_quality": "none",
     "previous_file": "",
     "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10058 words, opening and Q&A present, call date 2026-02-26 maps to 2025 Q4); previous status requires_review"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-screen",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/vst/VST_2025_Q4_secondary_verbatim.md",
+    "reason": "LLM-processed text: ROIC text contains a language model's reasoning and instructions ('{thought Let's double-check all details ...') inside the operator turn: publisher LLM output, not verbatim; file quarantined, status restored"
    }
-  ]
+  ],
+  "quarantined_file": "sp493/full_coverage/quarantine/VST_2025_Q4_secondary_verbatim.md"
  },
  {
   "calendar_year": 2026,

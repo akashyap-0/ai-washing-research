@@ -146,17 +146,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aon/AON_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AON/transcripts/2025-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/816879128",
   "tos_note": "gurufocus/nasdaq terms not retrievable (bot-protection block)",
   "searches": [
    "ir.aon.com events item=97 (Q4 2025): slides and webcast link only, no transcript link; filecache.investorroom.com not found by search",
    "web search for Q4 2025 corrected transcript PDF: none indexed",
-   "Candidate secondary sources seen in search: seekingalpha, investing.com (AI-style recap), gurufocus, marketbeat; gurufocus.com and nasdaq.com returned bot-protection 403/blocked to scripted fetch, not bypassed; Seeking Alpha not accessed; fool.com excluded per instructions"
+   "Candidate secondary sources seen in search: seekingalpha, investing.com (AI-style recap), gurufocus, marketbeat; gurufocus.com and nasdaq.com returned bot-protection 403/blocked to scripted fetch, not bypassed; Seeking Alpha not accessed; fool.com excluded per instructions",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AON/transcripts/2025-year/4-quarter accepted (8934 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8934 words, opening and Q&A present, call date 2026-01-30 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  }
 ]

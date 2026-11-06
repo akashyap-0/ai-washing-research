@@ -8,18 +8,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wynn/WYNN_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WYNN/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "investors.wynnresorts.com (alias of wynnresortslimited.gcs-web.com) serves robots.txt (no rule against this path) but returns HTTP 403 'Access Denied' (Akamai) to the study User-Agent and to WebFetch for the events page - treated as an access control, not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only). Also seen: investing.com (terms prohibit storing/reproducing content without permission), pulse.bot (Fool-derived summary), marketscreener (listing only).",
   "searches": [
    "investors.wynnresorts.com/news-events/events-presentations: HTTP 403 Access Denied (Akamai) for the study UA and for WebFetch; IR event archive, webcast replays and any transcript links could not be checked",
    "SEC EDGAR: 8-K Item 2.02 accession 0001174922-25-000083; date from 8-K Item 2.02 filing date and web search (Seeking Alpha/press coverage: call May 6, 2025, 4:30 p.m. ET)",
    "SEC EDGAR full-text search (efts, CIK 0001174922, 2021-2026, 'Operator' + 'analyst'): only DEF 14A hits; no transcript exhibit",
-   "web search 'Wynn Resorts earnings call transcript' (Q1 2025 and IR static-files queries): seekingalpha, marketbeat, insidermonkey, investing.com, allmind.ai, gurufocus, stockanalysis, marketscreener, pulse.bot; no official transcript and none usable (see tos_note)"
+   "web search 'Wynn Resorts earnings call transcript' (Q1 2025 and IR static-files queries): seekingalpha, marketbeat, insidermonkey, investing.com, allmind.ai, gurufocus, stockanalysis, marketscreener, pulse.bot; no official transcript and none usable (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WYNN/transcripts/2025-year/1-quarter accepted (6543 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6543 words, opening and Q&A present, call date 2025-05-06 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -27,18 +38,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wynn/WYNN_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WYNN/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "investors.wynnresorts.com (alias of wynnresortslimited.gcs-web.com) serves robots.txt (no rule against this path) but returns HTTP 403 'Access Denied' (Akamai) to the study User-Agent and to WebFetch for the events page - treated as an access control, not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only). Also seen: investing.com (terms prohibit storing/reproducing content without permission), pulse.bot (Fool-derived summary), marketscreener (listing only).",
   "searches": [
    "investors.wynnresorts.com/news-events/events-presentations: HTTP 403 Access Denied (Akamai) for the study UA and for WebFetch; IR event archive, webcast replays and any transcript links could not be checked",
    "SEC EDGAR: 8-K Item 2.02 accession 0001174922-25-000111; date stated in the 8-K Ex. 99.1 press release: 'conference call ... on August 7, 2025 at 1:30 p.m. PT (4:30 p.m. ET)', live audio webcast at wynnresorts.com",
    "SEC EDGAR full-text search (efts, CIK 0001174922, 2021-2026, 'Operator' + 'analyst'): only DEF 14A hits; no transcript exhibit",
-   "web search 'Wynn Resorts earnings call transcript' (Q1 2025 and IR static-files queries): seekingalpha, marketbeat, insidermonkey, investing.com, allmind.ai, gurufocus, stockanalysis, marketscreener, pulse.bot; no official transcript and none usable (see tos_note)"
+   "web search 'Wynn Resorts earnings call transcript' (Q1 2025 and IR static-files queries): seekingalpha, marketbeat, insidermonkey, investing.com, allmind.ai, gurufocus, stockanalysis, marketscreener, pulse.bot; no official transcript and none usable (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WYNN/transcripts/2025-year/2-quarter accepted (5632 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5632 words, opening and Q&A present, call date 2025-08-07 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -46,11 +68,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wynn/WYNN_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WYNN/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "investors.wynnresorts.com (alias of wynnresortslimited.gcs-web.com) serves robots.txt (no rule against this path) but returns HTTP 403 'Access Denied' (Akamai) to the study User-Agent and to WebFetch for the events page - treated as an access control, not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only). Also seen: investing.com (terms prohibit storing/reproducing content without permission), pulse.bot (Fool-derived summary), marketscreener (listing only).",
   "searches": [
@@ -58,7 +80,18 @@
    "SEC EDGAR: 8-K Item 2.02 accession 0001174922-25-000150; date matches panel and 8-K Item 2.02 filing date",
    "SEC EDGAR full-text search (efts, CIK 0001174922, 2021-2026, 'Operator' + 'analyst'): only DEF 14A hits; no transcript exhibit",
    "web search 'Wynn Resorts earnings call transcript' (Q1 2025 and IR static-files queries): seekingalpha, marketbeat, insidermonkey, investing.com, allmind.ai, gurufocus, stockanalysis, marketscreener, pulse.bot; no official transcript and none usable (see tos_note)",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wynn/wynn_2025_Q3.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wynn/wynn_2025_Q3.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WYNN/transcripts/2025-year/3-quarter accepted (6967 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6967 words, opening and Q&A present, call date 2025-11-06 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -66,11 +99,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-12",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wynn/WYNN_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WYNN/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "investors.wynnresorts.com (alias of wynnresortslimited.gcs-web.com) serves robots.txt (no rule against this path) but returns HTTP 403 'Access Denied' (Akamai) to the study User-Agent and to WebFetch for the events page - treated as an access control, not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only). Also seen: investing.com (terms prohibit storing/reproducing content without permission), pulse.bot (Fool-derived summary), marketscreener (listing only).",
   "searches": [
@@ -78,7 +111,18 @@
    "SEC EDGAR: 8-K Item 2.02 accession 0001174922-26-000007; date matches panel and 8-K Item 2.02 filing date",
    "SEC EDGAR full-text search (efts, CIK 0001174922, 2021-2026, 'Operator' + 'analyst'): only DEF 14A hits; no transcript exhibit",
    "web search 'Wynn Resorts earnings call transcript' (Q1 2025 and IR static-files queries): seekingalpha, marketbeat, insidermonkey, investing.com, allmind.ai, gurufocus, stockanalysis, marketscreener, pulse.bot; no official transcript and none usable (see tos_note)",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wynn/wynn_2025_Q4.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wynn/wynn_2025_Q4.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WYNN/transcripts/2025-year/4-quarter accepted (8089 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8089 words, opening and Q&A present, call date 2026-02-12 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -86,11 +130,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wynn/WYNN_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WYNN/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "investors.wynnresorts.com (alias of wynnresortslimited.gcs-web.com) serves robots.txt (no rule against this path) but returns HTTP 403 'Access Denied' (Akamai) to the study User-Agent and to WebFetch for the events page - treated as an access control, not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only). Also seen: investing.com (terms prohibit storing/reproducing content without permission), pulse.bot (Fool-derived summary), marketscreener (listing only).",
   "searches": [
@@ -98,7 +142,18 @@
    "SEC EDGAR: 8-K Item 2.02 accession 0001174922-26-000034; date matches panel and 8-K Item 2.02 filing date",
    "SEC EDGAR full-text search (efts, CIK 0001174922, 2021-2026, 'Operator' + 'analyst'): only DEF 14A hits; no transcript exhibit",
    "web search 'Wynn Resorts earnings call transcript' (Q1 2025 and IR static-files queries): seekingalpha, marketbeat, insidermonkey, investing.com, allmind.ai, gurufocus, stockanalysis, marketscreener, pulse.bot; no official transcript and none usable (see tos_note)",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wynn/wynn_2026_Q1.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wynn/wynn_2026_Q1.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WYNN/transcripts/2026-year/1-quarter accepted (8697 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8697 words, opening and Q&A present, call date 2026-05-07 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -106,11 +161,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wynn/WYNN_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WYNN/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "investors.wynnresorts.com (alias of wynnresortslimited.gcs-web.com) serves robots.txt (no rule against this path) but returns HTTP 403 'Access Denied' (Akamai) to the study User-Agent and to WebFetch for the events page - treated as an access control, not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only). Also seen: investing.com (terms prohibit storing/reproducing content without permission), pulse.bot (Fool-derived summary), marketscreener (listing only).",
   "searches": [
@@ -118,7 +173,18 @@
    "SEC EDGAR: 8-K Item 2.02 accession 0001174922-26-000051; date matches panel and 8-K Item 2.02 filing date",
    "SEC EDGAR full-text search (efts, CIK 0001174922, 2021-2026, 'Operator' + 'analyst'): only DEF 14A hits; no transcript exhibit",
    "web search 'Wynn Resorts earnings call transcript' (Q1 2025 and IR static-files queries): seekingalpha, marketbeat, insidermonkey, investing.com, allmind.ai, gurufocus, stockanalysis, marketscreener, pulse.bot; no official transcript and none usable (see tos_note)",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wynn/wynn_2026_Q2.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wynn/wynn_2026_Q2.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WYNN/transcripts/2026-year/2-quarter accepted (7048 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7048 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

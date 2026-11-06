@@ -7,9 +7,9 @@
   "calendar_year": 2021,
   "calendar_quarter": 1,
   "fiscal_period_label": "Q1 2021",
-  "file": "",
-  "source_publisher": "Equity Residential IR event feed (webcast page on webcasts.com)",
-  "source_url": "",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vmrk/VMRK_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VMRK/transcripts/2021-year/1-quarter",
   "tos_note": "marketbeat/tickertrends terms forbid automated access; investing.com unclear; roic.ai 403; fool excluded",
   "searches": [
    "https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files)",
@@ -21,20 +21,31 @@
    "investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved)",
    "fool.com: excluded by instructions",
    "SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits",
-   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified"
+   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VMRK/transcripts/2021-year/1-quarter accepted (13092 words)"
   ],
   "call_date": "2021-04-28",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1451270&tp_key=a7350d3e2e"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1451270&tp_key=a7350d3e2e",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13092 words, opening and Q&A present, call date 2021-04-28 maps to 2021 Q1); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 2,
   "fiscal_period_label": "Q2 2021",
-  "file": "",
-  "source_publisher": "Equity Residential IR event feed (webcast page on webcasts.com)",
-  "source_url": "",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vmrk/VMRK_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VMRK/transcripts/2021-year/2-quarter",
   "tos_note": "marketbeat/tickertrends terms forbid automated access; investing.com unclear; roic.ai 403; fool excluded",
   "searches": [
    "https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files)",
@@ -46,20 +57,31 @@
    "investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved)",
    "fool.com: excluded by instructions",
    "SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits",
-   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified"
+   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VMRK/transcripts/2021-year/2-quarter accepted (11636 words)"
   ],
   "call_date": "2021-07-28",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1478665&tp_key=449b46341e"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1478665&tp_key=449b46341e",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11636 words, opening and Q&A present, call date 2021-07-28 maps to 2021 Q2); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 3,
   "fiscal_period_label": "Q3 2021",
-  "file": "",
-  "source_publisher": "Equity Residential IR event feed (webcast page on webcasts.com)",
-  "source_url": "",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vmrk/VMRK_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VMRK/transcripts/2021-year/3-quarter",
   "tos_note": "marketbeat/tickertrends terms forbid automated access; investing.com unclear; roic.ai 403; fool excluded",
   "searches": [
    "https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files)",
@@ -71,20 +93,31 @@
    "investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved)",
    "fool.com: excluded by instructions",
    "SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits",
-   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified"
+   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VMRK/transcripts/2021-year/3-quarter accepted (11223 words)"
   ],
   "call_date": "2021-10-27",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1503372&tp_key=1cf39b7e81"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1503372&tp_key=1cf39b7e81",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11223 words, opening and Q&A present, call date 2021-10-27 maps to 2021 Q3); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "Q4 2021",
-  "file": "",
-  "source_publisher": "Equity Residential IR event feed (webcast page on webcasts.com)",
-  "source_url": "",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vmrk/VMRK_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VMRK/transcripts/2021-year/4-quarter",
   "tos_note": "marketbeat/tickertrends terms forbid automated access; investing.com unclear; roic.ai 403; fool excluded",
   "searches": [
    "https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files)",
@@ -96,20 +129,31 @@
    "investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved)",
    "fool.com: excluded by instructions",
    "SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits",
-   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified"
+   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VMRK/transcripts/2021-year/4-quarter accepted (13863 words)"
   ],
   "call_date": "2022-02-02",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1522315&tp_key=8dcf753f61"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1522315&tp_key=8dcf753f61",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13863 words, opening and Q&A present, call date 2022-02-02 maps to 2021 Q4); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "Q1 2022",
-  "file": "",
-  "source_publisher": "Equity Residential IR event feed (webcast page on webcasts.com)",
-  "source_url": "",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vmrk/VMRK_Q1_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VMRK/transcripts/2022-year/1-quarter",
   "tos_note": "marketbeat/tickertrends terms forbid automated access; investing.com unclear; roic.ai 403; fool excluded",
   "searches": [
    "https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files)",
@@ -121,20 +165,31 @@
    "investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved)",
    "fool.com: excluded by instructions",
    "SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits",
-   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified"
+   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VMRK/transcripts/2022-year/1-quarter accepted (12511 words)"
   ],
   "call_date": "2022-04-27",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1543094&tp_key=10bc10fc35"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1543094&tp_key=10bc10fc35",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12511 words, opening and Q&A present, call date 2022-04-27 maps to 2022 Q1); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "Q2 2022",
-  "file": "",
-  "source_publisher": "Equity Residential IR event feed (webcast page on webcasts.com)",
-  "source_url": "",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vmrk/VMRK_Q2_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VMRK/transcripts/2022-year/2-quarter",
   "tos_note": "marketbeat/tickertrends terms forbid automated access; investing.com unclear; roic.ai 403; fool excluded",
   "searches": [
    "https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files)",
@@ -146,20 +201,31 @@
    "investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved)",
    "fool.com: excluded by instructions",
    "SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits",
-   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified"
+   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VMRK/transcripts/2022-year/2-quarter accepted (14318 words)"
   ],
   "call_date": "2022-07-27",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1558130&tp_key=b2a7a37eba"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1558130&tp_key=b2a7a37eba",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (14318 words, opening and Q&A present, call date 2022-07-27 maps to 2022 Q2); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "Q3 2022",
-  "file": "",
-  "source_publisher": "Equity Residential IR event feed (webcast page on webcasts.com)",
-  "source_url": "",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vmrk/VMRK_Q3_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VMRK/transcripts/2022-year/3-quarter",
   "tos_note": "marketbeat/tickertrends terms forbid automated access; investing.com unclear; roic.ai 403; fool excluded",
   "searches": [
    "https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files)",
@@ -171,20 +237,31 @@
    "investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved)",
    "fool.com: excluded by instructions",
    "SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits",
-   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified"
+   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VMRK/transcripts/2022-year/3-quarter accepted (11154 words)"
   ],
   "call_date": "2022-10-26",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1574343&tp_key=6f24aa6afb"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1574343&tp_key=6f24aa6afb",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11154 words, opening and Q&A present, call date 2022-10-26 maps to 2022 Q3); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "Q4 2022",
-  "file": "",
-  "source_publisher": "Equity Residential IR event feed (webcast page on webcasts.com)",
-  "source_url": "",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/vmrk/VMRK_Q4_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/VMRK/transcripts/2022-year/4-quarter",
   "tos_note": "marketbeat/tickertrends terms forbid automated access; investing.com unclear; roic.ai 403; fool excluded",
   "searches": [
    "https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files)",
@@ -196,12 +273,23 @@
    "investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved)",
    "fool.com: excluded by instructions",
    "SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits",
-   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified"
+   "webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/VMRK/transcripts/2022-year/4-quarter accepted (12260 words)"
   ],
   "call_date": "2023-02-10",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1591983&tp_key=16e0545cf9"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "audio_url": "https://streaming.webcasts.com/starthere.jsp?ei=1591983&tp_key=16e0545cf9",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12260 words, opening and Q&A present, call date 2023-02-10 maps to 2022 Q4); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2023,

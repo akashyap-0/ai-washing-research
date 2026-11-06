@@ -8,11 +8,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-16",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -22,19 +22,30 @@
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
    "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
-   "Official IR hosts a FactSet CallStreet transcript PDF for this call (known only for Q4 2021: https://ir.wabteccorp.com/static-files/9e30940e-34ab-4d33-9cf7-f029660460a4), but inaccessible to automated clients; manual download recommended"
+   "Official IR hosts a FactSet CallStreet transcript PDF for this call (known only for Q4 2021: https://ir.wabteccorp.com/static-files/9e30940e-34ab-4d33-9cf7-f029660460a4), but inaccessible to automated clients; manual download recommended",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2021-year/4-quarter accepted (9318 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9318 words, opening and Q&A present, call date 2022-02-16 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -43,19 +54,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2022-year/1-quarter accepted (6629 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6629 words, opening and Q&A present, call date 2022-04-27 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -64,19 +86,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2022-year/2-quarter accepted (7844 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7844 words, opening and Q&A present, call date 2022-08-05 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -85,19 +118,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2022-year/3-quarter accepted (6964 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6964 words, opening and Q&A present, call date 2022-11-01 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-15",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -106,19 +150,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2022-year/4-quarter accepted (9295 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9295 words, opening and Q&A present, call date 2023-02-15 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -127,19 +182,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2023-year/1-quarter accepted (9877 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9877 words, opening and Q&A present, call date 2023-04-26 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -148,19 +214,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2023-year/2-quarter accepted (7047 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7047 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -169,19 +246,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2023-year/3-quarter accepted (7803 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7803 words, opening and Q&A present, call date 2023-10-25 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -190,19 +278,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2023-year/4-quarter accepted (8392 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8392 words, opening and Q&A present, call date 2024-02-14 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -211,19 +310,30 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2024-year/1-quarter accepted (7096 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7096 words, opening and Q&A present, call date 2024-04-24 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -232,7 +342,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2024-year/2-quarter accepted (8455 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8455 words, opening and Q&A present, call date 2024-07-24 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -240,11 +361,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -253,7 +374,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2024-year/3-quarter accepted (7265 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7265 words, opening and Q&A present, call date 2024-10-23 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -261,11 +393,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-12",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -274,7 +406,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2024-year/4-quarter accepted (9767 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9767 words, opening and Q&A present, call date 2025-02-12 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -282,11 +425,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/wab/transcripts/315135-q1-2025/",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -295,7 +438,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/wab/transcripts/315135-q1-2025/ accepted (11790 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (11790 words, opening and Q&A present, call date 2025-04-23 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -303,11 +457,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -316,7 +470,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2025-year/2-quarter accepted (6695 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6695 words, opening and Q&A present, call date 2025-07-24 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -324,11 +489,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/wab/transcripts/366769-q3-2025/",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -337,7 +502,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/wab/transcripts/366769-q3-2025/ accepted (8511 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (8511 words, opening and Q&A present, call date 2025-10-22 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -345,11 +521,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-11",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -358,7 +534,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2025-year/4-quarter accepted (9096 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9096 words, opening and Q&A present, call date 2026-02-11 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -366,11 +553,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -379,7 +566,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2026-year/1-quarter accepted (8800 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8800 words, opening and Q&A present, call date 2026-04-22 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -387,11 +585,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wab/WAB_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WAB/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat/allmind terms forbid scraping; ir.wabteccorp.com, roic.ai, gurufocus return 403 to automated access; terms of others not found",
   "searches": [
@@ -400,7 +598,18 @@
    "wabteccorp.com/investors: 404",
    "roic.ai transcript page and terms, gurufocus.com news page: HTTP 403 to automated fetch; not bypassed",
    "marketbeat.com: transcripts exist (Quartr-sourced) but terms prohibit scraping/data-mining; allmind.ai: terms prohibit scraping; not used, nothing saved",
-   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)"
+   "seekingalpha.com: listed in search but not fetched (login/paywall gated, terms forbid automated access)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WAB/transcripts/2026-year/2-quarter accepted (7889 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7889 words, opening and Q&A present, call date 2026-07-22 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

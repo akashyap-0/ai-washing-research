@@ -136,16 +136,27 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY22_Q2",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY22_Q2_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154121/Fox-Q2-2022.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154121/Fox-Q2-2022.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154121/Fox-Q2-2022.mp3 (HTTP 200, sha256 dae2a08bacf8d722...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154121/Fox-Q2-2022.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 40.4, 'words': 5577, 'wpm': 138.0, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -153,16 +164,27 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY22_Q3",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY22_Q3_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154234/Fox-Q3-2022.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154234/Fox-Q3-2022.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154234/Fox-Q3-2022.mp3 (HTTP 200, sha256 fa7b199807417543...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154234/Fox-Q3-2022.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 40.3, 'words': 5552, 'wpm': 137.9, 'coverage': 1.0, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -170,16 +192,27 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY22_Q4",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY22_Q4_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154314/Fox-Q4-2022.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154314/Fox-Q4-2022.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154314/Fox-Q4-2022.mp3 (HTTP 200, sha256 f8cc277fd33d22e8...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154314/Fox-Q4-2022.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 41.2, 'words': 5912, 'wpm': 143.6, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -187,16 +220,27 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q1",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY23_Q1_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154653/Fox-q1-2023.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154653/Fox-q1-2023.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154653/Fox-q1-2023.mp3 (HTTP 200, sha256 f9700712c4abcbf9...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154653/Fox-q1-2023.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 37.4, 'words': 5352, 'wpm': 143.0, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -204,16 +248,27 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY23_Q2",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY23_Q2_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154731/Fox-q2-2023.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154731/Fox-q2-2023.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154731/Fox-q2-2023.mp3 (HTTP 200, sha256 5ea007d01216a5df...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154731/Fox-q2-2023.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 41.2, 'words': 6097, 'wpm': 148.1, 'coverage': 0.998, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -221,16 +276,27 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q3",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY23_Q3_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154807/Fox-Q3-23.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154807/Fox-Q3-23.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154807/Fox-Q3-23.mp3 (HTTP 200, sha256 f430fea5246c7ffb...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154807/Fox-Q3-23.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 35.9, 'words': 5127, 'wpm': 142.7, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -238,16 +304,27 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY23_Q4",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY23_Q4_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154844/Fox-Q4-2023.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154844/Fox-Q4-2023.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154844/Fox-Q4-2023.mp3 (HTTP 200, sha256 cf1b2b2aa3461901...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12154844/Fox-Q4-2023.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 41.2, 'words': 5809, 'wpm': 141.0, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -255,16 +332,27 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY24_Q1",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY24_Q1_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155006/Fox-Q1-2024.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155006/Fox-Q1-2024.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155006/Fox-Q1-2024.mp3 (HTTP 200, sha256 e607a596b6ff03ee...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155006/Fox-Q1-2024.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 40.6, 'words': 5572, 'wpm': 137.3, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -272,16 +360,27 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY24_Q2",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY24_Q2_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155042/Fox-Q2-2024.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155042/Fox-Q2-2024.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155042/Fox-Q2-2024.mp3 (HTTP 200, sha256 7f7f71b464a8e132...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155042/Fox-Q2-2024.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 35.3, 'words': 4803, 'wpm': 136.2, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -289,16 +388,27 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY24_Q3",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY24_Q3_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155118/Fox-Q3-2024.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155118/Fox-Q3-2024.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155118/Fox-Q3-2024.mp3 (HTTP 200, sha256 b0fbb07d333390b5...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155118/Fox-Q3-2024.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 36.8, 'words': 5250, 'wpm': 142.6, 'coverage': 0.998, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -306,16 +416,27 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY24_Q4",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Fox Corporation IR",
-  "source_url": "https://investor.foxcorporation.com/reports/quarterly-reports/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/foxa/FOXA_FY24_Q4_official_machine_transcript.md",
+  "source_publisher": "FOXA official recording (machine transcript)",
+  "source_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155155/Fox-Q4-2024.mp3",
   "audio_url": "https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155155/Fox-Q4-2024.mp3",
   "tos_note": "official IR site; robots.txt allows all; secondary sites not used (budget; IR audio available for transcription phase)",
   "searches": [
    "investor.foxcorporation.com quarterly-reports page: no transcript listed for FY22 Q2 - FY24 Q4, only Audio Recording mp3, release, 10-Q",
-   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only"
+   "investor.foxcorporation.com/events-sitemap.xml: event pages are earnings-release pages only",
+   "recording https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155155/Fox-Q4-2024.mp3 (HTTP 200, sha256 447d41c243c2adb7...) listed at https://media.investor.foxcorporation.com/wp-content/uploads/2025/03/12155155/Fox-Q4-2024.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 36.6, 'words': 4803, 'wpm': 131.4, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  }
 ]

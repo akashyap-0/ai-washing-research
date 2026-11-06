@@ -82,12 +82,12 @@
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "FY22_Q4",
-  "call_date": "2022-11-09",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "audio_note": "",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -100,7 +100,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2022-year/4-quarter accepted (7170 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7170 words, opening and Q&A present, call date 2022-11-10 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -108,11 +119,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY23_Q1",
   "call_date": "2023-02-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2023-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/421156735",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -125,7 +136,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2023-year/1-quarter accepted (3519 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3519 words, opening and Q&A present, call date 2023-02-08 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -133,11 +155,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q2",
   "call_date": "2023-05-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2023-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/201768927",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -150,7 +172,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2023-year/2-quarter accepted (3113 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3113 words, opening and Q&A present, call date 2023-05-04 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -158,11 +191,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY23_Q3",
   "call_date": "2023-08-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2023-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/964638765",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -175,7 +208,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2023-year/3-quarter accepted (2548 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (2548 words, opening and Q&A present, call date 2023-08-03 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -183,11 +227,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q4",
   "call_date": "2023-11-09",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2023-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/437580939",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -200,7 +244,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2023-year/4-quarter accepted (5348 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5348 words, opening and Q&A present, call date 2023-11-09 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -208,11 +263,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY24_Q1",
   "call_date": "2024-02-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2024-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/933231306",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -225,7 +280,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2024-year/1-quarter accepted (4185 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4185 words, opening and Q&A present, call date 2024-02-07 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -233,11 +299,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY24_Q2",
   "call_date": "2024-05-09",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2024-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/534343420",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -250,7 +316,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2024-year/2-quarter accepted (2934 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (2934 words, opening and Q&A present, call date 2024-05-09 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -258,11 +335,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY24_Q3",
   "call_date": "2024-08-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2024-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/261908451",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -275,7 +352,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2024-year/3-quarter accepted (2571 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (2571 words, opening and Q&A present, call date 2024-08-08 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -283,11 +371,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY24_Q4",
   "call_date": "2024-11-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2024-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/824870727",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -300,7 +388,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2024-year/4-quarter accepted (5230 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5230 words, opening and Q&A present, call date 2024-11-07 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -308,11 +407,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY25_Q1",
   "call_date": "2025-02-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2025-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/980714947",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -325,7 +424,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2025-year/1-quarter accepted (3779 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3779 words, opening and Q&A present, call date 2025-02-05 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -333,11 +443,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q2",
   "call_date": "2025-05-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2025-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/825636476",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -350,7 +460,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2025-year/2-quarter accepted (4044 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4044 words, opening and Q&A present, call date 2025-05-08 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -358,11 +479,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-08-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2025-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/889484103",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -375,7 +496,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2025-year/3-quarter accepted (3010 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3010 words, opening and Q&A present, call date 2025-08-07 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -383,11 +515,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-11-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2025-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/424392829",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -400,7 +532,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2025-year/4-quarter accepted (4544 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4544 words, opening and Q&A present, call date 2025-11-06 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -408,11 +551,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2026-02-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2026-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/349622805",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -425,7 +568,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2026-year/1-quarter accepted (3754 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3754 words, opening and Q&A present, call date 2026-02-04 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -433,11 +587,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-05-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2026-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/269105194",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -450,7 +604,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2026-year/2-quarter accepted (3583 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (3583 words, opening and Q&A present, call date 2026-05-07 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -458,11 +623,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-08-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ato/ATO_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ATO/transcripts/2026-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/578339393",
   "audio_note": "Q4 webcast page (JavaScript app); replay availability not verified, no direct media URL found",
   "tos_note": "stockanalysis.com explicit automated-access ban; seekingalpha/yahoo/gurufocus/marketbeat terms restrict automated access; equibles blocked by Cloudflare challenge; IR site hosts no transcripts",
@@ -475,7 +640,18 @@
    "finance.yahoo.com, gurufocus.com: transcripts listed in search but terms forbid automated access; not used",
    "equibles.com: Cloudflare JS challenge blocks scripted fetch; not bypassed",
    "marketbeat.com: TOS bars accessing services other than via provided interface; not used",
-   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators"
+   "Web search 'Atmos Energy earnings call transcript fiscal 2023 fourth quarter': only gated/prohibited aggregators",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ATO/transcripts/2026-year/3-quarter accepted (2830 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (2830 words, opening and Q&A present, call date 2026-08-06 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

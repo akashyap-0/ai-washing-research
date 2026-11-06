@@ -119,17 +119,28 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2022_Q3_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2022-10/2022q3_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2022-10/2022q3_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2022-10/2022q3_conf_call.mp3 (HTTP 200, sha256 a326922551409f79...) listed at https://www.aep.com/newsroom/resources/earnings/2022-10/2022q3_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 50.6, 'words': 8325, 'wpm': 164.4, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 2}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -191,17 +202,28 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2023_Q3_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2023-11/2023q3_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2023-11/2023q3_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2023-11/2023q3_conf_call.mp3 (HTTP 200, sha256 ed0c3c5cc19005ff...) listed at https://www.aep.com/newsroom/resources/earnings/2023-11/2023q3_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 66.5, 'words': 10145, 'wpm': 152.5, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 2}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -296,17 +318,28 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2024_Q3_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2024-11/2024q3_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2024-11/2024q3_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2024-11/2024q3_conf_call.mp3 (HTTP 200, sha256 ce8a2dc3b26936bc...) listed at https://www.aep.com/newsroom/resources/earnings/2024-11/2024q3_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 70.0, 'words': 9958, 'wpm': 142.3, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {

@@ -93,17 +93,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/uber/UBER_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UBER/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "secondary sites (Benzinga, platformaeronaut, allmind) not used; not ToS-reviewed, seen as truncated/partial",
   "searches": [
    "guessed q4cdn URLs doc_financials/2026/q2/Uber-Q2-26-Earnings-Call-Transcript.pdf (and case/doc_events variants): 404",
    "investor.uber.com/news-events/events/default.aspx: 404; investor.uber.com/financials: no links in capture",
-   "web search 'Uber Q2 2026 earnings call transcript August 5 2026': only third-party partial/truncated transcripts (benzinga.com/node/62237933, transcripts.platformaeronaut.com, allmind.ai); official PDF not yet found; retry later"
+   "web search 'Uber Q2 2026 earnings call transcript August 5 2026': only third-party partial/truncated transcripts (benzinga.com/node/62237933, transcripts.platformaeronaut.com, allmind.ai); official PDF not yet found; retry later",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UBER/transcripts/2026-year/2-quarter accepted (6892 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6892 words, opening and Q&A present, call date 2026-08-05 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

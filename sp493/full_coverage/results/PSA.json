@@ -8,114 +8,180 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-02-23",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2021-year/4-quarter accepted (8347 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2021_Q4_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8347 words, opening and Q&A present, call date 2022-02-23 maps to 2021 Q4); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-05-04",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2022-year/1-quarter accepted (8622 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2022_Q1_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8622 words, opening and Q&A present, call date 2022-05-04 maps to 2022 Q1); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-08-05",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2022-year/2-quarter accepted (8396 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2022_Q2_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8396 words, opening and Q&A present, call date 2022-08-05 maps to 2022 Q2); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-02",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2022-year/3-quarter accepted (8218 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2022_Q3_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8218 words, opening and Q&A present, call date 2022-11-02 maps to 2022 Q3); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-22",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2022-year/4-quarter accepted (9298 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2022_Q4_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9298 words, opening and Q&A present, call date 2023-02-22 maps to 2022 Q4); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-04",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2023-year/1-quarter accepted (6391 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2023_Q1_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6391 words, opening and Q&A present, call date 2023-05-04 maps to 2023 Q1); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
@@ -152,171 +218,270 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-31",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2023-year/3-quarter accepted (10056 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2023_Q3_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10056 words, opening and Q&A present, call date 2023-10-31 maps to 2023 Q3); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-21",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2023-year/4-quarter accepted (9095 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2023_Q4_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9095 words, opening and Q&A present, call date 2024-02-21 maps to 2023 Q4); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-01",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2024-year/1-quarter accepted (8925 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2024_Q1_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8925 words, opening and Q&A present, call date 2024-05-01 maps to 2024 Q1); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-31",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2024-year/2-quarter accepted (9126 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2024_Q2_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9126 words, opening and Q&A present, call date 2024-07-31 maps to 2024 Q2); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-31",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2024-year/3-quarter accepted (7957 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2024_Q3_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7957 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-25",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2024-year/4-quarter accepted (7939 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2024_Q4_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7939 words, opening and Q&A present, call date 2025-02-25 maps to 2024 Q4); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-01",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2025-year/1-quarter accepted (9047 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2025_Q1_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9047 words, opening and Q&A present, call date 2025-05-01 maps to 2025 Q1); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-31",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2025-year/2-quarter accepted (9014 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2025_Q2_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9014 words, opening and Q&A present, call date 2025-07-31 maps to 2025 Q2); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-30",
-  "source_publisher": "",
-  "source_url": "",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PSA/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat terms Sec.6 require access only through its interface; not used. Other secondary sites not checked (web search budget exhausted)",
   "searches": [
    "investors.publicstorage.com Event.svc GetEventList: event listed with no transcript attachment",
    "investors.publicstorage.com event-calendar page (JS-driven, no transcript links)",
    "marketbeat.com earnings page: transcript link only for Q3 2026; terms restrict access to its interface so skipped",
-   "WebSearch unavailable (budget used up); no other secondary sources checked"
+   "WebSearch unavailable (budget used up); no other secondary sources checked",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PSA/transcripts/2025-year/3-quarter accepted (6917 words)"
   ],
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/psa/PSA_2025_Q3_secondary_verbatim.md",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6917 words, opening and Q&A present, call date 2025-10-30 maps to 2025 Q3); previous status unavailable_online"
+   }
+  ]
  },
  {
   "calendar_year": 2025,

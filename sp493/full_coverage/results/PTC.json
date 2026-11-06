@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY22_Q2",
   "call_date": "2022-04-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ptc/PTC_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PTC/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "no site used",
   "searches": [
@@ -20,19 +20,30 @@
    "WebFetch https://www.ptc.com/en/about/investor-relations: HTTP 403",
    "WebFetch https://www.ptc.com/en/about/investor-relations/events: HTTP 403",
    "WebFetch https://investor.ptc.com/events-presentations: 404",
-   "WebFetch https://ir.ptc.com/news-events/events: DNS not found"
+   "WebFetch https://ir.ptc.com/news-events/events: DNS not found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PTC/transcripts/2022-year/2-quarter accepted (8929 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8929 words, opening and Q&A present, call date 2022-04-27 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q2",
-  "call_date": "2023-05-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ptc/PTC_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PTC/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "no site used",
   "searches": [
@@ -40,7 +51,18 @@
    "WebFetch https://www.ptc.com/en/about/investor-relations: HTTP 403",
    "WebFetch https://www.ptc.com/en/about/investor-relations/events: HTTP 403",
    "WebFetch https://investor.ptc.com/events-presentations: 404",
-   "WebFetch https://ir.ptc.com/news-events/events: DNS not found"
+   "WebFetch https://ir.ptc.com/news-events/events: DNS not found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PTC/transcripts/2023-year/2-quarter accepted (8690 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8690 words, opening and Q&A present, call date 2023-04-26 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -48,11 +70,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q2",
   "call_date": "2025-04-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ptc/PTC_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PTC/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "no site used",
   "searches": [
@@ -60,7 +82,18 @@
    "WebFetch https://www.ptc.com/en/about/investor-relations: HTTP 403",
    "WebFetch https://www.ptc.com/en/about/investor-relations/events: HTTP 403",
    "WebFetch https://investor.ptc.com/events-presentations: 404",
-   "WebFetch https://ir.ptc.com/news-events/events: DNS not found"
+   "WebFetch https://ir.ptc.com/news-events/events: DNS not found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PTC/transcripts/2025-year/2-quarter accepted (7386 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7386 words, opening and Q&A present, call date 2025-04-30 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -68,11 +101,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-07-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ptc/PTC_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PTC/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "no site used",
   "searches": [
@@ -80,7 +113,18 @@
    "WebFetch https://www.ptc.com/en/about/investor-relations: HTTP 403",
    "WebFetch https://www.ptc.com/en/about/investor-relations/events: HTTP 403",
    "WebFetch https://investor.ptc.com/events-presentations: 404",
-   "WebFetch https://ir.ptc.com/news-events/events: DNS not found"
+   "WebFetch https://ir.ptc.com/news-events/events: DNS not found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PTC/transcripts/2025-year/3-quarter accepted (8899 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8899 words, opening and Q&A present, call date 2025-07-30 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -88,11 +132,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-11-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ptc/PTC_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PTC/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "no site used",
   "searches": [
@@ -100,7 +144,18 @@
    "WebFetch https://www.ptc.com/en/about/investor-relations: HTTP 403",
    "WebFetch https://www.ptc.com/en/about/investor-relations/events: HTTP 403",
    "WebFetch https://investor.ptc.com/events-presentations: 404",
-   "WebFetch https://ir.ptc.com/news-events/events: DNS not found"
+   "WebFetch https://ir.ptc.com/news-events/events: DNS not found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PTC/transcripts/2025-year/4-quarter accepted (6858 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6858 words, opening and Q&A present, call date 2025-11-05 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -108,11 +163,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2026-02-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ptc/PTC_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PTC/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "no site used",
   "searches": [
@@ -120,7 +175,18 @@
    "WebFetch https://www.ptc.com/en/about/investor-relations: HTTP 403",
    "WebFetch https://www.ptc.com/en/about/investor-relations/events: HTTP 403",
    "WebFetch https://investor.ptc.com/events-presentations: 404",
-   "WebFetch https://ir.ptc.com/news-events/events: DNS not found"
+   "WebFetch https://ir.ptc.com/news-events/events: DNS not found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PTC/transcripts/2026-year/1-quarter accepted (8924 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8924 words, opening and Q&A present, call date 2026-02-04 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -128,11 +194,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-05-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ptc/PTC_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PTC/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "no site used",
   "searches": [
@@ -140,7 +206,18 @@
    "WebFetch https://www.ptc.com/en/about/investor-relations: HTTP 403",
    "WebFetch https://www.ptc.com/en/about/investor-relations/events: HTTP 403",
    "WebFetch https://investor.ptc.com/events-presentations: 404",
-   "WebFetch https://ir.ptc.com/news-events/events: DNS not found"
+   "WebFetch https://ir.ptc.com/news-events/events: DNS not found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PTC/transcripts/2026-year/2-quarter accepted (9274 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9274 words, opening and Q&A present, call date 2026-05-06 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -148,11 +225,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-07-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ptc/PTC_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PTC/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "no site used",
   "searches": [
@@ -160,7 +237,18 @@
    "WebFetch https://www.ptc.com/en/about/investor-relations: HTTP 403",
    "WebFetch https://www.ptc.com/en/about/investor-relations/events: HTTP 403",
    "WebFetch https://investor.ptc.com/events-presentations: 404",
-   "WebFetch https://ir.ptc.com/news-events/events: DNS not found"
+   "WebFetch https://ir.ptc.com/news-events/events: DNS not found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PTC/transcripts/2026-year/3-quarter accepted (7859 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7859 words, opening and Q&A present, call date 2026-07-29 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

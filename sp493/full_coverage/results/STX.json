@@ -120,11 +120,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-01-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/stx/STX_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/STX/transcripts/2026-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/668454022",
   "tos_note": "stocklight.com returned 403 (not used); investing.com transcripts are AI-condensed and not used; marketbeat page is a shell; terms not reviewed",
   "searches": [
@@ -134,7 +134,18 @@
    "marketbeat.com/earnings/reports/2026-1-27-seagate-technology-plc-stock/: shell, no transcript text",
    "investing.com 'Earnings call transcript: Seagate Q2 2026' pages: AI-written condensed recaps, not verbatim",
    "stocklight.com earnings-transcripts: HTTP 403",
-   "Webcast landing page events.q4inc.com/attendee/668454022 is a JS app (3.7KB); direct audio/captions not confirmed"
+   "Webcast landing page events.q4inc.com/attendee/668454022 is a JS app (3.7KB); direct audio/captions not confirmed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/STX/transcripts/2026-year/2-quarter accepted (8141 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8141 words, opening and Q&A present, call date 2026-01-27 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  }
 ]

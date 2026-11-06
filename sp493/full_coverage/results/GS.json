@@ -368,17 +368,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-14",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2026_Q2_secondary_verbatim.md",
-  "source_publisher": "Bullfincher",
-  "source_url": "https://bullfincher.io/companies/goldman-sachs-group/earnings-call/fy2026-q2",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2026_Q2_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GS/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (bullfincher.io/terms etc. returned 404; robots.txt allows crawling, only a sitemap line)",
   "searches": [
    "goldmansachs.com IR pages returned HTTP 403 to scripted requests (not bypassed)",
    "web search 'Goldman Sachs GS earnings call transcript' -> Seeking Alpha, GuruFocus, InsiderMonkey, Bullfincher",
-   "fetched bullfincher.io page; transcript text served in page HTML"
+   "fetched bullfincher.io page; transcript text served in page HTML",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GS/transcripts/2026-year/2-quarter accepted (10588 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/gs/GS_2026_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10588 words, opening and Q&A present, call date 2026-07-14 maps to 2026 Q2); previous status partial_only"
+   }
   ]
  }
 ]

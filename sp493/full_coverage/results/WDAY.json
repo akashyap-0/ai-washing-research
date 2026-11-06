@@ -122,17 +122,28 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2025-11-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://www.roic.ai/quote/WDAY/transcripts/2026-year/3-quarter",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wday/WDAY_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/wday/transcripts/377688-q3-2026/",
   "audio_url": "",
   "tos_note": "roic.ai terms not found",
   "searches": [
    "roic.ai Q3 FY2026 page: body is ~8K chars of prepared-remarks start followed by repeated LLM refusal text ('cannot generate verbatim transcript'); unusable, not saved",
    "web search for Q3 FY26 transcript: Seeking Alpha (not tried, gated), Insider Monkey (terms forbid automated access), Fintool, bullfincher, platformaeronaut AI summary (not coverage)",
-   "Official prepared remarks PDF at workday.com/content/dam/.../workday-fiscal-2026-third-quarter-prepared-remarks.pdf exists (written prepared remarks, not the call; not saved)"
+   "Official prepared remarks PDF at workday.com/content/dam/.../workday-fiscal-2026-third-quarter-prepared-remarks.pdf exists (written prepared remarks, not the call; not saved)",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/wday/transcripts/377688-q3-2026/ accepted (8954 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (8954 words, opening and Q&A present, call date 2025-11-25 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  }
 ]

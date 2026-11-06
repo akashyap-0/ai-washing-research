@@ -120,11 +120,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "Q4 2021",
   "call_date": "2022-02-10",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KIM/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -132,19 +132,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KIM/transcripts/2021-year/4-quarter accepted (15654 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (15654 words, opening and Q&A present, call date 2022-02-10 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "Q1 2022",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KIM/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -152,19 +163,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KIM/transcripts/2022-year/1-quarter accepted (8934 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8934 words, opening and Q&A present, call date 2022-04-28 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "Q2 2022",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KIM/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -172,19 +194,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KIM/transcripts/2022-year/2-quarter accepted (9359 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9359 words, opening and Q&A present, call date 2022-07-28 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "Q3 2022",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KIM/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -192,19 +225,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KIM/transcripts/2022-year/3-quarter accepted (7906 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7906 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "Q4 2022",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q4_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KIM/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -212,19 +256,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KIM/transcripts/2022-year/4-quarter accepted (8717 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8717 words, opening and Q&A present, call date 2023-02-09 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "Q1 2023",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q1_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KIM/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -232,19 +287,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KIM/transcripts/2023-year/1-quarter accepted (7891 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7891 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "Q2 2023",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q2_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KIM/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -252,19 +318,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KIM/transcripts/2023-year/2-quarter accepted (8161 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8161 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "Q3 2023",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q3_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KIM/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -272,19 +349,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KIM/transcripts/2023-year/3-quarter accepted (8801 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8801 words, opening and Q&A present, call date 2023-10-26 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "Q4 2023",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q4_secondary_verbatim_stockanalysis.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/kim/transcripts/126390-q4-2023/",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -292,19 +380,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/kim/transcripts/126390-q4-2023/ accepted (10481 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (10481 words, opening and Q&A present, call date 2024-02-08 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "Q1 2024",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q1_secondary_verbatim_stockanalysis.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/kim/transcripts/165845-q1-2024/",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -312,19 +411,30 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/kim/transcripts/165845-q1-2024/ accepted (10573 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (10573 words, opening and Q&A present, call date 2024-05-02 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "Q2 2024",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-08-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q2_secondary_verbatim_stockanalysis.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/kim/transcripts/190955-q2-2024/",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -332,7 +442,18 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/kim/transcripts/190955-q2-2024/ accepted (8642 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (8642 words, opening and Q&A present, call date 2024-08-01 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -340,11 +461,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "Q3 2024",
   "call_date": "2024-10-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kim/KIM_Q3_secondary_verbatim_stockanalysis.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/kim/transcripts/217820-q3-2024/",
   "audio_url": "",
   "tos_note": "not applicable; no site used",
   "searches": [
@@ -352,7 +473,18 @@
    "investors.kimcorealty.com sitemap.xml: event pages only for 2026 calls",
    "old ir.kimcorealty.com host does not resolve (DNS)",
    "marketbeat.com KIM earnings page: transcripts only for recent calls, none for 2021-2024",
-   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done"
+   "web search budget exhausted; secondary-site search for 2021Q4-2024Q3 not done",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/kim/transcripts/217820-q3-2024/ accepted (8264 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (8264 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  }
 ]

@@ -48,12 +48,12 @@
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/cmi/CMI_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/cmi/transcripts/20712-q1-2022/",
   "audio_url": "",
   "tos_note": "MarketBeat terms prohibit copying/non-interface access; Seeking Alpha bars automated access; official IR unreachable",
   "searches": [
@@ -61,7 +61,18 @@
    "investors.cummins.com: DNS not resolvable from this machine; www.cummins.com/company/investors HTTP 403/307 to scripted fetch; robots.txt checked on www.cummins.com; no official transcript archive found (Cummins IR posts webcasts, not transcripts)",
    "MarketBeat: page has full transcript but ToS s.6 forbids access other than via its interface and copying, s.7.5 bulk redistribution; treated as forbidden, not used",
    "Seeking Alpha: transcripts exist, ToS prohibits scraping/automated access; not used",
-   "GuruFocus: pages partial (opening remarks + boilerplate); roic.ai HTTP 403; stocktitan: press releases only"
+   "GuruFocus: pages partial (opening remarks + boilerplate); roic.ai HTTP 403; stocktitan: press releases only",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/cmi/transcripts/20712-q1-2022/ accepted (9755 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (9755 words, opening and Q&A present, call date 2022-05-03 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {

@@ -7,12 +7,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 1,
   "fiscal_period_label": "2021_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2021-04-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2021_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/schw/transcripts/1230-q1-2021/",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -20,19 +20,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/schw/transcripts/1230-q1-2021/ accepted (11329 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (11329 words, opening and Q&A present, call date 2021-04-22 maps to 2021 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 2,
   "fiscal_period_label": "2021_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2021-07-22",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2021_Q2_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/schw/transcripts/3049-q2-2021/",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -40,19 +51,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/schw/transcripts/3049-q2-2021/ accepted (8967 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (8967 words, opening and Q&A present, call date 2021-07-22 maps to 2021 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 3,
   "fiscal_period_label": "2021_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2021-10-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2021_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/schw/transcripts/1220-q3-2021/",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -60,19 +82,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/schw/transcripts/1220-q3-2021/ accepted (8959 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (8959 words, opening and Q&A present, call date 2021-10-21 maps to 2021 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-01-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/schw/transcripts/24126-q4-2021/",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -80,7 +113,18 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/schw/transcripts/24126-q4-2021/ accepted (40607 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (40607 words, opening and Q&A present, call date 2022-01-28 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -103,12 +147,12 @@
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-07-28",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SCHW/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -116,19 +160,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SCHW/transcripts/2022-year/2-quarter accepted (9364 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9364 words, opening and Q&A present, call date 2022-07-28 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-10-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SCHW/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -136,19 +191,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SCHW/transcripts/2022-year/3-quarter accepted (8237 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8237 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SCHW/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -156,19 +222,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SCHW/transcripts/2022-year/4-quarter accepted (8297 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8297 words, opening and Q&A present, call date 2023-01-27 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SCHW/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -176,19 +253,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SCHW/transcripts/2023-year/1-quarter accepted (40116 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (40116 words, opening and Q&A present, call date 2023-04-17 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SCHW/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -196,19 +284,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SCHW/transcripts/2023-year/2-quarter accepted (8635 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8635 words, opening and Q&A present, call date 2023-07-21 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SCHW/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -216,19 +315,30 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SCHW/transcripts/2023-year/3-quarter accepted (8445 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8445 words, opening and Q&A present, call date 2023-10-16 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-01-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SCHW/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -236,7 +346,18 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SCHW/transcripts/2023-year/4-quarter accepted (9126 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9126 words, opening and Q&A present, call date 2024-01-17 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -275,12 +396,12 @@
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-01-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/schw/SCHW_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SCHW/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; seeking alpha not used (terms known to restrict scraping, not fetched)",
   "searches": [
@@ -288,7 +409,18 @@
    "web search 'Charles Schwab earnings call transcript' / 'aboutschwab.com transcript archive': only Seeking Alpha, MarketBeat, Quartr, bullfincher, insidermonkey, gurufocus, zonebourse, fortune results",
    "marketbeat.com probed dates around expected call date (+/-2 to 7 days): pages exist but contain no transcript for this period",
    "bullfincher.io fy2022-q4 page is the 2023 Winter Business Update investor event, no ToS found, not used (requires_review if desired)",
-   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative"
+   "fortune.com/company/charles-schwab/earnings only lists 2025Q4-2026 (Quartr), duplicative",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SCHW/transcripts/2024-year/4-quarter accepted (8896 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8896 words, opening and Q&A present, call date 2025-01-21 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {

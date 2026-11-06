@@ -88,11 +88,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-01-20",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -100,7 +100,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2021-year/4-quarter accepted (11208 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11208 words, opening and Q&A present, call date 2022-01-20 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -108,11 +119,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-19",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -120,7 +131,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2022-year/1-quarter accepted (10796 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10796 words, opening and Q&A present, call date 2022-04-19 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -128,11 +150,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-07-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -140,7 +162,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2022-year/2-quarter accepted (9483 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9483 words, opening and Q&A present, call date 2022-07-21 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -148,11 +181,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-19",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -160,7 +193,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2022-year/3-quarter accepted (10682 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10682 words, opening and Q&A present, call date 2022-10-19 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -168,11 +212,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -180,7 +224,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2022-year/4-quarter accepted (9131 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9131 words, opening and Q&A present, call date 2023-01-24 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -188,11 +243,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-19",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -200,7 +255,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2023-year/1-quarter accepted (10359 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10359 words, opening and Q&A present, call date 2023-04-19 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -208,11 +274,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-07-20",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -220,7 +286,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2023-year/2-quarter accepted (9075 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9075 words, opening and Q&A present, call date 2023-07-20 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -228,11 +305,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-17",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -240,7 +317,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2024-year/1-quarter accepted (9224 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9224 words, opening and Q&A present, call date 2024-04-17 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -248,11 +336,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-16",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -260,7 +348,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2025-year/1-quarter accepted (9095 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9095 words, opening and Q&A present, call date 2025-04-16 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -268,11 +367,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-17",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -280,7 +379,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2025-year/2-quarter accepted (8100 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8100 words, opening and Q&A present, call date 2025-07-17 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -288,11 +398,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-16",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -300,7 +410,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2025-year/3-quarter accepted (9363 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9363 words, opening and Q&A present, call date 2025-10-16 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -308,11 +429,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-21",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -320,7 +441,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2025-year/4-quarter accepted (9056 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9056 words, opening and Q&A present, call date 2026-01-21 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -328,11 +460,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-16",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -340,7 +472,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2026-year/1-quarter accepted (9039 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9039 words, opening and Q&A present, call date 2026-04-16 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,11 +491,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-17",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/trv/TRV_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/TRV/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com terms forbid bots/scripts/scrapers/bulk collection (not used for text); insidermonkey.com terms forbid robots/spiders/data mining (not used); investing.com, gurufocus not fetched",
   "searches": [
@@ -360,7 +503,18 @@
    "web search 'Travelers TRV earnings call transcript full text': stockanalysis (listed, ToS forbids automated access), investing.com, gurufocus, itiger, jbizniews, allmind",
    "web search site:investor.travelers.com transcript: no official copies",
    "web search insurancenewsnet.com Travelers transcripts: only Q3 2023, Q4 2023, Q2 2024, Q3 2024, Q4 2024 exist; guessed slugs for other quarters returned 404 or another company (Hippo, discarded)",
-   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)"
+   "sec.gov: Travelers does not file call transcripts as 8-K exhibits (not found in search)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/TRV/transcripts/2026-year/2-quarter accepted (8966 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8966 words, opening and Q&A present, call date 2026-07-17 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

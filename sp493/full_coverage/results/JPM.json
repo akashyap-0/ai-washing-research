@@ -7,38 +7,60 @@
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jpm/JPM_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JPM/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms restrict access to provided interface; treated as forbidden",
   "searches": [
    "jpmorganchase.com/ir/quarterly-earnings and /ir/events fetched: no transcript links (page JS-rendered/empty); sitemap.xml has no transcript or per-quarter earnings pages",
    "jpmorganchaseco.gcs-web.com: 403 Access Denied",
    "marketbeat.com JPM earnings page: no transcript links for these quarters; terms (sec 6) say access only via provided interface, so not used further",
-   "web search budget exhausted for the run; no secondary-source search possible"
+   "web search budget exhausted for the run; no secondary-source search possible",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JPM/transcripts/2023-year/1-quarter accepted (8439 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8439 words, opening and Q&A present, call date 2023-04-14 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jpm/JPM_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JPM/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms restrict access to provided interface; treated as forbidden",
   "searches": [
    "jpmorganchase.com/ir/quarterly-earnings and /ir/events fetched: no transcript links (page JS-rendered/empty); sitemap.xml has no transcript or per-quarter earnings pages",
    "jpmorganchaseco.gcs-web.com: 403 Access Denied",
    "marketbeat.com JPM earnings page: no transcript links for these quarters; terms (sec 6) say access only via provided interface, so not used further",
-   "web search budget exhausted for the run; no secondary-source search possible"
+   "web search budget exhausted for the run; no secondary-source search possible",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JPM/transcripts/2025-year/1-quarter accepted (10273 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10273 words, opening and Q&A present, call date 2025-04-11 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -46,37 +68,59 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-15",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jpm/JPM_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JPM/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms restrict access to provided interface; treated as forbidden",
   "searches": [
    "jpmorganchase.com/ir/quarterly-earnings and /ir/events fetched: no transcript links (page JS-rendered/empty); sitemap.xml has no transcript or per-quarter earnings pages",
    "jpmorganchaseco.gcs-web.com: 403 Access Denied",
    "marketbeat.com JPM earnings page: no transcript links for these quarters; terms (sec 6) say access only via provided interface, so not used further",
-   "web search budget exhausted for the run; no secondary-source search possible"
+   "web search budget exhausted for the run; no secondary-source search possible",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JPM/transcripts/2025-year/2-quarter accepted (11309 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11309 words, opening and Q&A present, call date 2025-07-15 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-10-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jpm/JPM_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JPM/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms restrict access to provided interface; treated as forbidden",
   "searches": [
    "jpmorganchase.com/ir/quarterly-earnings and /ir/events fetched: no transcript links (page JS-rendered/empty); sitemap.xml has no transcript or per-quarter earnings pages",
    "jpmorganchaseco.gcs-web.com: 403 Access Denied",
    "marketbeat.com JPM earnings page: no transcript links for these quarters; terms (sec 6) say access only via provided interface, so not used further",
-   "web search budget exhausted for the run; no secondary-source search possible"
+   "web search budget exhausted for the run; no secondary-source search possible",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JPM/transcripts/2025-year/3-quarter accepted (9528 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9528 words, opening and Q&A present, call date 2025-10-14 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -84,18 +128,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-13",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jpm/JPM_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JPM/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms restrict access to provided interface; treated as forbidden",
   "searches": [
    "jpmorganchase.com/ir/quarterly-earnings and /ir/events fetched: no transcript links (page JS-rendered/empty); sitemap.xml has no transcript or per-quarter earnings pages",
    "jpmorganchaseco.gcs-web.com: 403 Access Denied",
    "marketbeat.com JPM earnings page: no transcript links for these quarters; terms (sec 6) say access only via provided interface, so not used further",
-   "web search budget exhausted for the run; no secondary-source search possible"
+   "web search budget exhausted for the run; no secondary-source search possible",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JPM/transcripts/2025-year/4-quarter accepted (10714 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10714 words, opening and Q&A present, call date 2026-01-13 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -103,18 +158,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-14",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jpm/JPM_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JPM/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms restrict access to provided interface; treated as forbidden",
   "searches": [
    "jpmorganchase.com/ir/quarterly-earnings and /ir/events fetched: no transcript links (page JS-rendered/empty); sitemap.xml has no transcript or per-quarter earnings pages",
    "jpmorganchaseco.gcs-web.com: 403 Access Denied",
    "marketbeat.com JPM earnings page: no transcript links for these quarters; terms (sec 6) say access only via provided interface, so not used further",
-   "web search budget exhausted for the run; no secondary-source search possible"
+   "web search budget exhausted for the run; no secondary-source search possible",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JPM/transcripts/2026-year/1-quarter accepted (11481 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11481 words, opening and Q&A present, call date 2026-04-14 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -122,18 +188,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-14",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jpm/JPM_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JPM/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms restrict access to provided interface; treated as forbidden",
   "searches": [
    "jpmorganchase.com/ir/quarterly-earnings and /ir/events fetched: no transcript links (page JS-rendered/empty); sitemap.xml has no transcript or per-quarter earnings pages",
    "jpmorganchaseco.gcs-web.com: 403 Access Denied",
    "marketbeat.com JPM earnings page: no transcript links for these quarters; terms (sec 6) say access only via provided interface, so not used further",
-   "web search budget exhausted for the run; no secondary-source search possible"
+   "web search budget exhausted for the run; no secondary-source search possible",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JPM/transcripts/2026-year/2-quarter accepted (11421 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11421 words, opening and Q&A present, call date 2026-07-14 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

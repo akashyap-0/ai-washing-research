@@ -93,18 +93,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/fang/FANG_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/FANG/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: MarketBeat terms prohibit resale/commercial reproduction and modifying services; no explicit ban on automated access found; robots.txt allows /earnings/reports/",
   "searches": [
    "ir.diamondbackenergy.com events page: HTTP 403 (robots also 403)",
    "marketbeat.com/earnings/reports/2025-8-4-diamondback-energy-inc-stock/: page has no transcript section",
    "web search 'FANG Q2 2025 earnings call transcript': hits seekingalpha (not fetched), quartr summary (AI summary only), statementdog, allmind",
-   "alphaspread and intrinsicalpha Q2-2025 URLs: 404"
+   "alphaspread and intrinsicalpha Q2-2025 URLs: 404",
+   "2026-11-04 sweep: https://www.roic.ai/quote/FANG/transcripts/2025-year/2-quarter accepted (8839 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8839 words, opening and Q&A present, call date 2025-08-05 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

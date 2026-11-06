@@ -82,11 +82,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY2022_Q3 (quarter ended 2022-03-31)",
   "call_date": "2022-05-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amcr/AMCR_FY2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMCR/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "Equibles: Cloudflare challenge (403), not bypassed; fool.com excluded by instruction; seekingalpha/investing.com/marketbeat/gurufocus not fetched; marketscreener repost shows excerpts only",
   "searches": [
@@ -94,7 +94,18 @@
    "amcor.com/investors and /investors/financial-information/results pages: document lists load dynamically, only latest FY26 transcript linked",
    "amcor.com/_next/data results/presentations json: no document list",
    "equibles.com/stocks/amcr/calls/ 403 Cloudflare challenge",
-   "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable"
+   "marketscreener (excerpt only for FY22-type reposts); secondary full-text copies exist at Seeking Alpha, Investing.com, MarketBeat, GuruFocus but not retrieved within budget/ToS review; official PDF likely exists on Amcor site but URL not discoverable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMCR/transcripts/2022-year/3-quarter accepted (7780 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7780 words, opening and Q&A present, call date 2022-05-03 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {

@@ -8,11 +8,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-01-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2021-year/4-quarter",
   "audio_url": "https://www.webcaster4.com/Webcast/Page/165/44489",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -20,7 +20,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q4 2021 Earnings Webcast and Conference Call' on 2022-01-28, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link (webcaster4.com, redirects to webcaster5.com) opened in a browser: 'WebcastNoLongerAvailable'"
+   "Webcast link (webcaster4.com, redirects to webcaster5.com) opened in a browser: 'WebcastNoLongerAvailable'",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2021-year/4-quarter accepted (10418 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10418 words, opening and Q&A present, call date 2022-01-28 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -28,11 +39,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2022-year/1-quarter",
   "audio_url": "https://app.webinar.net/gy78Ze25YnX",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -40,7 +51,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q1 2022 Earnings Webcast and Conference Call' on 2022-04-29, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2022-year/1-quarter accepted (8813 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8813 words, opening and Q&A present, call date 2022-04-29 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -48,11 +70,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-07-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2022-year/2-quarter",
   "audio_url": "https://app.webinar.net/246o09LP7ZG",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -60,7 +82,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q2 2022 Earnings Webcast and Conference Call' on 2022-07-29, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2022-year/2-quarter accepted (8873 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8873 words, opening and Q&A present, call date 2022-07-29 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -68,11 +101,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2022-year/3-quarter",
   "audio_url": "https://app.webinar.net/en8ZNJRN6Br",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -80,7 +113,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q3 2022 Earnings Webcast and Conference Call' on 2022-10-28, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2022-year/3-quarter accepted (9455 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9455 words, opening and Q&A present, call date 2022-10-28 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -88,11 +132,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2022-year/4-quarter",
   "audio_url": "https://app.webinar.net/xAwz6Ea6nG4",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -100,7 +144,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q4 2022 Earnings Webcast and Conference Call' on 2023-01-27, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2022-year/4-quarter accepted (9909 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9909 words, opening and Q&A present, call date 2023-01-27 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -108,11 +163,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2023-year/1-quarter",
   "audio_url": "https://app.webinar.net/vpDwlQL3j6N",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -120,7 +175,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q1 2023 Earnings Webcast and Conference Call' on 2023-04-28, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2023-year/1-quarter accepted (8793 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8793 words, opening and Q&A present, call date 2023-04-28 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -128,11 +194,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-07-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2023-year/2-quarter",
   "audio_url": "https://app.webinar.net/pmdZbGy05kO",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -140,7 +206,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q2 2023 Earnings Webcast and Conference Call' on 2023-07-28, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2023-year/2-quarter accepted (9645 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9645 words, opening and Q&A present, call date 2023-07-28 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -148,11 +225,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2023-year/3-quarter",
   "audio_url": "https://app.webinar.net/RkJjwW91WpX",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -160,7 +237,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q3 2023 Earnings Webcast and Conference Call' on 2023-10-27, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2023-year/3-quarter accepted (9997 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9997 words, opening and Q&A present, call date 2023-10-27 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -168,11 +256,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-01-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2023-year/4-quarter",
   "audio_url": "https://app.webinar.net/rEzgkQL76Qq",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -180,7 +268,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q4 2023 Earnings Webcast and Conference Call' on 2024-01-26, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2023-year/4-quarter accepted (9299 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9299 words, opening and Q&A present, call date 2024-01-26 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -188,11 +287,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-04-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2024-year/1-quarter",
   "audio_url": "https://url.us.m.mimecastprotect.com/s/I862CwplxzUD1ArRfV7Dxq?domain=app.webinar.net",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -201,7 +300,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
    "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
-   "IR event lists the webcast through a Mimecast-wrapped link pointing to app.webinar.net (recorded as given)"
+   "IR event lists the webcast through a Mimecast-wrapped link pointing to app.webinar.net (recorded as given)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2024-year/1-quarter accepted (9057 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9057 words, opening and Q&A present, call date 2024-04-26 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -209,11 +319,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2024-year/2-quarter",
   "audio_url": "https://app.webinar.net/12oKn18Rq9V",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -221,7 +331,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q2 2024 Earnings Webcast and Conference Call' on 2024-07-26, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2024-year/2-quarter accepted (9509 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9509 words, opening and Q&A present, call date 2024-07-26 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -229,11 +350,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2024-year/3-quarter",
   "audio_url": "https://app.webinar.net/QOmoyraNGLz",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -241,7 +362,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q3 2024 Earnings Webcast and Conference Call' on 2024-10-25, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2024-year/3-quarter accepted (9864 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9864 words, opening and Q&A present, call date 2024-10-25 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -249,11 +381,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2024-year/4-quarter",
   "audio_url": "https://app.webinar.net/1vQ4GqYGr8z",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -261,7 +393,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q4 2024 Earnings Webcast and Conference Call' on 2025-01-31, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2024-year/4-quarter accepted (9442 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9442 words, opening and Q&A present, call date 2025-01-31 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -269,11 +412,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2025-year/1-quarter",
   "audio_url": "https://app.webinar.net/6d4GgMAgNEW",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -281,7 +424,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q1 2025 Earnings Webcast and Conference Call' on 2025-04-25, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2025-year/1-quarter accepted (9241 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9241 words, opening and Q&A present, call date 2025-04-25 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -289,11 +443,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2025-year/2-quarter",
   "audio_url": "https://app.webinar.net/gVB9yRazkew",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -302,7 +456,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
    "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wy/wy_2025_Q2.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wy/wy_2025_Q2.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2025-year/2-quarter accepted (9486 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9486 words, opening and Q&A present, call date 2025-07-25 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -310,11 +475,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2025-year/3-quarter",
   "audio_url": "https://app.webinar.net/6eBd1gdE0Av",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -323,7 +488,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
    "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wy/wy_2025_Q3.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wy/wy_2025_Q3.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2025-year/3-quarter accepted (9845 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9845 words, opening and Q&A present, call date 2025-10-31 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -331,11 +507,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2025-year/4-quarter",
   "audio_url": "https://app.webinar.net/DoyOWRKAR7Q",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -343,7 +519,18 @@
    "investor.weyerhaeuser.com events AJAX list (index.php?s=19&ajax=ajax&op=list&direction=past): 'Q4 2025 Earnings Webcast and Conference Call' on 2026-01-30, 7:00 a.m. Pacific; links only to the webcast, earnings release, slides and financial package - no transcript",
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
-   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered"
+   "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2025-year/4-quarter accepted (11093 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11093 words, opening and Q&A present, call date 2026-01-30 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -351,11 +538,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2026-year/1-quarter",
   "audio_url": "https://app.webinar.net/LywvYzE8PZe",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -364,7 +551,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
    "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wy/wy_2026_Q1.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wy/wy_2026_Q1.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2026-year/1-quarter accepted (9409 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9409 words, opening and Q&A present, call date 2026-05-01 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -372,11 +570,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/wy/WY_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/WY/transcripts/2026-year/2-quarter",
   "audio_url": "https://app.webinar.net/MgN95zB58rx",
   "tos_note": "investor.weyerhaeuser.com (investorroom platform) has no robots.txt (404); pages and the events AJAX list were read at 4.5 s spacing. Webcast replays on app.webinar.net require a registration form (name, company, email, consent) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -385,7 +583,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000106535, 2021-2026, 'Operator' + 'analyst'): only 10-K/ARS/DEF 14A hits; no transcript exhibit",
    "web search (queries for Q3 2023 and Q4 2025 WY transcripts): seekingalpha, insidermonkey, gurufocus, marketbeat, allmind.ai, fintool.com (app, login), newsquantified (Seeking Alpha mirror), reportify.cn/statementdog/quartr/intrinsicalpha (summaries or partial/translated text); none usable (see tos_note)",
    "Webcast link is an app.webinar.net registration page (checked in a browser for Q2 2025: replay requires First/Last name, Company, Email and consent) - gated, not registered",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wy/wy_2026_Q2.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/wy/wy_2026_Q2.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/WY/transcripts/2026-year/2-quarter accepted (9433 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9433 words, opening and Q&A present, call date 2026-07-31 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

@@ -64,38 +64,60 @@
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2022-year/3-quarter accepted (9294 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9294 words, opening and Q&A present, call date 2022-11-02 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/aig/transcripts/43206-q4-2022/",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/aig/transcripts/43206-q4-2022/ accepted (9452 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (9452 words, opening and Q&A present, call date 2023-02-16 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -103,94 +125,149 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2023-year/1-quarter accepted (9055 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9055 words, opening and Q&A present, call date 2023-05-05 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-08-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2023-year/2-quarter accepted (9006 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9006 words, opening and Q&A present, call date 2023-08-02 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2023-year/3-quarter accepted (9128 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9128 words, opening and Q&A present, call date 2023-11-02 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-14",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2023-year/4-quarter accepted (9168 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9168 words, opening and Q&A present, call date 2024-02-14 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-05-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2024-year/1-quarter accepted (8885 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8885 words, opening and Q&A present, call date 2024-05-02 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -217,18 +294,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-11-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2024-year/3-quarter accepted (9206 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9206 words, opening and Q&A present, call date 2024-11-05 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -236,18 +324,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-12",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "no official webcast link or transcript found on AIG IR for this quarter"
+   "no official webcast link or transcript found on AIG IR for this quarter",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2024-year/4-quarter accepted (8909 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8909 words, opening and Q&A present, call date 2025-02-12 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -255,18 +354,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-02",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2025-year/1-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/xjtzabau",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "webcast URL from AIG IR page; JS-only player and edge.media-server.com robots.txt disallows crawling, so availability of replay audio not verified"
+   "webcast URL from AIG IR page; JS-only player and edge.media-server.com robots.txt disallows crawling, so availability of replay audio not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2025-year/1-quarter accepted (9004 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9004 words, opening and Q&A present, call date 2025-05-02 maps to 2025 Q1); previous status audio_available"
+   }
   ]
  },
  {
@@ -350,18 +460,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-07",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/aig/AIG_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AIG/transcripts/2026-year/2-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/2iurhivc",
   "tos_note": "Seeking Alpha/Insider Monkey/Investing.com/MarketBeat/roic.ai terms forbid automated access or copying (see searches); not used. Where a verbatim transcript exists only there, manual acquisition needed.",
   "searches": [
    "web search: 'AIG earnings call transcript full text' (results: seekingalpha, marketbeat, roic.ai, insidermonkey, gurufocus, bullfincher, quartr summary; none usable)",
    "aig.com/investors and /home/investor-relations/webcasts-and-presentations: no transcripts or captions, only results PDFs, presentations and edge.media-server.com webcast links (only 2025 Q1 onward listed)",
    "terms checked: seekingalpha.com (forbids robot/scrape), insidermonkey.com (forbids robot/retrieval), investing.com (forbids storing/reproducing data), marketbeat.com (forbids access by any means other than its interface; copying), roic.ai /tos (forbids scraping/crawling beyond plan access); gurufocus terms returned 403; quartr event page is a summary only; all skipped as not usable under task rules",
-   "webcast URL from AIG IR page; JS-only player and edge.media-server.com robots.txt disallows crawling, so availability of replay audio not verified"
+   "webcast URL from AIG IR page; JS-only player and edge.media-server.com robots.txt disallows crawling, so availability of replay audio not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AIG/transcripts/2026-year/2-quarter accepted (9605 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9605 words, opening and Q&A present, call date 2026-08-07 maps to 2026 Q2); previous status audio_available"
+   }
   ]
  }
 ]

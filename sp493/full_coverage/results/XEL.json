@@ -8,18 +8,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "2022-01-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
    "investors.xcelenergy.com/feed/Event.svc/GetEventList (all events): 'Xcel Energy Year End 2021 Earnings Call' on 2022-01-27; attachments are earnings release and presentation only, no transcript; no webcast link listed",
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
-   "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)"
+   "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2021-year/4-quarter accepted (6689 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6689 words, opening and Q&A present, call date 2022-01-27 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -27,11 +38,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2022-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/443808696",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -39,7 +50,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2022-year/1-quarter accepted (6185 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6185 words, opening and Q&A present, call date 2022-04-28 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -47,18 +69,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
   "call_date": "2022-07-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
    "investors.xcelenergy.com/feed/Event.svc/GetEventList (all events): 'Xcel Energy Second Quarter Earnings Call' on 2022-07-28; attachments are earnings release and presentation only, no transcript; no webcast link listed",
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
-   "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)"
+   "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2022-year/2-quarter accepted (6607 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6607 words, opening and Q&A present, call date 2022-07-28 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -66,11 +99,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2022-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/716254712",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -78,7 +111,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2022-year/3-quarter accepted (8727 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8727 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -86,11 +130,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-26",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2022-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/946470561",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -98,7 +142,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2022-year/4-quarter accepted (7140 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7140 words, opening and Q&A present, call date 2023-01-26 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -106,11 +161,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2023-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/170981267",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -118,7 +173,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2023-year/1-quarter accepted (6372 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6372 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -126,11 +192,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-07-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2023-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/326928498",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -138,19 +204,30 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2023-year/2-quarter accepted (7534 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7534 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "2023-10-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2023-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/771420730",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -158,19 +235,30 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2023-year/3-quarter accepted (8941 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8941 words, opening and Q&A present, call date 2023-10-26 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "2024-01-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-01-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2023-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/256601334",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -178,19 +266,30 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2023-year/4-quarter accepted (8126 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8126 words, opening and Q&A present, call date 2024-01-24 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "2024-04-25",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2024-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/640820002",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -198,7 +297,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2024-year/1-quarter accepted (8049 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8049 words, opening and Q&A present, call date 2024-04-24 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -206,11 +316,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-08-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2024-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/721115585",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -218,7 +328,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2024-year/2-quarter accepted (7261 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7261 words, opening and Q&A present, call date 2024-08-01 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -226,11 +347,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2024-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/245645073",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -238,7 +359,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2024-year/3-quarter accepted (9270 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9270 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -246,11 +378,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2024-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/672633957",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -258,7 +390,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2024-year/4-quarter accepted (8026 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8026 words, opening and Q&A present, call date 2025-02-06 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -266,11 +409,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2025-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/917694491",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -278,7 +421,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2025-year/1-quarter accepted (9012 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9012 words, opening and Q&A present, call date 2025-04-24 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -286,11 +440,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2025-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/716172800",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -298,7 +452,18 @@
    "investors.xcelenergy.com/feed/FinancialReport.svc/GetFinancialReportList: 73 reports (10-K/10-Q, earnings reports/presentations, annual reports, proxies); no transcript document for any quarter",
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
-   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered"
+   "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2025-year/2-quarter accepted (6095 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6095 words, opening and Q&A present, call date 2025-07-31 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -306,11 +471,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2025-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/790858703",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -319,7 +484,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
    "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xel/xel_2025_Q3.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xel/xel_2025_Q3.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2025-year/3-quarter accepted (7985 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7985 words, opening and Q&A present, call date 2025-10-30 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -327,11 +503,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2025-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/285145258",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -340,7 +516,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
    "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xel/xel_2025_Q4.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xel/xel_2025_Q4.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2025-year/4-quarter accepted (8968 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8968 words, opening and Q&A present, call date 2026-02-05 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,11 +535,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2026-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/645807643",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -361,7 +548,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
    "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xel/xel_2026_Q1.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xel/xel_2026_Q1.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2026-year/1-quarter accepted (9636 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9636 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -369,11 +567,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xel/XEL_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XEL/transcripts/2026-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/648096463",
   "tos_note": "investors.xcelenergy.com (Q4 platform) robots.txt: Allow /, Crawl-delay 10 (honored). Webcast replays on events.q4inc.com require registration with a Q4 account (checked in a browser for Q2 2025) - gated, not used. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -382,7 +580,18 @@
    "SEC EDGAR full-text search (efts, CIK 0000072903, 2021-2026, 'Operator' + 'analyst'): only an ARS hit; no transcript exhibit",
    "web search 'Xcel Energy XEL earnings call transcript' (Q2 2023 query): seekingalpha, gurufocus, marketbeat (partly garbled, AI summary), statementdog (Chinese), allmind.ai; none usable (see tos_note)",
    "Webcast link is an events.q4inc.com page that requires registering a Q4 account to view the replay - gated, not registered",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xel/xel_2026_Q2.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xel/xel_2026_Q2.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XEL/transcripts/2026-year/2-quarter accepted (8622 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8622 words, opening and Q&A present, call date 2026-07-30 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

@@ -8,8 +8,8 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-01",
-  "outcome": "new_complete",
-  "transcript_quality": "secondary_verbatim",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
   "file": "sp493/full_coverage/raw/secondary_verbatim/irm/IRM_2025_Q1_secondary_verbatim.md",
   "source_publisher": "MarketBeat (Quartr)",
   "source_url": "https://www.marketbeat.com/earnings/reports/2025-5-1-iron-mountain-incorporated-stock/",
@@ -20,6 +20,16 @@
    "web search: Iron Mountain IRM earnings call transcript 2025_Q1",
    "insidermonkey.com: terms forbid automated access, not used",
    "marketbeat.com: full transcript page fetched"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-screen",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/irm/IRM_2025_Q1_secondary_verbatim.md",
+    "reason": "stricter opening screen (2026-11-05): MarketBeat/Quartr text begins mid-way through the CEO's prepared remarks; operator and IR introduction and the start of the CEO remarks are missing (Q&A complete); partial"
+   }
   ]
  },
  {

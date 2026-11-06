@@ -280,18 +280,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lhx/LHX_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/LHX/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text): terms forbid bots/scripts/scrapers, not used; insidermonkey.com: terms forbid robots/copying, not used; seekingalpha.com, gurufocus.com: gated/paywalled, not used; marketbeat: AI-generated, not coverage",
   "searches": [
    "Official PDF existed at l3harris.com/sites/default/files/2024-03/LHX-USQ_Transcript_2022-10-28.pdf per search result but now returns 404 and is not in Wayback.",
    "investors.l3harris.com quarterly-results and Event.svc feed (starts 2023-12, no 2022 events)",
    "web searches: 'L3Harris Q3/Q4 2022 earnings call transcript' - hits gurufocus (paywalled), seekingalpha (gated), insidermonkey (ToS ban, Q4 only), marketbeat (AI generated), stockanalysis (ToS ban), bamsec (not accessed), equibles (misdated)",
-   "Wayback availability API for guessed l3harris.com transcript URLs: none"
+   "Wayback availability API for guessed l3harris.com transcript URLs: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/LHX/transcripts/2022-year/3-quarter accepted (7470 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7470 words, opening and Q&A present, call date 2022-10-28 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -299,18 +310,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-01-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/lhx/LHX_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/LHX/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com (Quartr text): terms forbid bots/scripts/scrapers, not used; insidermonkey.com: terms forbid robots/copying, not used; seekingalpha.com, gurufocus.com: gated/paywalled, not used; marketbeat: AI-generated, not coverage",
   "searches": [
    "No official transcript found; l3harris.com event page (Wayback) has no transcript link.",
    "investors.l3harris.com quarterly-results and Event.svc feed (starts 2023-12, no 2022 events)",
    "web searches: 'L3Harris Q3/Q4 2022 earnings call transcript' - hits gurufocus (paywalled), seekingalpha (gated), insidermonkey (ToS ban, Q4 only), marketbeat (AI generated), stockanalysis (ToS ban), bamsec (not accessed), equibles (misdated)",
-   "Wayback availability API for guessed l3harris.com transcript URLs: none"
+   "Wayback availability API for guessed l3harris.com transcript URLs: none",
+   "2026-11-04 sweep: https://www.roic.ai/quote/LHX/transcripts/2022-year/4-quarter accepted (7060 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7060 words, opening and Q&A present, call date 2023-01-27 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  }
 ]

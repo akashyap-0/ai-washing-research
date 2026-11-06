@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-13",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "BlackRock IR (Q4 webcast)",
-  "source_url": "https://events.q4inc.com/attendee/145750998",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/blk/BLK_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/BLK/transcripts/2022-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/145750998",
   "tos_note": "insidermonkey/marketbeat terms forbid or restrict automated access; roic.ai blocked; seekingalpha forbids scraping",
   "searches": [
@@ -24,7 +24,18 @@
    "seekingalpha.com: terms forbid scraping (known); not used",
    "roic.ai: HTTP 403 to fetch, terms page unreachable; not used",
    "bullfincher.io: page shows no transcript text",
-   "webcast player URL from IR event feed; replay availability not verified by playback"
+   "webcast player URL from IR event feed; replay availability not verified by playback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BLK/transcripts/2022-year/1-quarter accepted (8314 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8314 words, opening and Q&A present, call date 2022-04-13 maps to 2022 Q1); previous status audio_available"
+   }
   ]
  },
  {
@@ -32,11 +43,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-04-14",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "BlackRock IR (Q4 webcast)",
-  "source_url": "https://events.q4inc.com/attendee/440320449",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/blk/BLK_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/BLK/transcripts/2023-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/440320449",
   "tos_note": "insidermonkey/marketbeat terms forbid or restrict automated access; roic.ai blocked; seekingalpha forbids scraping",
   "searches": [
@@ -48,7 +59,18 @@
    "seekingalpha.com: terms forbid scraping (known); not used",
    "roic.ai: HTTP 403 to fetch, terms page unreachable; not used",
    "bullfincher.io: page shows no transcript text",
-   "webcast player URL from IR event feed; replay availability not verified by playback"
+   "webcast player URL from IR event feed; replay availability not verified by playback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BLK/transcripts/2023-year/1-quarter accepted (7981 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7981 words, opening and Q&A present, call date 2023-04-14 maps to 2023 Q1); previous status audio_available"
+   }
   ]
  },
  {
@@ -56,11 +78,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-11",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "BlackRock IR (Q4 webcast)",
-  "source_url": "https://events.q4inc.com/attendee/878763216",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/blk/BLK_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/BLK/transcripts/2025-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/878763216",
   "tos_note": "insidermonkey/marketbeat terms forbid or restrict automated access; roic.ai blocked; seekingalpha forbids scraping",
   "searches": [
@@ -72,7 +94,18 @@
    "seekingalpha.com: terms forbid scraping (known); not used",
    "roic.ai: HTTP 403 to fetch, terms page unreachable; not used",
    "bullfincher.io: page shows no transcript text",
-   "webcast player URL from IR event feed; replay availability not verified by playback"
+   "webcast player URL from IR event feed; replay availability not verified by playback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BLK/transcripts/2025-year/1-quarter accepted (9065 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9065 words, opening and Q&A present, call date 2025-04-11 maps to 2025 Q1); previous status audio_available"
+   }
   ]
  },
  {
@@ -80,11 +113,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-15",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "BlackRock IR (Q4 webcast)",
-  "source_url": "https://events.q4inc.com/attendee/310428894",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/blk/BLK_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/BLK/transcripts/2025-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/310428894",
   "tos_note": "insidermonkey/marketbeat terms forbid or restrict automated access; roic.ai blocked; seekingalpha forbids scraping",
   "searches": [
@@ -96,7 +129,18 @@
    "seekingalpha.com: terms forbid scraping (known); not used",
    "roic.ai: HTTP 403 to fetch, terms page unreachable; not used",
    "bullfincher.io: page shows no transcript text",
-   "webcast player URL from IR event feed; replay availability not verified by playback"
+   "webcast player URL from IR event feed; replay availability not verified by playback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BLK/transcripts/2025-year/2-quarter accepted (9232 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9232 words, opening and Q&A present, call date 2025-07-15 maps to 2025 Q2); previous status audio_available"
+   }
   ]
  },
  {
@@ -104,11 +148,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-14",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "BlackRock IR (Q4 webcast)",
-  "source_url": "https://events.q4inc.com/attendee/386379225",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/blk/BLK_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/BLK/transcripts/2025-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/386379225",
   "tos_note": "insidermonkey/marketbeat terms forbid or restrict automated access; roic.ai blocked; seekingalpha forbids scraping",
   "searches": [
@@ -120,7 +164,18 @@
    "seekingalpha.com: terms forbid scraping (known); not used",
    "roic.ai: HTTP 403 to fetch, terms page unreachable; not used",
    "bullfincher.io: page shows no transcript text",
-   "webcast player URL from IR event feed; replay availability not verified by playback"
+   "webcast player URL from IR event feed; replay availability not verified by playback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BLK/transcripts/2025-year/3-quarter accepted (9320 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9320 words, opening and Q&A present, call date 2025-10-14 maps to 2025 Q3); previous status audio_available"
+   }
   ]
  },
  {
@@ -128,11 +183,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-15",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "BlackRock IR (Q4 webcast)",
-  "source_url": "https://events.q4inc.com/attendee/176149610",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/blk/BLK_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/BLK/transcripts/2025-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/176149610",
   "tos_note": "insidermonkey/marketbeat terms forbid or restrict automated access; roic.ai blocked; seekingalpha forbids scraping",
   "searches": [
@@ -144,7 +199,18 @@
    "seekingalpha.com: terms forbid scraping (known); not used",
    "roic.ai: HTTP 403 to fetch, terms page unreachable; not used",
    "bullfincher.io: page shows no transcript text",
-   "webcast player URL from IR event feed; replay availability not verified by playback"
+   "webcast player URL from IR event feed; replay availability not verified by playback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BLK/transcripts/2025-year/4-quarter accepted (8927 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8927 words, opening and Q&A present, call date 2026-01-15 maps to 2025 Q4); previous status audio_available"
+   }
   ]
  },
  {
@@ -152,11 +218,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-14",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "BlackRock IR (Q4 webcast)",
-  "source_url": "https://events.q4inc.com/attendee/426255190",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/blk/BLK_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/BLK/transcripts/2026-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/426255190",
   "tos_note": "insidermonkey/marketbeat terms forbid or restrict automated access; roic.ai blocked; seekingalpha forbids scraping",
   "searches": [
@@ -168,7 +234,18 @@
    "seekingalpha.com: terms forbid scraping (known); not used",
    "roic.ai: HTTP 403 to fetch, terms page unreachable; not used",
    "bullfincher.io: page shows no transcript text",
-   "webcast player URL from IR event feed; replay availability not verified by playback"
+   "webcast player URL from IR event feed; replay availability not verified by playback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BLK/transcripts/2026-year/1-quarter accepted (8564 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8564 words, opening and Q&A present, call date 2026-04-14 maps to 2026 Q1); previous status audio_available"
+   }
   ]
  },
  {
@@ -176,11 +253,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-15",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "BlackRock IR (Q4 webcast)",
-  "source_url": "https://events.q4inc.com/attendee/157883471",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/blk/BLK_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/BLK/transcripts/2026-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/157883471",
   "tos_note": "insidermonkey/marketbeat terms forbid or restrict automated access; roic.ai blocked; seekingalpha forbids scraping",
   "searches": [
@@ -192,7 +269,18 @@
    "seekingalpha.com: terms forbid scraping (known); not used",
    "roic.ai: HTTP 403 to fetch, terms page unreachable; not used",
    "bullfincher.io: page shows no transcript text",
-   "webcast player URL from IR event feed; replay availability not verified by playback"
+   "webcast player URL from IR event feed; replay availability not verified by playback",
+   "2026-11-04 sweep: https://www.roic.ai/quote/BLK/transcripts/2026-year/2-quarter accepted (8845 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8845 words, opening and Q&A present, call date 2026-07-15 maps to 2026 Q2); previous status audio_available"
+   }
   ]
  }
 ]

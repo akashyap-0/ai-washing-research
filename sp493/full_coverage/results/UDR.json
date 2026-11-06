@@ -326,11 +326,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "Q4 2021",
   "call_date": "2022-02-09",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/udr/UDR_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UDR/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other slots; StockAnalysis robots allow /stocks/; Seeking Alpha not used (terms/paywall)",
   "searches": [
@@ -338,7 +338,18 @@
    "MarketBeat https://www.marketbeat.com/earnings/reports/2022-2-8-udr-inc-stock/ transcript is for Micro Focus International (wrong company), discarded; adjacent dates redirect to same page",
    "StockAnalysis https://stockanalysis.com/stocks/udr/transcripts/14295-q4-2021/ also shows Micro Focus content (wrong company)",
    "Web search 'UDR Q4 2021 earnings call transcript February 9 2022' (excluding fool.com): Seeking Alpha (excerpt only, not used), roic.ai (403), reportify.cn and allmind.ai (not verified, not used)",
-   "SEC 8-K exhibits for Feb 2022 checked via search: only press release/supplemental, no transcript"
+   "SEC 8-K exhibits for Feb 2022 checked via search: only press release/supplemental, no transcript",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UDR/transcripts/2021-year/4-quarter accepted (13214 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13214 words, opening and Q&A present, call date 2022-02-09 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  }
 ]

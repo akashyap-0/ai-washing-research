@@ -65,18 +65,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY2021_Q4",
   "call_date": "2022-02-10",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2021-year/4-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/iv67pury",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2022-02-10; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2021-year/4-quarter accepted (7261 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7261 words, opening and Q&A present, call date 2022-02-10 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -84,18 +95,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY2022_Q1",
   "call_date": "2022-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2022-year/1-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/ij2oj3jy",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2022-04-28; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2022-year/1-quarter accepted (9409 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9409 words, opening and Q&A present, call date 2022-04-28 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -103,18 +125,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY2022_Q2",
   "call_date": "2022-07-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2022-year/2-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/zcy4fmxs",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2022-07-28; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2022-year/2-quarter accepted (6357 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6357 words, opening and Q&A present, call date 2022-07-28 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -122,18 +155,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY2022_Q3",
   "call_date": "2022-10-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2022-year/3-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/9mgmasdy",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2022-10-27; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2022-year/3-quarter accepted (9246 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9246 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -141,18 +185,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY2022_Q4",
   "call_date": "2023-02-14",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2022-year/4-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/dkvhge5f",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2023-02-14; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2022-year/4-quarter accepted (8512 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8512 words, opening and Q&A present, call date 2023-02-14 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -160,18 +215,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY2023_Q1",
   "call_date": "2023-04-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2023-year/1-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/4v2nzvxu",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2023-04-27; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2023-year/1-quarter accepted (8981 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8981 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -179,18 +245,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY2023_Q2",
   "call_date": "2023-07-27",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2023-year/2-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/5nddbsg5",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2023-07-27; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2023-year/2-quarter accepted (9090 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9090 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -198,18 +275,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY2023_Q3",
   "call_date": "2023-10-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2023-year/3-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/7uvxagxe",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2023-10-31; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2023-year/3-quarter accepted (8718 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8718 words, opening and Q&A present, call date 2023-10-31 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -236,18 +324,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY2024_Q1",
   "call_date": "2024-04-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2024-year/1-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/y2wyzdtp",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2024-04-30; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2024-year/1-quarter accepted (7840 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7840 words, opening and Q&A present, call date 2024-04-30 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -255,18 +354,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY2024_Q2",
   "call_date": "2024-07-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2024-year/2-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/52ojwcq3",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2024-07-31; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2024-year/2-quarter accepted (8390 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8390 words, opening and Q&A present, call date 2024-07-31 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -274,18 +384,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY2024_Q3",
   "call_date": "2024-10-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2024-year/3-quarter",
   "audio_url": "https://edge.media-server.com/mmc/p/rw8u3swo",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2024-10-31; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2024-year/3-quarter accepted (9174 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9174 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -293,18 +414,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY2024_Q4",
   "call_date": "2025-02-11",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2024-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/117379889/guest",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2025-02-11; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2024-year/4-quarter accepted (10400 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10400 words, opening and Q&A present, call date 2025-02-11 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -312,18 +444,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY2025_Q1",
   "call_date": "2025-04-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2025-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/986977456/guest",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2025-04-30; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2025-year/1-quarter accepted (8809 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8809 words, opening and Q&A present, call date 2025-04-30 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -331,18 +474,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY2025_Q2",
   "call_date": "2025-07-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2025-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/935286245/guest",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2025-07-30; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2025-year/2-quarter accepted (9377 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9377 words, opening and Q&A present, call date 2025-07-30 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -350,18 +504,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY2025_Q3",
   "call_date": "2025-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2025-year/3-quarter",
   "audio_url": "https://events.q4inc.com/attendee/208249465/guest",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2025-10-28; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2025-year/3-quarter accepted (8906 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8906 words, opening and Q&A present, call date 2025-10-28 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -369,18 +534,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY2025_Q4",
   "call_date": "2026-02-10",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2025-year/4-quarter",
   "audio_url": "https://events.q4inc.com/attendee/609144738/guest",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2026-02-10; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2025-year/4-quarter accepted (7763 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7763 words, opening and Q&A present, call date 2026-02-10 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -388,18 +564,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY2026_Q1",
   "call_date": "2026-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2026-year/1-quarter",
   "audio_url": "https://events.q4inc.com/attendee/670441211/guest",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2026-04-29; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2026-year/1-quarter accepted (8407 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8407 words, opening and Q&A present, call date 2026-04-29 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -407,18 +594,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY2026_Q2",
   "call_date": "2026-07-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/acgl/ACGL_FY2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ACGL/transcripts/2026-year/2-quarter",
   "audio_url": "https://events.q4inc.com/attendee/335436187/guest",
   "tos_note": "seekingalpha.com terms (about.seekingalpha.com/terms, s.6) forbid robots/scrapers; stockanalysis.com terms-of-use forbid bots/scripts; insidermonkey.com terms s.17 forbid robots/data mining; marketbeat.com terms s.6 restrict access to its provided interface (ambiguous, not used); roic.ai terms page returned 403; reportify.cn page is a condensed summary with no terms link. Webcast URL from IR feed not verified as openly replayable (JS player).",
   "searches": [
    "ir.archgroup.com Event.svc/GetEventList feed (robots allows, crawl-delay 10): call listed 2026-07-29; attachments: no transcript attached",
    "ir.archgroup.com quarterly-results and events-and-presentations pages: no transcript links",
    "web search 'Arch Capital ACGL earnings call transcript' (+marketbeat, roic.ai, stocktitan/quartr/alphastreet/investing.com): results only Seeking Alpha (ToS forbids scraping), Insider Monkey, GuruFocus, Reportify (summary), pulse.bot (Fool-derived), no usable openly scriptable full-text source",
-   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)"
+   "Sites skipped for terms forbidding automated access: seekingalpha.com, stockanalysis.com, insidermonkey.com (GuruFocus not fetched; its terms not verified)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ACGL/transcripts/2026-year/2-quarter accepted (8174 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8174 words, opening and Q&A present, call date 2026-07-29 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

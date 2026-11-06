@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY21_Q4",
   "call_date": "2021-06-09",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bf-b/BF.B_FY21_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/bf.b/transcripts/7416-q4-2021/",
   "audio_url": "",
   "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
   "searches": [
@@ -20,7 +20,18 @@
    "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
    "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
    "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
-   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/bf.b/transcripts/7416-q4-2021/ accepted (9094 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (9094 words, opening and Q&A present, call date 2021-06-09 maps to 2021 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -28,11 +39,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY22_Q3",
   "call_date": "2022-03-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bf-b/BF.B_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/bf.b/transcripts/15853-q3-2022/",
   "audio_url": "",
   "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
   "searches": [
@@ -40,7 +51,18 @@
    "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
    "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
    "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
-   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/bf.b/transcripts/15853-q3-2022/ accepted (10141 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (10141 words, opening and Q&A present, call date 2022-03-03 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -48,11 +70,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY22_Q4",
   "call_date": "2022-06-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bf-b/BF.B_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/bf.b/transcripts/23620-q4-2022/",
   "audio_url": "",
   "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
   "searches": [
@@ -60,7 +82,18 @@
    "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
    "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
    "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
-   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/bf.b/transcripts/23620-q4-2022/ accepted (10319 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (10319 words, opening and Q&A present, call date 2022-06-08 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -68,11 +101,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY23_Q1",
   "call_date": "2022-08-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bf-b/BF.B_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/bf.b/transcripts/29022-q1-2023/",
   "audio_url": "",
   "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
   "searches": [
@@ -80,7 +113,18 @@
    "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
    "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
    "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
-   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/bf.b/transcripts/29022-q1-2023/ accepted (9861 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (9861 words, opening and Q&A present, call date 2022-08-31 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -88,11 +132,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY23_Q2",
   "call_date": "2022-12-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bf-b/BF.B_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/bf.b/transcripts/29023-q2-2023/",
   "audio_url": "",
   "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
   "searches": [
@@ -100,7 +144,18 @@
    "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
    "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
    "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
-   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/bf.b/transcripts/29023-q2-2023/ accepted (9496 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (9496 words, opening and Q&A present, call date 2022-12-07 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -108,11 +163,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY23_Q3",
   "call_date": "2023-03-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bf-b/BF.B_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/bf.b/transcripts/48495-q3-2023/",
   "audio_url": "",
   "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
   "searches": [
@@ -120,7 +175,18 @@
    "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
    "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
    "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
-   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/bf.b/transcripts/48495-q3-2023/ accepted (9809 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (9809 words, opening and Q&A present, call date 2023-03-08 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -128,11 +194,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q4",
   "call_date": "2023-06-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/bf-b/BF.B_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/bf.b/transcripts/53122-q4-2023/",
   "audio_url": "",
   "tos_note": "seekingalpha: transcript pages gated and terms bar automated access; stockanalysis.com/terms-of-use: no bots/scripts/scrapers (explicit); equibles.com/terms-of-service: no scraping outside API; tickertrends.io/terms-conditions: no crawlers/bots/scrapers; earningswhispers.com/terms: no scraping; benzinga: Cloudflare challenge 403; investing.com, yahoo finance, marketscreener, gurufocus not used (terms prohibit automated copying); marketbeat terms: no explicit scrape ban but transcript pages are JS widget and listing only older calls",
   "searches": [
@@ -140,7 +206,18 @@
    "web search 'Brown-Forman earnings call transcript BF.B' -> only Seeking Alpha (gated), GuruFocus",
    "web search for IR webcast replay transcript -> only press releases saying replay available >=30 days, no transcript",
    "full transcripts exist at stockanalysis.com, equibles.com, tickertrends.io, benzinga, investing.com, yahoo finance, marketscreener but their terms forbid automated access/copying or are blocked, so not used; call date from stockanalysis listing",
-   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only"
+   "marketbeat.com/earnings/transcripts/68781 checked: JS widget, no extractable text; sec.gov 8-Ks for this firm are releases only",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/bf.b/transcripts/53122-q4-2023/ accepted (9206 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (9206 words, opening and Q&A present, call date 2023-06-07 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {

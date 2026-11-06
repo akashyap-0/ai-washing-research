@@ -140,11 +140,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-25",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/nsc/NSC_2024_Q2_official_machine_transcript.md",
+  "source_publisher": "NSC official recording (machine transcript)",
+  "source_url": "https://filecache.investorroom.com/mr5ir_nscorp/1106/37127-240725213821.mp3",
   "audio_url": "https://norfolksouthern.investorroom.com/image/37127-240725213821.mp3",
   "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
   "searches": [
@@ -152,7 +152,18 @@
    "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
    "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
    "equibles.com : terms forbid scraping, not used",
-   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)",
+   "recording https://filecache.investorroom.com/mr5ir_nscorp/1106/37127-240725213821.mp3 (HTTP 200, sha256 33c716ea63e6f998...) listed at https://norfolksouthern.investorroom.com/image/37127-240725213821.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 60.9, 'words': 8973, 'wpm': 147.4, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -160,11 +171,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-22",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/nsc/NSC_2024_Q3_official_machine_transcript.md",
+  "source_publisher": "NSC official recording (machine transcript)",
+  "source_url": "https://filecache.investorroom.com/mr5ir_nscorp/1105/82552-241022142106.mp3",
   "audio_url": "https://norfolksouthern.investorroom.com/image/82552-241022142106.mp3",
   "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
   "searches": [
@@ -172,7 +183,18 @@
    "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
    "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
    "equibles.com : terms forbid scraping, not used",
-   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)",
+   "recording https://filecache.investorroom.com/mr5ir_nscorp/1105/82552-241022142106.mp3 (HTTP 200, sha256 757a6f6f18c1869e...) listed at https://norfolksouthern.investorroom.com/image/82552-241022142106.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 59.3, 'words': 8983, 'wpm': 151.6, 'coverage': 0.997, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -180,11 +202,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-01-29",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/nsc/NSC_2024_Q4_official_machine_transcript.md",
+  "source_publisher": "NSC official recording (machine transcript)",
+  "source_url": "https://filecache.investorroom.com/mr5ir_nscorp/1141/Q4%202024%20Earnings%20Call%20Audio.mp3",
   "audio_url": "https://norfolksouthern.investorroom.com/image/Q4+2024+Earnings+Call+Audio.mp3",
   "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
   "searches": [
@@ -192,7 +214,18 @@
    "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
    "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
    "equibles.com : terms forbid scraping, not used",
-   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)",
+   "recording https://filecache.investorroom.com/mr5ir_nscorp/1141/Q4%202024%20Earnings%20Call%20Audio.mp3 (HTTP 200, sha256 206c058c307333c6...) listed at https://norfolksouthern.investorroom.com/image/Q4+2024+Earnings+Call+Audio.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 59.7, 'words': 9204, 'wpm': 154.1, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -200,11 +233,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-23",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/nsc/NSC_2025_Q1_official_machine_transcript.md",
+  "source_publisher": "NSC official recording (machine transcript)",
+  "source_url": "https://filecache.investorroom.com/mr5ir_nscorp/1187/07185-250423140254.mp3",
   "audio_url": "https://norfolksouthern.investorroom.com/image/07185-250423140254.mp3",
   "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
   "searches": [
@@ -212,7 +245,18 @@
    "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
    "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
    "equibles.com : terms forbid scraping, not used",
-   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)",
+   "recording https://filecache.investorroom.com/mr5ir_nscorp/1187/07185-250423140254.mp3 (HTTP 200, sha256 a40d01961ff9d2cf...) listed at https://norfolksouthern.investorroom.com/image/07185-250423140254.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 61.6, 'words': 9441, 'wpm': 153.3, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -240,11 +284,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-23",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nsc/NSC_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NSC/transcripts/2025-year/3-quarter",
   "audio_url": "https://app.webinar.net/Jrg3lg5jKL9",
   "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
   "searches": [
@@ -252,7 +296,18 @@
    "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
    "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
    "equibles.com : terms forbid scraping, not used",
-   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NSC/transcripts/2025-year/3-quarter accepted (8948 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8948 words, opening and Q&A present, call date 2025-10-23 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -260,11 +315,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/nsc/NSC_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/NSC/transcripts/2025-year/4-quarter",
   "audio_url": "https://app.webinar.net/K1bVjGrzBGY",
   "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
   "searches": [
@@ -272,7 +327,18 @@
    "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
    "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
    "equibles.com : terms forbid scraping, not used",
-   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/NSC/transcripts/2025-year/4-quarter accepted (8817 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8817 words, opening and Q&A present, call date 2026-01-29 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -280,11 +346,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-24",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/nsc/NSC_2026_Q1_official_machine_transcript.md",
+  "source_publisher": "NSC official recording (machine transcript)",
+  "source_url": "https://filecache.investorroom.com/mr5ir_nscorp/1394/55333-260424134810.mp3",
   "audio_url": "https://norfolksouthern.investorroom.com/image/55333-260424134810.mp3",
   "tos_note": "stockanalysis.com terms forbid automated access (bots/scripts/scrapers) and building databases from content; not used; equibles.com ToS forbids scraping or crawling outside its API; not used",
   "searches": [
@@ -292,7 +358,18 @@
    "Fetched norfolksouthern.investorroom.com/financial-reports and events?item=96..135 (official IR archive)",
    "stockanalysis.com/stocks/nsc/transcripts (Quartr-sourced) : terms forbid automated access, so no transcript pages fetched or saved",
    "equibles.com : terms forbid scraping, not used",
-   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)"
+   "web searches: 'Norfolk Southern earnings call transcript' variants; seekingalpha, investing.com, gurufocus, yahoo, marketscreener listings seen in results only, not fetched (ToS not reviewed, not used)",
+   "recording https://filecache.investorroom.com/mr5ir_nscorp/1394/55333-260424134810.mp3 (HTTP 200, sha256 5f95a988d9912fcf...) listed at https://norfolksouthern.investorroom.com/image/55333-260424134810.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 59.9, 'words': 9166, 'wpm': 153.1, 'coverage': 0.998, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
