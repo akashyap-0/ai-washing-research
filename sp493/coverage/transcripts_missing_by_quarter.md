@@ -22,25 +22,25 @@ Groups: **Needs manual obtainment** (`unavailable_online`, `needs_manual_obtainm
 | 2021 Q2 | 475 | 473 | 0 | 0 | 0 | 2 | 15 | 3 |
 | 2021 Q3 | 475 | 472 | 0 | 0 | 0 | 3 | 15 | 3 |
 | 2021 Q4 | 475 | 469 | 1 | 0 | 1 | 4 | 15 | 3 |
-| 2022 Q1 | 476 | 472 | 1 | 1 | 0 | 2 | 14 | 3 |
+| 2022 Q1 | 476 | 473 | 1 | 0 | 0 | 2 | 14 | 3 |
 | 2022 Q2 | 476 | 472 | 0 | 0 | 1 | 3 | 14 | 3 |
 | 2022 Q3 | 476 | 472 | 1 | 0 | 0 | 3 | 14 | 3 |
-| 2022 Q4 | 477 | 472 | 0 | 1 | 0 | 4 | 13 | 3 |
-| 2023 Q1 | 477 | 473 | 0 | 2 | 0 | 2 | 13 | 3 |
-| 2023 Q2 | 478 | 473 | 0 | 2 | 1 | 2 | 12 | 3 |
+| 2022 Q4 | 477 | 473 | 0 | 0 | 0 | 4 | 13 | 3 |
+| 2023 Q1 | 477 | 474 | 0 | 1 | 0 | 2 | 13 | 3 |
+| 2023 Q2 | 478 | 474 | 0 | 1 | 1 | 2 | 12 | 3 |
 | 2023 Q3 | 480 | 474 | 0 | 1 | 3 | 2 | 10 | 3 |
 | 2023 Q4 | 480 | 478 | 0 | 1 | 0 | 1 | 10 | 3 |
 | 2024 Q1 | 483 | 480 | 0 | 1 | 0 | 2 | 7 | 3 |
 | 2024 Q2 | 484 | 482 | 0 | 1 | 0 | 1 | 6 | 3 |
 | 2024 Q3 | 484 | 481 | 0 | 1 | 1 | 1 | 6 | 3 |
 | 2024 Q4 | 484 | 481 | 0 | 1 | 0 | 2 | 6 | 3 |
-| 2025 Q1 | 485 | 482 | 0 | 2 | 0 | 1 | 5 | 3 |
-| 2025 Q2 | 485 | 480 | 0 | 3 | 0 | 2 | 5 | 3 |
-| 2025 Q3 | 487 | 483 | 0 | 2 | 0 | 2 | 3 | 3 |
-| 2025 Q4 | 486 | 478 | 1 | 3 | 1 | 3 | 3 | 4 |
-| 2026 Q1 | 486 | 479 | 1 | 3 | 0 | 3 | 3 | 4 |
-| 2026 Q2 | 486 | 481 | 1 | 1 | 0 | 3 | 2 | 5 |
-| **All** | 10569 | 10477 | 7 | 26 | 8 | 51 | 207 | 70 |
+| 2025 Q1 | 485 | 483 | 0 | 1 | 0 | 1 | 5 | 3 |
+| 2025 Q2 | 485 | 481 | 0 | 2 | 0 | 2 | 5 | 3 |
+| 2025 Q3 | 487 | 484 | 0 | 1 | 0 | 2 | 3 | 3 |
+| 2025 Q4 | 486 | 479 | 1 | 2 | 1 | 3 | 3 | 4 |
+| 2026 Q1 | 486 | 481 | 1 | 1 | 0 | 3 | 3 | 4 |
+| 2026 Q2 | 486 | 482 | 1 | 0 | 0 | 3 | 2 | 5 |
+| **All** | 10569 | 10488 | 7 | 15 | 8 | 51 | 207 | 70 |
 
 ## 2021 Q1
 
@@ -162,7 +162,7 @@ BRK.B (not_applicable), CEG (pre_ipo), EXPD (not_applicable), FDXF (pre_ipo), GE
 
 ## 2022 Q1
 
-Eligible 476 · complete 472 · partial 1 · audio only 1 · requires review 0 · unavailable/manual 2 · pre-IPO/not yet public 14 · no call held 3
+Eligible 476 · complete 473 · partial 1 · audio only 0 · requires review 0 · unavailable/manual 2 · pre-IPO/not yet public 14 · no call held 3
 
 ### Needs manual obtainment (2)
 
@@ -177,11 +177,9 @@ Eligible 476 · complete 472 · partial 1 · audio only 1 · requires review 0 �
 |---|---|---|---|---|---|---|---|
 | KHC | Kraft Heinz | 2022_Q1 | 2022-04-27 | partial_only | Searched ir.kraftheinzcompany.com/news-events/events (event list lists Prepared Remarks and Q&A transcripts for 2026 events) / Fetched ir.kraftheinzcompany.com/financials/quarterly-results (transcript PDFs listed per quarter, 2021-2026) / robots.txt on ir.kraftheinzcompany.com allows all user agents / No Q&A transcript linked on quarterly-results page for this call; official audio is of prepared remarks only (not transcribed here) / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/KHC/transcripts HTTP 200: 0 transcript links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/KHC/earnings/ HTTP 403 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/KHC/earnings/ HTTP 403 refused, not searched / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/khc/transcripts/ HTTP 200: 20 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/KHC/transcripts HTTP 200: 0 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/khc/transcripts/ HTTP 200: 20 quarterly links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/KHC/earnings/ HTTP -1 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/KHC/earnings/ HTTP -1 refused, not searched | https://www.roic.ai/quote/KHC/transcripts; https://www.marketbeat.com/stocks/NYSE/KHC/earnings/; https://www.marketbeat.com/stocks/NASDAQ/KHC/earnings/; https://stockanalysis.com/stocks/khc/transcripts/; https://ir.kraftheinzcompany.com/media/document/ce42f371-bca0-408c-b07d-ced71187c329/assets/5aee119d-6932-40f8-a9e4-0b44acb03331.pdf; https://ir.kraftheinzcompany.com/media/document/2d21149b-eb6b-44a2-853a-61e10127df86/assets/Kraft%20Heinz%20First%20Quarter%202022%20Pre-recorded%20Management%20Discussion.mp3?disposition=inline | only partial material found: PARTIAL: only the pre-recorded Prepared Remarks PDF is published on the IR site; no Q&A transcript is linked for this call. Text extracted with pdftotext -layout, unmodified. |
 
-### Audio available (1)
+### Audio available (0)
 
-| Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
-|---|---|---|---|---|---|---|---|
-| ZBRA | Zebra Technologies | 2022_Q1 | 2022-05-03 | audio_available | investors.zebra.com robots.txt: Crawl-delay 10, Allow / (honored) / investors.zebra.com/feed/FinancialReport.svc/GetFinancialReportList (all years): report for this quarter has only news, presentation, webcast (MP4 replay) and 10-Q/10-K documents; no transcript document / investors.zebra.com/feed/Event.svc/GetEventList year=2022: earnings call listed 2022-05-03 08:30; attachments = earnings release, slides, webcast MP4, 10-Q/10-K; no transcript / HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2022/q1/zbra220503_0830_archive.mp4: HTTP 200 video/mp4 (412 MB); openly downloadable official replay, not downloaded / SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q="earnings call" transcript (8-K): 0 hits; Zebra does not file call transcripts / web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries / backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2022-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated May 3, 2022; would be requires_review if official audio were not available | https://s23.q4cdn.com/838148541/files/doc_financials/2022/q1/zbra220503_0830_archive.mp4; https://www.roic.ai/quote/ZBRA/transcripts/2022-year/1-quarter; https://investors.zebra.com/news-and-events/events/event-details/2022/1Q-2022-Zebra-Technologies-Earnings-Release-Conference-Call/default.aspx | official audio/webcast openly available but no text transcript: https://s23.q4cdn.com/838148541/files/doc_financials/2022/q1/zbra220503_0830_archive.mp4 |
+None.
 
 ### Requires review (0)
 
@@ -253,7 +251,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), GEHC (pre_ipo), G
 
 ## 2022 Q4
 
-Eligible 477 · complete 472 · partial 0 · audio only 1 · requires review 0 · unavailable/manual 4 · pre-IPO/not yet public 13 · no call held 3
+Eligible 477 · complete 473 · partial 0 · audio only 0 · requires review 0 · unavailable/manual 4 · pre-IPO/not yet public 13 · no call held 3
 
 ### Needs manual obtainment (4)
 
@@ -268,11 +266,9 @@ Eligible 477 · complete 472 · partial 0 · audio only 1 · requires review 0 �
 
 None.
 
-### Audio available (1)
+### Audio available (0)
 
-| Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
-|---|---|---|---|---|---|---|---|
-| AEP | American Electric Power | 2022_Q4 | unknown | audio_available | fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions / web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial) / investors.aep.com unreachable (curl 000) | https://www.aep.com/investors/events/; https://www.aep.com/newsroom/resources/earnings/2023-02/2022q4_conf_call.mp3 | official audio/webcast openly available but no text transcript: https://www.aep.com/newsroom/resources/earnings/2023-02/2022q4_conf_call.mp3 |
+None.
 
 ### Requires review (0)
 
@@ -284,7 +280,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), GEV (pre_ipo), HO
 
 ## 2023 Q1
 
-Eligible 477 · complete 473 · partial 0 · audio only 2 · requires review 0 · unavailable/manual 2 · pre-IPO/not yet public 13 · no call held 3
+Eligible 477 · complete 474 · partial 0 · audio only 1 · requires review 0 · unavailable/manual 2 · pre-IPO/not yet public 13 · no call held 3
 
 ### Needs manual obtainment (2)
 
@@ -297,11 +293,10 @@ Eligible 477 · complete 473 · partial 0 · audio only 2 · requires review 0 �
 
 None.
 
-### Audio available (2)
+### Audio available (1)
 
 | Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
 |---|---|---|---|---|---|---|---|
-| AEP | American Electric Power | 2023_Q1 | unknown | audio_available | fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions / web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial) / investors.aep.com unreachable (curl 000) | https://www.aep.com/investors/events/; https://www.aep.com/newsroom/resources/earnings/2023-05/2023q1_conf_call.mp3 | official audio/webcast openly available but no text transcript: https://www.aep.com/newsroom/resources/earnings/2023-05/2023q1_conf_call.mp3 |
 | VMRK | Vivmark Residential | Q1 2023 | 2023-04-26 | audio_available | https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files) / investors.vivmarkresidential.com sitemap/llms.txt/press releases/presentations: new post-merger site, no transcript archive / web search 'Vivmark Residential VMRK earnings call' and 'Equity Residential EQR earnings call transcript full text': results were roic.ai, investing.com, marketbeat.com, fool.com, tickertrends.io, aol.com / roic.ai/quote/VMRK/transcripts: HTTP 403 to automated fetch, not bypassed / marketbeat.com: terms prohibit accessing the Services by any means other than the provided interface; treated as forbidding automated access, not used / tickertrends.io: terms-conditions explicitly prohibit web crawlers, bots, scrapers; not used (page text not saved) / investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved) / fool.com: excluded by instructions / SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits / webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/vmrk/transcripts/ HTTP 200: 2 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/ HTTP -1 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/ HTTP -1 refused, not searched | https://investors.equityapartments.com/feed/Event.svc/GetEventList; https://www.roic.ai/quote/VMRK/transcripts; https://stockanalysis.com/stocks/vmrk/transcripts/; https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/; https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/; https://event.webcasts.com/starthere.jsp?ei=1608440&tp_key=8c6788e7d9 | official audio/webcast openly available but no text transcript: https://event.webcasts.com/starthere.jsp?ei=1608440&tp_key=8c6788e7d9 |
 
 ### Requires review (0)
@@ -314,7 +309,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), GEV (pre_ipo), HO
 
 ## 2023 Q2
 
-Eligible 478 · complete 473 · partial 0 · audio only 2 · requires review 1 · unavailable/manual 2 · pre-IPO/not yet public 12 · no call held 3
+Eligible 478 · complete 474 · partial 0 · audio only 1 · requires review 1 · unavailable/manual 2 · pre-IPO/not yet public 12 · no call held 3
 
 ### Needs manual obtainment (2)
 
@@ -327,11 +322,10 @@ Eligible 478 · complete 473 · partial 0 · audio only 2 · requires review 1 �
 
 None.
 
-### Audio available (2)
+### Audio available (1)
 
 | Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
 |---|---|---|---|---|---|---|---|
-| AEP | American Electric Power | 2023_Q2 | 2023-07-27 | audio_available | fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions / web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial) / investors.aep.com unreachable (curl 000) | https://www.aep.com/investors/events/; https://www.aep.com/newsroom/resources/earnings/2023-07/2023q2_conf_call.mp3 | official audio/webcast openly available but no text transcript: https://www.aep.com/newsroom/resources/earnings/2023-07/2023q2_conf_call.mp3 |
 | VMRK | Vivmark Residential | Q2 2023 | 2023-07-28 | audio_available | https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files) / investors.vivmarkresidential.com sitemap/llms.txt/press releases/presentations: new post-merger site, no transcript archive / web search 'Vivmark Residential VMRK earnings call' and 'Equity Residential EQR earnings call transcript full text': results were roic.ai, investing.com, marketbeat.com, fool.com, tickertrends.io, aol.com / roic.ai/quote/VMRK/transcripts: HTTP 403 to automated fetch, not bypassed / marketbeat.com: terms prohibit accessing the Services by any means other than the provided interface; treated as forbidding automated access, not used / tickertrends.io: terms-conditions explicitly prohibit web crawlers, bots, scrapers; not used (page text not saved) / investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved) / fool.com: excluded by instructions / SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits / webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/vmrk/transcripts/ HTTP 200: 2 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/ HTTP -1 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/ HTTP -1 refused, not searched | https://investors.equityapartments.com/feed/Event.svc/GetEventList; https://www.roic.ai/quote/VMRK/transcripts; https://stockanalysis.com/stocks/vmrk/transcripts/; https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/; https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/; https://streaming.webcasts.com/starthere.jsp?ei=1623329&tp_key=784ea24334 | official audio/webcast openly available but no text transcript: https://streaming.webcasts.com/starthere.jsp?ei=1623329&tp_key=784ea24334 |
 
 ### Requires review (1)
@@ -523,7 +517,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), HONA (pre_ipo), N
 
 ## 2025 Q1
 
-Eligible 485 · complete 482 · partial 0 · audio only 2 · requires review 0 · unavailable/manual 1 · pre-IPO/not yet public 5 · no call held 3
+Eligible 485 · complete 483 · partial 0 · audio only 1 · requires review 0 · unavailable/manual 1 · pre-IPO/not yet public 5 · no call held 3
 
 ### Needs manual obtainment (1)
 
@@ -535,12 +529,11 @@ Eligible 485 · complete 482 · partial 0 · audio only 2 · requires review 0 �
 
 None.
 
-### Audio available (2)
+### Audio available (1)
 
 | Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
 |---|---|---|---|---|---|---|---|
 | VMRK | Vivmark Residential | Q1 2025 | 2025-04-30 | audio_available | https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files) / investors.vivmarkresidential.com sitemap/llms.txt/press releases/presentations: new post-merger site, no transcript archive / web search 'Vivmark Residential VMRK earnings call' and 'Equity Residential EQR earnings call transcript full text': results were roic.ai, investing.com, marketbeat.com, fool.com, tickertrends.io, aol.com / roic.ai/quote/VMRK/transcripts: HTTP 403 to automated fetch, not bypassed / marketbeat.com: terms prohibit accessing the Services by any means other than the provided interface; treated as forbidding automated access, not used / tickertrends.io: terms-conditions explicitly prohibit web crawlers, bots, scrapers; not used (page text not saved) / investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved) / fool.com: excluded by instructions / SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits / webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/vmrk/transcripts/ HTTP 200: 2 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/ HTTP -1 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/ HTTP -1 refused, not searched | https://investors.equityapartments.com/feed/Event.svc/GetEventList; https://www.roic.ai/quote/VMRK/transcripts; https://stockanalysis.com/stocks/vmrk/transcripts/; https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/; https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/; https://event.webcasts.com/starthere.jsp?ei=1712003&tp_key=cf23bf8df5 | official audio/webcast openly available but no text transcript: https://event.webcasts.com/starthere.jsp?ei=1712003&tp_key=cf23bf8df5 |
-| ZBRA | Zebra Technologies | 2025_Q1 | 2025-04-29 | audio_available | investors.zebra.com robots.txt: Crawl-delay 10, Allow / (honored) / investors.zebra.com/feed/FinancialReport.svc/GetFinancialReportList (all years): report for this quarter has only news, presentation, webcast (MP4 replay) and 10-Q/10-K documents; no transcript document / investors.zebra.com/feed/Event.svc/GetEventList year=2025: earnings call listed 2025-04-29 08:30; attachments = earnings release, slides, webcast MP4, 10-Q/10-K; no transcript / HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2025/q1/Zebra-1Q25-webcast-replay.mp4: HTTP 200 video/mp4 (528 MB); openly downloadable official replay, not downloaded / SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q="earnings call" transcript (8-K): 0 hits; Zebra does not file call transcripts / web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries / backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2025-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated April 29, 2025; would be requires_review if official audio were not available | https://s23.q4cdn.com/838148541/files/doc_financials/2025/q1/Zebra-1Q25-webcast-replay.mp4; https://www.roic.ai/quote/ZBRA/transcripts/2025-year/1-quarter; https://investors.zebra.com/news-and-events/events/event-details/2025/1Q-2025-Zebra-Technologies-Earnings-Release-Conference-Call-2025-xMwgTm3WLQ/default.aspx | official audio/webcast openly available but no text transcript: https://s23.q4cdn.com/838148541/files/doc_financials/2025/q1/Zebra-1Q25-webcast-replay.mp4 |
 
 ### Requires review (0)
 
@@ -552,7 +545,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), HONA (pre_ipo), N
 
 ## 2025 Q2
 
-Eligible 485 · complete 480 · partial 0 · audio only 3 · requires review 0 · unavailable/manual 2 · pre-IPO/not yet public 5 · no call held 3
+Eligible 485 · complete 481 · partial 0 · audio only 2 · requires review 0 · unavailable/manual 2 · pre-IPO/not yet public 5 · no call held 3
 
 ### Needs manual obtainment (2)
 
@@ -565,11 +558,10 @@ Eligible 485 · complete 480 · partial 0 · audio only 3 · requires review 0 �
 
 None.
 
-### Audio available (3)
+### Audio available (2)
 
 | Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
 |---|---|---|---|---|---|---|---|
-| AEP | American Electric Power | 2025_Q2 | 2025-07-30 | audio_available | fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions / web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial) / investors.aep.com unreachable (curl 000) | https://www.aep.com/investors/events/; https://www.aep.com/newsroom/resources/earnings/2025-07/2025q2_conf_call.mp3 | official audio/webcast openly available but no text transcript: https://www.aep.com/newsroom/resources/earnings/2025-07/2025q2_conf_call.mp3 |
 | VMRK | Vivmark Residential | Q2 2025 | 2025-08-05 | audio_available | https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files) / investors.vivmarkresidential.com sitemap/llms.txt/press releases/presentations: new post-merger site, no transcript archive / web search 'Vivmark Residential VMRK earnings call' and 'Equity Residential EQR earnings call transcript full text': results were roic.ai, investing.com, marketbeat.com, fool.com, tickertrends.io, aol.com / roic.ai/quote/VMRK/transcripts: HTTP 403 to automated fetch, not bypassed / marketbeat.com: terms prohibit accessing the Services by any means other than the provided interface; treated as forbidding automated access, not used / tickertrends.io: terms-conditions explicitly prohibit web crawlers, bots, scrapers; not used (page text not saved) / investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved) / fool.com: excluded by instructions / SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits / webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/vmrk/transcripts/ HTTP 200: 2 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/ HTTP -1 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/ HTTP -1 refused, not searched | https://investors.equityapartments.com/feed/Event.svc/GetEventList; https://www.roic.ai/quote/VMRK/transcripts; https://stockanalysis.com/stocks/vmrk/transcripts/; https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/; https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/; https://event.webcasts.com/starthere.jsp?ei=1727270&tp_key=3e647564db | official audio/webcast openly available but no text transcript: https://event.webcasts.com/starthere.jsp?ei=1727270&tp_key=3e647564db |
 | ZBRA | Zebra Technologies | 2025_Q2 | 2025-08-05 | audio_available | investors.zebra.com robots.txt: Crawl-delay 10, Allow / (honored) / investors.zebra.com/feed/FinancialReport.svc/GetFinancialReportList (all years): report for this quarter has only news, presentation, webcast (MP4 replay) and 10-Q/10-K documents; no transcript document / investors.zebra.com/feed/Event.svc/GetEventList year=2025: earnings call listed 2025-08-05 08:30; attachments = earnings release, slides, webcast MP4, 10-Q/10-K; no transcript / HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2025/q2/Zebra-2Q25-Earnings-Webcast-Replay.mp4: HTTP 200 video/mp4 (990 MB); openly downloadable official replay, not downloaded / SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q="earnings call" transcript (8-K): 0 hits; Zebra does not file call transcripts / web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries / backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2025-year/2-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated August 5, 2025; would be requires_review if official audio were not available | https://s23.q4cdn.com/838148541/files/doc_financials/2025/q2/Zebra-2Q25-Earnings-Webcast-Replay.mp4; https://www.roic.ai/quote/ZBRA/transcripts/2025-year/2-quarter; https://investors.zebra.com/news-and-events/events/event-details/2025/2Q-2025-Zebra-Technologies-Earnings-Release-Conference-Call-2025-GGnAdBU6s2/default.aspx | official audio/webcast openly available but no text transcript: https://s23.q4cdn.com/838148541/files/doc_financials/2025/q2/Zebra-2Q25-Earnings-Webcast-Replay.mp4 |
 
@@ -583,7 +575,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), HONA (pre_ipo), N
 
 ## 2025 Q3
 
-Eligible 487 · complete 483 · partial 0 · audio only 2 · requires review 0 · unavailable/manual 2 · pre-IPO/not yet public 3 · no call held 3
+Eligible 487 · complete 484 · partial 0 · audio only 1 · requires review 0 · unavailable/manual 2 · pre-IPO/not yet public 3 · no call held 3
 
 ### Needs manual obtainment (2)
 
@@ -596,12 +588,11 @@ Eligible 487 · complete 483 · partial 0 · audio only 2 · requires review 0 �
 
 None.
 
-### Audio available (2)
+### Audio available (1)
 
 | Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
 |---|---|---|---|---|---|---|---|
 | VMRK | Vivmark Residential | Q3 2025 | 2025-10-29 | audio_available | https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files) / investors.vivmarkresidential.com sitemap/llms.txt/press releases/presentations: new post-merger site, no transcript archive / web search 'Vivmark Residential VMRK earnings call' and 'Equity Residential EQR earnings call transcript full text': results were roic.ai, investing.com, marketbeat.com, fool.com, tickertrends.io, aol.com / roic.ai/quote/VMRK/transcripts: HTTP 403 to automated fetch, not bypassed / marketbeat.com: terms prohibit accessing the Services by any means other than the provided interface; treated as forbidding automated access, not used / tickertrends.io: terms-conditions explicitly prohibit web crawlers, bots, scrapers; not used (page text not saved) / investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved) / fool.com: excluded by instructions / SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits / webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/vmrk/transcripts/ HTTP 200: 2 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/ HTTP -1 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/ HTTP -1 refused, not searched | https://investors.equityapartments.com/feed/Event.svc/GetEventList; https://www.roic.ai/quote/VMRK/transcripts; https://stockanalysis.com/stocks/vmrk/transcripts/; https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/; https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/; https://event.webcasts.com/starthere.jsp?ei=1738052&tp_key=a8292bfe36 | official audio/webcast openly available but no text transcript: https://event.webcasts.com/starthere.jsp?ei=1738052&tp_key=a8292bfe36 |
-| ZBRA | Zebra Technologies | 2025_Q3 | 2025-10-28 | audio_available | investors.zebra.com robots.txt: Crawl-delay 10, Allow / (honored) / investors.zebra.com/feed/FinancialReport.svc/GetFinancialReportList (all years): report for this quarter has only news, presentation, webcast (MP4 replay) and 10-Q/10-K documents; no transcript document / investors.zebra.com/feed/Event.svc/GetEventList year=2025: earnings call listed 2025-10-28 08:30; attachments = earnings release, slides, webcast MP4, 10-Q/10-K; no transcript / HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2025/q3/zbra251028_0830_23713.mp4: HTTP 200 video/mp4 (491 MB); openly downloadable official replay, not downloaded / SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q="earnings call" transcript (8-K): 0 hits; Zebra does not file call transcripts / web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries / backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2025-year/3-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated October 28, 2025; would be requires_review if official audio were not available | https://s23.q4cdn.com/838148541/files/doc_financials/2025/q3/zbra251028_0830_23713.mp4; https://www.roic.ai/quote/ZBRA/transcripts/2025-year/3-quarter; https://investors.zebra.com/news-and-events/events/event-details/2025/3Q-2025-Zebra-Technologies-Earnings-Release-Conference-Call-2025-W_YVir6ndf/default.aspx; https://www.fool.com/earnings/call-transcripts/2025/10/28/zebra-technologies-zbra-q3-2025-earnings-call-transcript/ | official audio/webcast openly available but no text transcript: https://s23.q4cdn.com/838148541/files/doc_financials/2025/q3/zbra251028_0830_23713.mp4 |
 
 ### Requires review (0)
 
@@ -613,7 +604,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), HONA (pre_ipo), N
 
 ## 2025 Q4
 
-Eligible 486 · complete 478 · partial 1 · audio only 3 · requires review 1 · unavailable/manual 3 · pre-IPO/not yet public 3 · no call held 4
+Eligible 486 · complete 479 · partial 1 · audio only 2 · requires review 1 · unavailable/manual 3 · pre-IPO/not yet public 3 · no call held 4
 
 ### Needs manual obtainment (3)
 
@@ -629,11 +620,10 @@ Eligible 486 · complete 478 · partial 1 · audio only 3 · requires review 1 �
 |---|---|---|---|---|---|---|---|
 | BSX | Boston Scientific | 2025_Q4 | 2026-02-04 | partial_only | WebSearch 'Boston Scientific earnings call transcript marketbeat' found MarketBeat report URLs / GET https://www.marketbeat.com/earnings/reports/2026-2-4-boston-scientific-co-stock/ -> 200, full Quartr transcript present (page header date February 4, 2026) / investors.bostonscientific.com blocked by Cloudflare 403 (not bypassed) / Source text starts mid-remarks (opening missing); saved labelled partial; WebSearch noted Q4 2025 may only be SEC excerpts on MarketBeat / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/BSX/transcripts HTTP 200: 78 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/bsx/transcripts/ HTTP 200: 70 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/BSX/transcripts HTTP 200: 78 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/bsx/transcripts/ HTTP 200: 70 quarterly links | https://www.marketbeat.com/earnings/reports/2026-2-4-boston-scientific-co-stock/; https://www.roic.ai/quote/BSX/transcripts; https://stockanalysis.com/stocks/bsx/transcripts/; https://www.fool.com/earnings/call-transcripts/2026/02/04/boston-scientific-bsx-earnings-transcript/ | only partial material found: PARTIAL: source transcript begins mid-CFO remarks (operator intro, IR intro and CEO opening missing; starts at '$0.06, grew 22%'); Q&A present. Verbatim Quartr transcript as displayed on MarketBeat (prepared remarks and Q&A; speaker list appended). MarketBeat's AI-generated 'Key Takeaways' box excluded. Text extracted from HTML, wording unmodified. MarketBeat page header date: February 4, 2026; call date taken from MarketBeat report URL/earnings date. |
 
-### Audio available (3)
+### Audio available (2)
 
 | Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
 |---|---|---|---|---|---|---|---|
-| AEP | American Electric Power | 2025_Q4 | unknown | audio_available | fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions / web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial) / investors.aep.com unreachable (curl 000) | https://www.aep.com/investors/events/; https://docs.aep.com/docs/newsroom/resources/earnings/2026-02/2025q4_conf_call.mp3 | official audio/webcast openly available but no text transcript: https://docs.aep.com/docs/newsroom/resources/earnings/2026-02/2025q4_conf_call.mp3 |
 | VMRK | Vivmark Residential | Q4 2025 | 2026-02-06 | audio_available | https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files) / investors.vivmarkresidential.com sitemap/llms.txt/press releases/presentations: new post-merger site, no transcript archive / web search 'Vivmark Residential VMRK earnings call' and 'Equity Residential EQR earnings call transcript full text': results were roic.ai, investing.com, marketbeat.com, fool.com, tickertrends.io, aol.com / roic.ai/quote/VMRK/transcripts: HTTP 403 to automated fetch, not bypassed / marketbeat.com: terms prohibit accessing the Services by any means other than the provided interface; treated as forbidding automated access, not used / tickertrends.io: terms-conditions explicitly prohibit web crawlers, bots, scrapers; not used (page text not saved) / investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved) / fool.com: excluded by instructions / SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits / webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/vmrk/transcripts/ HTTP 200: 2 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/ HTTP -1 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/ HTTP -1 refused, not searched | https://investors.equityapartments.com/feed/Event.svc/GetEventList; https://www.roic.ai/quote/VMRK/transcripts; https://stockanalysis.com/stocks/vmrk/transcripts/; https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/; https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/; https://event.webcasts.com/starthere.jsp?ei=1749096&tp_key=c5f95e248c | official audio/webcast openly available but no text transcript: https://event.webcasts.com/starthere.jsp?ei=1749096&tp_key=c5f95e248c |
 | ZBRA | Zebra Technologies | 2025_Q4 | 2026-02-12 | audio_available | investors.zebra.com robots.txt: Crawl-delay 10, Allow / (honored) / investors.zebra.com/feed/FinancialReport.svc/GetFinancialReportList (all years): report for this quarter has only news, presentation, webcast (MP4 replay) and 10-Q/10-K documents; no transcript document / investors.zebra.com/feed/Event.svc/GetEventList year=2026: earnings call listed 2026-02-12 08:30; attachments = earnings release, slides, webcast MP4, 10-Q/10-K; no transcript / HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2025/q4/Zebra-4Q-and-FY25-earnings-call-replay.mp4: HTTP 200 video/mp4 (926 MB); openly downloadable official replay, not downloaded / SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q="earnings call" transcript (8-K): 0 hits; Zebra does not file call transcripts / web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries / backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2025-year/4-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated February 12, 2026; would be requires_review if official audio were not available | https://s23.q4cdn.com/838148541/files/doc_financials/2025/q4/Zebra-4Q-and-FY25-earnings-call-replay.mp4; https://www.roic.ai/quote/ZBRA/transcripts/2025-year/4-quarter; https://investors.zebra.com/news-and-events/events/event-details/2026/4Q-and-FY2025-Zebra-Technologies-Earnings-Release-Conference-Call-2026-eMrdxr0EyV/default.aspx; https://www.fool.com/earnings/call-transcripts/2026/02/12/zebra-zbra-q4-2025-earnings-call-transcript/ | official audio/webcast openly available but no text transcript: https://s23.q4cdn.com/838148541/files/doc_financials/2025/q4/Zebra-4Q-and-FY25-earnings-call-replay.mp4 |
 
@@ -649,7 +639,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), HONA (pre_ipo), K
 
 ## 2026 Q1
 
-Eligible 486 · complete 479 · partial 1 · audio only 3 · requires review 0 · unavailable/manual 3 · pre-IPO/not yet public 3 · no call held 4
+Eligible 486 · complete 481 · partial 1 · audio only 1 · requires review 0 · unavailable/manual 3 · pre-IPO/not yet public 3 · no call held 4
 
 ### Needs manual obtainment (3)
 
@@ -665,13 +655,11 @@ Eligible 486 · complete 479 · partial 1 · audio only 3 · requires review 0 �
 |---|---|---|---|---|---|---|---|
 | HSY | Hershey Company (The) | 2026_Q1 | 2026-04-30 | partial_only | WebSearch: Hershey IR transcript archive: no official transcript page / investors.thehersheycompany.com home/news-and-events/calendar-of-events: no transcript links; webcasts only via viavid.webcasts.com / SEC 8-K Ex.99.1 are press releases only / equibles.com: terms forbid scraping outside API; not used / roic.ai: terms forbid scraping beyond plan access; not used (one page fetched before terms read, discarded) / MarketBeat page: prepared remarks only; separate counterpart part not found on marketbeat / seekingalpha.com/gurufocus appear in search; not fetched (terms not reviewed within budget) / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/HSY/transcripts HTTP 200: 78 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/hsy/transcripts/ HTTP 200: 18 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/HSY/transcripts HTTP 200: 78 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/hsy/transcripts/ HTTP 200: 18 quarterly links | https://www.roic.ai/quote/HSY/transcripts; https://stockanalysis.com/stocks/hsy/transcripts/; https://www.marketbeat.com/earnings/reports/2026-4-30-the-hershey-company-stock/; https://www.fool.com/earnings/call-transcripts/2026/04/30/hershey-hsy-q1-2026-earnings-transcript/ | only partial material found: PARTIAL. Source page contains only the prerecorded prepared remarks; the separate live analyst Q&A session was not available in a permitted source. |
 
-### Audio available (3)
+### Audio available (1)
 
 | Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
 |---|---|---|---|---|---|---|---|
-| AEP | American Electric Power | 2026_Q1 | 2026-05-05 | audio_available | fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions / web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial) / investors.aep.com unreachable (curl 000) | https://www.aep.com/investors/events/; https://docs.aep.com/docs/newsroom/resources/earnings/2026-05/2026q1_conf_call.mp3; https://www.fool.com/earnings/call-transcripts/2026/05/05/aep-q1-2026-earnings-transcript/ | official audio/webcast openly available but no text transcript: https://docs.aep.com/docs/newsroom/resources/earnings/2026-05/2026q1_conf_call.mp3 |
 | VMRK | Vivmark Residential | Q1 2026 | 2026-04-29 | audio_available | https://investors.equityapartments.com/feed/Event.svc/GetEventList (Q4 event feed: all calls listed with release/presentation attachments only, no transcript files) / investors.vivmarkresidential.com sitemap/llms.txt/press releases/presentations: new post-merger site, no transcript archive / web search 'Vivmark Residential VMRK earnings call' and 'Equity Residential EQR earnings call transcript full text': results were roic.ai, investing.com, marketbeat.com, fool.com, tickertrends.io, aol.com / roic.ai/quote/VMRK/transcripts: HTTP 403 to automated fetch, not bypassed / marketbeat.com: terms prohibit accessing the Services by any means other than the provided interface; treated as forbidding automated access, not used / tickertrends.io: terms-conditions explicitly prohibit web crawlers, bots, scrapers; not used (page text not saved) / investing.com: terms page text did not yield a clear permission to scrape; not used (automated access not clearly permitted; unresolved) / fool.com: excluded by instructions / SEC EDGAR full-text search for earnings call transcripts in 8-Ks, CIK 0000906107: 0 hits / webcast event page fetched for 2021Q1 and 2026Q1 only (HTTP 200); replay audio availability for the rest not verified / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/vmrk/transcripts/ HTTP 200: 2 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/VMRK/transcripts HTTP 200: 69 transcript links / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/ HTTP -1 refused, not searched / 2026-11-05 recovery-3 MarketBeat earnings listing: https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/ HTTP -1 refused, not searched | https://investors.equityapartments.com/feed/Event.svc/GetEventList; https://www.roic.ai/quote/VMRK/transcripts; https://stockanalysis.com/stocks/vmrk/transcripts/; https://www.marketbeat.com/stocks/NYSE/VMRK/earnings/; https://www.marketbeat.com/stocks/NASDAQ/VMRK/earnings/; https://event.webcasts.com/starthere.jsp?ei=1759603&tp_key=b5f8396621 | official audio/webcast openly available but no text transcript: https://event.webcasts.com/starthere.jsp?ei=1759603&tp_key=b5f8396621 |
-| ZBRA | Zebra Technologies | 2026_Q1 | 2026-05-12 | audio_available | investors.zebra.com robots.txt: Crawl-delay 10, Allow / (honored) / investors.zebra.com/feed/FinancialReport.svc/GetFinancialReportList (all years): report for this quarter has only news, presentation, webcast (MP4 replay) and 10-Q/10-K documents; no transcript document / investors.zebra.com/feed/Event.svc/GetEventList year=2026: earnings call listed 2026-05-12 08:30; attachments = earnings release, slides, webcast MP4, 10-Q/10-K; no transcript / HEAD https://s23.q4cdn.com/838148541/files/doc_events/2026/May/12/Zebra-Technologies-1Q26-earnings-call-replay.mp4: HTTP 200 video/mp4 (457 MB); openly downloadable official replay, not downloaded / SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q="earnings call" transcript (8-K): 0 hits; Zebra does not file call transcripts / web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries / backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2026-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated May 12, 2026; would be requires_review if official audio were not available | https://s23.q4cdn.com/838148541/files/doc_events/2026/May/12/Zebra-Technologies-1Q26-earnings-call-replay.mp4; https://www.roic.ai/quote/ZBRA/transcripts/2026-year/1-quarter; https://investors.zebra.com/news-and-events/events/event-details/2026/1Q-2026-Zebra-Technologies-Earnings-Release-Conference-Call-2026-5PzDPxZ9a1/default.aspx; https://www.fool.com/earnings/call-transcripts/2026/05/12/zebra-zbra-q1-2026-earnings-call-transcript/ | official audio/webcast openly available but no text transcript: https://s23.q4cdn.com/838148541/files/doc_events/2026/May/12/Zebra-Technologies-1Q26-earnings-call-replay.mp4 |
 
 ### Requires review (0)
 
@@ -683,7 +671,7 @@ BRK.B (not_applicable), EXPD (not_applicable), FDXF (pre_ipo), HONA (pre_ipo), K
 
 ## 2026 Q2
 
-Eligible 486 · complete 481 · partial 1 · audio only 1 · requires review 0 · unavailable/manual 3 · pre-IPO/not yet public 2 · no call held 5
+Eligible 486 · complete 482 · partial 1 · audio only 0 · requires review 0 · unavailable/manual 3 · pre-IPO/not yet public 2 · no call held 5
 
 ### Needs manual obtainment (3)
 
@@ -699,11 +687,9 @@ Eligible 486 · complete 481 · partial 1 · audio only 1 · requires review 0 �
 |---|---|---|---|---|---|---|---|
 | HSY | Hershey Company (The) | 2026_Q2 | 2026-07-30 | partial_only | WebSearch: Hershey IR transcript archive: no official transcript page / investors.thehersheycompany.com home/news-and-events/calendar-of-events: no transcript links; webcasts only via viavid.webcasts.com / SEC 8-K Ex.99.1 are press releases only / equibles.com: terms forbid scraping outside API; not used / roic.ai: terms forbid scraping beyond plan access; not used (one page fetched before terms read, discarded) / MarketBeat page: prepared remarks only; separate counterpart part not found on marketbeat / seekingalpha.com/gurufocus appear in search; not fetched (terms not reviewed within budget) / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/HSY/transcripts HTTP 200: 78 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/hsy/transcripts/ HTTP 200: 18 quarterly links / 2026-11-05 recovery-3 ROIC listing: https://www.roic.ai/quote/HSY/transcripts HTTP 200: 78 transcript links / 2026-11-05 recovery-3 stockanalysis listing: https://stockanalysis.com/stocks/hsy/transcripts/ HTTP 200: 18 quarterly links | https://www.roic.ai/quote/HSY/transcripts; https://stockanalysis.com/stocks/hsy/transcripts/; https://www.marketbeat.com/earnings/reports/2026-7-30-the-hershey-company-stock/; https://www.fool.com/earnings/call-transcripts/2026/07/30/hershey-hsy-q2-2026-earnings-call-transcript/ | only partial material found: PARTIAL. Source page contains only the prerecorded prepared remarks; the separate live analyst Q&A session was not available in a permitted source. |
 
-### Audio available (1)
+### Audio available (0)
 
-| Ticker | Company | Fiscal period | Call date | Status | Search evidence | URLs checked | Unresolved reason |
-|---|---|---|---|---|---|---|---|
-| ZBRA | Zebra Technologies | 2026_Q2 | 2026-08-04 | audio_available | investors.zebra.com robots.txt: Crawl-delay 10, Allow / (honored) / investors.zebra.com/feed/FinancialReport.svc/GetFinancialReportList (all years): report for this quarter has only news, presentation, webcast (MP4 replay) and 10-Q/10-K documents; no transcript document / investors.zebra.com/feed/Event.svc/GetEventList year=2026: earnings call listed 2026-08-04 08:30; attachments = earnings release, slides, webcast MP4, 10-Q/10-K; no transcript / HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2026/q2/Zebra-2Q-26-Earnings-Webcast-Replay.mp4: HTTP 200 video/mp4 (397 MB); openly downloadable official replay, not downloaded / SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q="earnings call" transcript (8-K): 0 hits; Zebra does not file call transcripts / web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries / backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2026-year/2-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated August 4, 2026; would be requires_review if official audio were not available | https://s23.q4cdn.com/838148541/files/doc_financials/2026/q2/Zebra-2Q-26-Earnings-Webcast-Replay.mp4; https://www.roic.ai/quote/ZBRA/transcripts/2026-year/2-quarter; https://investors.zebra.com/news-and-events/events/event-details/2026/2Q-2026-Zebra-Technologies-Earnings-Release-Conference-Call-2026-Ag9U6nN1or/default.aspx; https://www.fool.com/earnings/call-transcripts/2026/08/11/zebra-zbra-q2-2026-earnings-call-transcript/ | official audio/webcast openly available but no text transcript: https://s23.q4cdn.com/838148541/files/doc_financials/2026/q2/Zebra-2Q-26-Earnings-Webcast-Replay.mp4 |
+None.
 
 ### Requires review (0)
 
@@ -722,31 +708,30 @@ Ordered by number of unresolved eligible quarters, then by the most recent unres
 | 1 | ED | Consolidated Edison | 22 | 22 | 0 | 0 | 0 | 2026Q2, 2026Q1, 2025Q4, 2025Q3, 2025Q2, 2025Q1, 2024Q4, 2024Q3, 2024Q2, 2024Q1, 2023Q4, 2023Q3, 2023Q2, 2023Q1, 2022Q4, 2022Q3, 2022Q2, 2022Q1, 2021Q4, 2021Q3, 2021Q2, 2021Q1 |
 | 2 | VMRK | Vivmark Residential | 13 | 0 | 0 | 13 | 0 | 2026Q1, 2025Q4, 2025Q3, 2025Q2, 2025Q1, 2024Q4, 2024Q3, 2024Q2, 2024Q1, 2023Q4, 2023Q3, 2023Q2, 2023Q1 |
 | 3 | TROW | T. Rowe Price | 8 | 8 | 0 | 0 | 0 | 2022Q4, 2022Q3, 2022Q2, 2022Q1, 2021Q4, 2021Q3, 2021Q2, 2021Q1 |
-| 4 | ZBRA | Zebra Technologies | 7 | 0 | 0 | 7 | 0 | 2026Q2, 2026Q1, 2025Q4, 2025Q3, 2025Q2, 2025Q1, 2022Q1 |
-| 5 | CRH | CRH plc | 7 | 7 | 0 | 0 | 0 | 2023Q3, 2023Q2, 2023Q1, 2022Q4, 2022Q3, 2022Q2, 2021Q3 |
-| 6 | AEP | American Electric Power | 6 | 0 | 0 | 6 | 0 | 2026Q1, 2025Q4, 2025Q2, 2023Q2, 2023Q1, 2022Q4 |
-| 7 | AES | AES Corporation | 3 | 3 | 0 | 0 | 0 | 2026Q2, 2026Q1, 2025Q4 |
-| 8 | WMB | Williams Companies | 3 | 3 | 0 | 0 | 0 | 2025Q4, 2022Q4, 2021Q4 |
-| 9 | HSY | Hershey Company (The) | 2 | 0 | 2 | 0 | 0 | 2026Q2, 2026Q1 |
-| 10 | VST | Vistra Corp . | 2 | 1 | 0 | 0 | 1 | 2025Q4, 2021Q1 |
-| 11 | KHC | Kraft Heinz | 2 | 0 | 2 | 0 | 0 | 2022Q1, 2021Q4 |
-| 12 | TECH | Bio-Techne | 1 | 1 | 0 | 0 | 0 | 2026Q2 |
-| 13 | ECHO | EchoStar | 1 | 1 | 0 | 0 | 0 | 2026Q1 |
-| 14 | BSX | Boston Scientific | 1 | 0 | 1 | 0 | 0 | 2025Q4 |
-| 15 | AWK | American Water Works | 1 | 1 | 0 | 0 | 0 | 2025Q3 |
-| 16 | NSC | Norfolk Southern | 1 | 1 | 0 | 0 | 0 | 2025Q2 |
-| 17 | CEG | Constellation Energy | 1 | 1 | 0 | 0 | 0 | 2024Q4 |
-| 18 | RVTY | Revvity | 1 | 0 | 0 | 0 | 1 | 2024Q3 |
-| 19 | SOLV | Solventum | 1 | 1 | 0 | 0 | 0 | 2024Q1 |
-| 20 | DOC | Healthpeak Properties | 1 | 0 | 0 | 0 | 1 | 2023Q3 |
-| 21 | GEN | Gen Digital | 1 | 0 | 0 | 0 | 1 | 2023Q3 |
-| 22 | WST | West Pharmaceutical Services | 1 | 0 | 0 | 0 | 1 | 2023Q3 |
-| 23 | CBOE | Cboe Global Markets | 1 | 0 | 0 | 0 | 1 | 2023Q2 |
-| 24 | MCHP | Microchip Technology | 1 | 0 | 1 | 0 | 0 | 2022Q3 |
-| 25 | PEG | Public Service Enterprise Group | 1 | 0 | 0 | 0 | 1 | 2022Q2 |
-| 26 | CMI | Cummins | 1 | 0 | 0 | 0 | 1 | 2021Q4 |
-| 27 | EXC | Exelon | 1 | 1 | 0 | 0 | 0 | 2021Q4 |
-| 28 | ERIE | Erie Indemnity | 1 | 0 | 1 | 0 | 0 | 2021Q1 |
+| 4 | CRH | CRH plc | 7 | 7 | 0 | 0 | 0 | 2023Q3, 2023Q2, 2023Q1, 2022Q4, 2022Q3, 2022Q2, 2021Q3 |
+| 5 | AES | AES Corporation | 3 | 3 | 0 | 0 | 0 | 2026Q2, 2026Q1, 2025Q4 |
+| 6 | WMB | Williams Companies | 3 | 3 | 0 | 0 | 0 | 2025Q4, 2022Q4, 2021Q4 |
+| 7 | HSY | Hershey Company (The) | 2 | 0 | 2 | 0 | 0 | 2026Q2, 2026Q1 |
+| 8 | VST | Vistra Corp . | 2 | 1 | 0 | 0 | 1 | 2025Q4, 2021Q1 |
+| 9 | ZBRA | Zebra Technologies | 2 | 0 | 0 | 2 | 0 | 2025Q4, 2025Q2 |
+| 10 | KHC | Kraft Heinz | 2 | 0 | 2 | 0 | 0 | 2022Q1, 2021Q4 |
+| 11 | TECH | Bio-Techne | 1 | 1 | 0 | 0 | 0 | 2026Q2 |
+| 12 | ECHO | EchoStar | 1 | 1 | 0 | 0 | 0 | 2026Q1 |
+| 13 | BSX | Boston Scientific | 1 | 0 | 1 | 0 | 0 | 2025Q4 |
+| 14 | AWK | American Water Works | 1 | 1 | 0 | 0 | 0 | 2025Q3 |
+| 15 | NSC | Norfolk Southern | 1 | 1 | 0 | 0 | 0 | 2025Q2 |
+| 16 | CEG | Constellation Energy | 1 | 1 | 0 | 0 | 0 | 2024Q4 |
+| 17 | RVTY | Revvity | 1 | 0 | 0 | 0 | 1 | 2024Q3 |
+| 18 | SOLV | Solventum | 1 | 1 | 0 | 0 | 0 | 2024Q1 |
+| 19 | DOC | Healthpeak Properties | 1 | 0 | 0 | 0 | 1 | 2023Q3 |
+| 20 | GEN | Gen Digital | 1 | 0 | 0 | 0 | 1 | 2023Q3 |
+| 21 | WST | West Pharmaceutical Services | 1 | 0 | 0 | 0 | 1 | 2023Q3 |
+| 22 | CBOE | Cboe Global Markets | 1 | 0 | 0 | 0 | 1 | 2023Q2 |
+| 23 | MCHP | Microchip Technology | 1 | 0 | 1 | 0 | 0 | 2022Q3 |
+| 24 | PEG | Public Service Enterprise Group | 1 | 0 | 0 | 0 | 1 | 2022Q2 |
+| 25 | CMI | Cummins | 1 | 0 | 0 | 0 | 1 | 2021Q4 |
+| 26 | EXC | Exelon | 1 | 1 | 0 | 0 | 0 | 2021Q4 |
+| 27 | ERIE | Erie Indemnity | 1 | 0 | 1 | 0 | 0 | 2021Q1 |
 
 ## Manual-obtainment queue by action
 
@@ -755,5 +740,5 @@ Per-slot queue with exact missing material, best known URL and priority score: `
 | Action | Slots |
 |---|---|
 | company IR request | 58 |
-| manual browser download | 26 |
+| manual browser download | 15 |
 | human review decision | 8 |
