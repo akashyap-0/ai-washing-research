@@ -65,17 +65,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
   "call_date": "",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "American Electric Power (official IR)",
-  "source_url": "https://www.aep.com/investors/events/",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/aep/AEP_2021_Q4_official_machine_transcript.md",
+  "source_publisher": "AEP official recording (machine transcript)",
+  "source_url": "https://docs.aep.com/docs/newsroom/resources/earnings/2022-02/2021q4_conf_call.mp3",
   "audio_url": "https://www.aep.com/newsroom/resources/earnings/2022-02/2021q4_conf_call.mp3",
   "tos_note": "aep.com robots.txt not found (404); no ToS reviewed for secondary sites; Seeking Alpha/Investing.com/bitcoinminingstock/stockalarm not used (paywalled or terms unreviewed)",
   "searches": [
    "fetched aep.com/investors/events/: official page lists only conf-call MP3 audio, earnings releases and presentations, no transcript or captions",
    "web search 'AEP earnings call transcript quarter': hits Seeking Alpha (paywalled), Investing.com, bitcoinminingstock.io, stockanalysis.com, stockalarm, newsquantified; none saved (paywall/unreviewed terms/partial)",
-   "investors.aep.com unreachable (curl 000)"
+   "investors.aep.com unreachable (curl 000)",
+   "recording https://docs.aep.com/docs/newsroom/resources/earnings/2022-02/2021q4_conf_call.mp3 (HTTP 200, sha256 275d24210f94e5e5...) listed at https://www.aep.com/newsroom/resources/earnings/2022-02/2021q4_conf_call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 70.1, 'words': 8955, 'wpm': 127.8, 'coverage': 0.997, 'named': True, 'qa': True, 'call': True, 'max_repeat': 2}; meets the machine-transcript standard"
+   }
   ]
  },
  {

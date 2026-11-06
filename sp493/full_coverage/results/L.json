@@ -8,27 +8,38 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
   "call_date": "2023-02-06",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2022_Q4_official_text.md",
-  "source_publisher": "Loews Corporation via SEC EDGAR (8-K Exhibit 99.2)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000013/exhibit992-q42022.htm",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
   "searches": [
    "loews.com Event.svc GetEventList and FinancialReport.svc feeds: lists Earnings Remarks only for this quarter, no webcast",
    "WebSearch: Loews earnings remarks presubmitted, no live call/Q&A"
-  ]
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2022_Q4_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
   "call_date": "2023-05-01",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2023_Q1_official_text.md",
-  "source_publisher": "Loews Corporation via SEC EDGAR (8-K Exhibit 99.2)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000085/exhibit992-q12023.htm",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
@@ -45,18 +56,27 @@
     "previous_transcript_quality": "partial",
     "previous_file": "sp493/full_coverage/raw/official_text/l/L_2023_Q1_official_text.md",
     "reason": "source page read 2026-11-05: Loews held no live call this quarter: ROIC carries CEO remarks 'presubmitted by Loews Corporation. No live call was conducted'; whether a company-issued remarks script counts as the call text is a research-design decision"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2023_Q1_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
    }
-  ]
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-07-31",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2023_Q2_official_text.md",
-  "source_publisher": "Loews Corporation via SEC EDGAR (8-K Exhibit 99.2)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000132/exhibit992-q22023.htm",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
@@ -73,18 +93,27 @@
     "previous_transcript_quality": "partial",
     "previous_file": "sp493/full_coverage/raw/official_text/l/L_2023_Q2_official_text.md",
     "reason": "source page read 2026-11-05: Loews held no live call this quarter: ROIC carries CEO remarks 'presubmitted by Loews Corporation. No live call was conducted'; whether a company-issued remarks script counts as the call text is a research-design decision"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2023_Q2_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
    }
-  ]
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-30",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2023_Q3_official_text.md",
-  "source_publisher": "Loews Corporation via SEC EDGAR (8-K Exhibit 99.2)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000173/exhibit992-q32023.htm",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
@@ -101,18 +130,27 @@
     "previous_transcript_quality": "partial",
     "previous_file": "sp493/full_coverage/raw/official_text/l/L_2023_Q3_official_text.md",
     "reason": "source page read 2026-11-05: Loews held no live call this quarter: ROIC carries CEO remarks 'presubmitted by Loews Corporation. No live call was conducted'; whether a company-issued remarks script counts as the call text is a research-design decision"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2023_Q3_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
    }
-  ]
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-05",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2023_Q4_official_text.md",
-  "source_publisher": "Loews Corporation via SEC EDGAR (8-K Exhibit 99.2)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://www.sec.gov/Archives/edgar/data/60086/000006008624000011/exhibit992-q42023.htm",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
@@ -129,18 +167,27 @@
     "previous_transcript_quality": "partial",
     "previous_file": "sp493/full_coverage/raw/official_text/l/L_2023_Q4_official_text.md",
     "reason": "source page read 2026-11-05: Loews held no live call this quarter: ROIC carries CEO remarks 'presubmitted by Loews Corporation. No live call was conducted'; whether a company-issued remarks script counts as the call text is a research-design decision"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2023_Q4_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
    }
-  ]
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-06",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2024_Q1_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2024/q1/Q1-24-Earnings-Remarks-05-06-24.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
@@ -157,18 +204,27 @@
     "previous_transcript_quality": "partial",
     "previous_file": "sp493/full_coverage/raw/official_text/l/L_2024_Q1_official_text.md",
     "reason": "source page read 2026-11-05: Loews held no live call this quarter: ROIC carries CEO remarks 'presubmitted by Loews Corporation. No live call was conducted'; whether a company-issued remarks script counts as the call text is a research-design decision"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2024_Q1_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
    }
-  ]
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2024_Q2_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2024/q2/Q2-24-Earnings-Remarks-07-29-24-_vF.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
@@ -185,18 +241,27 @@
     "previous_transcript_quality": "partial",
     "previous_file": "sp493/full_coverage/raw/official_text/l/L_2024_Q2_official_text.md",
     "reason": "source page read 2026-11-05: Loews held no live call this quarter: ROIC carries CEO remarks 'presubmitted by Loews Corporation. No live call was conducted'; whether a company-issued remarks script counts as the call text is a research-design decision"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2024_Q2_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
    }
-  ]
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-11-04",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2024_Q3_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2024/q3/Q3-Earnings-Remarks-11-04-2024.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
@@ -213,127 +278,213 @@
     "previous_transcript_quality": "partial",
     "previous_file": "sp493/full_coverage/raw/official_text/l/L_2024_Q3_official_text.md",
     "reason": "source page read 2026-11-05: Loews held no live call this quarter: ROIC carries CEO remarks 'presubmitted by Loews Corporation. No live call was conducted'; whether a company-issued remarks script counts as the call text is a research-design decision"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2024_Q3_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
    }
-  ]
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-10",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2024_Q4_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2024/q4/Q4-24-Earnings-Remarks-02-10-25.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
   "searches": [
    "loews.com Event.svc GetEventList and FinancialReport.svc feeds: lists Earnings Remarks only for this quarter, no webcast",
    "WebSearch: Loews earnings remarks presubmitted, no live call/Q&A"
-  ]
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2024_Q4_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-05-05",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2025_Q1_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2025/q1/Q1-Earnings-Remarks-05-05-25-_.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
   "searches": [
    "loews.com Event.svc GetEventList and FinancialReport.svc feeds: lists Earnings Remarks only for this quarter, no webcast",
    "WebSearch: Loews earnings remarks presubmitted, no live call/Q&A"
-  ]
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2025_Q1_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-04",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2025_Q2_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2025/q2/Q2-Earnings-Remarks-08-04-2025.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
   "searches": [
    "loews.com Event.svc GetEventList and FinancialReport.svc feeds: lists Earnings Remarks only for this quarter, no webcast",
    "WebSearch: Loews earnings remarks presubmitted, no live call/Q&A"
-  ]
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2025_Q2_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-03",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2025_Q3_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2025/q3/Q3-Earnings-Remarks-11-03-25.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
   "searches": [
    "loews.com Event.svc GetEventList and FinancialReport.svc feeds: lists Earnings Remarks only for this quarter, no webcast",
    "WebSearch: Loews earnings remarks presubmitted, no live call/Q&A"
-  ]
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2025_Q3_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-09",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2025_Q4_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2025/q4/Q425-Earnings-Remarks-02-09-26-_vF.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
   "searches": [
    "loews.com Event.svc GetEventList and FinancialReport.svc feeds: lists Earnings Remarks only for this quarter, no webcast",
    "WebSearch: Loews earnings remarks presubmitted, no live call/Q&A"
-  ]
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2025_Q4_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-04",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2026_Q1_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2026/q1/Q1-2026-Earnings-Remarks-05-04-26.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
   "searches": [
    "loews.com Event.svc GetEventList and FinancialReport.svc feeds: lists Earnings Remarks only for this quarter, no webcast",
    "WebSearch: Loews earnings remarks presubmitted, no live call/Q&A"
-  ]
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2026_Q1_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-03",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/l/L_2026_Q2_official_text.md",
-  "source_publisher": "Loews Corporation investor relations (loews.com)",
+  "source_publisher": "Loews Corporation (company-published prepared remarks)",
   "source_url": "https://s203.q4cdn.com/873173963/files/doc_financials/2026/q2/Q2-26-Earnings-Remarks-8-03-26.pdf",
   "audio_url": "",
   "tos_note": "official company/SEC source; no restriction on access",
   "searches": [
    "loews.com Event.svc GetEventList and FinancialReport.svc feeds: lists Earnings Remarks only for this quarter, no webcast",
    "WebSearch: Loews earnings remarks presubmitted, no live call/Q&A"
-  ]
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/l/L_2026_Q2_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Loews held no live earnings call this quarter; the company-published written CEO/CFO remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2021,
