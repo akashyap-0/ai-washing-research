@@ -193,12 +193,12 @@
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-02",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -206,7 +206,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2022-year/3-quarter accepted (7551 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7551 words, opening and Q&A present, call date 2022-11-02 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -368,12 +379,12 @@
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -381,19 +392,30 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2024-year/1-quarter accepted (6232 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6232 words, opening and Q&A present, call date 2024-05-01 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-30",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/exe/EXE_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/EXE/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "marketbeat: terms forbid access outside its interface/copying; other sites gated",
   "searches": [
@@ -401,7 +423,18 @@
    "investors.expandenergy.com events-presentations, robots.txt and Event.svc feed: HTTP 403 Access Denied (Akamai) to scripted fetches; not bypassed",
    "web search 'Expand Energy EXE earnings call transcript Q1 2025': Seeking Alpha, Fintool, GuruFocus, Investing.com, Allmind, Reportify found, all gated/partial/summary",
    "web search 'Chesapeake Energy CHK earnings call transcript 2022 Q2': GuruFocus paywalled, Allmind partial; SEC 8-K is press release only",
-   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used"
+   "marketbeat.com (Quartr-powered transcripts exist for some calls): terms Section 6 forbid access other than via MarketBeat's interface and copying; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/EXE/transcripts/2024-year/2-quarter accepted (5966 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5966 words, opening and Q&A present, call date 2024-07-30 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {

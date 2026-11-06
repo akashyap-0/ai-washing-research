@@ -8,11 +8,11 @@
   "calendar_quarter": "Q3",
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-03",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/fis/FIS_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/FIS/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; thetranscript.net: terms not found; fisglobal IR: 403 to scripts",
   "searches": [
@@ -22,7 +22,18 @@
    "seekingalpha.com results seen in search; not fetched (gated, terms not reviewed; not used)",
    "insidermonkey.com Q4 2023 page -> full text behind free-login wall, terms page not found; Yahoo syndication of Q4 2022 is prepared remarks only (Q&A excluded): partial, not saved",
    "gurufocus.com transcripts -> paywalled, not used",
-   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable"
+   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/FIS/transcripts/2022-year/3-quarter accepted (9756 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9756 words, opening and Q&A present, call date 2022-11-03 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -97,11 +108,11 @@
   "calendar_quarter": "Q2",
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/fis/FIS_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/FIS/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; thetranscript.net: terms not found; fisglobal IR: 403 to scripts",
   "searches": [
@@ -111,7 +122,18 @@
    "seekingalpha.com results seen in search; not fetched (gated, terms not reviewed; not used)",
    "insidermonkey.com Q4 2023 page -> full text behind free-login wall, terms page not found; Yahoo syndication of Q4 2022 is prepared remarks only (Q&A excluded): partial, not saved",
    "gurufocus.com transcripts -> paywalled, not used",
-   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable"
+   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/FIS/transcripts/2023-year/2-quarter accepted (9535 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9535 words, opening and Q&A present, call date 2023-08-02 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -174,11 +196,11 @@
   "calendar_quarter": "Q1",
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/fis/FIS_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/FIS/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; thetranscript.net: terms not found; fisglobal IR: 403 to scripts",
   "searches": [
@@ -188,7 +210,18 @@
    "seekingalpha.com results seen in search; not fetched (gated, terms not reviewed; not used)",
    "insidermonkey.com Q4 2023 page -> full text behind free-login wall, terms page not found; Yahoo syndication of Q4 2022 is prepared remarks only (Q&A excluded): partial, not saved",
    "gurufocus.com transcripts -> paywalled, not used",
-   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable"
+   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/FIS/transcripts/2024-year/1-quarter accepted (1966 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (1966 words, opening and Q&A present, call date 2024-05-06 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -427,11 +460,11 @@
   "calendar_quarter": "Q1",
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-08",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/fis/FIS_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/FIS/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; thetranscript.net: terms not found; fisglobal IR: 403 to scripts",
   "searches": [
@@ -441,7 +474,18 @@
    "seekingalpha.com results seen in search; not fetched (gated, terms not reviewed; not used)",
    "insidermonkey.com Q4 2023 page -> full text behind free-login wall, terms page not found; Yahoo syndication of Q4 2022 is prepared remarks only (Q&A excluded): partial, not saved",
    "gurufocus.com transcripts -> paywalled, not used",
-   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable"
+   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/FIS/transcripts/2026-year/1-quarter accepted (9058 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9058 words, opening and Q&A present, call date 2026-05-08 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -449,11 +493,11 @@
   "calendar_quarter": "Q2",
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/fis/FIS_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/FIS/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms forbid automated access; thetranscript.net: terms not found; fisglobal IR: 403 to scripts",
   "searches": [
@@ -463,7 +507,18 @@
    "seekingalpha.com results seen in search; not fetched (gated, terms not reviewed; not used)",
    "insidermonkey.com Q4 2023 page -> full text behind free-login wall, terms page not found; Yahoo syndication of Q4 2022 is prepared remarks only (Q&A excluded): partial, not saved",
    "gurufocus.com transcripts -> paywalled, not used",
-   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable"
+   "thetranscript.net: only FIS Q4 2023 found via search; /transcripts/FIS listing is client-rendered, not enumerable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/FIS/transcripts/2026-year/2-quarter accepted (8870 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8870 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

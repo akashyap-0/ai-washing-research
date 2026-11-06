@@ -328,8 +328,8 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2021_Q1",
   "call_date": "2021-04-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
+  "outcome": "partial_only",
+  "transcript_quality": "partial",
   "file": "",
   "source_publisher": "",
   "source_url": "https://www.gurufocus.com/stock/ERIE/transcripts/2195680",
@@ -337,7 +337,18 @@
   "searches": [
    "web search 'Erie Indemnity Q1 2021 earnings call transcript': only gurufocus (paywalled/truncated) and allmind.ai (partial/garbled) found",
    "stockanalysis.com/stocks/erie/transcripts/ index starts at Q3 2021",
-   "erieinsurance.com IR URL guess returned 404; not located"
+   "erieinsurance.com IR URL guess returned 404; not located",
+   "2026-11-05 https://www.roic.ai/quote/ERIE/transcripts/2021-year/1-quarter: HTTP 200, ROIC text begins '[Call Starts Abruptly]' mid-introduction (1,657 words); the opening of the recorded discussion is missing"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "source page read 2026-11-05: ROIC text begins '[Call Starts Abruptly]' mid-introduction (1,657 words); the opening of the recorded discussion is missing"
+   }
   ]
  },
  {

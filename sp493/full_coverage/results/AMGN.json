@@ -98,17 +98,18 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-03",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-3-amgen-inc-stock/#transcript",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
   "searches": [
    "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
-   "https://www.marketbeat.com/earnings/reports/2026-2-3-amgen-inc-stock/ fetched, full transcript present"
+   "https://www.marketbeat.com/earnings/reports/2026-2-3-amgen-inc-stock/ fetched, full transcript present",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2025-year/4-quarter accepted (9009 words)"
   ],
   "history": [
    {
@@ -118,6 +119,14 @@
     "previous_transcript_quality": "secondary_verbatim",
     "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim.md",
     "reason": "stricter opening screen (2026-11-05): MarketBeat/Quartr text begins mid-Q&A at 00:52:27 (1,953 words); opening, prepared remarks and most of the Q&A are missing; partial"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9009 words, opening and Q&A present, call date 2026-02-03 maps to 2025 Q4); previous status partial_only"
    }
   ]
  },
@@ -162,17 +171,18 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-4-amgen-inc-stock/#transcript",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
   "searches": [
    "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
-   "https://www.marketbeat.com/earnings/reports/2026-8-4-amgen-inc-stock/ fetched, full transcript present"
+   "https://www.marketbeat.com/earnings/reports/2026-8-4-amgen-inc-stock/ fetched, full transcript present",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2026-year/2-quarter accepted (8572 words)"
   ],
   "history": [
    {
@@ -182,6 +192,14 @@
     "previous_transcript_quality": "secondary_verbatim",
     "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim.md",
     "reason": "stricter opening screen (2026-11-05): MarketBeat/Quartr text begins mid-Q&A at about 00:32 (4,819 words); opening and prepared remarks are missing; partial"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8572 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status partial_only"
    }
   ]
  },

@@ -184,17 +184,18 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-17",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/sna/SNA_2025_Q1_secondary_verbatim_roic.md",
-  "source_publisher": "ROIC AI (roic.ai)",
-  "source_url": "https://www.roic.ai/quote/SNA/transcripts/2025-year/1-quarter",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sna/SNA_2025_Q1_secondary_verbatim_stockanalysis.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/sna/transcripts/313667-q1-2025/",
   "audio_url": "",
   "tos_note": "roic.ai /tos bans scraping/crawling 'beyond the access granted by your plan'; no explicit ban on scripted access to free pages; robots.txt allows all; one page at a time, 5s spacing",
   "searches": [
    "roic.ai transcript page fetched: Q&A only, prepared remarks missing",
    "web search 'Snap-on first quarter 2025 results conference call transcript' found marketbeat, seekingalpha, gurufocus, alphaspread (not fetched; full-text status/terms unverified); investors.snapon.com did not resolve",
-   "2026-11-04 sweep: https://www.roic.ai/quote/SNA/transcripts/2025-year/1-quarter accepted (5380 words)"
+   "2026-11-04 sweep: https://www.roic.ai/quote/SNA/transcripts/2025-year/1-quarter accepted (5380 words)",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/sna/transcripts/313667-q1-2025/ accepted (11150 words)"
   ],
   "history": [
    {
@@ -212,6 +213,14 @@
     "previous_transcript_quality": "secondary_verbatim",
     "previous_file": "sp493/full_coverage/raw/secondary_verbatim/sna/SNA_2025_Q1_secondary_verbatim_roic.md",
     "reason": "stricter opening screen (2026-11-05): ROIC text begins at the operator's Q&A hand-off, like the MarketBeat text already logged as partial; prepared remarks are missing from both sources; partial"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/sna/SNA_2025_Q1_secondary_verbatim_roic.md",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (11150 words, opening and Q&A present, call date 2025-04-17 maps to 2025 Q1); previous status partial_only"
    }
   ]
  },
