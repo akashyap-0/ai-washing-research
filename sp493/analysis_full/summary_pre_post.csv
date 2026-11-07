@@ -1,0 +1,16 @@
+subset,measure,calls_pre,calls_post,firms,pre_mean_pct,post_mean_pct,diff_pp,diff_ci_lo_pp,diff_ci_hi_pp,ratio
+all calls,ai_share,2327,2571,466,0.6938,2.1649,1.4711,1.1528,1.8266,3.121
+all calls,ai_core_share,2327,2571,466,0.1377,1.4165,1.2787,1.001,1.6207,10.284
+all calls,ai_word_share,2327,2571,466,0.012,0.1166,0.1045,0.0806,0.133,9.695
+excl. prepared-remarks-only,ai_share,2327,2555,466,0.6938,2.174,1.4802,1.1616,1.8349,3.134
+excl. prepared-remarks-only,ai_core_share,2327,2555,466,0.1377,1.4223,1.2846,1.0036,1.63,10.327
+excl. prepared-remarks-only,ai_word_share,2327,2555,466,0.012,0.1171,0.1051,0.0808,0.1331,9.742
+tier: fool,ai_share,2145,1516,456,0.6879,1.9815,1.2936,0.9491,1.6776,2.881
+tier: fool,ai_core_share,2145,1516,456,0.1419,1.2635,1.1215,0.8205,1.4664,8.902
+tier: fool,ai_word_share,2145,1516,456,0.0123,0.1081,0.0958,0.0688,0.127,8.777
+tier: machine,ai_share,11,34,7,0.2784,0.8453,0.5668,-0.0889,2.6889,3.036
+tier: machine,ai_core_share,11,34,7,0.0356,0.7264,0.6908,-0.0059,2.9976,20.414
+tier: machine,ai_word_share,11,34,7,0.0041,0.0495,0.0454,-0.0017,0.1954,12.1
+tier: official,ai_share,171,1021,111,0.7939,2.4811,1.6872,1.0907,2.3188,3.125
+tier: official,ai_core_share,171,1021,111,0.0916,1.6666,1.575,1.0762,2.136,18.199
+tier: official,ai_word_share,171,1021,111,0.0089,0.1314,0.1225,0.0823,0.1687,14.778

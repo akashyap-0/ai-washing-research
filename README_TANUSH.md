@@ -3,6 +3,52 @@
 Short handoff so you can pick things up without reading every log. Everything below is on the
 `sp493-full-coverage` branch, not on `main` yet.
 
+## Update 2026-11-07 (Tanush's laptop)
+
+Built from TASK.md, Part B. Everything below is counts and code only; no third-party transcript
+text is committed. Steps marked "partial" need the private transcripts repo copied in (TASK.md,
+"Getting the transcript text") and then one rerun.
+
+**B4 + B5: the AI measure on the whole corpus (partial).** `sp493/analysis_full/run_measure.py`
+runs `filter_earnings_calls.py` unchanged (hash-checked) on every complete ledger row.
+- Layouts the filter already parses (Fool, FactSet, `[mm:ss]` machine text) go through its own
+  parser. The other official layouts and MarketBeat/ROIC/stockanalysis go through a documented
+  generic reader.
+- All 2,380 previously filtered Fool calls reproduce exactly.
+- On 26 calls that exist as both an official file and a Fool page, the median unit counts agree
+  within 2% and the median AI-sentence difference is zero.
+- Run so far: 4,898 calls (Fool, official, machine). The 5,590 secondary calls are listed in
+  `missing_files.csv`.
+- `summarize.py` writes the quarterly and pre/post tables and the word-based share. Mag 7 is
+  included with Amazon.
+- Notes are in `WORD_VS_SENTENCE.md`. Don't read the S&P 2025–26 trend until the secondary half
+  is in, because 2025–26 is currently mostly official text from a different set of firms.
+
+**B6: validation sample (code ready).**
+- `sp493/validation/build_sample.py` builds about 900 units stratified by period × source ×
+  filter tier, with a firm cap.
+- `sample.csv`, which holds text, is local only; `sample_key.csv` and `strata_population.csv` are
+  committed.
+- `CODING_GUIDE.md` is written.
+- A dry run made 776 units with no secondary tier. Rerun after the copy.
+
+**B7.** `sp493/validation/score.py`: kappa, weighted precision, recall and specificity by stratum
+with bootstrap CIs, plus Rogan-Gladen corrected shares. Test: `tests/test_validation_score.py`.
+
+**B8, B9, B11, A1, A11 drafts.** All in `sp493/coverage/`, except the A11 draft:
+- `ir_request_drafts.md` (B8: 18 firms, 58 quarters, not sent)
+- `summary_for_prof.md` and `figures/source_mix_by_quarter.png` (B9)
+- `readcheck_sample.md` (B11)
+- `prof_update_draft.md` (A1: numbers re-checked, not sent)
+- `sp493/DATA_SECTION_DRAFT.md` (A11)
+
+**Not done (need a person or a decision):**
+- access to `ai-washing-transcripts`
+- A2, A3 and A5–A9
+- B1 and B2 (wait on A3/A5/A6)
+- B3 (MarketBeat still blocks)
+- B10 (wait on A7)
+
 ## 1. The big picture
 
 - **Mag 7 study (done, written up).** 7 firms x 19 quarters, the first write-up Prof. Schloetzer read.

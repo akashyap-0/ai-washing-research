@@ -1,0 +1,102 @@
+group,measure,quarter,mean_share_pct,index_vs_pre_chatgpt
+S&P 493 (calls on this machine),sentence,2021Q1,0.6727,0.963
+S&P 493 (calls on this machine),sentence,2021Q2,0.6962,0.996
+S&P 493 (calls on this machine),sentence,2021Q3,0.6695,0.958
+S&P 493 (calls on this machine),sentence,2021Q4,0.7659,1.096
+S&P 493 (calls on this machine),sentence,2022Q1,0.7164,1.025
+S&P 493 (calls on this machine),sentence,2022Q2,0.6367,0.911
+S&P 493 (calls on this machine),sentence,2022Q3,0.7341,1.051
+S&P 493 (calls on this machine),sentence,2022Q4,1.0455,1.496
+S&P 493 (calls on this machine),sentence,2023Q1,1.8995,2.718
+S&P 493 (calls on this machine),sentence,2023Q2,2.0338,2.911
+S&P 493 (calls on this machine),sentence,2023Q3,1.7684,2.531
+S&P 493 (calls on this machine),sentence,2023Q4,1.9657,2.813
+S&P 493 (calls on this machine),sentence,2024Q1,2.2045,3.155
+S&P 493 (calls on this machine),sentence,2024Q2,2.1476,3.073
+S&P 493 (calls on this machine),sentence,2024Q3,2.0492,2.933
+S&P 493 (calls on this machine),sentence,2024Q4,2.351,3.364
+S&P 493 (calls on this machine),sentence,2025Q1,2.0498,2.933
+S&P 493 (calls on this machine),sentence,2025Q2,2.5622,3.667
+S&P 493 (calls on this machine),sentence,2025Q3,2.9199,4.179
+S&P 493 (calls on this machine),sentence,2025Q4,3.0803,4.408
+S&P 493 (calls on this machine),sentence,2026Q1,3.5401,5.066
+S&P 493 (calls on this machine),sentence,2026Q2,3.1977,4.576
+S&P 493 (calls on this machine),word,2021Q1,0.014,1.167
+S&P 493 (calls on this machine),word,2021Q2,0.0115,0.963
+S&P 493 (calls on this machine),word,2021Q3,0.0106,0.886
+S&P 493 (calls on this machine),word,2021Q4,0.0134,1.118
+S&P 493 (calls on this machine),word,2022Q1,0.0124,1.036
+S&P 493 (calls on this machine),word,2022Q2,0.0106,0.882
+S&P 493 (calls on this machine),word,2022Q3,0.0114,0.95
+S&P 493 (calls on this machine),word,2022Q4,0.0387,3.231
+S&P 493 (calls on this machine),word,2023Q1,0.1176,9.823
+S&P 493 (calls on this machine),word,2023Q2,0.1263,10.55
+S&P 493 (calls on this machine),word,2023Q3,0.0986,8.231
+S&P 493 (calls on this machine),word,2023Q4,0.0977,8.159
+S&P 493 (calls on this machine),word,2024Q1,0.1244,10.389
+S&P 493 (calls on this machine),word,2024Q2,0.1175,9.811
+S&P 493 (calls on this machine),word,2024Q3,0.1016,8.483
+S&P 493 (calls on this machine),word,2024Q4,0.1256,10.488
+S&P 493 (calls on this machine),word,2025Q1,0.1093,9.127
+S&P 493 (calls on this machine),word,2025Q2,0.1322,11.041
+S&P 493 (calls on this machine),word,2025Q3,0.1556,12.993
+S&P 493 (calls on this machine),word,2025Q4,0.1616,13.499
+S&P 493 (calls on this machine),word,2026Q1,0.1933,16.149
+S&P 493 (calls on this machine),word,2026Q2,0.1755,14.66
+Mag 7,sentence,2021Q4,6.6569,1.098
+Mag 7,sentence,2022Q1,6.3816,1.053
+Mag 7,sentence,2022Q2,5.4789,0.904
+Mag 7,sentence,2022Q3,5.724,0.944
+Mag 7,sentence,2022Q4,11.1127,1.834
+Mag 7,sentence,2023Q1,18.3192,3.023
+Mag 7,sentence,2023Q2,15.6825,2.588
+Mag 7,sentence,2023Q3,19.136,3.158
+Mag 7,sentence,2023Q4,18.9235,3.123
+Mag 7,sentence,2024Q1,22.6694,3.741
+Mag 7,sentence,2024Q2,23.1156,3.814
+Mag 7,sentence,2024Q3,21.3585,3.524
+Mag 7,sentence,2024Q4,24.4972,4.042
+Mag 7,sentence,2025Q1,21.732,3.586
+Mag 7,sentence,2025Q2,22.4472,3.704
+Mag 7,sentence,2025Q3,22.6638,3.74
+Mag 7,sentence,2025Q4,23.0262,3.799
+Mag 7,sentence,2026Q1,23.9406,3.95
+Mag 7,sentence,2026Q2,23.1023,3.812
+Mag 7,word,2021Q4,0.3288,1.036
+Mag 7,word,2022Q1,0.3168,0.999
+Mag 7,word,2022Q2,0.2835,0.894
+Mag 7,word,2022Q3,0.3399,1.071
+Mag 7,word,2022Q4,0.7281,2.295
+Mag 7,word,2023Q1,1.0581,3.335
+Mag 7,word,2023Q2,1.3355,4.21
+Mag 7,word,2023Q3,1.2922,4.073
+Mag 7,word,2023Q4,1.2801,4.035
+Mag 7,word,2024Q1,1.278,4.028
+Mag 7,word,2024Q2,1.4301,4.508
+Mag 7,word,2024Q3,1.4416,4.544
+Mag 7,word,2024Q4,1.4964,4.716
+Mag 7,word,2025Q1,1.3291,4.189
+Mag 7,word,2025Q2,1.2439,3.921
+Mag 7,word,2025Q3,1.3419,4.23
+Mag 7,word,2025Q4,1.2111,3.817
+Mag 7,word,2026Q1,1.2863,4.054
+Mag 7,word,2026Q2,1.1649,3.672
+Mag 7 excl. Amazon,word,2021Q4,0.3782,1.03
+Mag 7 excl. Amazon,word,2022Q1,0.3696,1.007
+Mag 7 excl. Amazon,word,2022Q2,0.3308,0.901
+Mag 7 excl. Amazon,word,2022Q3,0.3901,1.062
+Mag 7 excl. Amazon,word,2022Q4,0.8495,2.314
+Mag 7 excl. Amazon,word,2023Q1,1.0252,2.792
+Mag 7 excl. Amazon,word,2023Q2,1.2258,3.338
+Mag 7 excl. Amazon,word,2023Q3,1.252,3.41
+Mag 7 excl. Amazon,word,2023Q4,1.3323,3.628
+Mag 7 excl. Amazon,word,2024Q1,1.3145,3.58
+Mag 7 excl. Amazon,word,2024Q2,1.4825,4.037
+Mag 7 excl. Amazon,word,2024Q3,1.5062,4.102
+Mag 7 excl. Amazon,word,2024Q4,1.495,4.072
+Mag 7 excl. Amazon,word,2025Q1,1.377,3.75
+Mag 7 excl. Amazon,word,2025Q2,1.2966,3.531
+Mag 7 excl. Amazon,word,2025Q3,1.4275,3.888
+Mag 7 excl. Amazon,word,2025Q4,1.2381,3.372
+Mag 7 excl. Amazon,word,2026Q1,1.2856,3.501
+Mag 7 excl. Amazon,word,2026Q2,1.1742,3.198

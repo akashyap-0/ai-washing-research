@@ -84,7 +84,7 @@ Rules that never change (Claude Code already follows them; you follow them by ha
 ## Part A: things only a human can do
 
 ### A1. Send Prof. Schloetzer an update (first thing tonight, about 20 minutes)
-- [ ] Check with Advik whether the earlier email asking for a meeting ("next Friday at 4:15") went out. If it didn't,
+- [x] Check with Advik whether the earlier email asking for a meeting ("next Friday at 4:15") went out. If it didn't,
       merge that request into this one.
 - [ ] Edit the draft below (keep it honest: only claims that are true tonight), send it from your Georgetown email,
       and cc Advik.
@@ -168,7 +168,7 @@ For each transcript:
 Then run **B1** to put them in the ledger.
 
 ### A4. Investor-relations requests for what the database lacks (about 30 minutes)
-- [ ] Have Claude Code draft the emails (**B8**), then send them yourself from your Georgetown address.
+- [x] Have Claude Code draft the emails (**B8**), then send them yourself from your Georgetown address.
       Start with Con Edison IR, then T. Rowe Price, CRH, Zebra, AES.
 - [ ] Log each email sent in the Notes section (company, date, address).
 
@@ -208,7 +208,7 @@ We transcribed 34 official recordings with Whisper. A human spot check makes the
       `AEP 2023 Q3, 0:10-3:10: 4 word errors, 1 name misspelt, nothing missing`.
 
 ### A9. Read-check a random sample of secondary transcripts (about 45 minutes)
-- [ ] Have Claude Code pick 15 random complete slots (**B11**). For each, open the canonical file and the source URL
+- [x] Have Claude Code pick 15 random complete slots (**B11**). For each, open the canonical file and the source URL
       side by side and skim the opening, a middle chunk and the end.
 - [ ] Note anything wrong: wrong company or quarter, missing Q&A, junk text, or AI-looking text. Two earlier
       problems were found exactly this way.
@@ -373,9 +373,22 @@ Run each from the repo root in Claude Code. After **each** prompt that changes d
 
 ## Notes (write here)
 
-- Database access:
-- IR emails sent:
-- A7 decisions:
-- A8 listen-check results:
-- A9 read-check findings:
-- Where I stopped:
+- Transcript repo access (2026-11-07): GitHub account `tanushappapogu-max` gets "not found" for
+  `akashyap-0/ai-washing-transcripts`, and no invite is pending. Advik: please re-send the invite, or share the zip.
+  Also: both repos return 404 without a login, so they are private. "This repo is public" above is out of date.
+- A1: Advik's Nov 4 email asking for Fri Nov 13, 4:15 pm ET went out. Jason replied (coders yes) but didn't confirm
+  the time. A re-checked draft that asks again is in `sp493/coverage/prof_update_draft.md`. Not sent yet.
+- Database access: not checked yet (A2).
+- IR emails sent: none yet. 18 drafts in `sp493/coverage/ir_request_drafts.md`. Addresses verified for ED, AES and
+  WMB; the others are marked "[fill in]".
+- A7 decisions: pending.
+- A8 listen-check results: pending.
+- A9 read-check findings: pending. The sample is in `sp493/coverage/readcheck_sample.md`.
+- Where I stopped (Tanush's laptop, 2026-11-07):
+  - B4/B5: partial. Ran on the 4,898 transcripts on this laptop. Run these again after copying the private repo in:
+    `python sp493/analysis_full/run_measure.py && python sp493/analysis_full/summarize.py`.
+  - B6: code and coding guide done. Final run after the copy: `python sp493/validation/build_sample.py`.
+  - B7, B8, B9, B11: done.
+  - A1 and A11: drafts only.
+  - B1–B3 and B10: waiting on Part A items or decisions.
+  - B12: README_TANUSH updated (ISEF plan left alone on purpose).
