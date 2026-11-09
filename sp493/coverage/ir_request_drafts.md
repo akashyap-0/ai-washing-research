@@ -1,6 +1,6 @@
 # Investor-relations request drafts (B8)
 
-Drafts only. Nothing has been sent. Send them yourself, from your own address, and log each one in the Notes section of TASK.md.
+Drafts only. All 18 are also in Tanush's Gmail drafts (2026-11-08). Nothing has been sent. Send them yourself, from your own address, and log each one in the Notes section of TASK.md.
 
 Order: most missing quarters first. Each email lists the exact quarters and the calls they come from.
 Addresses marked "verified" were found on the company's own site on 2026-11-07. For "[fill in]", take the address
@@ -156,7 +156,7 @@ Best regards,
 
 ## Hershey Company (The) (HSY): 2 quarters
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** investorrelations@hersheys.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcripts: academic research
 
 Dear Hershey Company (The) Investor Relations team,
@@ -202,7 +202,7 @@ Best regards,
 
 ## American Water Works (AWK): 1 quarter
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** ir@amwater.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcript: academic research
 
 Dear American Water Works Investor Relations team,
@@ -246,7 +246,7 @@ Best regards,
 
 ## Constellation Energy (CEG): 1 quarter
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** investorrelations@constellation.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcript: academic research
 
 Dear Constellation Energy Investor Relations team,
@@ -312,7 +312,7 @@ Best regards,
 
 ## Exelon (EXC): 1 quarter
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** InvestorRelations@exeloncorp.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcript: academic research
 
 Dear Exelon Investor Relations team,
@@ -334,7 +334,7 @@ Best regards,
 
 ## Microchip Technology (MCHP): 1 quarter
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** ir@microchip.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcript: academic research
 
 Dear Microchip Technology Investor Relations team,
@@ -356,7 +356,7 @@ Best regards,
 
 ## Norfolk Southern (NSC): 1 quarter
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** Investor.Relations@nscorp.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcript: academic research
 
 Dear Norfolk Southern Investor Relations team,
@@ -378,7 +378,7 @@ Best regards,
 
 ## Solventum (SOLV): 1 quarter
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** investors@solventum.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcript: academic research
 
 Dear Solventum Investor Relations team,
@@ -400,7 +400,7 @@ Best regards,
 
 ## Bio-Techne (TECH): 1 quarter
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** ir@bio-techne.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcript: academic research
 
 Dear Bio-Techne Investor Relations team,
@@ -422,7 +422,7 @@ Best regards,
 
 ## Vistra Corp . (VST): 1 quarter
 
-**To:** [fill in] (take from the company's investor-relations contact page)  
+**To:** investor@vistracorp.com (found 2026-11-08 on the company IR site or its press releases)  
 **Subject:** Request for earnings call transcript: academic research
 
 Dear Vistra Corp . Investor Relations team,

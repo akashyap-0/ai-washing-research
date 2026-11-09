@@ -40,7 +40,7 @@ Tick boxes as you go and push this file with your ticks so Advik sees where you 
 
 The MarketBeat / ROIC / stockanalysis transcript text (about 5,600 files) is **not in this repo on purpose**. This
 repo is public, and that text is third-party material we don't republish. It is in a separate **private** repo:
-**`akashyap-0/ai-washing-transcripts`** (snapshot of Advik's laptop, 2026-11-05, 6,853 files, about 384 MB).
+**`tanushappapogu-max/ai-washing-transcripts`** (snapshot of Advik's laptop, 2026-11-05, 6,853 files, about 384 MB).
 Anything that reads transcript text (B1, B3, B4, B5, B6) needs it.
 
 1. Accept the GitHub invitation to `ai-washing-transcripts` (check your email or https://github.com/notifications).
@@ -57,7 +57,7 @@ Anything that reads transcript text (B1, B3, B4, B5, B6) needs it.
 3. Clone the private repo **next to** this one (not inside it) and copy its `sp493/` folder on top of this repo:
    ```
    cd ..
-   git clone https://github.com/akashyap-0/ai-washing-transcripts.git
+   git clone https://github.com/tanushappapogu-max/ai-washing-transcripts.git
    cp -r ai-washing-transcripts/sp493/. ai-washing-research/sp493/
    ```
    On Windows PowerShell, the copy step is instead:
@@ -215,7 +215,7 @@ We transcribed 34 official recordings with Whisper. A human spot check makes the
 
 ### A10. Housekeeping (10 minutes)
 - [ ] Repo moved on GitHub:
-      `git remote set-url origin https://github.com/akashyap-0/ai-washing-research.git`
+      `git remote set-url origin https://github.com/tanushappapogu-max/ai-washing-research.git`
 - [ ] With Advik: decide about the stray untracked files in his copy (`.venv_tmp_dummy`, `found.json`,
       `sp493/full_coverage/chunk4.json`, `chunk5.json`, `chunk6.json`). Don't delete without checking: move them to
       `archive/` if unsure.
@@ -373,17 +373,32 @@ Run each from the repo root in Claude Code. After **each** prompt that changes d
 
 ## Notes (write here)
 
+- 2026-11-08: akashyap-0's GitHub account is gone, so both old repos 404 (they were not private). New private repos are
+  `tanushappapogu-max/ai-washing-research` (main and sp493-full-coverage pushed from Tanush's laptop, full history) and
+  `tanushappapogu-max/ai-washing-transcripts` (empty, for Advik to push the third-party text). Advik is not added yet:
+  waiting on his new GitHub username.
 - Transcript repo access (2026-11-07): GitHub account `tanushappapogu-max` gets "not found" for
-  `akashyap-0/ai-washing-transcripts`, and no invite is pending. Advik: please re-send the invite, or share the zip.
+  `tanushappapogu-max/ai-washing-transcripts`, and no invite is pending. Advik: please re-send the invite, or share the zip.
   Also: both repos return 404 without a login, so they are private. "This repo is public" above is out of date.
 - A1: Advik's Nov 4 email asking for Fri Nov 13, 4:15 pm ET went out. Jason replied (coders yes) but didn't confirm
   the time. A re-checked draft that asks again is in `sp493/coverage/prof_update_draft.md`. Not sent yet.
 - Database access: not checked yet (A2).
-- IR emails sent: none yet. 18 drafts in `sp493/coverage/ir_request_drafts.md`. Addresses verified for ED, AES and
+- IR emails: 18 drafts are in Tanush's Gmail drafts (not sent). 12 have a verified or listed IR address. T. Rowe
+  Price, CRH, Kraft Heinz, Boston Scientific, EchoStar and Erie only take contact forms or hide the address, so those
+  drafts have no recipient. Earlier note: none sent yet. 18 drafts in `sp493/coverage/ir_request_drafts.md`. Addresses verified for ED, AES and
   WMB; the others are marked "[fill in]".
-- A7 decisions: pending.
+- A7 decisions: pending. Recommendations, for Tanush and Advik to confirm:
+  - AlphaStreet: no for now. Its transcript host doesn't respond (2026-11-08), it covers only KHC 2021 Q4/2022 Q1 Q&A,
+    and KHC IR has been asked.
+  - DOC 2023 Q3: count it if the "M&A announcement" call also covers Q3 results; otherwise mark not_applicable.
+  - GEN 2023 Q3: the IR event feed lists an attached transcript, so fetch it (official source) and count it.
+  - PEG 2022 Q2 and RVTY 2024 Q3: count them. Only 2 and 1 damaged characters remain in 9,672 and 10,253 words.
+  - Machine transcripts: count them as complete, report them separately, and add a robustness check without them.
 - A8 listen-check results: pending.
-- A9 read-check findings: pending. The sample is in `sp493/coverage/readcheck_sample.md`.
+- A9 read-check findings: pending (human). Automated pre-check of the 7 files on this laptop (2026-11-08): all name the
+  right company and year. BA 2026 Q1 official has 49 garbled characters (check that the repaired copy is used), and WMB
+  2022 Q3 official has no Q&A detected (check whether the file holds the Q&A). The 8 secondary files are in the private
+  repo. The sample is in `sp493/coverage/readcheck_sample.md`.
 - Where I stopped (Tanush's laptop, 2026-11-07):
   - B4/B5: partial. Ran on the 4,898 transcripts on this laptop. Run these again after copying the private repo in:
     `python sp493/analysis_full/run_measure.py && python sp493/analysis_full/summarize.py`.
