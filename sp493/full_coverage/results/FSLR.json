@@ -8,10 +8,10 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "Q1 FY2025",
   "call_date": "2025-04-29",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/fslr/FSLR_2025_Q1_secondary_verbatim.md",
-  "source_publisher": "ROIC.ai",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/fslr/FSLR_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/FSLR/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "roic.ai /tos s.8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access; free public pages fetched singly with 5s delay; robots.txt allows",
@@ -19,7 +19,18 @@
    "investor.firstsolar.com events page 404",
    "web search 'First Solar FSLR Q1 2025 earnings call transcript': Seeking Alpha, Insider Monkey, roic.ai, gurufocus",
    "roic.ai page fetched - text truncated mid-sentence, no Q&A",
-   "insidermonkey.com Q1 2025 page fetched: transcript text not present in served HTML"
+   "insidermonkey.com Q1 2025 page fetched: transcript text not present in served HTML",
+   "2026-11-04 sweep: https://www.roic.ai/quote/FSLR/transcripts/2025-year/1-quarter accepted (12206 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/fslr/FSLR_2025_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12206 words, opening and Q&A present, call date 2025-04-29 maps to 2025 Q1); previous status partial_only"
+   }
   ]
  },
  {
@@ -63,17 +74,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "Q4 FY2025",
   "call_date": "2026-02-24",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/fslr/FSLR_2025_Q4_secondary_verbatim.md",
-  "source_publisher": "ROIC.ai",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/fslr/FSLR_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/FSLR/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "roic.ai /tos s.8 bars scraping 'beyond the access granted by your plan'; no explicit ban on scripted access; free public pages fetched singly with 5s delay; robots.txt allows",
   "searches": [
    "investor.firstsolar.com events page 404",
    "web search 'First Solar FSLR Q1 2025 earnings call transcript': Seeking Alpha, Insider Monkey, roic.ai, gurufocus",
-   "roic.ai page fetched - text truncated mid-sentence, no Q&A"
+   "roic.ai page fetched - text truncated mid-sentence, no Q&A",
+   "2026-11-04 sweep: https://www.roic.ai/quote/FSLR/transcripts/2025-year/4-quarter accepted (10952 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/fslr/FSLR_2025_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10952 words, opening and Q&A present, call date 2026-02-24 maps to 2025 Q4); previous status partial_only"
+   }
   ]
  },
  {

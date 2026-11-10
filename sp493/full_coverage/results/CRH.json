@@ -235,11 +235,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-04-20",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/crh/CRH_2022_Q1_official_machine_transcript.md",
+  "source_publisher": "CRH official recording (machine transcript)",
+  "source_url": "https://www.crh.com/wp-content/uploads/2025/09/crh-trading-update-april-2022.mp3",
   "audio_url": "https://www.crh.com/wp-content/uploads/2025/09/crh-trading-update-april-2022.mp3",
   "tos_note": "no usable site for this quarter; see searches",
   "searches": [
@@ -250,7 +250,18 @@
    "marketscreener.com transcript page: login required, terms page not found - gated, not used",
    "equibles.com / news.alphastreet.com: bot challenge or 403 - not bypassed",
    "earningscalls.dev: AI-written summaries, terms state transcripts are not verbatim and restrict bulk scraping - not used",
-   "marketbeat.com: only 2025+ transcripts and terms bar copying - not used; seekingalpha/yahoo/gurufocus: copyrighted/subscription, not scraped"
+   "marketbeat.com: only 2025+ transcripts and terms bar copying - not used; seekingalpha/yahoo/gurufocus: copyrighted/subscription, not scraped",
+   "recording https://www.crh.com/wp-content/uploads/2025/09/crh-trading-update-april-2022.mp3 (HTTP 200, sha256 9eb31a48747bcab6...) listed at https://www.crh.com/wp-content/uploads/2025/09/crh-trading-update-april-2022.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 32.3, 'words': 5915, 'wpm': 183.4, 'coverage': 0.998, 'named': True, 'qa': True, 'call': True, 'max_repeat': 2}; meets the machine-transcript standard"
+   }
   ]
  },
  {

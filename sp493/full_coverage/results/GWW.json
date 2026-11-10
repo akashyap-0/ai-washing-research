@@ -274,11 +274,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-01",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/gww/GWW_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GWW/transcripts/2025-year/2-quarter",
   "audio_url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=stYdbUpj",
   "tos_note": "Insider Monkey terms explicitly forbid robots/scrapers: not used. Seeking Alpha, Investing.com not fetched (paywall/login-gated or terms not cleared)",
   "searches": [
@@ -287,7 +287,18 @@
    "robots.txt allows crawling (Crawl-delay 10)",
    "marketbeat.com/earnings/reports/2025-8-1-ww-grainger-inc-stock/: page has Q2 2025 results but no transcript section",
    "web search 'Grainger Q2 2025 earnings call transcript': seekingalpha, insidermonkey (terms forbid automation), investing.com, bullfincher, financialfilings.com, intrinsicalpha.com, alphastreet, allmind surfaced; none fetched (gated or terms not cleared)",
-   "Chorus Call webcast page loads openly (HTTP 200); archived audio playback not verified"
+   "Chorus Call webcast page loads openly (HTTP 200); archived audio playback not verified",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GWW/transcripts/2025-year/2-quarter accepted (7418 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7418 words, opening and Q&A present, call date 2025-08-01 maps to 2025 Q2); previous status audio_available"
+   }
   ]
  },
  {

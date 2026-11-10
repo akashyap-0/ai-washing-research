@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-05-03",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Zebra Technologies Investor Relations (investors.zebra.com)",
-  "source_url": "https://investors.zebra.com/news-and-events/events/event-details/2022/1Q-2022-Zebra-Technologies-Earnings-Release-Conference-Call/default.aspx",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/zbra/ZBRA_2022_Q1_official_machine_transcript.md",
+  "source_publisher": "ZBRA official recording (machine transcript)",
+  "source_url": "https://s23.q4cdn.com/838148541/files/doc_financials/2022/q1/zbra220503_0830_archive.mp4",
   "audio_url": "https://s23.q4cdn.com/838148541/files/doc_financials/2022/q1/zbra220503_0830_archive.mp4",
   "tos_note": "Official IR site investors.zebra.com: robots.txt Crawl-delay 10, Allow / (honored); replay MP4s are open links on the IR Q4 CDN (HEAD-checked only, not downloaded). Backup secondary: roic.ai robots.txt allows /; roic.ai /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution (no explicit ban on viewing free pages) - page read in memory only, not saved, per hold on secondary files. seekingalpha/insidermonkey/investing.com not used (terms forbid automated access or paywalled/Cloudflare).",
   "searches": [
@@ -22,7 +22,18 @@
    "HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2022/q1/zbra220503_0830_archive.mp4: HTTP 200 video/mp4 (412 MB); openly downloadable official replay, not downloaded",
    "SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript (8-K): 0 hits; Zebra does not file call transcripts",
    "web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries",
-   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2022-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated May 3, 2022; would be requires_review if official audio were not available"
+   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2022-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated May 3, 2022; would be requires_review if official audio were not available",
+   "recording https://s23.q4cdn.com/838148541/files/doc_financials/2022/q1/zbra220503_0830_archive.mp4 (HTTP 200, sha256 2dfcd3394d57b475...) listed at https://s23.q4cdn.com/838148541/files/doc_financials/2022/q1/zbra220503_0830_archive.mp4"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 52.3, 'words': 7498, 'wpm': 143.3, 'coverage': 0.998, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -30,11 +41,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-29",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Zebra Technologies Investor Relations (investors.zebra.com)",
-  "source_url": "https://investors.zebra.com/news-and-events/events/event-details/2025/1Q-2025-Zebra-Technologies-Earnings-Release-Conference-Call-2025-xMwgTm3WLQ/default.aspx",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/zbra/ZBRA_2025_Q1_official_machine_transcript.md",
+  "source_publisher": "ZBRA official recording (machine transcript)",
+  "source_url": "https://s23.q4cdn.com/838148541/files/doc_financials/2025/q1/Zebra-1Q25-webcast-replay.mp4",
   "audio_url": "https://s23.q4cdn.com/838148541/files/doc_financials/2025/q1/Zebra-1Q25-webcast-replay.mp4",
   "tos_note": "Official IR site investors.zebra.com: robots.txt Crawl-delay 10, Allow / (honored); replay MP4s are open links on the IR Q4 CDN (HEAD-checked only, not downloaded). Backup secondary: roic.ai robots.txt allows /; roic.ai /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution (no explicit ban on viewing free pages) - page read in memory only, not saved, per hold on secondary files. seekingalpha/insidermonkey/investing.com not used (terms forbid automated access or paywalled/Cloudflare).",
   "searches": [
@@ -44,7 +55,18 @@
    "HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2025/q1/Zebra-1Q25-webcast-replay.mp4: HTTP 200 video/mp4 (528 MB); openly downloadable official replay, not downloaded",
    "SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript (8-K): 0 hits; Zebra does not file call transcripts",
    "web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries",
-   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2025-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated April 29, 2025; would be requires_review if official audio were not available"
+   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2025-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated April 29, 2025; would be requires_review if official audio were not available",
+   "recording https://s23.q4cdn.com/838148541/files/doc_financials/2025/q1/Zebra-1Q25-webcast-replay.mp4 (HTTP 200, sha256 f4a7aeb21478ddd1...) listed at https://s23.q4cdn.com/838148541/files/doc_financials/2025/q1/Zebra-1Q25-webcast-replay.mp4"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 60.6, 'words': 9486, 'wpm': 156.7, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -74,11 +96,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-28",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Zebra Technologies Investor Relations (investors.zebra.com)",
-  "source_url": "https://investors.zebra.com/news-and-events/events/event-details/2025/3Q-2025-Zebra-Technologies-Earnings-Release-Conference-Call-2025-W_YVir6ndf/default.aspx",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/zbra/ZBRA_2025_Q3_official_machine_transcript.md",
+  "source_publisher": "ZBRA official recording (machine transcript)",
+  "source_url": "https://s23.q4cdn.com/838148541/files/doc_financials/2025/q3/zbra251028_0830_23713.mp4",
   "audio_url": "https://s23.q4cdn.com/838148541/files/doc_financials/2025/q3/zbra251028_0830_23713.mp4",
   "tos_note": "Official IR site investors.zebra.com: robots.txt Crawl-delay 10, Allow / (honored); replay MP4s are open links on the IR Q4 CDN (HEAD-checked only, not downloaded). Backup secondary: roic.ai robots.txt allows /; roic.ai /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution (no explicit ban on viewing free pages) - page read in memory only, not saved, per hold on secondary files. seekingalpha/insidermonkey/investing.com not used (terms forbid automated access or paywalled/Cloudflare).",
   "searches": [
@@ -88,7 +110,18 @@
    "HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2025/q3/zbra251028_0830_23713.mp4: HTTP 200 video/mp4 (491 MB); openly downloadable official replay, not downloaded",
    "SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript (8-K): 0 hits; Zebra does not file call transcripts",
    "web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries",
-   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2025-year/3-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated October 28, 2025; would be requires_review if official audio were not available"
+   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2025-year/3-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated October 28, 2025; would be requires_review if official audio were not available",
+   "recording https://s23.q4cdn.com/838148541/files/doc_financials/2025/q3/zbra251028_0830_23713.mp4 (HTTP 200, sha256 f9d211f6d5d68d76...) listed at https://s23.q4cdn.com/838148541/files/doc_financials/2025/q3/zbra251028_0830_23713.mp4"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 63.1, 'words': 9884, 'wpm': 156.7, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 2}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -118,11 +151,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-12",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Zebra Technologies Investor Relations (investors.zebra.com)",
-  "source_url": "https://investors.zebra.com/news-and-events/events/event-details/2026/1Q-2026-Zebra-Technologies-Earnings-Release-Conference-Call-2026-5PzDPxZ9a1/default.aspx",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/zbra/ZBRA_2026_Q1_official_machine_transcript.md",
+  "source_publisher": "ZBRA official recording (machine transcript)",
+  "source_url": "https://s23.q4cdn.com/838148541/files/doc_events/2026/May/12/Zebra-Technologies-1Q26-earnings-call-replay.mp4",
   "audio_url": "https://s23.q4cdn.com/838148541/files/doc_events/2026/May/12/Zebra-Technologies-1Q26-earnings-call-replay.mp4",
   "tos_note": "Official IR site investors.zebra.com: robots.txt Crawl-delay 10, Allow / (honored); replay MP4s are open links on the IR Q4 CDN (HEAD-checked only, not downloaded). Backup secondary: roic.ai robots.txt allows /; roic.ai /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution (no explicit ban on viewing free pages) - page read in memory only, not saved, per hold on secondary files. seekingalpha/insidermonkey/investing.com not used (terms forbid automated access or paywalled/Cloudflare).",
   "searches": [
@@ -132,7 +165,18 @@
    "HEAD https://s23.q4cdn.com/838148541/files/doc_events/2026/May/12/Zebra-Technologies-1Q26-earnings-call-replay.mp4: HTTP 200 video/mp4 (457 MB); openly downloadable official replay, not downloaded",
    "SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript (8-K): 0 hits; Zebra does not file call transcripts",
    "web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries",
-   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2026-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated May 12, 2026; would be requires_review if official audio were not available"
+   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2026-year/1-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated May 12, 2026; would be requires_review if official audio were not available",
+   "recording https://s23.q4cdn.com/838148541/files/doc_events/2026/May/12/Zebra-Technologies-1Q26-earnings-call-replay.mp4 (HTTP 200, sha256 3e4849a6c182c95b...) listed at https://s23.q4cdn.com/838148541/files/doc_events/2026/May/12/Zebra-Technologies-1Q26-earnings-call-replay.mp4"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 62.8, 'words': 9203, 'wpm': 146.5, 'coverage': 1.0, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  },
  {
@@ -140,11 +184,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Zebra Technologies Investor Relations (investors.zebra.com)",
-  "source_url": "https://investors.zebra.com/news-and-events/events/event-details/2026/2Q-2026-Zebra-Technologies-Earnings-Release-Conference-Call-2026-Ag9U6nN1or/default.aspx",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/zbra/ZBRA_2026_Q2_official_machine_transcript.md",
+  "source_publisher": "ZBRA official recording (machine transcript)",
+  "source_url": "https://s23.q4cdn.com/838148541/files/doc_financials/2026/q2/Zebra-2Q-26-Earnings-Webcast-Replay.mp4",
   "audio_url": "https://s23.q4cdn.com/838148541/files/doc_financials/2026/q2/Zebra-2Q-26-Earnings-Webcast-Replay.mp4",
   "tos_note": "Official IR site investors.zebra.com: robots.txt Crawl-delay 10, Allow / (honored); replay MP4s are open links on the IR Q4 CDN (HEAD-checked only, not downloaded). Backup secondary: roic.ai robots.txt allows /; roic.ai /tos s.8 bars scraping/crawling 'beyond the access granted by your plan' and redistribution (no explicit ban on viewing free pages) - page read in memory only, not saved, per hold on secondary files. seekingalpha/insidermonkey/investing.com not used (terms forbid automated access or paywalled/Cloudflare).",
   "searches": [
@@ -154,7 +198,18 @@
    "HEAD https://s23.q4cdn.com/838148541/files/doc_financials/2026/q2/Zebra-2Q-26-Earnings-Webcast-Replay.mp4: HTTP 200 video/mp4 (397 MB); openly downloadable official replay, not downloaded",
    "SEC EDGAR full-text search (efts) CIK 0000877212, 2021-01-01..2026-11-01, q=transcript and q=\"earnings call\" transcript (8-K): 0 hits; Zebra does not file call transcripts",
    "web search 'Zebra Technologies earnings call transcript Q1 2025': marketbeat, investing.com, seekingalpha, insidermonkey, itiger, reportify.cn, allmind.ai; seekingalpha/insidermonkey terms forbid automated access; investing.com Cloudflare/terms restrict; reportify/allmind summaries",
-   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2026-year/2-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated August 4, 2026; would be requires_review if official audio were not available"
+   "backup secondary verbatim (not saved): https://www.roic.ai/quote/ZBRA/transcripts/2026-year/2-quarter - HTTP 200, full call (operator intro, prepared remarks, Q&A), dated August 4, 2026; would be requires_review if official audio were not available",
+   "recording https://s23.q4cdn.com/838148541/files/doc_financials/2026/q2/Zebra-2Q-26-Earnings-Webcast-Replay.mp4 (HTTP 200, sha256 328f637100c86d3d...) listed at https://s23.q4cdn.com/838148541/files/doc_financials/2026/q2/Zebra-2Q-26-Earnings-Webcast-Replay.mp4"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 55.0, 'words': 8458, 'wpm': 153.8, 'coverage': 0.999, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  }
 ]

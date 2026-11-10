@@ -1,0 +1,777 @@
+unit_id,ticker,calendar_year,calendar_quarter,period,source_tier,filter_tier,matched_terms,cell_population,cell_sample,weight
+ABBV_2023Q1_77,ABBV,2023,1,post,fool,weak,agent,5719,59,96.932
+ABBV_2023Q4_662,ABBV,2023,4,post,fool,none,,627728,52,12071.692
+ABBV_2024Q2_245,ABBV,2024,2,post,fool,weak,agent,5719,59,96.932
+ABNB_2021Q1_2,ABNB,2021,1,pre,official,none,,72993,53,1377.226
+ABNB_2021Q1_443,ABNB,2021,1,pre,official,none,,72993,53,1377.226
+ABNB_2021Q2_79,ABNB,2021,2,pre,official,weak,model (bare),591,60,9.85
+ABNB_2021Q3_416,ABNB,2021,3,pre,official,none,,72993,53,1377.226
+ABNB_2021Q3_85,ABNB,2021,3,pre,official,weak,agent,591,60,9.85
+ABNB_2022Q2_147,ABNB,2022,2,pre,fool,none,,890655,53,16804.811
+ABNB_2024Q4_159,ABNB,2024,4,post,fool,core,AI,10151,35,290.029
+ABNB_2025Q4_327,ABNB,2025,4,post,official,core,AI,8976,36,249.333
+ABNB_2026Q2_69,ABNB,2026,2,post,official,core,AI,8976,36,249.333
+ABT_2023Q3_118,ABT,2023,3,post,fool,none,,627728,52,12071.692
+ADBE_2021Q4_238,ADBE,2021,4,pre,fool,core,AI,1597,36,44.361
+ADBE_2021Q4_274,ADBE,2021,4,pre,fool,core,AI,1597,36,44.361
+ADBE_2021Q4_418,ADBE,2021,4,pre,fool,core,artificial intelligence;machine learning,1597,36,44.361
+ADM_2022Q3_102,ADM,2022,3,pre,official,weak,model (bare),591,60,9.85
+ADP_2021Q1_50,ADP,2021,1,pre,official,core,AI,89,36,2.472
+ADP_2021Q4_538,ADP,2021,4,pre,official,core,AI;machine learning,89,36,2.472
+ADP_2022Q3_396,ADP,2022,3,pre,official,core,artificial intelligence;machine learning,89,36,2.472
+ADP_2023Q4_168,ADP,2023,4,post,official,core,AI;generative,8976,36,249.333
+ADP_2024Q1_351,ADP,2024,1,post,official,none,,410079,52,7886.135
+ADP_2025Q4_60,ADP,2025,4,post,official,weak,agent,4207,59,71.305
+ADP_2026Q1_450,ADP,2026,1,post,official,weak,model (bare),4207,59,71.305
+ADP_2026Q2_282,ADP,2026,2,post,official,none,,410079,52,7886.135
+ADSK_2021Q3_114,ADSK,2021,3,pre,fool,core,generative,1597,36,44.361
+ADSK_2022Q2_87,ADSK,2022,2,pre,fool,core,machine learning,1597,36,44.361
+AEE_2021Q1_178,AEE,2021,1,pre,official,none,,72993,53,1377.226
+AEE_2021Q3_274,AEE,2021,3,pre,official,none,,72993,53,1377.226
+AEE_2022Q2_341,AEE,2022,2,pre,official,none,,72993,53,1377.226
+AEE_2023Q4_222,AEE,2023,4,post,official,none,,410079,52,7886.135
+AEE_2023Q4_396,AEE,2023,4,post,official,none,,410079,52,7886.135
+AEE_2025Q4_186,AEE,2025,4,post,official,none,,410079,52,7886.135
+AEP_2021Q1_39,AEP,2021,1,pre,fool,none,,890655,53,16804.811
+AEP_2021Q4_183,AEP,2021,4,pre,machine,borderline,,45,13,3.462
+AEP_2021Q4_186,AEP,2021,4,pre,machine,borderline,,45,13,3.462
+AEP_2021Q4_73,AEP,2021,4,pre,machine,weak,model (bare),12,9,1.333
+AEP_2022Q2_157,AEP,2022,2,pre,machine,none,,3777,15,251.8
+AEP_2022Q2_218,AEP,2022,2,pre,machine,none,,3777,15,251.8
+AEP_2022Q2_355,AEP,2022,2,pre,machine,weak,model (bare),12,9,1.333
+AEP_2022Q3_137,AEP,2022,3,pre,machine,none,,3777,15,251.8
+AEP_2022Q3_205,AEP,2022,3,pre,machine,borderline,,45,13,3.462
+AEP_2022Q3_500,AEP,2022,3,pre,machine,weak,model (bare),12,9,1.333
+AEP_2022Q4_94,AEP,2022,4,post,machine,none,,13338,18,741.0
+AEP_2023Q2_395,AEP,2023,2,post,machine,weak,model (bare),20,13,1.538
+AEP_2023Q4_353,AEP,2023,4,post,machine,none,,13338,18,741.0
+AEP_2024Q1_123,AEP,2024,1,post,machine,borderline,,352,17,20.706
+AEP_2024Q1_265,AEP,2024,1,post,machine,borderline,,352,17,20.706
+AEP_2024Q1_409,AEP,2024,1,post,machine,core,artificial intelligence,127,8,15.875
+AEP_2024Q3_195,AEP,2024,3,post,machine,core,AI,127,8,15.875
+AEP_2025Q3_136,AEP,2025,3,post,machine,weak,model (bare),20,13,1.538
+AEP_2025Q4_141,AEP,2025,4,post,machine,borderline,,352,17,20.706
+AEP_2025Q4_406,AEP,2025,4,post,machine,core,named AI product,127,8,15.875
+AEP_2026Q1_249,AEP,2026,1,post,machine,none,,13338,18,741.0
+AEP_2026Q1_368,AEP,2026,1,post,machine,weak,model (bare),20,13,1.538
+AFL_2021Q1_94,AFL,2021,1,pre,fool,none,,890655,53,16804.811
+AIG_2022Q1_319,AIG,2022,1,pre,fool,weak,autonomous driving,6030,60,100.5
+AIZ_2021Q1_397,AIZ,2021,1,pre,official,none,,72993,53,1377.226
+AIZ_2021Q2_120,AIZ,2021,2,pre,official,none,,72993,53,1377.226
+AIZ_2021Q4_54,AIZ,2021,4,pre,official,core,machine learning,89,36,2.472
+AIZ_2022Q2_209,AIZ,2022,2,pre,official,none,,72993,53,1377.226
+AIZ_2023Q4_94,AIZ,2023,4,post,official,none,,410079,52,7886.135
+AIZ_2025Q4_238,AIZ,2025,4,post,official,weak,agent,4207,59,71.305
+AKAM_2021Q1_528,AKAM,2021,1,pre,fool,none,,890655,53,16804.811
+AKAM_2022Q2_350,AKAM,2022,2,pre,fool,borderline,,12594,23,547.565
+ALB_2021Q1_97,ALB,2021,1,pre,fool,borderline,,12594,23,547.565
+ALB_2021Q2_515,ALB,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+ALGN_2021Q1_103,ALGN,2021,1,pre,fool,core,AI,1597,36,44.361
+ALGN_2023Q2_177,ALGN,2023,2,post,fool,core,artificial intelligence,10151,35,290.029
+AMAT_2024Q1_85,AMAT,2024,1,post,fool,weak,autonomous driving,5719,59,96.932
+AMCR_2021Q1_598,AMCR,2021,1,pre,official,borderline,,1083,23,47.087
+AMCR_2021Q4_276,AMCR,2021,4,pre,official,borderline,,1083,23,47.087
+AMCR_2021Q4_338,AMCR,2021,4,pre,official,core,generative,89,36,2.472
+AMCR_2022Q2_419,AMCR,2022,2,pre,official,weak,algorithm,591,60,9.85
+AMCR_2023Q1_273,AMCR,2023,1,post,official,weak,algorithm,4207,59,71.305
+AMCR_2025Q3_144,AMCR,2025,3,post,official,none,,410079,52,7886.135
+AMD_2021Q2_164,AMD,2021,2,pre,fool,none,,890655,53,16804.811
+AMD_2021Q2_447,AMD,2021,2,pre,fool,borderline,,12594,23,547.565
+AMD_2021Q3_189,AMD,2021,3,pre,fool,borderline,,12594,23,547.565
+AMD_2023Q3_38,AMD,2023,3,post,fool,borderline,,9983,22,453.773
+AMD_2025Q2_192,AMD,2025,2,post,official,core,AI,8976,36,249.333
+AMD_2026Q2_48,AMD,2026,2,post,official,core,AI,8976,36,249.333
+AME_2021Q1_439,AME,2021,1,pre,fool,weak,model (bare),6030,60,100.5
+AME_2021Q3_5,AME,2021,3,pre,fool,none,,890655,53,16804.811
+AMP_2021Q2_203,AMP,2021,2,pre,fool,weak,autonomous driving,6030,60,100.5
+AMP_2021Q2_64,AMP,2021,2,pre,fool,none,,890655,53,16804.811
+AMT_2022Q1_216,AMT,2022,1,pre,fool,none,,890655,53,16804.811
+AMT_2022Q4_60,AMT,2022,4,post,fool,borderline,,9983,22,453.773
+ANET_2022Q2_170,ANET,2022,2,pre,fool,none,,890655,53,16804.811
+ANET_2022Q4_647,ANET,2022,4,post,fool,weak,model (bare),5719,59,96.932
+ANET_2024Q1_474,ANET,2024,1,post,fool,core,AI,10151,35,290.029
+ANET_2024Q2_151,ANET,2024,2,post,fool,weak,AI accelerator name,5719,59,96.932
+ANET_2024Q3_322,ANET,2024,3,post,fool,none,,627728,52,12071.692
+AON_2022Q3_32,AON,2022,3,pre,fool,weak,model (bare),6030,60,100.5
+AON_2023Q4_19,AON,2023,4,post,fool,weak,model (bare),5719,59,96.932
+AON_2023Q4_39,AON,2023,4,post,fool,weak,model (bare),5719,59,96.932
+AON_2026Q1_147,AON,2026,1,post,official,core,AI,8976,36,249.333
+AON_2026Q1_163,AON,2026,1,post,official,weak,model (bare),4207,59,71.305
+AON_2026Q1_39,AON,2026,1,post,official,none,,410079,52,7886.135
+APA_2023Q2_75,APA,2023,2,post,fool,none,,627728,52,12071.692
+APO_2021Q2_219,APO,2021,2,pre,fool,none,,890655,53,16804.811
+APP_2021Q3_64,APP,2021,3,pre,fool,core,machine learning,1597,36,44.361
+APP_2024Q2_295,APP,2024,2,post,fool,weak,model (bare),5719,59,96.932
+APP_2024Q4_158,APP,2024,4,post,fool,weak,model (bare),5719,59,96.932
+AVGO_2024Q2_458,AVGO,2024,2,post,fool,core,language model;model (bare),10151,35,290.029
+AXON_2021Q1_62,AXON,2021,1,pre,official,core,AI,89,36,2.472
+AXON_2021Q2_250,AXON,2021,2,pre,official,weak,inference,591,60,9.85
+AXON_2021Q2_252,AXON,2021,2,pre,official,core,AI,89,36,2.472
+AXON_2021Q2_295,AXON,2021,2,pre,official,borderline,,1083,23,47.087
+AXON_2021Q2_372,AXON,2021,2,pre,official,weak,model (bare),591,60,9.85
+AXON_2021Q2_69,AXON,2021,2,pre,official,core,artificial intelligence,89,36,2.472
+AXON_2021Q3_506,AXON,2021,3,pre,official,weak,model (bare),591,60,9.85
+AXON_2021Q3_518,AXON,2021,3,pre,official,none,,72993,53,1377.226
+AXON_2025Q2_535,AXON,2025,2,post,official,none,,410079,52,7886.135
+AXON_2025Q2_658,AXON,2025,2,post,official,weak,model (bare),4207,59,71.305
+AXON_2026Q1_509,AXON,2026,1,post,official,core,AI,8976,36,249.333
+AXP_2023Q2_30,AXP,2023,2,post,fool,weak,model (bare),5719,59,96.932
+AXP_2024Q1_146,AXP,2024,1,post,fool,weak,model (bare),5719,59,96.932
+A_2021Q2_123,A,2021,2,pre,fool,none,,890655,53,16804.811
+BAC_2022Q4_0,BAC,2022,4,post,fool,none,,627728,52,12071.692
+BAC_2023Q1_767,BAC,2023,1,post,official,none,,410079,52,7886.135
+BAC_2025Q2_123,BAC,2025,2,post,official,none,,410079,52,7886.135
+BAC_2026Q2_172,BAC,2026,2,post,official,none,,410079,52,7886.135
+BALL_2021Q1_282,BALL,2021,1,pre,official,core,training/inference compute,89,36,2.472
+BALL_2021Q4_48,BALL,2021,4,pre,official,none,,72993,53,1377.226
+BALL_2022Q1_112,BALL,2022,1,pre,official,none,,72993,53,1377.226
+BALL_2022Q2_53,BALL,2022,2,pre,official,none,,72993,53,1377.226
+BALL_2024Q2_526,BALL,2024,2,post,official,none,,410079,52,7886.135
+BALL_2024Q4_171,BALL,2024,4,post,official,borderline,,7585,22,344.773
+BA_2021Q2_293,BA,2021,2,pre,official,borderline,,1083,23,47.087
+BA_2021Q3_101,BA,2021,3,pre,official,weak,model (bare);autonomous driving,591,60,9.85
+BA_2021Q3_147,BA,2021,3,pre,official,weak,model (bare),591,60,9.85
+BBY_2021Q3_88,BBY,2021,3,pre,fool,weak,model (bare),6030,60,100.5
+BBY_2022Q2_479,BBY,2022,2,pre,fool,none,,890655,53,16804.811
+BBY_2023Q4_281,BBY,2023,4,post,fool,core,AI,10151,35,290.029
+BBY_2025Q1_560,BBY,2025,1,post,official,none,,410079,52,7886.135
+BG_2021Q1_143,BG,2021,1,pre,fool,none,,890655,53,16804.811
+BKNG_2025Q3_74,BKNG,2025,3,post,official,core,AI,8976,36,249.333
+BKNG_2025Q4_318,BKNG,2025,4,post,official,core,agentic,8976,36,249.333
+BKNG_2025Q4_340,BKNG,2025,4,post,official,none,,410079,52,7886.135
+BKR_2021Q1_363,BKR,2021,1,pre,fool,core,artificial intelligence,1597,36,44.361
+BLK_2021Q3_114,BLK,2021,3,pre,fool,weak,model (bare),6030,60,100.5
+BLK_2024Q3_292,BLK,2024,3,post,fool,none,,627728,52,12071.692
+BMY_2021Q2_300,BMY,2021,2,pre,fool,weak,agent,6030,60,100.5
+BSX_2021Q2_331,BSX,2021,2,pre,fool,weak,algorithm,6030,60,100.5
+BSX_2021Q4_87,BSX,2021,4,pre,fool,weak,agent,6030,60,100.5
+BX_2022Q1_189,BX,2022,1,pre,official,borderline,,1083,23,47.087
+BX_2022Q1_415,BX,2022,1,pre,official,weak,autonomous driving,591,60,9.85
+BX_2024Q3_198,BX,2024,3,post,fool,weak,model (bare),5719,59,96.932
+BX_2025Q3_295,BX,2025,3,post,official,weak,model (bare),4207,59,71.305
+BX_2026Q2_158,BX,2026,2,post,official,core,AI,8976,36,249.333
+CAH_2021Q4_142,CAH,2021,4,pre,official,none,,72993,53,1377.226
+CAH_2022Q1_72,CAH,2022,1,pre,official,borderline,,1083,23,47.087
+CAH_2022Q3_117,CAH,2022,3,pre,official,weak,model (bare),591,60,9.85
+CAH_2022Q3_337,CAH,2022,3,pre,official,none,,72993,53,1377.226
+CAH_2023Q2_434,CAH,2023,2,post,official,borderline,,7585,22,344.773
+CAH_2023Q3_307,CAH,2023,3,post,official,weak,model (bare),4207,59,71.305
+CAH_2023Q3_68,CAH,2023,3,post,official,borderline,,7585,22,344.773
+CARR_2021Q2_70,CARR,2021,2,pre,fool,core,AI;autonomous driving,1597,36,44.361
+CARR_2021Q3_274,CARR,2021,3,pre,fool,none,,890655,53,16804.811
+CAT_2021Q1_396,CAT,2021,1,pre,official,core,AI;machine learning,89,36,2.472
+CAT_2021Q1_497,CAT,2021,1,pre,official,none,,72993,53,1377.226
+CAT_2021Q2_392,CAT,2021,2,pre,official,weak,autonomous driving,591,60,9.85
+CAT_2021Q4_142,CAT,2021,4,pre,official,borderline,,1083,23,47.087
+CAT_2021Q4_565,CAT,2021,4,pre,official,borderline,,1083,23,47.087
+CAT_2022Q1_140,CAT,2022,1,pre,official,weak,autonomous driving,591,60,9.85
+CAT_2022Q1_142,CAT,2022,1,pre,official,weak,autonomous driving,591,60,9.85
+CAT_2022Q1_382,CAT,2022,1,pre,official,borderline,,1083,23,47.087
+CAT_2022Q1_417,CAT,2022,1,pre,official,none,,72993,53,1377.226
+CAT_2022Q3_628,CAT,2022,3,pre,official,none,,72993,53,1377.226
+CAT_2023Q1_123,CAT,2023,1,post,official,weak,model (bare),4207,59,71.305
+CAT_2023Q3_346,CAT,2023,3,post,official,weak,autonomous driving,4207,59,71.305
+CBRE_2021Q4_50,CBRE,2021,4,pre,official,weak,model (bare),591,60,9.85
+CBRE_2024Q3_306,CBRE,2024,3,post,official,borderline,,7585,22,344.773
+CB_2021Q4_457,CB,2021,4,pre,official,weak,model (bare),591,60,9.85
+CB_2021Q4_488,CB,2021,4,pre,official,weak,autonomous driving,591,60,9.85
+CB_2022Q2_306,CB,2022,2,pre,official,weak,agent,591,60,9.85
+CB_2023Q2_211,CB,2023,2,post,official,weak,algorithm,4207,59,71.305
+CB_2024Q2_173,CB,2024,2,post,official,none,,410079,52,7886.135
+CB_2026Q1_263,CB,2026,1,post,official,none,,410079,52,7886.135
+CCI_2021Q3_115,CCI,2021,3,pre,fool,borderline,,12594,23,547.565
+CHRW_2021Q3_124,CHRW,2021,3,pre,fool,weak,model (bare),6030,60,100.5
+CIEN_2022Q1_413,CIEN,2022,1,pre,fool,none,,890655,53,16804.811
+CIEN_2023Q1_275,CIEN,2023,1,post,official,none,,410079,52,7886.135
+CIEN_2023Q3_112,CIEN,2023,3,post,official,borderline,,7585,22,344.773
+CIEN_2025Q2_332,CIEN,2025,2,post,official,none,,410079,52,7886.135
+CIEN_2026Q1_411,CIEN,2026,1,post,official,borderline,,7585,22,344.773
+CINF_2023Q4_79,CINF,2023,4,post,fool,none,,627728,52,12071.692
+CINF_2024Q2_22,CINF,2024,2,post,fool,weak,agent,5719,59,96.932
+CINF_2024Q4_252,CINF,2024,4,post,fool,weak,agent,5719,59,96.932
+CI_2025Q3_143,CI,2025,3,post,official,none,,410079,52,7886.135
+CI_2025Q3_454,CI,2025,3,post,official,weak,algorithm,4207,59,71.305
+CMG_2021Q3_74,CMG,2021,3,pre,fool,none,,890655,53,16804.811
+CMS_2021Q4_314,CMS,2021,4,pre,official,borderline,,1083,23,47.087
+CMS_2021Q4_358,CMS,2021,4,pre,official,borderline,,1083,23,47.087
+CMS_2022Q2_301,CMS,2022,2,pre,official,none,,72993,53,1377.226
+CMS_2022Q3_57,CMS,2022,3,pre,official,none,,72993,53,1377.226
+CMS_2024Q1_393,CMS,2024,1,post,official,none,,410079,52,7886.135
+CMS_2026Q1_73,CMS,2026,1,post,official,none,,410079,52,7886.135
+COF_2021Q4_126,COF,2021,4,pre,fool,none,,890655,53,16804.811
+COF_2024Q4_379,COF,2024,4,post,fool,core,named AI product,10151,35,290.029
+COHR_2022Q4_521,COHR,2022,4,post,fool,borderline,,9983,22,453.773
+COIN_2021Q4_275,COIN,2021,4,pre,fool,borderline,,12594,23,547.565
+COP_2025Q3_311,COP,2025,3,post,official,none,,410079,52,7886.135
+COST_2023Q3_418,COST,2023,3,post,fool,weak,model (bare),5719,59,96.932
+CPT_2021Q4_14,CPT,2021,4,pre,fool,none,,890655,53,16804.811
+CRH_2022Q1_13,CRH,2022,1,pre,machine,none,,3777,15,251.8
+CRH_2022Q1_138,CRH,2022,1,pre,machine,borderline,,45,13,3.462
+CRH_2022Q1_177,CRH,2022,1,pre,machine,weak,model (bare),12,9,1.333
+CRH_2022Q1_238,CRH,2022,1,pre,machine,borderline,,45,13,3.462
+CRH_2022Q1_261,CRH,2022,1,pre,machine,none,,3777,15,251.8
+CRH_2022Q1_297,CRH,2022,1,pre,machine,borderline,,45,13,3.462
+CRH_2022Q1_45,CRH,2022,1,pre,machine,none,,3777,15,251.8
+CRM_2021Q4_68,CRM,2021,4,pre,fool,none,,890655,53,16804.811
+CRM_2022Q2_137,CRM,2022,2,pre,fool,none,,890655,53,16804.811
+CRM_2023Q4_825,CRM,2023,4,post,fool,core,AI,10151,35,290.029
+CRM_2024Q1_512,CRM,2024,1,post,fool,core,ML model phrase;named AI product;model (bare),10151,35,290.029
+CRM_2024Q4_124,CRM,2024,4,post,fool,weak,agent,5719,59,96.932
+CRM_2024Q4_200,CRM,2024,4,post,fool,weak,agent,5719,59,96.932
+CRM_2024Q4_472,CRM,2024,4,post,fool,weak,agent,5719,59,96.932
+CRM_2024Q4_474,CRM,2024,4,post,fool,core,agentic,10151,35,290.029
+CRWD_2022Q4_352,CRWD,2022,4,post,fool,core,AI,10151,35,290.029
+CRWD_2023Q1_51,CRWD,2023,1,post,fool,core,AI;generative,10151,35,290.029
+CSCO_2023Q4_461,CSCO,2023,4,post,fool,core,AI,10151,35,290.029
+CSGP_2021Q2_398,CSGP,2021,2,pre,fool,weak,agent,6030,60,100.5
+CSGP_2021Q3_441,CSGP,2021,3,pre,fool,weak,agent,6030,60,100.5
+CVS_2021Q1_111,CVS,2021,1,pre,official,core,AI,89,36,2.472
+CVS_2022Q4_448,CVS,2022,4,post,fool,borderline,,9983,22,453.773
+CVS_2023Q3_374,CVS,2023,3,post,fool,weak,model (bare),5719,59,96.932
+CVS_2023Q3_460,CVS,2023,3,post,fool,none,,627728,52,12071.692
+CVS_2025Q3_197,CVS,2025,3,post,official,weak,model (bare),4207,59,71.305
+CVS_2025Q3_69,CVS,2025,3,post,official,weak,model (bare),4207,59,71.305
+CVS_2026Q1_211,CVS,2026,1,post,official,weak,model (bare),4207,59,71.305
+CVX_2024Q3_345,CVX,2024,3,post,fool,core,AI,10151,35,290.029
+CVX_2024Q4_617,CVX,2024,4,post,fool,core,AI,10151,35,290.029
+C_2024Q4_60,C,2024,4,post,fool,core,AI,10151,35,290.029
+C_2025Q4_357,C,2025,4,post,official,none,,410079,52,7886.135
+DDOG_2021Q2_230,DDOG,2021,2,pre,fool,borderline,,12594,23,547.565
+DDOG_2023Q3_79,DDOG,2023,3,post,fool,core,AI,10151,35,290.029
+DDOG_2024Q1_141,DDOG,2024,1,post,fool,borderline,,9983,22,453.773
+DECK_2022Q3_149,DECK,2022,3,pre,official,none,,72993,53,1377.226
+DECK_2022Q3_184,DECK,2022,3,pre,official,weak,model (bare),591,60,9.85
+DECK_2022Q3_308,DECK,2022,3,pre,official,weak,model (bare),591,60,9.85
+DECK_2024Q2_485,DECK,2024,2,post,official,weak,model (bare),4207,59,71.305
+DECK_2025Q1_292,DECK,2025,1,post,official,weak,model (bare),4207,59,71.305
+DELL_2021Q1_73,DELL,2021,1,pre,official,core,AI,89,36,2.472
+DELL_2021Q2_213,DELL,2021,2,pre,official,none,,72993,53,1377.226
+DELL_2021Q2_449,DELL,2021,2,pre,official,weak,model (bare),591,60,9.85
+DELL_2021Q3_264,DELL,2021,3,pre,official,weak,model (bare),591,60,9.85
+DELL_2021Q4_391,DELL,2021,4,pre,official,weak,model (bare),591,60,9.85
+DELL_2021Q4_59,DELL,2021,4,pre,official,none,,72993,53,1377.226
+DELL_2022Q1_507,DELL,2022,1,pre,official,borderline,,1083,23,47.087
+DELL_2022Q2_175,DELL,2022,2,pre,official,core,artificial intelligence,89,36,2.472
+DELL_2022Q2_18,DELL,2022,2,pre,official,none,,72993,53,1377.226
+DELL_2023Q2_351,DELL,2023,2,post,official,borderline,,7585,22,344.773
+DELL_2023Q2_40,DELL,2023,2,post,official,core,AI,8976,36,249.333
+DELL_2023Q3_533,DELL,2023,3,post,official,borderline,,7585,22,344.773
+DELL_2023Q4_312,DELL,2023,4,post,official,weak,AI accelerator name,4207,59,71.305
+DELL_2023Q4_79,DELL,2023,4,post,official,none,,410079,52,7886.135
+DELL_2024Q3_56,DELL,2024,3,post,official,core,AI,8976,36,249.333
+DELL_2025Q1_476,DELL,2025,1,post,official,weak,AI accelerator name,4207,59,71.305
+DELL_2025Q2_264,DELL,2025,2,post,official,none,,410079,52,7886.135
+DELL_2025Q3_430,DELL,2025,3,post,official,core,AI,8976,36,249.333
+DELL_2026Q1_447,DELL,2026,1,post,official,borderline,,7585,22,344.773
+DE_2021Q1_337,DE,2021,1,pre,official,core,AI;computer vision / NLP,89,36,2.472
+DE_2021Q1_64,DE,2021,1,pre,official,borderline,,1083,23,47.087
+DE_2021Q2_334,DE,2021,2,pre,official,weak,model (bare),591,60,9.85
+DE_2021Q2_335,DE,2021,2,pre,official,none,,72993,53,1377.226
+DE_2021Q2_394,DE,2021,2,pre,official,weak,model (bare),591,60,9.85
+DE_2021Q2_77,DE,2021,2,pre,official,weak,autonomous driving,591,60,9.85
+DE_2021Q4_255,DE,2021,4,pre,official,core,machine learning,89,36,2.472
+DE_2021Q4_300,DE,2021,4,pre,official,core,machine learning;autonomous driving,89,36,2.472
+DE_2022Q2_180,DE,2022,2,pre,official,none,,72993,53,1377.226
+DE_2025Q2_471,DE,2025,2,post,official,weak,agent,4207,59,71.305
+DGX_2021Q2_83,DGX,2021,2,pre,fool,none,,890655,53,16804.811
+DHI_2023Q2_504,DHI,2023,2,post,fool,none,,627728,52,12071.692
+DLR_2021Q1_76,DLR,2021,1,pre,fool,core,artificial intelligence;machine learning,1597,36,44.361
+DLR_2023Q1_28,DLR,2023,1,post,fool,borderline,,9983,22,453.773
+DLR_2023Q4_319,DLR,2023,4,post,fool,core,AI,10151,35,290.029
+DLR_2023Q4_343,DLR,2023,4,post,fool,weak,algorithm,5719,59,96.932
+DLR_2024Q4_160,DLR,2024,4,post,fool,core,AI;named AI product;named AI product (any case);model (bare),10151,35,290.029
+DLR_2024Q4_285,DLR,2024,4,post,fool,weak,inference,5719,59,96.932
+DTE_2021Q4_385,DTE,2021,4,pre,official,none,,72993,53,1377.226
+DTE_2021Q4_511,DTE,2021,4,pre,official,none,,72993,53,1377.226
+DTE_2022Q3_268,DTE,2022,3,pre,official,weak,model (bare),591,60,9.85
+DTE_2025Q1_240,DTE,2025,1,post,official,borderline,,7585,22,344.773
+DVN_2021Q1_457,DVN,2021,1,pre,fool,core,AI,1597,36,44.361
+DVN_2021Q2_149,DVN,2021,2,pre,fool,none,,890655,53,16804.811
+DVN_2021Q3_476,DVN,2021,3,pre,fool,none,,890655,53,16804.811
+D_2022Q3_194,D,2022,3,pre,fool,none,,890655,53,16804.811
+D_2024Q3_422,D,2024,3,post,fool,weak,model (bare),5719,59,96.932
+D_2024Q3_46,D,2024,3,post,fool,borderline,,9983,22,453.773
+ELV_2024Q2_491,ELV,2024,2,post,fool,weak,model (bare),5719,59,96.932
+EL_2022Q3_250,EL,2022,3,pre,official,weak,model (bare),591,60,9.85
+EL_2022Q3_254,EL,2022,3,pre,official,none,,72993,53,1377.226
+EL_2022Q3_258,EL,2022,3,pre,official,weak,model (bare),591,60,9.85
+EMR_2021Q2_515,EMR,2021,2,pre,fool,borderline,,12594,23,547.565
+EOG_2021Q1_107,EOG,2021,1,pre,fool,none,,890655,53,16804.811
+EOG_2022Q4_261,EOG,2022,4,post,fool,borderline,,9983,22,453.773
+EOG_2022Q4_87,EOG,2022,4,post,fool,borderline,,9983,22,453.773
+EOG_2024Q4_72,EOG,2024,4,post,fool,borderline,,9983,22,453.773
+EQIX_2023Q4_205,EQIX,2023,4,post,fool,weak,AI accelerator name,5719,59,96.932
+EQIX_2024Q3_123,EQIX,2024,3,post,fool,core,AI,10151,35,290.029
+EQT_2025Q1_39,EQT,2025,1,post,official,none,,410079,52,7886.135
+EQT_2025Q4_214,EQT,2025,4,post,official,borderline,,7585,22,344.773
+EXPE_2021Q4_190,EXPE,2021,4,pre,official,none,,72993,53,1377.226
+EXPE_2021Q4_230,EXPE,2021,4,pre,official,weak,model (bare),591,60,9.85
+EXPE_2021Q4_278,EXPE,2021,4,pre,official,weak,algorithm,591,60,9.85
+EXPE_2021Q4_353,EXPE,2021,4,pre,official,weak,model (bare),591,60,9.85
+EXPE_2022Q1_480,EXPE,2022,1,pre,official,core,machine learning,89,36,2.472
+EXPE_2022Q1_490,EXPE,2022,1,pre,official,core,machine learning,89,36,2.472
+EXPE_2022Q1_499,EXPE,2022,1,pre,official,core,machine learning,89,36,2.472
+EXPE_2025Q4_27,EXPE,2025,4,post,official,core,AI,8976,36,249.333
+FANG_2024Q4_277,FANG,2024,4,post,fool,borderline,,9983,22,453.773
+FDS_2021Q3_173,FDS,2021,3,pre,fool,none,,890655,53,16804.811
+FIS_2021Q4_514,FIS,2021,4,pre,fool,borderline,,12594,23,547.565
+FITB_2021Q4_185,FITB,2021,4,pre,fool,weak,model (bare),6030,60,100.5
+FOXA_2022Q1_240,FOXA,2022,1,pre,machine,none,,3777,15,251.8
+FOXA_2022Q1_252,FOXA,2022,1,pre,machine,weak,model (bare),12,9,1.333
+FOXA_2022Q2_115,FOXA,2022,2,pre,machine,borderline,,45,13,3.462
+FOXA_2022Q2_269,FOXA,2022,2,pre,machine,borderline,,45,13,3.462
+FOXA_2022Q2_292,FOXA,2022,2,pre,machine,borderline,,45,13,3.462
+FOXA_2022Q2_56,FOXA,2022,2,pre,machine,none,,3777,15,251.8
+FOXA_2022Q3_275,FOXA,2022,3,pre,machine,none,,3777,15,251.8
+FOXA_2023Q1_163,FOXA,2023,1,post,machine,weak,model (bare),20,13,1.538
+FOXA_2023Q2_109,FOXA,2023,2,post,machine,borderline,,352,17,20.706
+FOXA_2023Q3_102,FOXA,2023,3,post,machine,borderline,,352,17,20.706
+FOXA_2023Q3_152,FOXA,2023,3,post,machine,none,,13338,18,741.0
+FOXA_2023Q3_262,FOXA,2023,3,post,machine,weak,model (bare),20,13,1.538
+FOXA_2023Q3_50,FOXA,2023,3,post,machine,core,AI;OpenAI/ChatGPT (any case);recommendation system,127,8,15.875
+FOXA_2024Q1_120,FOXA,2024,1,post,machine,none,,13338,18,741.0
+FOXA_2024Q1_262,FOXA,2024,1,post,machine,weak,model (bare),20,13,1.538
+FOXA_2024Q2_102,FOXA,2024,2,post,machine,borderline,,352,17,20.706
+FOXA_2024Q2_96,FOXA,2024,2,post,machine,none,,13338,18,741.0
+FTV_2021Q1_35,FTV,2021,1,pre,fool,core,AI;machine learning,1597,36,44.361
+FTV_2021Q2_612,FTV,2021,2,pre,fool,core,AI,1597,36,44.361
+FTV_2021Q2_621,FTV,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+F_2024Q1_384,F,2024,1,post,fool,weak,model (bare),5719,59,96.932
+F_2024Q3_200,F,2024,3,post,fool,weak,model (bare),5719,59,96.932
+GEN_2021Q2_178,GEN,2021,2,pre,official,weak,model (bare),591,60,9.85
+GEN_2021Q3_192,GEN,2021,3,pre,official,none,,72993,53,1377.226
+GEN_2021Q3_198,GEN,2021,3,pre,official,weak,model (bare),591,60,9.85
+GEN_2021Q4_24,GEN,2021,4,pre,official,core,machine learning,89,36,2.472
+GEN_2022Q3_176,GEN,2022,3,pre,official,borderline,,1083,23,47.087
+GE_2023Q3_367,GE,2023,3,post,fool,none,,627728,52,12071.692
+GIS_2024Q4_301,GIS,2024,4,post,fool,weak,model (bare),5719,59,96.932
+GL_2021Q1_51,GL,2021,1,pre,fool,weak,agent,6030,60,100.5
+GL_2021Q4_33,GL,2021,4,pre,official,weak,agent,591,60,9.85
+GL_2022Q1_236,GL,2022,1,pre,official,weak,agent,591,60,9.85
+GL_2022Q2_17,GL,2022,2,pre,official,weak,agent,591,60,9.85
+GL_2022Q4_357,GL,2022,4,post,official,none,,410079,52,7886.135
+GL_2023Q2_169,GL,2023,2,post,official,weak,agent,4207,59,71.305
+GL_2023Q3_47,GL,2023,3,post,official,weak,agent,4207,59,71.305
+GL_2023Q4_38,GL,2023,4,post,official,weak,agent,4207,59,71.305
+GM_2022Q2_127,GM,2022,2,pre,fool,weak,autonomous driving,6030,60,100.5
+GPN_2022Q1_340,GPN,2022,1,pre,official,none,,72993,53,1377.226
+GPN_2022Q2_43,GPN,2022,2,pre,official,weak,model (bare),591,60,9.85
+GPN_2024Q1_471,GPN,2024,1,post,official,weak,model (bare),4207,59,71.305
+GPN_2024Q4_251,GPN,2024,4,post,official,weak,model (bare),4207,59,71.305
+GPN_2025Q1_193,GPN,2025,1,post,official,borderline,,7585,22,344.773
+GPN_2025Q2_448,GPN,2025,2,post,official,weak,autonomous driving,4207,59,71.305
+GPN_2026Q1_130,GPN,2026,1,post,official,core,AI,8976,36,249.333
+GRMN_2024Q3_50,GRMN,2024,3,post,official,weak,model (bare),4207,59,71.305
+GWW_2021Q3_256,GWW,2021,3,pre,fool,none,,890655,53,16804.811
+HAL_2021Q4_88,HAL,2021,4,pre,fool,borderline,,12594,23,547.565
+HAS_2022Q3_183,HAS,2022,3,pre,fool,none,,890655,53,16804.811
+HCA_2023Q4_510,HCA,2023,4,post,fool,none,,627728,52,12071.692
+HIG_2022Q1_259,HIG,2022,1,pre,official,none,,72993,53,1377.226
+HLT_2021Q4_0,HLT,2021,4,pre,official,none,,72993,53,1377.226
+HLT_2021Q4_160,HLT,2021,4,pre,official,weak,model (bare),591,60,9.85
+HLT_2021Q4_375,HLT,2021,4,pre,official,borderline,,1083,23,47.087
+HLT_2022Q1_332,HLT,2022,1,pre,official,weak,model (bare),591,60,9.85
+HLT_2022Q3_159,HLT,2022,3,pre,official,none,,72993,53,1377.226
+HLT_2022Q3_95,HLT,2022,3,pre,official,none,,72993,53,1377.226
+HLT_2025Q2_272,HLT,2025,2,post,official,weak,model (bare),4207,59,71.305
+HLT_2025Q2_468,HLT,2025,2,post,official,core,AI,8976,36,249.333
+HON_2023Q1_333,HON,2023,1,post,fool,weak,algorithm,5719,59,96.932
+HON_2023Q4_432,HON,2023,4,post,fool,weak,model (bare),5719,59,96.932
+HON_2024Q3_84,HON,2024,3,post,fool,borderline,,9983,22,453.773
+HPE_2022Q3_139,HPE,2022,3,pre,official,core,AI,89,36,2.472
+HPE_2022Q3_141,HPE,2022,3,pre,official,core,AI,89,36,2.472
+HPE_2022Q3_168,HPE,2022,3,pre,official,core,AI,89,36,2.472
+HPE_2022Q3_342,HPE,2022,3,pre,official,none,,72993,53,1377.226
+HPE_2022Q3_425,HPE,2022,3,pre,official,borderline,,1083,23,47.087
+HPE_2023Q3_364,HPE,2023,3,post,official,core,AI;model (bare),8976,36,249.333
+HPE_2023Q4_443,HPE,2023,4,post,official,borderline,,7585,22,344.773
+HPE_2023Q4_45,HPE,2023,4,post,official,none,,410079,52,7886.135
+HPE_2024Q2_387,HPE,2024,2,post,official,core,AI,8976,36,249.333
+HPE_2025Q2_391,HPE,2025,2,post,official,none,,410079,52,7886.135
+HPE_2025Q4_230,HPE,2025,4,post,official,weak,model (bare),4207,59,71.305
+HPE_2025Q4_403,HPE,2025,4,post,official,core,AI;inference,8976,36,249.333
+HPQ_2021Q4_175,HPQ,2021,4,pre,official,weak,model (bare),591,60,9.85
+HPQ_2022Q1_261,HPQ,2022,1,pre,official,weak,model (bare),591,60,9.85
+HPQ_2022Q2_707,HPQ,2022,2,pre,official,weak,model (bare),591,60,9.85
+HPQ_2024Q3_209,HPQ,2024,3,post,official,none,,410079,52,7886.135
+HPQ_2025Q2_82,HPQ,2025,2,post,official,core,AI,8976,36,249.333
+HPQ_2026Q1_618,HPQ,2026,1,post,official,core,AI,8976,36,249.333
+HPQ_2026Q1_626,HPQ,2026,1,post,official,weak,model (bare),4207,59,71.305
+HPQ_2026Q2_119,HPQ,2026,2,post,official,core,AI,8976,36,249.333
+HPQ_2026Q2_208,HPQ,2026,2,post,official,weak,model (bare),4207,59,71.305
+IBKR_2022Q3_45,IBKR,2022,3,pre,official,none,,72993,53,1377.226
+IBKR_2024Q4_139,IBKR,2024,4,post,official,borderline,,7585,22,344.773
+IBKR_2025Q3_13,IBKR,2025,3,post,official,core,AI,8976,36,249.333
+IBM_2021Q1_153,IBM,2021,1,pre,fool,weak,model (bare),6030,60,100.5
+IBM_2021Q3_158,IBM,2021,3,pre,fool,core,AI,1597,36,44.361
+IBM_2021Q3_351,IBM,2021,3,pre,fool,borderline,,12594,23,547.565
+IBM_2021Q4_122,IBM,2021,4,pre,fool,core,AI,1597,36,44.361
+IBM_2021Q4_68,IBM,2021,4,pre,fool,weak,model (bare),6030,60,100.5
+IBM_2022Q3_185,IBM,2022,3,pre,fool,weak,model (bare),6030,60,100.5
+IBM_2022Q3_237,IBM,2022,3,pre,fool,core,AI,1597,36,44.361
+IBM_2022Q3_529,IBM,2022,3,pre,fool,none,,890655,53,16804.811
+IBM_2023Q4_178,IBM,2023,4,post,fool,core,AI,10151,35,290.029
+IBM_2024Q1_313,IBM,2024,1,post,fool,borderline,,9983,22,453.773
+IBM_2025Q3_171,IBM,2025,3,post,official,weak,model (bare),4207,59,71.305
+IBM_2025Q3_238,IBM,2025,3,post,official,core,AI;agent,8976,36,249.333
+IBM_2025Q4_52,IBM,2025,4,post,official,borderline,,7585,22,344.773
+ICE_2021Q4_104,ICE,2021,4,pre,official,none,,72993,53,1377.226
+ICE_2021Q4_283,ICE,2021,4,pre,official,borderline,,1083,23,47.087
+ICE_2021Q4_428,ICE,2021,4,pre,official,weak,model (bare),591,60,9.85
+ICE_2022Q2_105,ICE,2022,2,pre,official,core,machine learning,89,36,2.472
+ICE_2022Q2_403,ICE,2022,2,pre,official,borderline,,1083,23,47.087
+ICE_2022Q2_58,ICE,2022,2,pre,official,borderline,,1083,23,47.087
+ICE_2022Q3_321,ICE,2022,3,pre,official,weak,model (bare),591,60,9.85
+ICE_2026Q2_263,ICE,2026,2,post,official,weak,agent,4207,59,71.305
+IDXX_2021Q1_367,IDXX,2021,1,pre,fool,weak,algorithm,6030,60,100.5
+IEX_2022Q3_43,IEX,2022,3,pre,official,weak,autonomous driving,591,60,9.85
+IEX_2022Q3_448,IEX,2022,3,pre,official,weak,autonomous driving,591,60,9.85
+IEX_2022Q3_82,IEX,2022,3,pre,official,weak,autonomous driving,591,60,9.85
+IEX_2023Q1_232,IEX,2023,1,post,official,weak,autonomous driving,4207,59,71.305
+INTC_2021Q1_515,INTC,2021,1,pre,fool,core,AI,1597,36,44.361
+INTC_2021Q3_95,INTC,2021,3,pre,fool,core,AI,1597,36,44.361
+INTC_2022Q3_387,INTC,2022,3,pre,fool,weak,model (bare),6030,60,100.5
+INTC_2023Q1_22,INTC,2023,1,post,fool,weak,model (bare),5719,59,96.932
+INTC_2023Q1_505,INTC,2023,1,post,fool,borderline,,9983,22,453.773
+INTC_2023Q4_109,INTC,2023,4,post,fool,core,AI,10151,35,290.029
+INTC_2023Q4_121,INTC,2023,4,post,fool,weak,model (bare),5719,59,96.932
+INTC_2024Q2_261,INTC,2024,2,post,fool,weak,model (bare),5719,59,96.932
+INTC_2024Q4_250,INTC,2024,4,post,fool,none,,627728,52,12071.692
+INTU_2022Q3_439,INTU,2022,3,pre,fool,core,AI,1597,36,44.361
+INTU_2024Q2_408,INTU,2024,2,post,fool,none,,627728,52,12071.692
+IRM_2021Q4_267,IRM,2021,4,pre,fool,borderline,,12594,23,547.565
+IRM_2021Q4_46,IRM,2021,4,pre,fool,core,machine learning,1597,36,44.361
+IRM_2024Q2_267,IRM,2024,2,post,fool,borderline,,9983,22,453.773
+IR_2021Q2_456,IR,2021,2,pre,fool,none,,890655,53,16804.811
+ISRG_2022Q1_56,ISRG,2022,1,pre,fool,core,AI;model (bare),1597,36,44.361
+ISRG_2022Q3_113,ISRG,2022,3,pre,fool,borderline,,12594,23,547.565
+ISRG_2022Q3_469,ISRG,2022,3,pre,fool,none,,890655,53,16804.811
+ISRG_2023Q2_154,ISRG,2023,2,post,fool,borderline,,9983,22,453.773
+ISRG_2024Q1_162,ISRG,2024,1,post,fool,none,,627728,52,12071.692
+ITW_2024Q3_301,ITW,2024,3,post,fool,weak,model (bare),5719,59,96.932
+JBL_2021Q3_78,JBL,2021,3,pre,fool,weak,model (bare),6030,60,100.5
+JBL_2023Q2_30,JBL,2023,2,post,official,weak,model (bare),4207,59,71.305
+JBL_2023Q3_379,JBL,2023,3,post,official,weak,model (bare),4207,59,71.305
+JBL_2024Q2_301,JBL,2024,2,post,official,none,,410079,52,7886.135
+JBL_2024Q3_189,JBL,2024,3,post,official,weak,model (bare),4207,59,71.305
+JBL_2024Q3_84,JBL,2024,3,post,official,borderline,,7585,22,344.773
+JBL_2025Q2_39,JBL,2025,2,post,official,borderline,,7585,22,344.773
+JBL_2025Q3_247,JBL,2025,3,post,official,borderline,,7585,22,344.773
+JBL_2026Q1_458,JBL,2026,1,post,official,core,AI,8976,36,249.333
+JCI_2023Q2_470,JCI,2023,2,post,fool,none,,627728,52,12071.692
+JNJ_2024Q3_183,JNJ,2024,3,post,fool,weak,model (bare),5719,59,96.932
+KDP_2021Q1_296,KDP,2021,1,pre,fool,weak,algorithm,6030,60,100.5
+KDP_2021Q3_246,KDP,2021,3,pre,fool,weak,algorithm,6030,60,100.5
+KDP_2021Q3_471,KDP,2021,3,pre,fool,weak,algorithm,6030,60,100.5
+KEYS_2021Q2_409,KEYS,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+KHC_2022Q2_573,KHC,2022,2,pre,official,none,,72993,53,1377.226
+KHC_2022Q2_592,KHC,2022,2,pre,official,weak,model (bare),591,60,9.85
+KHC_2022Q3_185,KHC,2022,3,pre,official,core,artificial intelligence,89,36,2.472
+KHC_2022Q3_403,KHC,2022,3,pre,official,weak,algorithm,591,60,9.85
+KHC_2022Q4_327,KHC,2022,4,post,official,weak,algorithm,4207,59,71.305
+KIM_2025Q2_463,KIM,2025,2,post,official,none,,410079,52,7886.135
+KLAC_2021Q3_41,KLAC,2021,3,pre,fool,core,machine learning,1597,36,44.361
+KLAC_2022Q4_489,KLAC,2022,4,post,fool,weak,model (bare),5719,59,96.932
+KMI_2024Q4_228,KMI,2024,4,post,fool,borderline,,9983,22,453.773
+KO_2023Q1_36,KO,2023,1,post,official,none,,410079,52,7886.135
+KR_2022Q4_125,KR,2022,4,post,fool,weak,model (bare),5719,59,96.932
+KVUE_2024Q1_297,KVUE,2024,1,post,fool,weak,algorithm,5719,59,96.932
+KVUE_2025Q3_273,KVUE,2025,3,post,official,none,,410079,52,7886.135
+LEN_2021Q3_527,LEN,2021,3,pre,fool,weak,model (bare),6030,60,100.5
+LEN_2025Q4_428,LEN,2025,4,post,official,weak,model (bare),4207,59,71.305
+LEN_2026Q1_450,LEN,2026,1,post,official,none,,410079,52,7886.135
+LHX_2021Q2_323,LHX,2021,2,pre,fool,weak,autonomous driving,6030,60,100.5
+LHX_2021Q4_521,LHX,2021,4,pre,official,none,,72993,53,1377.226
+LHX_2024Q4_107,LHX,2024,4,post,official,none,,410079,52,7886.135
+LHX_2025Q3_205,LHX,2025,3,post,official,core,AI,8976,36,249.333
+LHX_2025Q4_388,LHX,2025,4,post,official,weak,model (bare),4207,59,71.305
+LITE_2021Q2_82,LITE,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+LITE_2022Q2_419,LITE,2022,2,pre,fool,weak,model (bare),6030,60,100.5
+LITE_2022Q2_526,LITE,2022,2,pre,fool,weak,model (bare),6030,60,100.5
+LLY_2021Q2_746,LLY,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+LLY_2022Q2_564,LLY,2022,2,pre,fool,none,,890655,53,16804.811
+LLY_2022Q4_323,LLY,2022,4,post,fool,none,,627728,52,12071.692
+LOW_2022Q2_185,LOW,2022,2,pre,fool,borderline,,12594,23,547.565
+LOW_2025Q1_168,LOW,2025,1,post,official,borderline,,7585,22,344.773
+LRCX_2021Q2_455,LRCX,2021,2,pre,fool,borderline,,12594,23,547.565
+LRCX_2023Q2_415,LRCX,2023,2,post,fool,borderline,,9983,22,453.773
+LUV_2025Q4_347,LUV,2025,4,post,official,none,,410079,52,7886.135
+LYV_2023Q2_87,LYV,2023,2,post,official,none,,410079,52,7886.135
+L_2025Q3_26,L,2025,3,post,official,none,,410079,52,7886.135
+MAS_2023Q1_111,MAS,2023,1,post,official,none,,410079,52,7886.135
+MAS_2023Q3_550,MAS,2023,3,post,official,none,,410079,52,7886.135
+MA_2021Q4_64,MA,2021,4,pre,fool,none,,890655,53,16804.811
+MCK_2023Q1_61,MCK,2023,1,post,fool,weak,model (bare),5719,59,96.932
+MCO_2021Q1_339,MCO,2021,1,pre,fool,none,,890655,53,16804.811
+MDT_2021Q1_44,MDT,2021,1,pre,fool,core,AI,1597,36,44.361
+MDT_2021Q3_55,MDT,2021,3,pre,fool,core,AI;algorithm,1597,36,44.361
+MDT_2022Q4_451,MDT,2022,4,post,fool,borderline,,9983,22,453.773
+MDT_2024Q4_167,MDT,2024,4,post,fool,none,,627728,52,12071.692
+MKC_2021Q2_455,MKC,2021,2,pre,fool,weak,algorithm,6030,60,100.5
+MKC_2023Q4_296,MKC,2023,4,post,fool,weak,algorithm,5719,59,96.932
+MKC_2024Q2_650,MKC,2024,2,post,fool,none,,627728,52,12071.692
+MMM_2025Q1_31,MMM,2025,1,post,official,none,,410079,52,7886.135
+MO_2022Q2_307,MO,2022,2,pre,fool,none,,890655,53,16804.811
+MO_2024Q2_222,MO,2024,2,post,fool,none,,627728,52,12071.692
+MPC_2024Q1_464,MPC,2024,1,post,fool,none,,627728,52,12071.692
+MPWR_2021Q4_16,MPWR,2021,4,pre,fool,borderline,,12594,23,547.565
+MPWR_2022Q2_458,MPWR,2022,2,pre,official,weak,model (bare),591,60,9.85
+MPWR_2024Q1_334,MPWR,2024,1,post,official,weak,model (bare),4207,59,71.305
+MPWR_2025Q4_124,MPWR,2025,4,post,official,borderline,,7585,22,344.773
+MRSH_2021Q2_315,MRSH,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+MRSH_2024Q3_289,MRSH,2024,3,post,fool,none,,627728,52,12071.692
+MRVL_2023Q2_27,MRVL,2023,2,post,fool,weak,algorithm,5719,59,96.932
+MRVL_2024Q3_341,MRVL,2024,3,post,fool,weak,AI accelerator name,5719,59,96.932
+MSCI_2021Q1_349,MSCI,2021,1,pre,fool,weak,model (bare),6030,60,100.5
+MSCI_2021Q2_183,MSCI,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+MSI_2021Q1_531,MSI,2021,1,pre,fool,none,,890655,53,16804.811
+MSI_2021Q4_303,MSI,2021,4,pre,official,core,AI,89,36,2.472
+MSI_2022Q1_10,MSI,2022,1,pre,official,none,,72993,53,1377.226
+MSI_2022Q1_316,MSI,2022,1,pre,official,core,AI,89,36,2.472
+MSI_2022Q1_37,MSI,2022,1,pre,official,core,artificial intelligence,89,36,2.472
+MSI_2022Q2_311,MSI,2022,2,pre,official,weak,model (bare),591,60,9.85
+MSI_2022Q2_323,MSI,2022,2,pre,official,none,,72993,53,1377.226
+MU_2024Q4_61,MU,2024,4,post,fool,none,,627728,52,12071.692
+NCLH_2023Q4_301,NCLH,2023,4,post,fool,weak,model (bare),5719,59,96.932
+NDSN_2021Q2_113,NDSN,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+NDSN_2021Q3_307,NDSN,2021,3,pre,fool,none,,890655,53,16804.811
+NEE_2021Q4_33,NEE,2021,4,pre,fool,borderline,,12594,23,547.565
+NEE_2024Q4_347,NEE,2024,4,post,fool,none,,627728,52,12071.692
+NOW_2024Q1_275,NOW,2024,1,post,fool,core,AI;generative,10151,35,290.029
+NOW_2024Q1_388,NOW,2024,1,post,fool,borderline,,9983,22,453.773
+NOW_2024Q1_62,NOW,2024,1,post,fool,core,AI,10151,35,290.029
+NOW_2024Q3_66,NOW,2024,3,post,fool,none,,627728,52,12071.692
+NSC_2022Q1_260,NSC,2022,1,pre,official,core,named AI product,89,36,2.472
+NSC_2022Q1_276,NSC,2022,1,pre,official,core,named AI product,89,36,2.472
+NSC_2022Q1_304,NSC,2022,1,pre,official,core,named AI product,89,36,2.472
+NSC_2022Q3_161,NSC,2022,3,pre,machine,borderline,,45,13,3.462
+NSC_2022Q3_270,NSC,2022,3,pre,machine,none,,3777,15,251.8
+NSC_2022Q3_415,NSC,2022,3,pre,machine,none,,3777,15,251.8
+NSC_2022Q3_433,NSC,2022,3,pre,machine,core,training/inference compute,2,2,1.0
+NSC_2022Q3_434,NSC,2022,3,pre,machine,weak,model (bare),12,9,1.333
+NSC_2022Q3_539,NSC,2022,3,pre,machine,none,,3777,15,251.8
+NSC_2023Q2_595,NSC,2023,2,post,official,none,,410079,52,7886.135
+NSC_2024Q2_335,NSC,2024,2,post,machine,none,,13338,18,741.0
+NSC_2024Q3_491,NSC,2024,3,post,machine,weak,model (bare),20,13,1.538
+NSC_2024Q3_509,NSC,2024,3,post,machine,none,,13338,18,741.0
+NSC_2024Q3_89,NSC,2024,3,post,machine,borderline,,352,17,20.706
+NSC_2024Q4_443,NSC,2024,4,post,machine,borderline,,352,17,20.706
+NSC_2024Q4_546,NSC,2024,4,post,machine,weak,model (bare),20,13,1.538
+NSC_2024Q4_75,NSC,2024,4,post,machine,none,,13338,18,741.0
+NSC_2026Q1_339,NSC,2026,1,post,machine,weak,model (bare),20,13,1.538
+NSC_2026Q2_134,NSC,2026,2,post,machine,borderline,,352,17,20.706
+NSC_2026Q2_338,NSC,2026,2,post,machine,core,AI,127,8,15.875
+NTAP_2021Q1_355,NTAP,2021,1,pre,official,weak,model (bare),591,60,9.85
+NTAP_2021Q2_44,NTAP,2021,2,pre,official,core,machine learning,89,36,2.472
+NTAP_2021Q2_538,NTAP,2021,2,pre,official,core,machine learning;deep learning,89,36,2.472
+NTAP_2021Q3_53,NTAP,2021,3,pre,official,core,AI;machine learning;autonomous driving,89,36,2.472
+NTAP_2023Q4_161,NTAP,2023,4,post,official,weak,inference;model (bare),4207,59,71.305
+NTAP_2023Q4_463,NTAP,2023,4,post,official,core,AI,8976,36,249.333
+NTAP_2024Q1_242,NTAP,2024,1,post,official,weak,model (bare),4207,59,71.305
+NTAP_2024Q1_421,NTAP,2024,1,post,official,weak,model (bare),4207,59,71.305
+NTAP_2024Q3_55,NTAP,2024,3,post,official,core,AI,8976,36,249.333
+NXPI_2022Q1_207,NXPI,2022,1,pre,fool,weak,model (bare),6030,60,100.5
+NXPI_2022Q4_52,NXPI,2022,4,post,fool,weak,autonomous driving,5719,59,96.932
+NXPI_2023Q2_398,NXPI,2023,2,post,fool,weak,model (bare),5719,59,96.932
+NXPI_2024Q2_258,NXPI,2024,2,post,fool,weak,model (bare),5719,59,96.932
+NXPI_2024Q3_264,NXPI,2024,3,post,fool,borderline,,9983,22,453.773
+ODFL_2022Q1_116,ODFL,2022,1,pre,fool,borderline,,12594,23,547.565
+ODFL_2022Q1_414,ODFL,2022,1,pre,fool,weak,autonomous driving,6030,60,100.5
+OMC_2024Q1_34,OMC,2024,1,post,official,core,AI;named AI product;named AI product (any case);model (bare),8976,36,249.333
+OMC_2025Q4_324,OMC,2025,4,post,official,weak,model (bare),4207,59,71.305
+ON_2021Q2_340,ON,2021,2,pre,fool,none,,890655,53,16804.811
+ON_2022Q1_66,ON,2022,1,pre,fool,weak,autonomous driving,6030,60,100.5
+ORCL_2022Q1_35,ORCL,2022,1,pre,fool,weak,autonomous driving,6030,60,100.5
+ORCL_2022Q4_155,ORCL,2022,4,post,fool,weak,autonomous driving,5719,59,96.932
+ORCL_2024Q3_54,ORCL,2024,3,post,fool,none,,627728,52,12071.692
+OTIS_2024Q4_60,OTIS,2024,4,post,fool,none,,627728,52,12071.692
+OTIS_2025Q2_582,OTIS,2025,2,post,official,weak,agent,4207,59,71.305
+OTIS_2025Q3_238,OTIS,2025,3,post,official,weak,algorithm,4207,59,71.305
+OXY_2021Q1_321,OXY,2021,1,pre,fool,none,,890655,53,16804.811
+OXY_2025Q2_30,OXY,2025,2,post,official,none,,410079,52,7886.135
+PANW_2022Q4_147,PANW,2022,4,post,fool,core,AI;OpenAI/ChatGPT (any case);named AI product,10151,35,290.029
+PANW_2022Q4_85,PANW,2022,4,post,fool,core,AI,10151,35,290.029
+PANW_2023Q2_540,PANW,2023,2,post,fool,none,,627728,52,12071.692
+PAYX_2021Q1_294,PAYX,2021,1,pre,fool,core,chatbot,1597,36,44.361
+PAYX_2021Q4_678,PAYX,2021,4,pre,fool,none,,890655,53,16804.811
+PAYX_2022Q3_277,PAYX,2022,3,pre,fool,none,,890655,53,16804.811
+PCG_2023Q1_122,PCG,2023,1,post,official,none,,410079,52,7886.135
+PFG_2021Q3_423,PFG,2021,3,pre,fool,weak,model (bare),6030,60,100.5
+PGR_2021Q1_112,PGR,2021,1,pre,fool,weak,agent,6030,60,100.5
+PGR_2021Q1_114,PGR,2021,1,pre,fool,weak,agent,6030,60,100.5
+PGR_2022Q2_53,PGR,2022,2,pre,fool,weak,agent,6030,60,100.5
+PGR_2022Q2_535,PGR,2022,2,pre,fool,none,,890655,53,16804.811
+PLTR_2021Q2_37,PLTR,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+PLTR_2024Q3_49,PLTR,2024,3,post,fool,core,AI;model (bare),10151,35,290.029
+PLTR_2024Q4_92,PLTR,2024,4,post,fool,core,AI,10151,35,290.029
+PPG_2024Q3_453,PPG,2024,3,post,fool,weak,algorithm,5719,59,96.932
+PRU_2021Q2_251,PRU,2021,2,pre,fool,weak,agent,6030,60,100.5
+PRU_2022Q4_376,PRU,2022,4,post,fool,weak,agent,5719,59,96.932
+PRU_2025Q2_134,PRU,2025,2,post,official,weak,model (bare),4207,59,71.305
+PRU_2025Q4_418,PRU,2025,4,post,official,weak,agent,4207,59,71.305
+PRU_2025Q4_545,PRU,2025,4,post,official,weak,agent,4207,59,71.305
+PSA_2023Q2_262,PSA,2023,2,post,machine,none,,13338,18,741.0
+PSA_2023Q2_30,PSA,2023,2,post,machine,none,,13338,18,741.0
+PSA_2023Q2_438,PSA,2023,2,post,machine,borderline,,352,17,20.706
+PSA_2023Q2_439,PSA,2023,2,post,machine,borderline,,352,17,20.706
+PSA_2023Q2_492,PSA,2023,2,post,machine,none,,13338,18,741.0
+PSX_2023Q3_196,PSX,2023,3,post,fool,none,,627728,52,12071.692
+PTC_2021Q3_437,PTC,2021,3,pre,fool,borderline,,12594,23,547.565
+PTC_2022Q2_599,PTC,2022,2,pre,fool,borderline,,12594,23,547.565
+PWR_2026Q2_111,PWR,2026,2,post,machine,none,,13338,18,741.0
+PWR_2026Q2_19,PWR,2026,2,post,machine,none,,13338,18,741.0
+PWR_2026Q2_37,PWR,2026,2,post,machine,none,,13338,18,741.0
+PWR_2026Q2_38,PWR,2026,2,post,machine,weak,model (bare),20,13,1.538
+PWR_2026Q2_399,PWR,2026,2,post,machine,borderline,,352,17,20.706
+PWR_2026Q2_438,PWR,2026,2,post,machine,borderline,,352,17,20.706
+PWR_2026Q2_442,PWR,2026,2,post,machine,borderline,,352,17,20.706
+PWR_2026Q2_716,PWR,2026,2,post,machine,weak,Alexa,20,13,1.538
+PYPL_2021Q3_354,PYPL,2021,3,pre,fool,weak,model (bare),6030,60,100.5
+PYPL_2022Q1_181,PYPL,2022,1,pre,official,none,,72993,53,1377.226
+PYPL_2022Q1_331,PYPL,2022,1,pre,official,weak,autonomous driving,591,60,9.85
+PYPL_2022Q4_62,PYPL,2022,4,post,fool,none,,627728,52,12071.692
+QCOM_2021Q3_406,QCOM,2021,3,pre,fool,core,artificial intelligence,1597,36,44.361
+QCOM_2024Q3_61,QCOM,2024,3,post,fool,core,AI,10151,35,290.029
+QCOM_2025Q4_261,QCOM,2025,4,post,official,weak,model (bare),4207,59,71.305
+RDDT_2024Q1_536,RDDT,2024,1,post,official,core,AI,8976,36,249.333
+RF_2021Q2_26,RF,2021,2,pre,fool,core,artificial intelligence,1597,36,44.361
+RF_2026Q1_159,RF,2026,1,post,official,none,,410079,52,7886.135
+RMD_2022Q3_196,RMD,2022,3,pre,official,weak,model (bare),591,60,9.85
+ROK_2021Q3_30,ROK,2021,3,pre,fool,borderline,,12594,23,547.565
+ROL_2022Q1_104,ROL,2022,1,pre,fool,none,,890655,53,16804.811
+ROP_2021Q3_329,ROP,2021,3,pre,fool,none,,890655,53,16804.811
+ROP_2021Q3_428,ROP,2021,3,pre,fool,borderline,,12594,23,547.565
+RSG_2021Q3_471,RSG,2021,3,pre,fool,none,,890655,53,16804.811
+RTX_2024Q1_148,RTX,2024,1,post,fool,none,,627728,52,12071.692
+SBUX_2021Q4_170,SBUX,2021,4,pre,fool,weak,model (bare),6030,60,100.5
+SBUX_2021Q4_363,SBUX,2021,4,pre,fool,core,training/inference compute,1597,36,44.361
+SBUX_2022Q3_141,SBUX,2022,3,pre,fool,weak,model (bare),6030,60,100.5
+SBUX_2023Q1_426,SBUX,2023,1,post,fool,none,,627728,52,12071.692
+SBUX_2023Q2_477,SBUX,2023,2,post,fool,none,,627728,52,12071.692
+SBUX_2026Q1_90,SBUX,2026,1,post,official,core,OpenAI/ChatGPT (any case);named AI product,8976,36,249.333
+SCHW_2024Q3_261,SCHW,2024,3,post,fool,weak,model (bare),5719,59,96.932
+SHW_2022Q2_399,SHW,2022,2,pre,official,none,,72993,53,1377.226
+SHW_2022Q2_640,SHW,2022,2,pre,official,none,,72993,53,1377.226
+SHW_2022Q3_672,SHW,2022,3,pre,official,none,,72993,53,1377.226
+SMCI_2021Q2_49,SMCI,2021,2,pre,fool,core,AI,1597,36,44.361
+SMCI_2021Q3_262,SMCI,2021,3,pre,fool,core,AI,1597,36,44.361
+SMCI_2024Q4_290,SMCI,2024,4,post,fool,core,named AI product;named AI product (any case),10151,35,290.029
+SNPS_2021Q2_57,SNPS,2021,2,pre,fool,core,AI,1597,36,44.361
+SNPS_2021Q3_270,SNPS,2021,3,pre,fool,core,AI;algorithm,1597,36,44.361
+SPGI_2022Q1_420,SPGI,2022,1,pre,fool,borderline,,12594,23,547.565
+SPGI_2022Q2_61,SPGI,2022,2,pre,fool,weak,model (bare),6030,60,100.5
+SPGI_2023Q2_532,SPGI,2023,2,post,fool,core,AI;model (bare),10151,35,290.029
+SPGI_2023Q4_695,SPGI,2023,4,post,fool,weak,model (bare),5719,59,96.932
+STX_2023Q2_55,STX,2023,2,post,official,core,AI;training/inference compute;model (bare),8976,36,249.333
+STX_2023Q3_117,STX,2023,3,post,fool,none,,627728,52,12071.692
+STX_2023Q4_426,STX,2023,4,post,fool,core,AI,10151,35,290.029
+STX_2024Q2_404,STX,2024,2,post,fool,none,,627728,52,12071.692
+STX_2025Q2_148,STX,2025,2,post,official,core,AI,8976,36,249.333
+STX_2026Q2_114,STX,2026,2,post,official,borderline,,7585,22,344.773
+STX_2026Q2_188,STX,2026,2,post,official,weak,autonomous driving,4207,59,71.305
+SYF_2022Q3_302,SYF,2022,3,pre,fool,core,named AI product,1597,36,44.361
+SYF_2024Q3_51,SYF,2024,3,post,fool,none,,627728,52,12071.692
+TDG_2021Q4_516,TDG,2021,4,pre,fool,weak,model (bare),6030,60,100.5
+TECH_2021Q3_16,TECH,2021,3,pre,fool,weak,agent,6030,60,100.5
+TER_2021Q1_69,TER,2021,1,pre,fool,weak,autonomous driving,6030,60,100.5
+TER_2021Q2_311,TER,2021,2,pre,fool,core,AI,1597,36,44.361
+TFC_2021Q2_397,TFC,2021,2,pre,fool,none,,890655,53,16804.811
+TGT_2022Q4_97,TGT,2022,4,post,fool,none,,627728,52,12071.692
+TGT_2025Q2_286,TGT,2025,2,post,official,weak,agent,4207,59,71.305
+TMUS_2024Q2_361,TMUS,2024,2,post,fool,none,,627728,52,12071.692
+TMUS_2024Q2_441,TMUS,2024,2,post,fool,none,,627728,52,12071.692
+TMUS_2024Q4_71,TMUS,2024,4,post,fool,none,,627728,52,12071.692
+TSN_2022Q1_125,TSN,2022,1,pre,official,borderline,,1083,23,47.087
+TSN_2022Q1_331,TSN,2022,1,pre,official,core,AI,89,36,2.472
+TSN_2022Q4_553,TSN,2022,4,post,fool,none,,627728,52,12071.692
+TSN_2024Q2_464,TSN,2024,2,post,fool,none,,627728,52,12071.692
+TWLO_2022Q3_950,TWLO,2022,3,pre,fool,weak,model (bare),6030,60,100.5
+TWLO_2024Q4_317,TWLO,2024,4,post,fool,core,OpenAI/ChatGPT (any case),10151,35,290.029
+TYL_2021Q2_157,TYL,2021,2,pre,fool,none,,890655,53,16804.811
+T_2021Q2_143,T,2021,2,pre,fool,none,,890655,53,16804.811
+UBER_2025Q1_60,UBER,2025,1,post,official,weak,autonomous driving,4207,59,71.305
+UBER_2025Q2_263,UBER,2025,2,post,official,none,,410079,52,7886.135
+UBER_2025Q3_384,UBER,2025,3,post,official,weak,model (bare),4207,59,71.305
+UBER_2025Q4_290,UBER,2025,4,post,official,core,training/inference compute;model (bare),8976,36,249.333
+UNH_2022Q4_539,UNH,2022,4,post,fool,weak,model (bare),5719,59,96.932
+UPS_2024Q2_287,UPS,2024,2,post,fool,none,,627728,52,12071.692
+VEEV_2022Q4_429,VEEV,2022,4,post,fool,none,,627728,52,12071.692
+VICI_2023Q3_352,VICI,2023,3,post,fool,none,,627728,52,12071.692
+VRSK_2021Q4_209,VRSK,2021,4,pre,official,borderline,,1083,23,47.087
+VRSK_2021Q4_251,VRSK,2021,4,pre,official,none,,72993,53,1377.226
+VRSK_2022Q1_295,VRSK,2022,1,pre,official,none,,72993,53,1377.226
+VRSK_2022Q1_465,VRSK,2022,1,pre,official,borderline,,1083,23,47.087
+VRSK_2022Q3_96,VRSK,2022,3,pre,official,core,AI;algorithm,89,36,2.472
+VRSK_2024Q1_374,VRSK,2024,1,post,official,weak,model (bare),4207,59,71.305
+VRSK_2025Q1_263,VRSK,2025,1,post,official,core,AI,8976,36,249.333
+VRSK_2025Q2_45,VRSK,2025,2,post,official,weak,agent,4207,59,71.305
+VRSK_2026Q2_21,VRSK,2026,2,post,official,core,AI,8976,36,249.333
+VRTX_2022Q4_422,VRTX,2022,4,post,fool,weak,model (bare),5719,59,96.932
+VRTX_2023Q3_4,VRTX,2023,3,post,fool,none,,627728,52,12071.692
+VRTX_2023Q4_178,VRTX,2023,4,post,fool,weak,agent,5719,59,96.932
+VZ_2021Q2_223,VZ,2021,2,pre,fool,weak,model (bare),6030,60,100.5
+VZ_2021Q4_257,VZ,2021,4,pre,official,none,,72993,53,1377.226
+VZ_2021Q4_285,VZ,2021,4,pre,official,weak,model (bare),591,60,9.85
+VZ_2022Q1_228,VZ,2022,1,pre,official,none,,72993,53,1377.226
+VZ_2022Q1_67,VZ,2022,1,pre,official,weak,model (bare),591,60,9.85
+VZ_2022Q2_481,VZ,2022,2,pre,official,none,,72993,53,1377.226
+VZ_2024Q3_286,VZ,2024,3,post,fool,none,,627728,52,12071.692
+VZ_2025Q4_523,VZ,2025,4,post,official,borderline,,7585,22,344.773
+V_2024Q4_399,V,2024,4,post,fool,weak,tokens,5719,59,96.932
+WAT_2021Q3_445,WAT,2021,3,pre,fool,weak,model (bare),6030,60,100.5
+WDAY_2022Q2_341,WDAY,2022,2,pre,fool,weak,model (bare),6030,60,100.5
+WDAY_2022Q3_45,WDAY,2022,3,pre,fool,core,artificial intelligence;machine learning,1597,36,44.361
+WDAY_2024Q3_384,WDAY,2024,3,post,fool,weak,agent,5719,59,96.932
+WDAY_2024Q4_74,WDAY,2024,4,post,fool,weak,agent,5719,59,96.932
+WDC_2023Q1_402,WDC,2023,1,post,fool,none,,627728,52,12071.692
+WEC_2021Q2_622,WEC,2021,2,pre,fool,none,,890655,53,16804.811
+WELL_2021Q4_393,WELL,2021,4,pre,fool,none,,890655,53,16804.811
+WFC_2022Q1_420,WFC,2022,1,pre,fool,weak,model (bare),6030,60,100.5
+WFC_2023Q4_437,WFC,2023,4,post,fool,core,named AI product,10151,35,290.029
+WFC_2023Q4_46,WFC,2023,4,post,fool,core,AI,10151,35,290.029
+WMB_2022Q1_382,WMB,2022,1,pre,official,borderline,,1083,23,47.087
+WMT_2024Q3_476,WMT,2024,3,post,fool,weak,model (bare),5719,59,96.932
+WMT_2025Q3_354,WMT,2025,3,post,official,weak,model (bare),4207,59,71.305
+WM_2021Q2_267,WM,2021,2,pre,fool,none,,890655,53,16804.811
+WM_2022Q4_407,WM,2022,4,post,fool,weak,model (bare),5719,59,96.932
+WM_2026Q1_192,WM,2026,1,post,official,none,,410079,52,7886.135
+WRB_2021Q4_218,WRB,2021,4,pre,official,weak,autonomous driving,591,60,9.85
+WRB_2022Q1_104,WRB,2022,1,pre,official,none,,72993,53,1377.226
+WRB_2022Q1_312,WRB,2022,1,pre,official,weak,autonomous driving,591,60,9.85
+WRB_2022Q2_357,WRB,2022,2,pre,official,weak,autonomous driving,591,60,9.85
+WRB_2022Q4_354,WRB,2022,4,post,official,weak,autonomous driving,4207,59,71.305
+WRB_2022Q4_451,WRB,2022,4,post,official,none,,410079,52,7886.135
+WRB_2024Q4_457,WRB,2024,4,post,official,none,,410079,52,7886.135
+WRB_2026Q2_81,WRB,2026,2,post,official,none,,410079,52,7886.135
+WSM_2023Q2_35,WSM,2023,2,post,fool,core,AI,10151,35,290.029
+WYNN_2022Q4_188,WYNN,2022,4,post,fool,borderline,,9983,22,453.773
+WYNN_2023Q2_201,WYNN,2023,2,post,fool,none,,627728,52,12071.692
+WY_2021Q2_365,WY,2021,2,pre,fool,none,,890655,53,16804.811
+XOM_2024Q4_466,XOM,2024,4,post,fool,none,,627728,52,12071.692
+XYZ_2022Q1_11,XYZ,2022,1,pre,fool,none,,890655,53,16804.811
+XYZ_2023Q3_314,XYZ,2023,3,post,fool,none,,627728,52,12071.692
+YUM_2022Q4_73,YUM,2022,4,post,fool,none,,627728,52,12071.692
+ZBRA_2021Q2_82,ZBRA,2021,2,pre,fool,core,artificial intelligence;machine learning,1597,36,44.361
+ZBRA_2022Q1_102,ZBRA,2022,1,pre,machine,core,deep learning,2,2,1.0
+ZBRA_2022Q1_122,ZBRA,2022,1,pre,machine,weak,autonomous driving,12,9,1.333
+ZBRA_2022Q1_180,ZBRA,2022,1,pre,machine,borderline,,45,13,3.462
+ZBRA_2022Q1_279,ZBRA,2022,1,pre,machine,borderline,,45,13,3.462
+ZBRA_2022Q1_28,ZBRA,2022,1,pre,machine,none,,3777,15,251.8
+ZBRA_2022Q1_357,ZBRA,2022,1,pre,machine,none,,3777,15,251.8
+ZBRA_2022Q1_371,ZBRA,2022,1,pre,machine,none,,3777,15,251.8
+ZBRA_2022Q1_89,ZBRA,2022,1,pre,machine,borderline,,45,13,3.462
+ZBRA_2022Q1_93,ZBRA,2022,1,pre,machine,weak,autonomous driving,12,9,1.333
+ZBRA_2022Q1_94,ZBRA,2022,1,pre,machine,weak,autonomous driving,12,9,1.333
+ZBRA_2025Q1_327,ZBRA,2025,1,post,machine,none,,13338,18,741.0
+ZBRA_2025Q1_412,ZBRA,2025,1,post,machine,weak,model (bare),20,13,1.538
+ZBRA_2025Q3_303,ZBRA,2025,3,post,machine,none,,13338,18,741.0
+ZBRA_2025Q3_369,ZBRA,2025,3,post,machine,none,,13338,18,741.0
+ZBRA_2025Q3_98,ZBRA,2025,3,post,machine,core,AI,127,8,15.875
+ZBRA_2026Q1_124,ZBRA,2026,1,post,machine,borderline,,352,17,20.706
+ZBRA_2026Q1_366,ZBRA,2026,1,post,machine,core,AI,127,8,15.875
+ZBRA_2026Q1_452,ZBRA,2026,1,post,machine,weak,agent,20,13,1.538
+ZBRA_2026Q1_473,ZBRA,2026,1,post,machine,core,AI,127,8,15.875
+ZBRA_2026Q1_51,ZBRA,2026,1,post,machine,borderline,,352,17,20.706
+ZBRA_2026Q1_68,ZBRA,2026,1,post,machine,borderline,,352,17,20.706
+ZTS_2022Q4_379,ZTS,2022,4,post,fool,weak,agent,5719,59,96.932
+ZTS_2023Q2_427,ZTS,2023,2,post,fool,none,,627728,52,12071.692

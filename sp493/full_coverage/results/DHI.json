@@ -8,18 +8,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY23_Q2",
   "call_date": "2023-04-20",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhi/DHI_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DHI/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey.com terms forbid automated access/copying; seekingalpha not used; marketbeat/alphastreet not fetched",
   "searches": [
    "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
    "guessed dhi-qN-fy-YYYY-earnings-call-transcript.pdf -> 404",
    "web search: transcripts found only on Seeking Alpha, Insider Monkey, MarketBeat, AlphaStreet, aol/Fool mirror: none located in search",
-   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL"
+   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DHI/transcripts/2023-year/2-quarter accepted (9525 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9525 words, opening and Q&A present, call date 2023-04-20 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -27,18 +38,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q2",
   "call_date": "2025-04-17",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhi/DHI_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DHI/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey.com terms forbid automated access/copying; seekingalpha not used; marketbeat/alphastreet not fetched",
   "searches": [
    "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
    "guessed dhi-qN-fy-YYYY-earnings-call-transcript.pdf -> 404",
    "web search: transcripts found only on Seeking Alpha, Insider Monkey, MarketBeat, AlphaStreet, aol/Fool mirror: SA, Insider Monkey, AlphaStreet",
-   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL"
+   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DHI/transcripts/2025-year/2-quarter accepted (10188 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10188 words, opening and Q&A present, call date 2025-04-17 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -46,18 +68,29 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-07-22",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhi/DHI_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DHI/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey.com terms forbid automated access/copying; seekingalpha not used; marketbeat/alphastreet not fetched",
   "searches": [
    "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
    "guessed dhi-qN-fy-YYYY-earnings-call-transcript.pdf -> 404",
    "web search: transcripts found only on Seeking Alpha, Insider Monkey, MarketBeat, AlphaStreet, aol/Fool mirror: SA, MarketBeat, itiger",
-   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL"
+   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DHI/transcripts/2025-year/3-quarter accepted (9292 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9292 words, opening and Q&A present, call date 2025-07-22 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -65,18 +98,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/dhi/DHI_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/DHI/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey.com terms forbid automated access/copying; seekingalpha not used; marketbeat/alphastreet not fetched",
   "searches": [
    "investor.drhorton.com: scripted fetch returns Cloudflare 403; robots.txt not readable; transcript PDFs reached via the WebFetch tool only",
    "guessed dhi-qN-fy-YYYY-earnings-call-transcript.pdf -> 404",
    "web search: transcripts found only on Seeking Alpha, Insider Monkey, MarketBeat, AlphaStreet, aol/Fool mirror: SA, Insider Monkey, aol(Fool)",
-   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL"
+   "webcast page webcaster5.com/Webcast/Page/1700/54450 is a registration form, no replay URL",
+   "2026-11-04 sweep: https://www.roic.ai/quote/DHI/transcripts/2025-year/4-quarter accepted (9116 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9116 words, opening and Q&A present, call date 2025-10-28 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {

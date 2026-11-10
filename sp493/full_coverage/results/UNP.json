@@ -7,12 +7,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-01-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -20,19 +20,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2021-year/4-quarter accepted (14516 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (14516 words, opening and Q&A present, call date 2022-01-20 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -40,19 +51,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2022-year/1-quarter accepted (13451 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13451 words, opening and Q&A present, call date 2022-04-21 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-07-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -60,19 +82,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2022-year/2-quarter accepted (13558 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13558 words, opening and Q&A present, call date 2022-07-21 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-10-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -80,19 +113,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2022-year/3-quarter accepted (12602 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12602 words, opening and Q&A present, call date 2022-10-20 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-01-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -100,19 +144,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2022-year/4-quarter accepted (13059 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13059 words, opening and Q&A present, call date 2023-01-24 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -120,19 +175,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2023-year/1-quarter accepted (10970 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10970 words, opening and Q&A present, call date 2023-04-20 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -140,19 +206,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2023-year/2-quarter accepted (12361 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12361 words, opening and Q&A present, call date 2023-07-26 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -160,19 +237,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2023-year/3-quarter accepted (13392 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13392 words, opening and Q&A present, call date 2023-10-19 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-01-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -180,19 +268,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2023-year/4-quarter accepted (12700 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12700 words, opening and Q&A present, call date 2024-01-25 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -200,19 +299,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2024-year/1-quarter accepted (11914 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11914 words, opening and Q&A present, call date 2024-04-25 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -220,19 +330,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2024-year/2-quarter accepted (10801 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10801 words, opening and Q&A present, call date 2024-07-25 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -240,19 +361,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2024-year/3-quarter accepted (9038 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9038 words, opening and Q&A present, call date 2024-10-24 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-01-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -260,19 +392,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2024-year/4-quarter accepted (13421 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (13421 words, opening and Q&A present, call date 2025-01-23 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -280,19 +423,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2025-year/1-quarter accepted (12361 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12361 words, opening and Q&A present, call date 2025-04-24 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-07-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -300,19 +454,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2025-year/2-quarter accepted (10542 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10542 words, opening and Q&A present, call date 2025-07-24 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-10-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -320,19 +485,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2025-year/3-quarter accepted (12886 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12886 words, opening and Q&A present, call date 2025-10-23 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-01-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -340,19 +516,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2025-year/4-quarter accepted (15224 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (15224 words, opening and Q&A present, call date 2026-01-27 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -360,19 +547,30 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2026-year/1-quarter accepted (12368 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12368 words, opening and Q&A present, call date 2026-04-23 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/unp/UNP_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/UNP/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "Seeking Alpha and Equibles terms forbid automated access/scraping; investing.com not used (not verified); official IR site returned 403 to automated access",
   "searches": [
@@ -380,7 +578,18 @@
    "WebFetch investor.unionpacific.com -> HTTP 403 (bot-blocked); no official transcript list reachable",
    "WebSearch 'Union Pacific UNP earnings call transcript full text investor relations': results only Fool, Seeking Alpha, Equibles, AlphaStreet",
    "seekingalpha.com: transcripts exist but site terms forbid automated access (not fetched)",
-   "equibles.com: terms section 5 prohibit scraping/crawling; not used"
+   "equibles.com: terms section 5 prohibit scraping/crawling; not used",
+   "2026-11-04 sweep: https://www.roic.ai/quote/UNP/transcripts/2026-year/2-quarter accepted (12007 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12007 words, opening and Q&A present, call date 2026-07-23 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

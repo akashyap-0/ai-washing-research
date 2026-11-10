@@ -31,7 +31,16 @@ BY_FOLDER = {r["folder"]: t for t, r in U.items()}       # e.g. folder bf-b -> t
 ALIASES = {"COR": {"amerisource", "amerisourcebergen", "cencora"}, "CPAY": {"fleetcor", "corpay"}, "DPZ": {"domino"},
            "DHI": {"horton"}, "GEN": {"nortonlifelock", "symantec"}, "P": {"pure storage"}, "CMCSA": {"comcast"},
            "BNY": {"mellon", "bny"}, "MRSH": {"marsh", "mclennan"}, "META": {"facebook"},
-           "SMCI": {"super micro"}, "SKYD": {"paramount"}}   # names companies use for themselves
+           "SMCI": {"super micro"}, "SKYD": {"paramount"},
+           "RVTY": {"perkinelmer"}, "XYZ": {"square"}, "EXE": {"chesapeake"}, "COHR": {"ii-vi"}}   # names companies use for themselves
+
+
+OPEN_RX = re.compile(r"welcome|good (morning|afternoon|day|evening)|standing by|conference call|earnings call|ladies and "
+                     r"gentlemen|listen-only|thank you for (joining|attending)|thanks for joining|thank you all for joining|webinar|my name is|investor relations|"
+                     r"forward-looking|joining (us|me)|with me (today|on)|dialing in|safe harbor", re.I)
+QA_START_RX = re.compile(r"(will now begin|we'll now begin|now open|begin) the question|^.{0,300}first question", re.I | re.S)
+LLM_RX = re.compile(r"Identify speakers: begin each|\{thought|Every paragraph must begin with a speaker label|"
+                    r"Never output an unlabeled paragraph|Do not paraphrase, summarize, shorten")
 
 
 def check(files=None):
@@ -57,6 +66,10 @@ def check(files=None):
             bad.append((f, "company name absent from first 6,000 characters"))
         if len(body.split()) < 1500:
             bad.append((f, f"short {len(body.split())} words"))
+        if LLM_RX.search(body):
+            bad.append((f, "LLM instruction text in transcript (publisher post-processing; not verbatim)"))
+        if "/secondary_verbatim/" in f and (not OPEN_RX.search(body[:1500]) or QA_START_RX.search(body[:600])):
+            bad.append((f, "no call opening in first 1,500 characters (text may start mid-call or at Q&A)"))
         hashes[hashlib.sha256(body.encode()).hexdigest()].append(f)
         if any(x in t for x in SECRETS):
             secret.append(f)

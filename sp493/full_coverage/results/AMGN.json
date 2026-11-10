@@ -100,15 +100,34 @@
   "call_date": "2026-02-03",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-2-3-amgen-inc-stock/#transcript",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
   "searches": [
    "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
-   "https://www.marketbeat.com/earnings/reports/2026-2-3-amgen-inc-stock/ fetched, full transcript present"
+   "https://www.marketbeat.com/earnings/reports/2026-2-3-amgen-inc-stock/ fetched, full transcript present",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2025-year/4-quarter accepted (9009 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-screen",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim.md",
+    "reason": "stricter opening screen (2026-11-05): MarketBeat/Quartr text begins mid-Q&A at 00:52:27 (1,953 words); opening, prepared remarks and most of the Q&A are missing; partial"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9009 words, opening and Q&A present, call date 2026-02-03 maps to 2025 Q4); previous status partial_only"
+   }
   ]
  },
  {
@@ -154,15 +173,34 @@
   "call_date": "2026-08-04",
   "outcome": "new_complete",
   "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-4-amgen-inc-stock/#transcript",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat ToS (marketbeat.com/terms/): no ban on automated access found; prohibits resale/commercial reproduction without license; robots.txt allows /earnings/reports/. Research use, no resale.",
   "searches": [
    "Official IR https://investors.amgen.com robots.txt and /events-and-presentations returned HTTP 403 Access Denied (Akamai); no transcript archive reachable",
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
-   "https://www.marketbeat.com/earnings/reports/2026-8-4-amgen-inc-stock/ fetched, full transcript present"
+   "https://www.marketbeat.com/earnings/reports/2026-8-4-amgen-inc-stock/ fetched, full transcript present",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2026-year/2-quarter accepted (8572 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-screen",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim.md",
+    "reason": "stricter opening screen (2026-11-05): MarketBeat/Quartr text begins mid-Q&A at about 00:32 (4,819 words); opening and prepared remarks are missing; partial"
+   },
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8572 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status partial_only"
+   }
   ]
  },
  {
@@ -229,12 +267,12 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/amgn/transcripts/14568-q4-2021/",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -242,19 +280,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/amgn/transcripts/14568-q4-2021/ accepted (31160 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (31160 words, opening and Q&A present, call date 2022-02-08 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -262,19 +311,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2022-year/1-quarter accepted (9842 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9842 words, opening and Q&A present, call date 2022-04-27 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-08-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -282,19 +342,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2022-year/2-quarter accepted (10033 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10033 words, opening and Q&A present, call date 2022-08-04 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -302,19 +373,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2022-year/3-quarter accepted (7793 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7793 words, opening and Q&A present, call date 2022-11-03 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-01-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -322,19 +404,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2022-year/4-quarter accepted (10199 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10199 words, opening and Q&A present, call date 2023-01-31 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-27",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -342,19 +435,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2023-year/1-quarter accepted (10526 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10526 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-08-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -362,19 +466,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2023-year/2-quarter accepted (10170 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10170 words, opening and Q&A present, call date 2023-08-03 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-31",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -382,19 +497,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2023-year/3-quarter accepted (11687 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11687 words, opening and Q&A present, call date 2023-10-31 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -402,19 +528,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2023-year/4-quarter accepted (11293 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11293 words, opening and Q&A present, call date 2024-02-06 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-05-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -422,19 +559,30 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2024-year/1-quarter accepted (9158 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9158 words, opening and Q&A present, call date 2024-05-01 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-08-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMGN/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "seekingalpha.com terms forbid automated access/copying (not used); insidermonkey.com terms bar copying/reproduction (not used); marketbeat.com listing has transcripts only from 2025 Q1",
   "searches": [
@@ -442,7 +590,18 @@
    "WebSearch 'Amgen earnings call transcript investors.amgen.com' -> only third-party results",
    "WebSearch 'Amgen AMGN Q3 2025 earnings call transcript ...' -> gurufocus, alphaspread, insidermonkey, alphastreet, tipranks, reportify, bullfincher seen but not fetched (bounded effort)",
    "marketbeat.com/stocks/NASDAQ/AMGN/earnings/ lists report pages only for 2025-2026",
-   "Seeking Alpha has pages for these quarters but skipped for ToS"
+   "Seeking Alpha has pages for these quarters but skipped for ToS",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMGN/transcripts/2024-year/2-quarter accepted (9044 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9044 words, opening and Q&A present, call date 2024-08-06 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

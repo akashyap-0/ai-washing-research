@@ -183,18 +183,29 @@
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "2022-11-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-11-01",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/idxx/IDXX_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IDXX/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "idexx.com/files/<year>-q<n>-earnings-call-transcript.pdf and -transcript.pdf variants: HTTP 400",
    "ir.idexx.com calendar detail page: only prepared-remarks PDF and earnings snapshot, no transcript",
-   "web search for IDEXX Q3 2022 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)"
+   "web search for IDEXX Q3 2022 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IDXX/transcripts/2022-year/3-quarter accepted (8748 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8748 words, opening and Q&A present, call date 2022-11-01 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -202,17 +213,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-08-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/idxx/IDXX_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IDXX/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "idexx.com/files/<year>-q<n>-earnings-call-transcript.pdf and -transcript.pdf variants: HTTP 400",
    "ir.idexx.com calendar detail page: only prepared-remarks PDF and earnings snapshot, no transcript",
-   "web search for IDEXX Q2 2025 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)"
+   "web search for IDEXX Q2 2025 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IDXX/transcripts/2025-year/2-quarter accepted (8393 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8393 words, opening and Q&A present, call date 2025-08-04 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -220,17 +242,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/idxx/IDXX_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IDXX/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "idexx.com/files/<year>-q<n>-earnings-call-transcript.pdf and -transcript.pdf variants: HTTP 400",
    "ir.idexx.com calendar detail page: only prepared-remarks PDF and earnings snapshot, no transcript",
-   "web search for IDEXX Q4 2025 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)"
+   "web search for IDEXX Q4 2025 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IDXX/transcripts/2025-year/4-quarter accepted (8676 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8676 words, opening and Q&A present, call date 2026-02-02 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -238,17 +271,28 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-05-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/idxx/IDXX_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IDXX/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "idexx.com/files/<year>-q<n>-earnings-call-transcript.pdf and -transcript.pdf variants: HTTP 400",
    "ir.idexx.com calendar detail page: only prepared-remarks PDF and earnings snapshot, no transcript",
-   "web search for IDEXX Q1 2026 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)"
+   "web search for IDEXX Q1 2026 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IDXX/transcripts/2026-year/1-quarter accepted (8706 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8706 words, opening and Q&A present, call date 2026-05-05 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -256,17 +300,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-08-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/idxx/IDXX_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/IDXX/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found",
   "searches": [
    "idexx.com/files/<year>-q<n>-earnings-call-transcript.pdf and -transcript.pdf variants: HTTP 400",
    "ir.idexx.com calendar detail page: only prepared-remarks PDF and earnings snapshot, no transcript",
-   "web search for IDEXX Q2 2026 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)"
+   "web search for IDEXX Q2 2026 call transcript: only Seeking Alpha/MarketBeat/InsiderMonkey/Investing.com pages found, not fetched (time-boxed)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/IDXX/transcripts/2026-year/2-quarter accepted (8435 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8435 words, opening and Q&A present, call date 2026-08-04 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

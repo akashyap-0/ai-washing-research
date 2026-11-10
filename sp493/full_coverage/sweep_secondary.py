@@ -51,6 +51,11 @@ def parse_date(s):
     return dt.date(int(m.group(3)), MONTHS.index(m.group(1).lower()) + 1, int(m.group(2))) if m else None
 
 
+# names a firm called itself on calls before a rename (checked against the call openings on the source pages)
+FORMER_NAMES = {"EXE": ["chesapeake"], "RVTY": ["perkinelmer", "revitty"], "XYZ": ["square"], "COHR": ["ii-vi"],
+                "COR": ["amerisourcebergen"], "SKYD": ["paramount"]}
+
+
 def names_for(tk):
     sec = U[tk]["security"].lower()
     toks = [w for w in re.findall(r"[a-z][a-z&'.-]{2,}", sec) if w not in GENERIC]
@@ -74,10 +79,28 @@ def fiscal_candidates(label, y, q, fye):
 def accept(body, tk, call_date, y, q):
     fye = int(U[tk]["fye_month"])
     qc = ft.quality(body, names_for(tk))
+    if not qc["named"]:   # former names and self-abbreviations, matched as whole words (added 2026-11-05)
+        alts = FORMER_NAMES.get(tk, []) + ([tk.lower()] if len(tk) >= 3 else [])
+        qc["named"] = any(re.search(rf"(?<![a-z0-9]){re.escape(n)}(?![a-z0-9])", body.lower()) for n in alts)
     maps = P.calendar_quarter(call_date, fye) if call_date else None
+    if not qc["qa"]:   # analyst Q&A shown by speaker titles (MarketBeat: "Name, Analyst at Firm [hh:mm:ss]") (2026-11-05)
+        qc["qa"] = len(re.findall(r"(?mi)^[^\n]{0,60}, [^\n]{0,80}\b(analyst|equity research)\b[^\n]{0,60} at [^\n]{0,80}\[\d", body)) >= 3
+    head = body[:1500]
+    # stricter opening test (added 2026-11-05): the old one passed Q&A-only text because analysts say "good morning"
+    has_open = bool(OPEN_RX.search(head)) and not QA_START_RX.search(body[:600])
     fails = [k for k, ok in (("date", maps == (y, q)), ("length", qc["ok"]), ("company", qc["named"]),
-                             ("opening", qc["opening"]), ("qa", qc["qa"])) if not ok]
+                             ("opening", qc["opening"] and has_open), ("qa", qc["qa"]),
+                             ("llm_text", not LLM_RX.search(body))) if not ok]
     return qc, maps, fails
+
+
+OPEN_RX = re.compile(r"welcome|good (morning|afternoon|day|evening)|standing by|conference call|earnings call|ladies and "
+                     r"gentlemen|listen-only|thank you for (joining|attending)|thanks for joining|thank you all for joining|webinar|my name is|investor relations|"
+                     r"forward-looking|joining (us|me)|with me (today|on)", re.I)
+QA_START_RX = re.compile(r"(will now begin|we'll now begin|now open|begin) the question|^.{0,300}first question", re.I | re.S)
+# instruction text from a publisher's LLM post-processing leaking into the page (seen on two ROIC pages): not verbatim
+LLM_RX = re.compile(r"Identify speakers: begin each|\{thought|Every paragraph must begin with a speaker label|"
+                    r"Never output an unlabeled paragraph|Do not paraphrase, summarize, shorten")
 
 
 def header(tk, y, q, fiscal, call_date, pub, url, text_type, lim):
@@ -267,7 +290,10 @@ def main():
     ap.add_argument("--tickers", default="")
     ap.add_argument("--limit-firms", type=int, default=0)
     ap.add_argument("--source", default="roic,marketbeat")
+    ap.add_argument("--cache-only", action="store_true", help="use cached pages only; send no request to any site")
     a = ap.parse_args()
+    if a.cache_only:
+        ft.polite_get = lambda url, **k: (-1, "not requested: --cache-only run", None)
     direct = {(r["ticker"], r["calendar_year"], r["calendar_quarter"])
               for r in csv.DictReader(open(ROOT / "sp493/coverage/audio_probe.csv", encoding="utf-8")) if r["kind"] == "direct_media"}
     L = [r for r in csv.DictReader(open(ROOT / "sp493/coverage/full_transcript_coverage.csv", encoding="utf-8"))

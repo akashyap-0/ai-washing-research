@@ -76,11 +76,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2026-05-20",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "Lowe's IR",
-  "source_url": "https://corporate.lowes.com/investors/news-events/events-presentations",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/low/LOW_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/LOW/transcripts/2027-year/1-quarter",
   "audio_url": "https://app.webinar.net/4bYd3Dd352j",
   "tos_note": "terms not found for secondary sites; Insider Monkey terms forbid automated access (not used)",
   "searches": [
@@ -88,7 +88,18 @@
    "guessed PDF URL variants (2026-05/low-usq-transcript-2026-05-20.pdf, _ variant, root) -> 404",
    "WebSearch corporate.lowes.com Q1 2026 transcript -> none",
    "insidermonkey.com terms forbid automated access",
-   "marketbeat earnings page checked, no transcript link confirmed"
+   "marketbeat earnings page checked, no transcript link confirmed",
+   "2026-11-04 sweep: https://www.roic.ai/quote/LOW/transcripts/2027-year/1-quarter accepted (9834 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9834 words, opening and Q&A present, call date 2026-05-20 maps to 2026 Q1); previous status audio_available"
+   }
   ]
  },
  {

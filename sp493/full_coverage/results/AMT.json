@@ -82,12 +82,12 @@
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amt/AMT_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMT/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey, allmind.ai forbid automated access; marketbeat restricts access to provided interface; others terms not found/gated",
   "searches": [
@@ -100,7 +100,18 @@
    "seekingalpha.com: terms page 404 on fetch; known to bar automated access, search excerpt only shows opening remarks; not used",
    "gurufocus.com: transcript behind subscription; not bypassed",
    "reportify.cn: unclear provenance/terms not found, not used",
-   "2021 Q1-Q3 and 2023 Q1: only SA/GuruFocus hits; Fool pull already done"
+   "2021 Q1-Q3 and 2023 Q1: only SA/GuruFocus hits; Fool pull already done",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMT/transcripts/2023-year/1-quarter accepted (10546 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10546 words, opening and Q&A present, call date 2023-04-26 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -108,11 +119,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amt/AMT_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMT/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey, allmind.ai forbid automated access; marketbeat restricts access to provided interface; others terms not found/gated",
   "searches": [
@@ -125,7 +136,18 @@
    "seekingalpha.com: terms page 404 on fetch; known to bar automated access, search excerpt only shows opening remarks; not used",
    "gurufocus.com: transcript behind subscription; not bypassed",
    "reportify.cn: unclear provenance/terms not found, not used",
-   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)"
+   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMT/transcripts/2025-year/1-quarter accepted (10059 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10059 words, opening and Q&A present, call date 2025-04-29 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -133,11 +155,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amt/AMT_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMT/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey, allmind.ai forbid automated access; marketbeat restricts access to provided interface; others terms not found/gated",
   "searches": [
@@ -150,7 +172,18 @@
    "seekingalpha.com: terms page 404 on fetch; known to bar automated access, search excerpt only shows opening remarks; not used",
    "gurufocus.com: transcript behind subscription; not bypassed",
    "reportify.cn: unclear provenance/terms not found, not used",
-   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)"
+   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMT/transcripts/2025-year/2-quarter accepted (9252 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9252 words, opening and Q&A present, call date 2025-07-29 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -158,11 +191,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amt/AMT_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMT/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey, allmind.ai forbid automated access; marketbeat restricts access to provided interface; others terms not found/gated",
   "searches": [
@@ -175,7 +208,18 @@
    "seekingalpha.com: terms page 404 on fetch; known to bar automated access, search excerpt only shows opening remarks; not used",
    "gurufocus.com: transcript behind subscription; not bypassed",
    "reportify.cn: unclear provenance/terms not found, not used",
-   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)"
+   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMT/transcripts/2025-year/3-quarter accepted (9202 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9202 words, opening and Q&A present, call date 2025-10-28 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -183,11 +227,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-24",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amt/AMT_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMT/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey, allmind.ai forbid automated access; marketbeat restricts access to provided interface; others terms not found/gated",
   "searches": [
@@ -200,7 +244,18 @@
    "seekingalpha.com: terms page 404 on fetch; known to bar automated access, search excerpt only shows opening remarks; not used",
    "gurufocus.com: transcript behind subscription; not bypassed",
    "reportify.cn: unclear provenance/terms not found, not used",
-   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)"
+   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMT/transcripts/2025-year/4-quarter accepted (9461 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9461 words, opening and Q&A present, call date 2026-02-24 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -208,11 +263,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amt/AMT_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMT/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey, allmind.ai forbid automated access; marketbeat restricts access to provided interface; others terms not found/gated",
   "searches": [
@@ -225,7 +280,18 @@
    "seekingalpha.com: terms page 404 on fetch; known to bar automated access, search excerpt only shows opening remarks; not used",
    "gurufocus.com: transcript behind subscription; not bypassed",
    "reportify.cn: unclear provenance/terms not found, not used",
-   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)"
+   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMT/transcripts/2026-year/1-quarter accepted (9611 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9611 words, opening and Q&A present, call date 2026-04-28 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -233,11 +299,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/amt/AMT_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/AMT/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey, allmind.ai forbid automated access; marketbeat restricts access to provided interface; others terms not found/gated",
   "searches": [
@@ -250,7 +316,18 @@
    "seekingalpha.com: terms page 404 on fetch; known to bar automated access, search excerpt only shows opening remarks; not used",
    "gurufocus.com: transcript behind subscription; not bypassed",
    "reportify.cn: unclear provenance/terms not found, not used",
-   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)"
+   "marketbeat earnings page lists 2025-10-28, 2026-2-24, 2026-4-28, 2026-7-28 report pages; not fetched (terms)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/AMT/transcripts/2026-year/2-quarter accepted (9389 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9389 words, opening and Q&A present, call date 2026-07-28 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

@@ -203,8 +203,8 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-03",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
+  "outcome": "new_complete",
+  "transcript_quality": "official_verbatim",
   "file": "sp493/full_coverage/raw/official_text/kvue/KVUE_2025_Q3_prepared_remarks_official_text.md",
   "source_publisher": "Kenvue IR (official PDF)",
   "source_url": "https://s202.q4cdn.com/991673667/files/doc_financials/2025/q3/Q325-Prepared-Remarks.pdf",
@@ -213,8 +213,20 @@
   "searches": [
    "investors.kenvue.com/feed/Event.svc/GetEventList (IR events archive): Q3 2025 'Results' event has only press release and Prepared Remarks PDF; no call held",
    "web search: Kenvue cancelled Q3 call after Kimberly-Clark merger announcement 2025-11-03",
-   "no webcast/audio found"
-  ]
+   "no webcast/audio found",
+   "WebSearch 2026-11-05 'Kenvue third quarter 2025 results conference call cancelled': release says Kenvue will no longer host the planned call; prepared remarks posted (SEC 8-K exhibit q325earningsscript.htm)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-decisions",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/kvue/KVUE_2025_Q3_prepared_remarks_official_text.md",
+    "reason": "PREPARED REMARKS ONLY: Kenvue held no live earnings call this quarter (cancelled when the Kimberly-Clark merger was announced); the company-published prepared remarks are used as the call text (researcher decision 2026-11-05); no Q&A exists"
+   }
+  ],
+  "text_scope": "prepared_remarks_only"
  },
  {
   "calendar_year": 2025,

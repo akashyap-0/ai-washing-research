@@ -7,323 +7,510 @@
   "calendar_year": 2021,
   "calendar_quarter": 4,
   "fiscal_period_label": "2021_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-02-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2021_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2021-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2021-year/4-quarter accepted (5341 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5341 words, opening and Q&A present, call date 2022-02-10 maps to 2021 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-04-26",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2022-year/1-quarter accepted (4705 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4705 words, opening and Q&A present, call date 2022-04-26 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2022_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-07-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2022_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2022-year/2-quarter accepted (6408 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6408 words, opening and Q&A present, call date 2022-07-12 maps to 2022 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-10-12",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2022-year/3-quarter accepted (4947 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4947 words, opening and Q&A present, call date 2022-10-12 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
   "fiscal_period_label": "2022_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2022_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2022-year/4-quarter accepted (6193 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6193 words, opening and Q&A present, call date 2023-02-09 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
   "fiscal_period_label": "2023_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-04-25",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2023_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2023-year/1-quarter accepted (4367 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4367 words, opening and Q&A present, call date 2023-04-25 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-07-13",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2023-year/2-quarter accepted (5026 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5026 words, opening and Q&A present, call date 2023-07-13 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2023-10-10",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2023-year/3-quarter accepted (4144 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (4144 words, opening and Q&A present, call date 2023-10-10 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-02-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2023-year/4-quarter accepted (6122 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6122 words, opening and Q&A present, call date 2024-02-09 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-04-23",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2024-year/1-quarter accepted (5318 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5318 words, opening and Q&A present, call date 2024-04-23 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-07-11",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2024-year/2-quarter accepted (6459 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6459 words, opening and Q&A present, call date 2024-07-11 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-04-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2025-year/1-quarter accepted (6847 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6847 words, opening and Q&A present, call date 2025-04-24 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-07-17",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2025-year/2-quarter accepted (6835 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6835 words, opening and Q&A present, call date 2025-07-17 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2025-10-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2025-year/3-quarter accepted (7632 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7632 words, opening and Q&A present, call date 2025-10-09 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-02-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2025-year/4-quarter accepted (5909 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5909 words, opening and Q&A present, call date 2026-02-03 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-04-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2026-year/1-quarter accepted (6424 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6424 words, opening and Q&A present, call date 2026-04-16 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2026-07-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pep/PEP_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/PEP/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "terms not found (no secondary site used)",
   "searches": [
    "curl pepsico.com/investors/financial-reporting: 403 Incapsula bot block (not bypassed)",
    "pepsico.com/robots.txt: Disallow empty; sitemap lists only press-release webcast notices",
    "WebFetch pepsico.com/investors/earnings: 302 to cloudfront block page, not followed",
-   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched"
+   "WebSearch 'PepsiCo earnings call transcript Q4 2021': search budget exhausted, no secondary sources searched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/PEP/transcripts/2026-year/2-quarter accepted (6833 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6833 words, opening and Q&A present, call date 2026-07-09 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

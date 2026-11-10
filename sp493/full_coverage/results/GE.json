@@ -120,16 +120,27 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-22",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "",
-  "source_publisher": "GE Aerospace IR",
-  "source_url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_transcript_01222026.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ge/GE_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/GE/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "secondary sites not used (ToS not reviewed within budget)",
   "searches": [
    "Official PDF downloaded (11MB) but is image-based; pdftotext yields only ~1 page of prepared remarks, no OCR tool available; not saved",
-   "web search for geaerospace.com Q4 2025 transcript: only third-party sites (fool, insidermonkey, alphastreet, marketbeat, bullfincher) found; not fetched"
+   "web search for geaerospace.com Q4 2025 transcript: only third-party sites (fool, insidermonkey, alphastreet, marketbeat, bullfincher) found; not fetched",
+   "2026-11-04 sweep: https://www.roic.ai/quote/GE/transcripts/2025-year/4-quarter accepted (7403 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7403 words, opening and Q&A present, call date 2026-01-22 maps to 2025 Q4); previous status partial_only"
+   }
   ]
  }
 ]

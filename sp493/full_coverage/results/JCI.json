@@ -88,17 +88,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-07-29",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jci/JCI_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JCI/transcripts/2026-year/3-quarter",
   "audio_url": "https://johnson-controls-q3-2026-earnings.open-exchange.net",
   "tos_note": "n/a",
   "searches": [
    "IR FinancialReport feed: FY26 Q3 entry lists press release, webcast, presentation, 10-Q but no transcript",
    "guessed doc_earnings/2026/q3/transcript/Q3-2026-Transcript.pdf returned 404",
-   "web search for secondary transcript not performed (search budget exhausted); Fool LLM fallback page exists"
+   "web search for secondary transcript not performed (search budget exhausted); Fool LLM fallback page exists",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JCI/transcripts/2026-year/3-quarter accepted (7893 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7893 words, opening and Q&A present, call date 2026-07-29 maps to 2026 Q2); previous status audio_available"
+   }
   ]
  },
  {

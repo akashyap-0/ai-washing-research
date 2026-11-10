@@ -1,0 +1,134 @@
+call_id,company,calendar_year,calendar_quarter,unit_type,units_comparable_to_sentences,units,ai_units,words,ai_words,ai_share,ai_word_share,source
+alphabet_2021_Q4,alphabet,2021,4,sentence,1,538,34,8988,33,0.063197,0.003672,pre2022_extra (unapproved source)
+alphabet_2022_Q1,alphabet,2022,1,sentence,1,457,12,7821,11,0.026258,0.001406,approved
+alphabet_2022_Q2,alphabet,2022,2,sentence,1,485,24,7917,24,0.049485,0.003031,approved
+alphabet_2022_Q3,alphabet,2022,3,sentence,1,475,22,8125,25,0.046316,0.003077,approved
+alphabet_2022_Q4,alphabet,2022,4,sentence,1,469,76,7807,99,0.162047,0.012681,approved
+alphabet_2023_Q1,alphabet,2023,1,sentence,1,516,79,8428,117,0.153101,0.013882,approved
+alphabet_2023_Q2,alphabet,2023,2,sentence,1,509,95,8326,140,0.18664,0.016815,approved
+alphabet_2023_Q3,alphabet,2023,3,sentence,1,453,83,7560,113,0.183223,0.014947,approved
+alphabet_2023_Q4,alphabet,2023,4,sentence,1,496,96,8296,137,0.193548,0.016514,approved
+alphabet_2024_Q1,alphabet,2024,1,sentence,1,488,87,8398,122,0.178279,0.014527,approved
+alphabet_2024_Q2,alphabet,2024,2,sentence,1,496,109,8398,129,0.219758,0.015361,approved
+alphabet_2024_Q3,alphabet,2024,3,sentence,1,558,129,9326,138,0.231183,0.014797,approved
+alphabet_2024_Q4,alphabet,2024,4,sentence,1,527,127,8664,149,0.240987,0.017198,approved
+alphabet_2025_Q1,alphabet,2025,1,sentence,1,489,107,8138,141,0.218814,0.017326,approved
+alphabet_2025_Q2,alphabet,2025,2,sentence,1,509,126,8464,138,0.247544,0.016304,approved
+alphabet_2025_Q3,alphabet,2025,3,sentence,1,453,141,7975,177,0.311258,0.022194,approved
+alphabet_2025_Q4,alphabet,2025,4,sentence,1,515,158,8809,198,0.306796,0.022477,approved
+alphabet_2026_Q1,alphabet,2026,1,sentence,1,504,161,8649,198,0.319444,0.022893,approved
+alphabet_2026_Q2,alphabet,2026,2,sentence,1,523,174,8986,182,0.332696,0.020254,approved
+amazon_2021_Q4,amazon,2021,4,whisper_unit,0,381,1,6244,2,0.002625,0.00032,pre2022_extra (unapproved source)
+amazon_2022_Q1,amazon,2022,1,whisper_unit,0,323,2,5609,0,0.006192,0.0,pre2022_extra (unapproved source)
+amazon_2022_Q2,amazon,2022,2,whisper_unit,0,354,0,5888,0,0.0,0.0,pre2022_extra (unapproved source)
+amazon_2022_Q3,amazon,2022,3,whisper_unit,0,320,2,5136,2,0.00625,0.000389,pre2022_extra (unapproved source)
+amazon_2022_Q4,amazon,2022,4,whisper_unit,0,381,1,7404,0,0.002625,0.0,approved
+amazon_2023_Q1,amazon,2023,1,whisper_unit,0,546,38,7804,98,0.069597,0.012558,approved
+amazon_2023_Q2,amazon,2023,2,whisper_unit,0,364,54,7271,145,0.148352,0.019942,approved
+amazon_2023_Q3,amazon,2023,3,whisper_unit,0,392,73,8540,131,0.186224,0.01534,approved
+amazon_2023_Q4,amazon,2023,4,whisper_unit,0,442,50,8994,87,0.113122,0.009673,approved
+amazon_2024_Q1,amazon,2024,1,whisper_unit,0,457,56,8592,91,0.122538,0.010591,approved
+amazon_2024_Q2,amazon,2024,2,whisper_unit,0,409,53,8066,90,0.129584,0.011158,approved
+amazon_2024_Q3,amazon,2024,3,whisper_unit,0,411,58,7874,83,0.141119,0.010541,approved
+amazon_2024_Q4,amazon,2024,4,whisper_unit,0,384,82,8110,122,0.213542,0.015043,approved
+amazon_2025_Q1,amazon,2025,1,whisper_unit,0,444,70,8351,87,0.157658,0.010418,approved
+amazon_2025_Q2,amazon,2025,2,whisper_unit,0,492,80,8729,81,0.162602,0.009279,approved
+amazon_2025_Q3,amazon,2025,3,whisper_unit,0,451,76,7967,66,0.168514,0.008284,approved
+amazon_2025_Q4,amazon,2025,4,whisper_unit,0,522,96,9058,95,0.183908,0.010488,approved
+amazon_2026_Q1,amazon,2026,1,whisper_unit,0,425,100,8447,109,0.235294,0.012904,approved
+amazon_2026_Q2,amazon,2026,2,whisper_unit,0,427,87,8208,91,0.203747,0.011087,approved
+apple_FY22_Q1,apple,2021,4,sentence,1,485,1,7844,0,0.002062,0.0,pre2022_extra (unapproved source)
+apple_FY22_Q2,apple,2022,1,sentence,1,497,0,7979,0,0.0,0.0,pre2022_extra (unapproved source)
+apple_FY22_Q3,apple,2022,2,sentence,1,435,1,7791,2,0.002299,0.000257,pre2022_extra (unapproved source)
+apple_FY22_Q4,apple,2022,3,sentence,1,485,0,7823,0,0.0,0.0,pre2022_extra (unapproved source)
+apple_FY23_Q1,apple,2022,4,sentence,1,512,2,7851,2,0.003906,0.000255,approved
+apple_FY23_Q2,apple,2023,1,caption_segment,0,117,4,8552,7,0.034188,0.000819,approved
+apple_FY23_Q3,apple,2023,2,caption_sentence,1,469,5,8750,11,0.010661,0.001257,approved
+apple_FY23_Q4,apple,2023,3,caption_segment,0,116,5,8528,18,0.043103,0.002111,approved
+apple_FY24_Q1,apple,2023,4,caption_segment,0,110,11,8107,29,0.1,0.003577,approved
+apple_FY24_Q2,apple,2024,1,caption_segment,0,111,14,8377,31,0.126126,0.003701,approved
+apple_FY24_Q3,apple,2024,2,caption_segment,0,113,31,8121,88,0.274336,0.010836,approved
+apple_FY24_Q4,apple,2024,3,sentence,1,512,35,7799,73,0.068359,0.00936,approved
+apple_FY25_Q1,apple,2024,4,caption_segment,0,107,24,8167,58,0.224299,0.007102,approved
+apple_FY25_Q2,apple,2025,1,caption_sentence,1,473,31,8027,56,0.065539,0.006976,approved
+apple_FY25_Q3,apple,2025,2,caption_sentence,1,480,35,8652,48,0.072917,0.005548,approved
+apple_FY25_Q4,apple,2025,3,caption_sentence,1,531,29,8104,41,0.054614,0.005059,approved
+apple_FY26_Q1,apple,2025,4,caption_sentence,1,483,28,8639,56,0.057971,0.006482,approved
+apple_FY26_Q2,apple,2026,1,caption_sentence,1,530,25,9312,36,0.04717,0.003866,approved
+apple_FY26_Q3,apple,2026,2,caption_sentence,1,510,40,8771,60,0.078431,0.006841,approved
+meta_2021_Q4,meta,2021,4,sentence,1,513,12,10049,17,0.023392,0.001692,approved
+meta_2022_Q1,meta,2022,1,sentence,1,517,22,9741,35,0.042553,0.003593,approved
+meta_2022_Q2,meta,2022,2,sentence,1,559,37,10110,44,0.06619,0.004352,approved
+meta_2022_Q3,meta,2022,3,sentence,1,464,32,9324,34,0.068966,0.003647,approved
+meta_2022_Q4,meta,2022,4,sentence,1,509,34,9501,50,0.066798,0.005263,approved
+meta_2023_Q1,meta,2023,1,sentence,1,487,64,9571,88,0.131417,0.009194,approved
+meta_2023_Q2,meta,2023,2,sentence,1,497,75,10268,96,0.150905,0.009349,approved
+meta_2023_Q3,meta,2023,3,sentence,1,471,77,9562,117,0.163482,0.012236,approved
+meta_2023_Q4,meta,2023,4,sentence,1,467,83,9457,122,0.17773,0.0129,approved
+meta_2024_Q1,meta,2024,1,sentence,1,447,119,9061,137,0.266219,0.01512,approved
+meta_2024_Q2,meta,2024,2,sentence,1,468,111,9650,168,0.237179,0.017409,approved
+meta_2024_Q3,meta,2024,3,sentence,1,443,85,8839,124,0.191874,0.014029,approved
+meta_2024_Q4,meta,2024,4,sentence,1,463,94,9256,150,0.203024,0.016206,approved
+meta_2025_Q1,meta,2025,1,sentence,1,455,122,9083,134,0.268132,0.014753,approved
+meta_2025_Q2,meta,2025,2,sentence,1,451,112,9342,130,0.248337,0.013916,approved
+meta_2025_Q3,meta,2025,3,sentence,1,446,101,9392,105,0.226457,0.01118,approved
+meta_2025_Q4,meta,2025,4,sentence,1,477,112,9748,95,0.234801,0.009746,approved
+meta_2026_Q1,meta,2026,1,sentence,1,480,135,9897,115,0.28125,0.01162,approved
+meta_2026_Q2,meta,2026,2,sentence,1,509,143,10273,123,0.280943,0.011973,approved
+microsoft_FY22_Q2,microsoft,2021,4,sentence,1,448,9,8587,11,0.020089,0.001281,approved
+microsoft_FY22_Q3,microsoft,2022,1,sentence,1,453,13,8975,18,0.028698,0.002006,approved
+microsoft_FY22_Q4,microsoft,2022,2,sentence,1,467,9,8686,11,0.019272,0.001266,approved
+microsoft_FY23_Q1,microsoft,2022,3,sentence,1,510,23,9107,29,0.045098,0.003184,approved
+microsoft_FY23_Q2,microsoft,2022,4,sentence,1,485,49,8741,50,0.101031,0.00572,approved
+microsoft_FY23_Q3,microsoft,2023,1,sentence,1,464,79,8586,103,0.170259,0.011996,approved
+microsoft_FY23_Q4,microsoft,2023,2,sentence,1,516,101,9392,147,0.195736,0.015652,approved
+microsoft_FY24_Q1,microsoft,2023,3,sentence,1,476,90,8483,124,0.189076,0.014617,approved
+microsoft_FY24_Q2,microsoft,2023,4,sentence,1,522,123,8848,154,0.235632,0.017405,approved
+microsoft_FY24_Q3,microsoft,2024,1,sentence,1,502,118,8710,144,0.23506,0.016533,approved
+microsoft_FY24_Q4,microsoft,2024,2,sentence,1,507,94,8418,117,0.185404,0.013899,approved
+microsoft_FY25_Q1,microsoft,2024,3,sentence,1,526,141,9166,175,0.268061,0.019092,approved
+microsoft_FY25_Q2,microsoft,2024,4,sentence,1,501,142,8521,153,0.283433,0.017956,approved
+microsoft_FY25_Q3,microsoft,2025,1,sentence,1,485,116,7938,111,0.239175,0.013983,approved
+microsoft_FY25_Q4,microsoft,2025,2,sentence,1,455,106,7900,113,0.232967,0.014304,approved
+microsoft_FY26_Q1,microsoft,2025,3,sentence,1,510,126,8658,133,0.247059,0.015362,approved
+microsoft_FY26_Q2,microsoft,2025,4,sentence,1,483,137,8362,116,0.283644,0.013872,approved
+microsoft_FY26_Q3,microsoft,2026,1,sentence,1,506,138,8982,116,0.272727,0.012915,approved
+microsoft_FY26_Q4,microsoft,2026,2,sentence,1,520,138,9419,115,0.265385,0.012209,approved
+nvidia_FY22_Q4,nvidia,2021,4,sentence,1,459,101,7759,105,0.220044,0.013533,pre2022_extra (unapproved source)
+nvidia_FY23_Q1,nvidia,2022,1,sentence,1,510,113,8244,120,0.221569,0.014556,pre2022_extra (unapproved source)
+nvidia_FY23_Q2,nvidia,2022,2,sentence,1,503,74,8051,75,0.147117,0.009316,pre2022_extra (unapproved source)
+nvidia_FY23_Q3,nvidia,2022,3,sentence,1,480,70,7797,92,0.145833,0.011799,pre2022_extra (unapproved source)
+nvidia_FY23_Q4,nvidia,2022,4,sentence,1,482,126,7787,192,0.261411,0.024656,approved
+nvidia_FY24_Q1,nvidia,2023,1,sentence,1,518,144,8911,221,0.277992,0.024801,approved
+nvidia_FY24_Q2,nvidia,2023,2,sentence,1,470,138,8369,211,0.293617,0.025212,approved
+nvidia_FY24_Q3,nvidia,2023,3,sentence,1,541,193,8921,261,0.356747,0.029257,approved
+nvidia_FY24_Q4,nvidia,2023,4,caption_sentence,1,511,143,8248,213,0.279843,0.025824,approved
+nvidia_FY25_Q1,nvidia,2024,1,sentence,1,484,166,8059,189,0.342975,0.023452,approved
+nvidia_FY25_Q2,nvidia,2024,2,sentence,1,544,195,8637,219,0.358456,0.025356,approved
+nvidia_FY25_Q3,nvidia,2024,3,sentence,1,507,189,8114,221,0.372781,0.027237,approved
+nvidia_FY25_Q4,nvidia,2024,4,sentence,1,505,187,7561,207,0.370297,0.027377,approved
+nvidia_FY26_Q1,nvidia,2025,1,sentence,1,470,203,7519,208,0.431915,0.027663,approved
+nvidia_FY26_Q2,nvidia,2025,2,sentence,1,466,181,7242,165,0.388412,0.022784,approved
+nvidia_FY26_Q3,nvidia,2025,3,sentence,1,498,170,8304,194,0.341365,0.023362,approved
+nvidia_FY26_Q4,nvidia,2025,4,sentence,1,509,172,8749,163,0.337917,0.018631,approved
+nvidia_FY27_Q1,nvidia,2026,1,sentence,1,525,173,7777,158,0.329524,0.020316,approved
+nvidia_FY27_Q2,nvidia,2026,2,sentence,1,479,139,7835,115,0.290188,0.014678,approved
+tesla_2021_Q4,tesla,2021,4,sentence,1,538,38,7945,20,0.070632,0.002517,pre2022_extra (unapproved source)
+tesla_2022_Q1,tesla,2022,1,caption_segment,0,126,13,9755,6,0.103175,0.000615,pre2022_extra (unapproved source)
+tesla_2022_Q2,tesla,2022,2,sentence,1,586,26,8608,14,0.044369,0.001626,pre2022_extra (unapproved source)
+tesla_2022_Q3,tesla,2022,3,sentence,1,591,22,7646,13,0.037225,0.0017,pre2022_extra (unapproved source)
+tesla_2022_Q4,tesla,2022,4,sentence,1,517,37,8349,20,0.071567,0.002395,approved
+tesla_2023_Q1,tesla,2023,1,caption_segment,0,121,21,9791,8,0.173554,0.000817,approved
+tesla_2023_Q2,tesla,2023,2,sentence,1,590,61,9123,48,0.10339,0.005261,approved
+tesla_2023_Q3,tesla,2023,3,sentence,1,529,34,7698,15,0.064272,0.001949,approved
+tesla_2023_Q4,tesla,2023,4,sentence,1,589,35,8884,33,0.059423,0.003715,approved
+tesla_2024_Q1,tesla,2024,1,sentence,1,640,71,9576,53,0.110937,0.005535,approved
+tesla_2024_Q2,tesla,2024,2,sentence,1,542,84,8049,49,0.154982,0.006088,approved
+tesla_2024_Q3,tesla,2024,3,sentence,1,603,90,9049,53,0.149254,0.005857,approved
+tesla_2024_Q4,tesla,2024,4,sentence,1,590,75,9058,35,0.127119,0.003864,approved
+tesla_2025_Q1,tesla,2025,1,caption_sentence,1,697,56,13044,25,0.080344,0.001917,approved
+tesla_2025_Q2,tesla,2025,2,caption_sentence,1,466,73,8703,43,0.156652,0.004941,approved
+tesla_2025_Q3,tesla,2025,3,caption_sentence,1,497,89,10011,85,0.179074,0.008491,approved
+tesla_2025_Q4,tesla,2025,4,caption_sentence,1,455,73,9746,30,0.16044,0.003078,approved
+tesla_2026_Q1,tesla,2026,1,caption_sentence,1,424,79,8508,47,0.186321,0.005524,approved
+tesla_2026_Q2,tesla,2026,2,caption_sentence,1,491,68,10002,45,0.138493,0.004499,approved

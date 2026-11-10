@@ -314,18 +314,29 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-11-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2025-11-5-humana-inc-stock/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/hum/HUM_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/HUM/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: see other rows",
   "searches": [
    "marketbeat 2025-11-5 page: no transcript section, only report summary",
    "humana.gcs-web.com static-files and node pdf (Refinitiv edited transcript, found via web search): HTTP 403 Access Denied to scripted fetch (curl and WebFetch); not circumvented",
    "web search found insidermonkey, alphastreet, marketscreener, bullfincher pages not fetched (budget; ToS unchecked)",
-   "Fool LLM fallback exists only as llm summary"
+   "Fool LLM fallback exists only as llm summary",
+   "2026-11-04 sweep: https://www.roic.ai/quote/HUM/transcripts/2025-year/3-quarter accepted (8436 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8436 words, opening and Q&A present, call date 2025-11-05 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  }
 ]

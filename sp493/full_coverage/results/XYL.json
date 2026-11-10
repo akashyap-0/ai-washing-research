@@ -8,11 +8,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
   "call_date": "2022-05-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2022-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -21,7 +21,18 @@
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
    "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
-   "Date also matches gurufocus listing 'May 04, 2022 / 01:00PM GMT'"
+   "Date also matches gurufocus listing 'May 04, 2022 / 01:00PM GMT'",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2022-year/1-quarter accepted (9732 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9732 words, opening and Q&A present, call date 2022-05-04 maps to 2022 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -29,11 +40,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2022_Q3",
   "call_date": "2022-11-01",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2022_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -41,7 +52,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2022-year/3-quarter accepted (8807 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8807 words, opening and Q&A present, call date 2022-11-01 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -85,11 +107,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2023_Q2",
   "call_date": "2023-08-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2023_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -97,7 +119,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2023-year/2-quarter accepted (9499 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9499 words, opening and Q&A present, call date 2023-08-02 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -105,11 +138,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2023_Q3",
   "call_date": "2023-10-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2023_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -117,7 +150,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2023-year/3-quarter accepted (8630 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8630 words, opening and Q&A present, call date 2023-10-31 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -125,11 +169,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2023_Q4",
   "call_date": "2024-02-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2023_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -137,7 +181,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2023-year/4-quarter accepted (6809 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6809 words, opening and Q&A present, call date 2024-02-06 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -145,11 +200,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2024_Q1",
   "call_date": "2024-05-02",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2024_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -158,7 +213,18 @@
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
    "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
-   "Date also matches gurufocus listing 'Q1 2024 Xylem Inc Earnings Call Transcript May 02, 2024'"
+   "Date also matches gurufocus listing 'Q1 2024 Xylem Inc Earnings Call Transcript May 02, 2024'",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2024-year/1-quarter accepted (6929 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6929 words, opening and Q&A present, call date 2024-05-02 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -166,11 +232,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2024_Q2",
   "call_date": "2024-07-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2024_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -179,7 +245,18 @@
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
    "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
-   "Date also matches Seeking Alpha listing 'July 30, 2024 9:00 AM ET'"
+   "Date also matches Seeking Alpha listing 'July 30, 2024 9:00 AM ET'",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2024-year/2-quarter accepted (6960 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6960 words, opening and Q&A present, call date 2024-07-30 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -187,11 +264,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
   "call_date": "2024-10-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -200,7 +277,18 @@
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
    "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2024_Q3.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2024_Q3.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2024-year/3-quarter accepted (5668 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5668 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -208,11 +296,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2024_Q4",
   "call_date": "2025-02-04",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2024_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -220,7 +308,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2024-year/4-quarter accepted (7200 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7200 words, opening and Q&A present, call date 2025-02-04 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -228,11 +327,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2025_Q1",
   "call_date": "2025-04-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2025_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -240,7 +339,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2025-year/1-quarter accepted (6940 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6940 words, opening and Q&A present, call date 2025-04-29 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -248,11 +358,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2025_Q2",
   "call_date": "2025-07-31",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2025_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -260,7 +370,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2025-year/2-quarter accepted (6728 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6728 words, opening and Q&A present, call date 2025-07-31 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -268,11 +389,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2025_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -280,7 +401,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2025-year/3-quarter accepted (6187 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6187 words, opening and Q&A present, call date 2025-10-28 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -288,11 +420,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-02-10",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -301,7 +433,18 @@
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
    "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2025_Q4.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2025_Q4.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2025-year/4-quarter accepted (7617 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7617 words, opening and Q&A present, call date 2026-02-10 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -309,11 +452,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "2026_Q1",
   "call_date": "2026-04-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2026_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -322,7 +465,18 @@
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
    "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
-   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2026_Q1.md remains the only copy; no official or usable verbatim replacement found"
+   "Existing Fool LLM fallback page sp493/earnings_calls_fool_llm/xyl/xyl_2026_Q1.md remains the only copy; no official or usable verbatim replacement found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2026-year/1-quarter accepted (5612 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (5612 words, opening and Q&A present, call date 2026-04-28 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -330,11 +484,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-28",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/xyl/XYL_2026_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/XYL/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "Official Xylem IR pages blocked (HTTP 403, Akamai) for automated access; not bypassed. Secondary sources seen in web search, none fetched or used: seekingalpha.com (paywalled; terms s.6 forbid robots/scrapers), insidermonkey.com (terms s.17 forbid robots/data mining), stockanalysis.com (terms forbid bots/scripts), allmind.ai (terms s.2.2(c),(f) forbid scraping/programmatic access; read 2026-11-03), gurufocus.com (login/paywall-gated), marketbeat.com (terms s.6 bar access other than through its interface, s.7.4 bars reproduction; read 2026-11-03; treated as not permitting scripted copying), reportify.cn / quartr / stocktaper (summaries or excerpts only).",
   "searches": [
@@ -342,7 +496,18 @@
    "SEC EDGAR full-text search (efts, CIK 0001524472, 2021-2026; 'Earnings Call', 'XYL.N', 'question-and-answer', 'Operator'+'analyst'): only transcripts are Forms 425 filed during the Evoqua merger (Q4 2022 call, Q1 2023 call, merger call 2023-01-23); none for this quarter",
    "Call date = Xylem 8-K Item 2.02 filing date (data.sec.gov submissions); Xylem releases at 6:55 a.m. ET and hosts the call at 9:00 a.m. ET the same day (business wire 'Xylem to release ... results' notices for 2024 Q4-2025 Q3; pattern also matches the panel's known dates 2022-02-03, 2022-08-02, 2024-10-31, 2026-02-10, 2026-04-28)",
    "web search ('Xylem earnings call transcript', site:xylem.com / siteassets queries): seekingalpha (Q1 2022-Q2 2025 transcripts), gurufocus, stockanalysis, reportify.cn, fintool.com; no official transcript found; none usable (see tos_note)",
-   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found"
+   "Webcast/replay: the IR events page (blocked) is the only place the company links it; no openly verifiable audio URL found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/XYL/transcripts/2026-year/2-quarter accepted (6498 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (6498 words, opening and Q&A present, call date 2026-07-28 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

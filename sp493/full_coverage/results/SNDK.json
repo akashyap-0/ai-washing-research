@@ -264,11 +264,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-05-07",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sndk/SNDK_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/sndk/transcripts/327499-q3-2025/",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms prohibit bots/scripts/scrapers/automated access (exempts robots.txt-respecting crawlers) and republishing in full; treated as forbidden for saving transcripts; marketbeat.com: terms: may not access Services by any means other than MarketBeat's interface; no copying; investing.com: terms prohibit use, store, reproduce of site data; equibles.com: terms prohibit scrape or crawl outside API/MCP; seekingalpha.com: not fetched; terms known to restrict automated access; alphastreet.com: 403 on terms/pages; not used; reportify.cn: terms page 404 (terms not found); Chinese aggregator not used",
   "searches": [
@@ -277,7 +277,18 @@
    "sandisk.com press releases: pre-announcements only, say webcast replay hosted on investor.sandisk.com (not reachable)",
    "stockanalysis.com/stocks/sndk/transcripts/ lists calls; logged 'terms forbid automated access' (see tos_note)",
    "marketbeat, investing.com, equibles.com: logged 'terms forbid automated access'",
-   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable"
+   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/sndk/transcripts/327499-q3-2025/ accepted (6328 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (6328 words, opening and Q&A present, call date 2025-05-07 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -285,11 +296,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-08-14",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sndk/SNDK_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/sndk/transcripts/343655-q4-2025/",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms prohibit bots/scripts/scrapers/automated access (exempts robots.txt-respecting crawlers) and republishing in full; treated as forbidden for saving transcripts; marketbeat.com: terms: may not access Services by any means other than MarketBeat's interface; no copying; investing.com: terms prohibit use, store, reproduce of site data; equibles.com: terms prohibit scrape or crawl outside API/MCP; seekingalpha.com: not fetched; terms known to restrict automated access; alphastreet.com: 403 on terms/pages; not used; reportify.cn: terms page 404 (terms not found); Chinese aggregator not used",
   "searches": [
@@ -298,7 +309,18 @@
    "sandisk.com press releases: pre-announcements only, say webcast replay hosted on investor.sandisk.com (not reachable)",
    "stockanalysis.com/stocks/sndk/transcripts/ lists calls; logged 'terms forbid automated access' (see tos_note)",
    "marketbeat, investing.com, equibles.com: logged 'terms forbid automated access'",
-   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable"
+   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/sndk/transcripts/343655-q4-2025/ accepted (6937 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (6937 words, opening and Q&A present, call date 2025-08-14 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -306,11 +328,11 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2025-11-06",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sndk/SNDK_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SNDK/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms prohibit bots/scripts/scrapers/automated access (exempts robots.txt-respecting crawlers) and republishing in full; treated as forbidden for saving transcripts; marketbeat.com: terms: may not access Services by any means other than MarketBeat's interface; no copying; investing.com: terms prohibit use, store, reproduce of site data; equibles.com: terms prohibit scrape or crawl outside API/MCP; seekingalpha.com: not fetched; terms known to restrict automated access; alphastreet.com: 403 on terms/pages; not used; reportify.cn: terms page 404 (terms not found); Chinese aggregator not used",
   "searches": [
@@ -319,7 +341,18 @@
    "sandisk.com press releases: pre-announcements only, say webcast replay hosted on investor.sandisk.com (not reachable)",
    "stockanalysis.com/stocks/sndk/transcripts/ lists calls; logged 'terms forbid automated access' (see tos_note)",
    "marketbeat, investing.com, equibles.com: logged 'terms forbid automated access'",
-   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable"
+   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SNDK/transcripts/2026-year/1-quarter accepted (8277 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8277 words, opening and Q&A present, call date 2025-11-06 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -327,11 +360,11 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-01-29",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sndk/SNDK_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SNDK/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms prohibit bots/scripts/scrapers/automated access (exempts robots.txt-respecting crawlers) and republishing in full; treated as forbidden for saving transcripts; marketbeat.com: terms: may not access Services by any means other than MarketBeat's interface; no copying; investing.com: terms prohibit use, store, reproduce of site data; equibles.com: terms prohibit scrape or crawl outside API/MCP; seekingalpha.com: not fetched; terms known to restrict automated access; alphastreet.com: 403 on terms/pages; not used; reportify.cn: terms page 404 (terms not found); Chinese aggregator not used",
   "searches": [
@@ -340,7 +373,18 @@
    "sandisk.com press releases: pre-announcements only, say webcast replay hosted on investor.sandisk.com (not reachable)",
    "stockanalysis.com/stocks/sndk/transcripts/ lists calls; logged 'terms forbid automated access' (see tos_note)",
    "marketbeat, investing.com, equibles.com: logged 'terms forbid automated access'",
-   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable"
+   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SNDK/transcripts/2026-year/2-quarter accepted (9007 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9007 words, opening and Q&A present, call date 2026-01-29 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -348,11 +392,11 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-04-30",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sndk/SNDK_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SNDK/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms prohibit bots/scripts/scrapers/automated access (exempts robots.txt-respecting crawlers) and republishing in full; treated as forbidden for saving transcripts; marketbeat.com: terms: may not access Services by any means other than MarketBeat's interface; no copying; investing.com: terms prohibit use, store, reproduce of site data; equibles.com: terms prohibit scrape or crawl outside API/MCP; seekingalpha.com: not fetched; terms known to restrict automated access; alphastreet.com: 403 on terms/pages; not used; reportify.cn: terms page 404 (terms not found); Chinese aggregator not used",
   "searches": [
@@ -361,7 +405,18 @@
    "sandisk.com press releases: pre-announcements only, say webcast replay hosted on investor.sandisk.com (not reachable)",
    "stockanalysis.com/stocks/sndk/transcripts/ lists calls; logged 'terms forbid automated access' (see tos_note)",
    "marketbeat, investing.com, equibles.com: logged 'terms forbid automated access'",
-   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable"
+   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SNDK/transcripts/2026-year/3-quarter accepted (8901 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8901 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
@@ -369,11 +424,11 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q4",
   "call_date": "2026-08-05",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/sndk/SNDK_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/SNDK/transcripts/2026-year/4-quarter",
   "audio_url": "",
   "tos_note": "stockanalysis.com: terms prohibit bots/scripts/scrapers/automated access (exempts robots.txt-respecting crawlers) and republishing in full; treated as forbidden for saving transcripts; marketbeat.com: terms: may not access Services by any means other than MarketBeat's interface; no copying; investing.com: terms prohibit use, store, reproduce of site data; equibles.com: terms prohibit scrape or crawl outside API/MCP; seekingalpha.com: not fetched; terms known to restrict automated access; alphastreet.com: 403 on terms/pages; not used; reportify.cn: terms page 404 (terms not found); Chinese aggregator not used",
   "searches": [
@@ -382,7 +437,18 @@
    "sandisk.com press releases: pre-announcements only, say webcast replay hosted on investor.sandisk.com (not reachable)",
    "stockanalysis.com/stocks/sndk/transcripts/ lists calls; logged 'terms forbid automated access' (see tos_note)",
    "marketbeat, investing.com, equibles.com: logged 'terms forbid automated access'",
-   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable"
+   "Transcripts exist on third-party sites whose terms forbid automated copying; no official transcript reachable",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SNDK/transcripts/2026-year/4-quarter accepted (8748 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8748 words, opening and Q&A present, call date 2026-08-05 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]

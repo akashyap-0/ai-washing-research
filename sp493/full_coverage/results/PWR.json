@@ -512,17 +512,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "2026_Q2",
   "call_date": "2026-07-30",
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "outcome": "new_complete",
+  "transcript_quality": "official_machine_transcript",
+  "file": "sp493/full_coverage/raw/official_machine_transcript/pwr/PWR_2026_Q2_official_machine_transcript.md",
+  "source_publisher": "PWR official recording (machine transcript)",
+  "source_url": "https://investors.quantaservices.com/_assets/_fc5bb11e4a851e00d4a3eb0311aa0c81/quantaservices/db/918/10547/file/PWR+2Q26+Earnings+Call.mp3",
   "audio_url": "https://investors.quantaservices.com/_assets/_fc5bb11e4a851e00d4a3eb0311aa0c81/quantaservices/db/918/10547/file/PWR+2Q26+Earnings+Call.mp3",
   "tos_note": "not used",
   "searches": [
    "IR site investors.quantaservices.com: robots.txt allows; financial-results page has no transcript links; ir-calendar lists only 2026 events, no transcript files; sitemap has no event archive pages",
    "WebSearch for secondary transcripts not performed: session web-search budget exhausted; secondary sites not checked",
-   "Webcast Replay mp3 on IR calendar detail page 20260730; HEAD returned 200 audio/mpeg, 18 MB; no transcript on page"
+   "Webcast Replay mp3 on IR calendar detail page 20260730; HEAD returned 200 audio/mpeg, 18 MB; no transcript on page",
+   "recording https://investors.quantaservices.com/_assets/_fc5bb11e4a851e00d4a3eb0311aa0c81/quantaservices/db/918/10547/file/PWR+2Q26+Earnings+Call.mp3 (HTTP 200, sha256 c11e66231aa5ce1b...) listed at https://investors.quantaservices.com/_assets/_fc5bb11e4a851e00d4a3eb0311aa0c81/quantaservices/db/918/10547/file/PWR+2Q26+Earnings+Call.mp3"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-2",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "official recording transcribed locally (faster-whisper 1.2.1, model small.en (CTranslate2 int8, CPU), {'beam_size': 5, 'language': 'en', 'vad_filter': True}); checks {'duration_min': 60.9, 'words': 9802, 'wpm': 161.1, 'coverage': 1.0, 'named': True, 'qa': True, 'call': True, 'max_repeat': 1}; meets the machine-transcript standard"
+   }
   ]
  }
 ]

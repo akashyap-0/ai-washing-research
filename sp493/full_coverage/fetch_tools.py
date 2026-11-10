@@ -24,11 +24,16 @@ CACHE = ROOT / "cache" / "sp493_sources" / "pages"
 UA = "gtown-research-bot/1.0 (academic research; Georgetown student project)"
 DELAY = 5.0
 _last = {}
+REFUSAL = {403, 429, 503}
+BLOCKED_HOSTS = {}   # host -> refusal status seen this run
+_refused = {}
 
 
 def polite_get(url, timeout=60, binary=False):
     """Return (status, text-or-bytes, cache_path). Never retries past an error page; never sends credentials."""
     host = urlparse(url).netloc
+    if host in BLOCKED_HOSTS:   # the host refused us earlier in this run: send nothing more to it
+        return -1, f"not requested: {host} returned {BLOCKED_HOSTS[host]} earlier in this run (backing off)", None
     wait = DELAY - (time.time() - _last.get(host, 0))
     if wait > 0:
         time.sleep(wait)
@@ -49,6 +54,15 @@ def polite_get(url, timeout=60, binary=False):
     (d / f"{key}.json").write_text(json.dumps({"url": url, "final_url": final, "status": status, "bytes": len(data),
                                                 "sha256": hashlib.sha256(data).hexdigest(),
                                                 "retrieved": time.strftime("%Y-%m-%d %H:%M:%S")}), encoding="utf-8")
+    # circuit breaker (added 2026-11-05 after MarketBeat began answering 403 mid-sweep): two refusals in a row from
+    # a host (403 / 429 / 503) stop all further requests to it for the rest of the process. Never retried around.
+    if status in REFUSAL:
+        _refused[host] = _refused.get(host, 0) + 1
+        if _refused[host] >= 2 or status == 429:
+            BLOCKED_HOSTS[host] = status
+            print(f"[fetch_tools] {host} returned {status}; no further requests to it in this run", flush=True)
+    else:
+        _refused[host] = 0
     if binary:
         return status, data, cp
     return status, data.decode("utf-8", errors="replace"), cp
@@ -58,8 +72,8 @@ def cached_get(url, binary=False):
     """The cached response for url if one was already fetched (no new request), else polite_get."""
     key = hashlib.sha256(url.encode()).hexdigest()[:20]
     d = CACHE / urlparse(url).netloc
-    if (d / f"{key}.json").exists():
-        meta = json.loads((d / f"{key}.json").read_text(encoding="utf-8"))
+    meta = json.loads((d / f"{key}.json").read_text(encoding="utf-8")) if (d / f"{key}.json").exists() else None
+    if meta and meta["status"] not in REFUSAL:   # a cached refusal is not the page: ask again (breaker permitting)
         data = gzip.decompress((d / f"{key}.bin.gz").read_bytes())
         return meta["status"], data if binary else data.decode("utf-8", errors="replace"), d / f"{key}.bin.gz"
     return polite_get(url, binary=binary)
@@ -246,6 +260,6 @@ def quality(body, names, min_words=1500):
     low = body.lower()
     words = len(body.split())
     return {"words": words, "named": any(n in low for n in names),
-            "qa": bool(re.search(r"question[- ]and[- ]answer|first question|next question|\[operator instructions\]", low)),
-            "opening": bool(re.search(r"welcome|good (morning|afternoon|day|evening)|thank you for (joining|standing by)", low[:4000])),
+            "qa": bool(re.search(r"question[- ]and[- ]answer|first question|next question|\[operator instructions\]|ask a question|your line is (now )?open|from the line of", low)),
+            "opening": bool(re.search(r"welcome|good (morning|afternoon|day|evening)|thank you for (joining|standing by)|thanks for joining|thank you all for joining", low[:4000])),
             "ok": words >= min_words}

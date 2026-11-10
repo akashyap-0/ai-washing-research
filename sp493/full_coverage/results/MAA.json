@@ -16,19 +16,30 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2021-year/4-quarter accepted (9176 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2021_Q4_4Q21_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2021/q4/MAA.ER.4Q21.Conference-Call-Script.Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_4Q21_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2021-year/4-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2021_Q4_4Q21_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9176 words, opening and Q&A present, call date 2022-02-03 maps to 2021 Q4); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "1Q22",
-  "call_date": "2022-04-28",
+  "call_date": "2022-04-30",
   "audio_url": "",
   "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
   "searches": [
@@ -37,19 +48,30 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2022-year/1-quarter accepted (10961 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q1_1Q22_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2022/q1/MAA.1Q22.ER-Conference-Call-Script.Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_1Q22_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2022-year/1-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q1_1Q22_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10961 words, opening and Q&A present, call date 2022-04-30 maps to 2022 Q1); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 2,
   "fiscal_period_label": "2Q22",
-  "call_date": "2022-07-27",
+  "call_date": "2022-07-28",
   "audio_url": "",
   "tos_note": "ir.maac.com: official company IR site; robots allow, crawl-delay 10 honored. Secondary sites: stockanalysis.com terms forbid automated access; gurufocus terms unreadable (403)",
   "searches": [
@@ -58,13 +80,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2022-year/2-quarter accepted (10515 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q2_2Q22_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2022/q2/MAA.2Q22.Earnings-Conference-Call.Prepared-Comments.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_2Q22_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2022-year/2-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q2_2Q22_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10515 words, opening and Q&A present, call date 2022-07-28 maps to 2022 Q2); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
@@ -79,13 +112,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2022-year/3-quarter accepted (12746 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q3_3Q22_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_events/2022/3Q22/MAA.3Q22.Earnings-Conference-Call.Prepared-Comments.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_3Q22_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2022-year/3-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q3_3Q22_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12746 words, opening and Q&A present, call date 2022-10-27 maps to 2022 Q3); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2022,
@@ -100,13 +144,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2022-year/4-quarter accepted (11582 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q4_4Q22_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_events/2023/MAA.4Q22-Conference-Call-Prepared-Comments.Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_4Q22_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2022-year/4-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2022_Q4_4Q22_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11582 words, opening and Q&A present, call date 2023-02-02 maps to 2022 Q4); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
@@ -121,13 +176,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2023-year/1-quarter accepted (10541 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q1_1Q23_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_downloads/2023/MAA-1Q23-Conference-Call-Prepared-Comments-Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_1Q23_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2023-year/1-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q1_1Q23_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10541 words, opening and Q&A present, call date 2023-04-27 maps to 2023 Q1); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
@@ -142,13 +208,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2023-year/2-quarter accepted (9570 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q2_2Q23_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2023/q2/MAA-2Q23-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_2Q23_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2023-year/2-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q2_2Q23_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9570 words, opening and Q&A present, call date 2023-07-27 maps to 2023 Q2); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
@@ -163,13 +240,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2023-year/3-quarter accepted (12306 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q3_3Q23_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2023/q3/MAA-3Q23-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_3Q23_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2023-year/3-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q3_3Q23_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12306 words, opening and Q&A present, call date 2023-10-26 maps to 2023 Q3); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2023,
@@ -184,13 +272,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2023-year/4-quarter accepted (12747 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q4_4Q23_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2023/q4/MAA-4Q23-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_4Q23_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2023-year/4-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2023_Q4_4Q23_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (12747 words, opening and Q&A present, call date 2024-02-08 maps to 2023 Q4); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
@@ -205,13 +304,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2024-year/1-quarter accepted (10664 words)"
   ],
-  "outcome": "audio_available",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": ""
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_1Q24_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2024-year/1-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "audio_available",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10664 words, opening and Q&A present, call date 2024-05-02 maps to 2024 Q1); previous status audio_available"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
@@ -226,13 +336,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2024-year/2-quarter accepted (10921 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q2_2Q24_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2024/q2/MAA-2Q24-Earnings-Conference-Call-Prepared-Comments.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_2Q24_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2024-year/2-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q2_2Q24_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10921 words, opening and Q&A present, call date 2024-08-01 maps to 2024 Q2); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
@@ -247,13 +368,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2024-year/3-quarter accepted (10546 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q3_3Q24_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2024/q3/MAA-3Q24-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_3Q24_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2024-year/3-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q3_3Q24_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10546 words, opening and Q&A present, call date 2024-10-31 maps to 2024 Q3); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2024,
@@ -268,13 +400,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2024-year/4-quarter accepted (14046 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q4_4Q24_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2024/q4/MAA-4Q24-Earnings-Conference-Call-Prepared-Comments-Final.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_4Q24_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2024-year/4-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2024_Q4_4Q24_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (14046 words, opening and Q&A present, call date 2025-02-06 maps to 2024 Q4); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
@@ -289,13 +432,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2025-year/1-quarter accepted (9467 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q1_1Q25_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2025/q1/MAA-1Q25-Earnings-Conference-Call-Prepared-Comments.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_1Q25_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2025-year/1-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q1_1Q25_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9467 words, opening and Q&A present, call date 2025-05-01 maps to 2025 Q1); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
@@ -310,13 +464,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2025-year/2-quarter accepted (10770 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q2_2Q25_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2025/q2/MAA-2Q25-Earnings-Conference-Call-Prepared-Comments.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_2Q25_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2025-year/2-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q2_2Q25_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10770 words, opening and Q&A present, call date 2025-07-31 maps to 2025 Q2); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
@@ -331,13 +496,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2025-year/3-quarter accepted (10238 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q3_3Q25_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2025/q3/MAA-3Q25-Earnings-Conference-Call-Prepared-Comments.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_3Q25_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2025-year/3-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q3_3Q25_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10238 words, opening and Q&A present, call date 2025-10-30 maps to 2025 Q3); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2025,
@@ -352,13 +528,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2025-year/4-quarter accepted (9433 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q4_4Q25_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2025/q4/MAA-Transcript-EarningsConferenceCall-4Q25.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_4Q25_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2025-year/4-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2025_Q4_4Q25_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9433 words, opening and Q&A present, call date 2026-02-05 maps to 2025 Q4); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2026,
@@ -373,13 +560,24 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2026-year/1-quarter accepted (7687 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2026_Q1_1Q26_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_events/2026/MAA-1Q26-Earnings-Conference-Call-Prepared-Comments.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_1Q26_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2026-year/1-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2026_Q1_1Q26_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7687 words, opening and Q&A present, call date 2026-04-30 maps to 2026 Q1); previous status partial_only"
+   }
+  ]
  },
  {
   "calendar_year": 2026,
@@ -394,12 +592,23 @@
    "ir.maac.com FinancialReport.svc: only earnings release/supplement PDFs, no transcripts",
    "stockanalysis.com: terms forbid automated access; not used (2 pages fetched before reading terms, discarded unsaved)",
    "gurufocus.com: terms page returned 403, transcript pages gated/excerpt-only in search results; not used",
-   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found"
+   "WebSearch 'MAA Q1 2024 earnings call transcript': only Yahoo/GuruFocus excerpts and moomoo AI summary; no free full text found",
+   "2026-11-04 sweep: https://www.roic.ai/quote/MAA/transcripts/2026-year/2-quarter accepted (9307 words)"
   ],
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/maa/MAA_2026_Q2_2Q26_official_text.md",
-  "source_publisher": "MAA IR (ir.maac.com)",
-  "source_url": "https://ir.maac.com/files/doc_financials/2026/q2/MAA-2Q26-Earnings-Conference-Call-Prepared-Comments.pdf"
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/maa/MAA_2Q26_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/MAA/transcripts/2026-year/2-quarter",
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/maa/MAA_2026_Q2_2Q26_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9307 words, opening and Q&A present, call date 2026-07-30 maps to 2026 Q2); previous status partial_only"
+   }
+  ]
  }
 ]

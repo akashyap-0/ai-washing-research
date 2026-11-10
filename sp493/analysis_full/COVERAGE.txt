@@ -1,0 +1,1 @@
+call_measures.csv covers 4898 complete company-quarters whose transcript is on this machine; 5590 more are complete in the ledger but their text is not here ({'secondary': 5590}). Rerun run_measure.py and this script after copying the private transcript repo into sp493/ to cover all of them.

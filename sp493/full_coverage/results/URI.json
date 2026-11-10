@@ -488,18 +488,29 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "2025_Q4",
   "call_date": "2026-01-29",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "https://bullfincher.io/companies/united-rentals/earnings-call/fy2025-q4",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/uri/URI_2025_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/URI/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "insidermonkey: terms forbid automated retrieval; bullfincher: terms not found",
   "searches": [
    "investors.unitedrentals.com events-and-presentations and quarterly-results pages: archive widgets load dynamically, no transcript links in static HTML or via fetch",
    "web search 'United Rentals URI earnings call transcript <quarter>': secondary results found (AlphaStreet mirror, Insider Monkey, Bullfincher, GuruFocus, Quartr, Investing.com summaries); no official transcript",
    "insidermonkey.com terms: explicitly forbid robots/automatic retrieval, not used",
-   "bullfincher.io: page shows full text but says 'Sign in to download transcript'; no terms page found (404); not bulk-pulled pending human decision"
+   "bullfincher.io: page shows full text but says 'Sign in to download transcript'; no terms page found (404); not bulk-pulled pending human decision",
+   "2026-11-04 sweep: https://www.roic.ai/quote/URI/transcripts/2025-year/4-quarter accepted (7489 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7489 words, opening and Q&A present, call date 2026-01-29 maps to 2025 Q4); previous status requires_review"
+   }
   ]
  },
  {

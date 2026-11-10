@@ -52,10 +52,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--host", required=True)
     ap.add_argument("--sample-per-firm", type=int, default=0)
+    ap.add_argument("--tickers", default="", help="comma-separated tickers to audit in full (default: all firms)")
     a = ap.parse_args()
     seen = set()
     if OUT.exists():
-        seen = {r["file"] for r in csv.DictReader(open(OUT, encoding="utf-8"))}
+        seen = {r["file"] for r in csv.DictReader(open(OUT, encoding="utf-8")) if r["http_status"] == "200"}  # refused fetches are re-audited later
     todo = defaultdict(list)
     for p in sorted(ft.RESULTS.glob("*.json")):
         for o in json.loads(p.read_text(encoding="utf-8")):
@@ -63,6 +64,8 @@ def main():
                 todo[p.stem].append(o)
     new = not OUT.exists()
     for tk, rows in sorted(todo.items()):
+        if a.tickers and tk not in a.tickers.split(","):
+            continue
         rows = rows[:a.sample_per_firm] if a.sample_per_firm else rows
         for o in rows:
             f = o["file"]
@@ -70,6 +73,12 @@ def main():
                 continue
             url = o["source_url"].split("#")[0]
             st, page, _ = ft.cached_get(url)
+            if st in (-1, 403, 429, 503):   # host refused: log it, never judge from it, stop asking that host
+                ft.log_attempt(PH, tk, o["calendar_year"], str(o["calendar_quarter"]).lstrip("Q"), "audit saved file against source", url, st, "not audited (host refused)", f, "")
+                if urlparse(url).netloc in ft.BLOCKED_HOSTS:
+                    print("host refused; stopping audit", flush=True)
+                    return
+                continue
             d, paras, body = source_paras(urlparse(url).netloc, page) if st == 200 else ({}, [], "")
             saved = norm((ROOT / f).read_text(encoding="utf-8", errors="replace").partition("\n---\n")[2])
             found = sum(1 for x in paras if norm(x)[:300] in saved)

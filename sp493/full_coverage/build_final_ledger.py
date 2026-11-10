@@ -29,6 +29,7 @@ import os
 import re
 import subprocess
 import sys
+from urllib.parse import urlparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -175,7 +176,13 @@ NO_CALL_FIRMS = {   # firms whose logs state they hold no quarterly earnings cal
     "EXPD": "Expeditors does not host earnings calls; answers written investor questions in 8-K filings",
 }
 NO_CALL_SLOTS = {("VMRK", 2026, 2): "Q2 2026 press release states no conference call was held (AvalonBay merger); "
-                                     "management presentation only"}
+                                     "management presentation only",
+                 # checked 2026-11-05: results releases say Kenvue will not host a call (pending Kimberly-Clark deal);
+                 # the 8-Ks carry the press release only, no prepared-remarks script
+                 **{("KVUE", y, q): f"no earnings call held for {y} Q{q}: the results release states Kenvue will not "
+                                    "host a quarterly conference call (pending Kimberly-Clark transaction); no prepared "
+                                    "remarks published (8-K exhibit is the press release only)"
+                    for y, q in ((2025, 4), (2026, 1), (2026, 2))}}
 NOT_YET_PUBLIC = {"VYLR"}    # listed 2026-10-01, after the window: no slot falls on or after its listing
 CEG_NOTE = ("Boundary checked 2026-11-04: CEG listed 2022-02-02; web searches found no standalone Constellation call for "
             "Q4 2021 (that quarter was reported under Exelon), so the slot stays pre_ipo")
@@ -268,6 +275,37 @@ EXTRA = [
     *[(f"sp493/full_coverage/raw/secondary_verbatim/vrsn/{Path(p).name}", "orphan file (VRSN results log missing)",
        "valid_unlogged_file", "complete MarketBeat transcript; VRSN results log rebuilt from the file headers",
        "canonical (VRSN.json created)") for p in sorted(glob.glob(str(FC / "raw/secondary_verbatim/vrsn/*.md")))],
+    # 2026-11-05: files flagged by the recovery-3 sweep and by the stricter opening / LLM-text screen
+    *[(f"sp493/full_coverage/raw/secondary_verbatim/cohr/COHR_FY22_Q{n}_secondary_verbatim.md",
+       "company name absent from first 6,000 characters", "false_positive_name_check",
+       "correct company: Coherent Corp. was II-VI Incorporated until its September 2022 rename, and the call names II-VI",
+       "valid transcript; no change") for n in (2, 3, 4)],
+    ("sp493/full_coverage/raw/secondary_verbatim/mpwr/MPWR_2024_Q3_secondary_verbatim.md",
+     "company name absent from first 6,000 characters", "false_positive_name_check",
+     "correct company: Monolithic Power Systems calls itself MPS ('the MPS Third Quarter 2024 Earnings Webinar')",
+     "valid transcript; no change"),
+    ("sp493/full_coverage/raw/secondary_verbatim/sna/SNA_2025_Q1_secondary_verbatim_roic.md",
+     "no call opening in first 1,500 characters", "truncated_start",
+     "ROIC text begins at the operator's Q&A hand-off; prepared remarks missing (Snap-on named later in the text)",
+     "partial material; slot partial_only (fix_screen_defects.py)"),
+    ("sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2025_Q4_secondary_verbatim.md",
+     "no call opening in first 1,500 characters", "truncated_start",
+     "MarketBeat/Quartr text begins mid-Q&A at 00:52:27, 1,953 words", "partial material; slot partial_only (fix_screen_defects.py)"),
+    ("sp493/full_coverage/raw/secondary_verbatim/amgn/AMGN_2026_Q2_secondary_verbatim.md",
+     "manual: opening screen review", "truncated_start",
+     "MarketBeat/Quartr text begins mid-Q&A at about 00:33, 4,819 words", "partial material; slot partial_only (fix_screen_defects.py)"),
+    ("sp493/full_coverage/raw/secondary_verbatim/irm/IRM_2025_Q1_secondary_verbatim.md",
+     "no call opening in first 1,500 characters", "truncated_start",
+     "MarketBeat/Quartr text begins mid-way through the CEO's prepared remarks; operator and IR introduction missing",
+     "partial material; slot partial_only (fix_screen_defects.py)"),
+    ("sp493/full_coverage/raw/secondary_verbatim/bsx/BSX_2025_Q4_secondary_verbatim.md",
+     "no call opening in first 1,500 characters", "truncated_start",
+     "source text begins mid-CFO remarks ('$0.06, grew 22%'); the file header already says PARTIAL",
+     "partial material; slot partial_only (as logged)"),
+    ("sp493/full_coverage/raw/secondary_verbatim/ldos/LDOS_2025_Q2_secondary_verbatim.md",
+     "no call opening in first 1,500 characters", "false_positive_opening_check",
+     "source text starts with the pre-call hold music transcribed by the provider; the operator's welcome, IR "
+     "introduction, prepared remarks and Q&A follow in full", "valid transcript; no change"),
 ]
 for f, flag, dsp, ev, eff in EXTRA:
     disp_rows.append((f, flag, dsp, ev, eff))
@@ -528,10 +566,38 @@ def next_action(r):
     return STATUS_NEXT[r["coverage_status"]]
 
 
+# Recovery-phase attempts that did not end in an accepted transcript live only in recovery_log.csv: add them to the
+# slot's search record (slot rows, plus the firm's listing pages), and say plainly when a host refused the request.
+REC_SLOT, REC_FIRM = collections.defaultdict(list), collections.defaultdict(list)
+for x in (rd(COV / "recovery_log.csv") if (COV / "recovery_log.csv").exists() else []):
+    if not x["url"] or not x["phase"].startswith("recovery-"):
+        continue
+    st = x["http_status"]
+    res = (f"HTTP {st} refused, not searched" if st in ("403", "429", "503", "-1")
+           else f"HTTP {st}: {x['outcome']}" + (f" ({x['note'][:80]})" if x["note"] and x["outcome"] == "rejected" else ""))
+    s = f"{x['date']} {x['phase']} {x['action']}: {x['url']} {res}"
+    if x["calendar_year"]:
+        REC_SLOT[(x["ticker"], x["calendar_year"], str(x["calendar_quarter"]).lstrip("Q"))].append((s, st, x["url"]))
+    else:
+        REC_FIRM[x["ticker"]].append((s, st, x["url"]))
+
+
+def refused_hosts(tk, k):
+    """Hosts whose most recent answer for this firm/slot was a refusal (so the source was never actually searched)."""
+    last = {}
+    for s, st, url in REC_FIRM[tk] + REC_SLOT[k]:
+        h = urlparse(url).netloc
+        if h:
+            last[h] = st
+    return sorted(h for h, st in last.items() if st in ("403", "429", "503", "-1"))
+
+
 for r in unres:
     k = (r["ticker"], r["calendar_year"], r["calendar_quarter"])
     o = results.get(k, {})
     srch = searches_of(o) if o else [s for s in r["search_evidence"].split(" | ") if s]
+    srch = srch + [s for s, _, _ in REC_FIRM[r["ticker"]]] + [s for s, _, _ in REC_SLOT[k]]
+    refused = refused_hosts(r["ticker"], k)
     if k in ELIGIBILITY_OVERRIDES:
         srch = ["WebSearch 2026-11-04 'GE HealthCare fourth quarter 2022 earnings call ...': SEC 8-K exhibit (results "
                 "release) and Seeking Alpha transcript listing found; no openly accessible full transcript fetched"]
@@ -544,7 +610,10 @@ for r in unres:
                      "transcript_quality": r["transcript_quality"], "searches": " | ".join(srch),
                      "domains_checked": "; ".join(domains(srch + [r["secondary_source_url"]])),
                      "urls_checked": "; ".join(urls(srch + [o.get("source_url", ""), o.get("audio_url", ""), r["secondary_source_url"]])),
-                     "date_searched": when, "result": r["unresolved_reason"], "next_action": next_action(r)})
+                     "date_searched": when, "result": r["unresolved_reason"],
+                     "next_action": next_action(r) + (f"; first retry {', '.join(refused)}, which refused the automated "
+                                                      "request (HTTP 403/429) so it was never actually searched for this "
+                                                      "slot" if refused else "")})
 with open(COV / "transcript_source_search_log.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=list(log_rows[0]), lineterminator="\n")
     w.writeheader()

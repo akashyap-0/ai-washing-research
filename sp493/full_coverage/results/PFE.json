@@ -7,19 +7,30 @@
   "calendar_year": 2022,
   "calendar_quarter": 1,
   "fiscal_period_label": "2022_Q1",
-  "call_date": "",
-  "outcome": "requires_review",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2022-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/pfe/PFE_2022_Q1_secondary_verbatim.md",
+  "source_publisher": "StockAnalysis.com (Quartr data)",
+  "source_url": "https://stockanalysis.com/stocks/pfe/transcripts/20677-q1-2022/",
   "audio_url": "",
   "tos_note": "terms not found; no secondary site accessed",
   "searches": [
    "WebSearch 'Pfizer first quarter 2022 earnings call transcript' -> not performed (search budget exhausted)",
    "https://www.pfizer.com/investors/presentations -> HTTP 403",
    "https://investors.pfizer.com/Investors/Events--Presentations/default.aspx -> 404",
-   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed"
+   "https://www.pfizer.com/robots.txt -> Cloudflare challenge; not bypassed",
+   "2026-11-04 sweep: https://stockanalysis.com/stocks/pfe/transcripts/20677-q1-2022/ accepted (15853 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "requires_review",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at StockAnalysis.com (Quartr data) (15853 words, opening and Q&A present, call date 2022-05-03 maps to 2022 Q1); previous status requires_review"
+   }
   ]
  },
  {

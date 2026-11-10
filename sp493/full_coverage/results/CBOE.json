@@ -171,17 +171,29 @@
   "fiscal_period_label": "Q2 2023",
   "call_date": "2023-08-04",
   "audio_url": "",
-  "outcome": "new_complete",
-  "transcript_quality": "secondary_verbatim",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q2-2023_secondary_verbatim.md",
+  "outcome": "unavailable_online",
+  "transcript_quality": "none",
+  "file": "",
   "source_publisher": "Roic AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/CBOE/transcripts/2023-year/2-quarter",
   "tos_note": "roic.ai: no terms-of-service page found (/terms, /terms-of-service, /terms-of-use 404; no footer link); robots.txt allows all",
   "searches": [
    "ir.cboe.com Event.svc feed: only prepared-remarks script PDF (no Q&A) for this call",
    "web search: transcripts on seekingalpha.com (terms forbid scraping, not used), gurufocus, alpharesearch, equibles (Cloudflare-blocked, not used)",
-   "roic.ai transcript page: full text with Q&A found"
-  ]
+   "roic.ai transcript page: full text with Q&A found",
+   "https://www.roic.ai/quote/CBOE/transcripts/2023-year/2-quarter: rejected 2026-11-05, ROIC text contains a language model's transcription instructions ('Rules: - Identify speakers: begin each speaking turn ...') inside the first speaker turn: publisher LLM output, not verbatim"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-4-screen",
+    "previous_outcome": "new_complete",
+    "previous_transcript_quality": "secondary_verbatim",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/cboe/CBOE_Q2-2023_secondary_verbatim.md",
+    "reason": "LLM-processed text: ROIC text contains a language model's transcription instructions ('Rules: - Identify speakers: begin each speaking turn ...') inside the first speaker turn: publisher LLM output, not verbatim; file quarantined, status restored"
+   }
+  ],
+  "quarantined_file": "sp493/full_coverage/quarantine/CBOE_Q2-2023_secondary_verbatim.md"
  },
  {
   "calendar_year": 2023,

@@ -248,10 +248,10 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "2025_Q3",
   "call_date": "2025-10-17",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/slb/SLB_2025_Q3_secondary_verbatim.md",
-  "source_publisher": "ROIC.ai",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/slb/SLB_2025_Q3_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
   "source_url": "https://www.roic.ai/quote/SLB/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "ROIC.ai terms page (/tos) not found with usable text; robots.txt allows crawling (Allow: /)",
@@ -260,7 +260,18 @@
    "web search: SLB transcript queries found MarketBeat/Seeking Alpha/StatementDog/GuruFocus/allmind listings",
    "marketbeat.com: TOS says agree not to access Services except through provided interface (treated as forbidding scripted access; not used)",
    "intrinsicalpha.com: TOS forbids robots/automatic access (not used)",
-   "roic.ai transcript page fetched; full prepared remarks and Q&A ; page truncated mid-Q&A"
+   "roic.ai transcript page fetched; full prepared remarks and Q&A ; page truncated mid-Q&A",
+   "2026-11-04 sweep: https://www.roic.ai/quote/SLB/transcripts/2025-year/3-quarter accepted (7075 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/slb/SLB_2025_Q3_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (7075 words, opening and Q&A present, call date 2025-10-17 maps to 2025 Q3); previous status partial_only"
+   }
   ]
  },
  {

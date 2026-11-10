@@ -8,17 +8,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY22_Q2",
   "call_date": "2022-02-24",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY22_Q2_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/9261/webcast_transcript/Q2-FY_22-Earnings-Script.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY22_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2022-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2022-year/2-quarter accepted (10258 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY22_Q2_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10258 words, opening and Q&A present, call date 2022-02-24 maps to 2021 Q4); previous status partial_only"
+   }
   ]
  },
  {
@@ -26,17 +37,28 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY22_Q3",
   "call_date": "2022-05-24",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY22_Q3_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/9262/webcast_transcript/Q3-FY-22-Earnings-Script-FINAL.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY22_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2022-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2022-year/3-quarter accepted (10582 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY22_Q3_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10582 words, opening and Q&A present, call date 2022-05-24 maps to 2022 Q1); previous status partial_only"
+   }
   ]
  },
  {
@@ -44,17 +66,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY22_Q4",
   "call_date": "2022-08-23",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY22_Q4_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/9263/webcast_transcript/FQ4-2022-Earnings-Script.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY22_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2022-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2022-year/4-quarter accepted (9498 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY22_Q4_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9498 words, opening and Q&A present, call date 2022-08-23 maps to 2022 Q2); previous status partial_only"
+   }
   ]
  },
  {
@@ -62,17 +95,28 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY25_Q3",
   "call_date": "2025-05-22",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY25_Q3_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/10275/webcast_transcript/Q3+FY25+Earnings+Script.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2025-year/3-quarter accepted (10093 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY25_Q3_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10093 words, opening and Q&A present, call date 2025-05-22 maps to 2025 Q1); previous status partial_only"
+   }
   ]
  },
  {
@@ -80,17 +124,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY25_Q4",
   "call_date": "2025-08-21",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY25_Q4_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/10311/webcast_transcript/Q4+FY25+Earnings+Script+%281%29.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2025-year/4-quarter accepted (8930 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY25_Q4_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8930 words, opening and Q&A present, call date 2025-08-21 maps to 2025 Q2); previous status partial_only"
+   }
   ]
  },
  {
@@ -98,17 +153,28 @@
   "calendar_quarter": 3,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2025-11-20",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY26_Q1_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/10339/webcast_transcript/Q1FY26+Earnings+Script+v1.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2026-year/1-quarter accepted (9895 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY26_Q1_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9895 words, opening and Q&A present, call date 2025-11-20 maps to 2025 Q3); previous status partial_only"
+   }
   ]
  },
  {
@@ -116,17 +182,28 @@
   "calendar_quarter": 4,
   "fiscal_period_label": "FY26_Q2",
   "call_date": "2026-02-26",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY26_Q2_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/10358/webcast_transcript/Q2FY26+Earnings+Script+02.26.2026.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2026-year/2-quarter accepted (9916 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY26_Q2_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9916 words, opening and Q&A present, call date 2026-02-26 maps to 2025 Q4); previous status partial_only"
+   }
   ]
  },
  {
@@ -134,17 +211,28 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q3",
   "call_date": "2026-05-20",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY26_Q3_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/10372/webcast_transcript/Q3FY26+Earnings+Script+%281%29.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2026-year/3-quarter accepted (9059 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY26_Q3_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9059 words, opening and Q&A present, call date 2026-05-20 maps to 2026 Q1); previous status partial_only"
+   }
   ]
  },
  {
@@ -152,17 +240,28 @@
   "calendar_quarter": 2,
   "fiscal_period_label": "FY26_Q4",
   "call_date": "2026-08-25",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/official_text/intu/INTU_FY26_Q4_official_text.md",
-  "source_publisher": "Intuit Inc. Investor Relations",
-  "source_url": "https://investors.intuit.com/_assets/_27ad81e176561e5fd1d1d1f7b763c077/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/intu/INTU_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/INTU/transcripts/2026-year/4-quarter",
   "audio_url": "",
   "tos_note": "IR site robots.txt only disallows /form-submit; no ToS bar on this file",
   "searches": [
    "investors.intuit.com/financials/quarterly-results: every quarter links only a 'Conference Call Remarks' script PDF (prepared remarks, no Q&A)",
    "web search 'Intuit earnings call transcript fiscal 2022/2025 Q&A': only gated/partial secondary pages (Seeking Alpha, GuruFocus, Dafinchi, Allmind show opening only); Seeking Alpha not used (gated, no automated access); fool.com excluded per instructions",
-   "no openly available audio URL found in IR events page"
+   "no openly available audio URL found in IR events page",
+   "2026-11-04 sweep: https://www.roic.ai/quote/INTU/transcripts/2026-year/4-quarter accepted (8499 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/official_text/intu/INTU_FY26_Q4_official_text.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8499 words, opening and Q&A present, call date 2026-08-25 maps to 2026 Q2); previous status partial_only"
+   }
   ]
  }
 ]

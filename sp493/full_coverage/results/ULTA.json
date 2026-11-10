@@ -84,18 +84,29 @@
   "calendar_quarter": 1,
   "fiscal_period_label": "FY26_Q1",
   "call_date": "2026-06-02",
-  "outcome": "partial_only",
-  "transcript_quality": "partial",
-  "file": "sp493/full_coverage/raw/secondary_verbatim/ulta/ULTA_FY26_Q1_secondary_verbatim.md",
-  "source_publisher": "MarketBeat (provided by Quartr)",
-  "source_url": "https://www.marketbeat.com/earnings/reports/2026-6-2-ulta-beauty-inc-stock/",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/ulta/ULTA_FY26_Q1_secondary_verbatim_roic.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/ULTA/transcripts/2027-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat terms (marketbeat.com/terms) restrict commercial resale/reproduction of content; no explicit ban on automated or scripted access found; robots.txt does not disallow /earnings/reports/. Fetched one page at a time, 5 s apart.",
   "searches": [
    "ulta.com/investor (IR site, Stock Passage platform): ir-calendar and past events list webcast only, no transcript or captions",
    "web search 'Ulta Beauty earnings call transcript Q1 2025' found gurufocus, insidermonkey, investing.com, bullfincher, allmind, marketbeat",
    "insidermonkey.com terms forbid robots/automated download: skipped; investing.com terms prohibit storing/reproducing data: skipped; gurufocus terms page 403",
-   "fetched https://www.marketbeat.com/earnings/reports/2026-6-2-ulta-beauty-inc-stock/: full transcript present"
+   "fetched https://www.marketbeat.com/earnings/reports/2026-6-2-ulta-beauty-inc-stock/: full transcript present",
+   "2026-11-04 sweep: https://www.roic.ai/quote/ULTA/transcripts/2027-year/1-quarter accepted (9082 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "partial_only",
+    "previous_transcript_quality": "partial",
+    "previous_file": "sp493/full_coverage/raw/secondary_verbatim/ulta/ULTA_FY26_Q1_secondary_verbatim.md",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9082 words, opening and Q&A present, call date 2026-06-02 maps to 2026 Q1); previous status partial_only"
+   }
   ]
  },
  {

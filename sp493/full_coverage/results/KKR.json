@@ -331,18 +331,29 @@
   "calendar_year": 2024,
   "calendar_quarter": 3,
   "fiscal_period_label": "2024_Q3",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "call_date": "2024-10-24",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/kkr/KKR_2024_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/KKR/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "",
   "searches": [
    "marketbeat.com earnings/reports kkr pages for 2024-10-29..2024-11-13: none had a transcript",
    "ir.kkr.com events page is JS-rendered; no transcript listing reachable",
-   "web search budget exhausted"
+   "web search budget exhausted",
+   "2026-11-04 sweep: https://www.roic.ai/quote/KKR/transcripts/2024-year/3-quarter accepted (10663 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10663 words, opening and Q&A present, call date 2024-10-24 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  }
 ]

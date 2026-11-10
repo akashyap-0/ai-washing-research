@@ -1,3 +1,10 @@
 url,ticker,calendar_year,calendar_quarter,reason
 https://www.roic.ai/quote/CMI/transcripts/2021-year/4-quarter,CMI,2021,4,"ROIC page carries the Meritor Inc. Q1 FY2022 call, not Cummins"
 https://www.roic.ai/quote/WST/transcripts/2023-year/3-quarter,WST,2023,3,"ROIC page carries the Westrock Coffee Q3 2023 call, not West Pharmaceutical Services"
+https://www.roic.ai/quote/CBOE/transcripts/2023-year/2-quarter,CBOE,2023,2,"ROIC text contains a language model's transcription instructions ('Rules: - Identify speakers: begin each speaking turn ...') inside the first speaker turn: publisher LLM output, not verbatim"
+https://www.roic.ai/quote/VST/transcripts/2025-year/4-quarter,VST,2025,4,"ROIC text contains a language model's reasoning and instructions ('{thought Let's double-check all details ...') inside the operator turn: publisher LLM output, not verbatim"
+https://www.roic.ai/quote/L/transcripts/2024-year/4-quarter,L,2024,4,"ROIC page carries the Loblaws Incorporated Q4 2024 call, not Loews Corporation"
+https://www.marketbeat.com/earnings/reports/2023-5-1-loews-co-stock/,L,2023,1,"page carries the CNA Financial Q1 2023 call (a Loews subsidiary with its own call), not Loews Corporation"
+https://www.marketbeat.com/earnings/reports/2023-4-30-loews-co-stock/,L,2023,1,"page carries the CNA Financial Q1 2023 call (a Loews subsidiary with its own call), not Loews Corporation"
+https://www.marketbeat.com/earnings/reports/2023-5-2-loews-co-stock/,L,2023,1,"page carries the CNA Financial Q1 2023 call (a Loews subsidiary with its own call), not Loews Corporation"
+https://stockanalysis.com/stocks/l/transcripts/52420-q1-2023/,L,2023,1,"page carries the CNA Financial Q1 2023 call (a Loews subsidiary with its own call), not Loews Corporation"

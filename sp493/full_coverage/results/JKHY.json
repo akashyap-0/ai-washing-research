@@ -6,305 +6,481 @@
  {
   "calendar_year": 2022,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q1",
+  "call_date": "2022-11-09",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY23_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2023-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2023-year/1-quarter accepted (9961 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9961 words, opening and Q&A present, call date 2022-11-09 maps to 2022 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2022,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q2",
+  "call_date": "2023-02-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY23_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2023-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2023-year/2-quarter accepted (10353 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10353 words, opening and Q&A present, call date 2023-02-08 maps to 2022 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q3",
+  "call_date": "2023-05-03",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY23_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2023-year/3-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2023-year/3-quarter accepted (11662 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11662 words, opening and Q&A present, call date 2023-05-03 maps to 2023 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY23_Q4",
+  "call_date": "2023-08-16",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY23_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2023-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2023-year/4-quarter accepted (9877 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9877 words, opening and Q&A present, call date 2023-08-16 maps to 2023 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q1",
+  "call_date": "2023-11-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY24_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2024-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2024-year/1-quarter accepted (9695 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9695 words, opening and Q&A present, call date 2023-11-08 maps to 2023 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2023,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q2",
+  "call_date": "2024-02-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY24_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2024-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2024-year/2-quarter accepted (11244 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11244 words, opening and Q&A present, call date 2024-02-07 maps to 2023 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q3",
+  "call_date": "2024-05-08",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY24_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2024-year/3-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2024-year/3-quarter accepted (11438 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11438 words, opening and Q&A present, call date 2024-05-08 maps to 2024 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY24_Q4",
+  "call_date": "2024-08-21",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY24_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2024-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2024-year/4-quarter accepted (9561 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9561 words, opening and Q&A present, call date 2024-08-21 maps to 2024 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q1",
+  "call_date": "2024-11-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY25_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2025-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2025-year/1-quarter accepted (9493 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (9493 words, opening and Q&A present, call date 2024-11-06 maps to 2024 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2024,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q2",
+  "call_date": "2025-02-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY25_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2025-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2025-year/2-quarter accepted (8934 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8934 words, opening and Q&A present, call date 2025-02-05 maps to 2024 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q3",
+  "call_date": "2025-05-07",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY25_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2025-year/3-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2025-year/3-quarter accepted (10729 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10729 words, opening and Q&A present, call date 2025-05-07 maps to 2025 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY25_Q4",
+  "call_date": "2025-08-20",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY25_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2025-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2025-year/4-quarter accepted (10894 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10894 words, opening and Q&A present, call date 2025-08-20 maps to 2025 Q2); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 3,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY26_Q1",
+  "call_date": "2025-11-05",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY26_Q1_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2026-year/1-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2026-year/1-quarter accepted (8988 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (8988 words, opening and Q&A present, call date 2025-11-05 maps to 2025 Q3); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2025,
   "calendar_quarter": 4,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY26_Q2",
+  "call_date": "2026-02-04",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY26_Q2_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2026-year/2-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2026-year/2-quarter accepted (11287 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11287 words, opening and Q&A present, call date 2026-02-04 maps to 2025 Q4); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 1,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY26_Q3",
+  "call_date": "2026-05-06",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY26_Q3_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2026-year/3-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2026-year/3-quarter accepted (11407 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (11407 words, opening and Q&A present, call date 2026-05-06 maps to 2026 Q1); previous status unavailable_online"
+   }
   ]
  },
  {
   "calendar_year": 2026,
   "calendar_quarter": 2,
-  "fiscal_period_label": "",
-  "call_date": "",
-  "outcome": "unavailable_online",
-  "transcript_quality": "none",
-  "file": "",
-  "source_publisher": "",
-  "source_url": "",
+  "fiscal_period_label": "FY26_Q4",
+  "call_date": "2026-08-19",
+  "outcome": "new_complete",
+  "transcript_quality": "secondary_verbatim",
+  "file": "sp493/full_coverage/raw/secondary_verbatim/jkhy/JKHY_FY26_Q4_secondary_verbatim.md",
+  "source_publisher": "ROIC AI (roic.ai)",
+  "source_url": "https://www.roic.ai/quote/JKHY/transcripts/2026-year/4-quarter",
   "audio_url": "",
   "tos_note": "MarketBeat: terms restrict access to its interface (treated as forbidding automation); roic.ai/stockanalysis terms not retrievable",
   "searches": [
    "ir.jackhenry.com robots.txt and /events-and-presentations: HTTP 403 Access Denied (Akamai) via curl and WebFetch; not bypassed",
    "WebSearch 'Jack Henry JKHY earnings call transcript fiscal 2023 Q1': MarketBeat, GuruFocus, Quartr/allmind, Seeking Alpha, SEC 8-K press release only (no transcript exhibit)",
    "marketbeat.com/earnings/transcripts/82613 exists (FY23 Q1) but MarketBeat terms s6: 'not access the Services by any means other than through the interface'; treated as forbidding scripted access",
-   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)"
+   "roic.ai/terms 403; stockanalysis.com/terms 404 (terms not found)",
+   "2026-11-04 sweep: https://www.roic.ai/quote/JKHY/transcripts/2026-year/4-quarter accepted (10786 words)"
+  ],
+  "history": [
+   {
+    "date": "2026-11-05",
+    "phase": "recovery-3",
+    "previous_outcome": "unavailable_online",
+    "previous_transcript_quality": "none",
+    "previous_file": "",
+    "reason": "sweep found a complete transcript at ROIC AI (roic.ai) (10786 words, opening and Q&A present, call date 2026-08-19 maps to 2026 Q2); previous status unavailable_online"
+   }
   ]
  }
 ]
