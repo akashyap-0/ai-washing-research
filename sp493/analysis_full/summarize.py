@@ -104,11 +104,14 @@ def mag7():
         words = sum(len(rm.WORD.findall(u["text"])) for u in units)
         aiw = sum(rm.ai_word_count(u["text"], machine) for u in units)
         n = len(units)
+        core = stats["ai"] - stats["flag_counts"].get("uncertain", 0)      # AI units with a core term
         out.append({"call_id": r["call_id"], "company": r["company"], "calendar_year": r["calendar_year"],
                     "calendar_quarter": r["calendar_quarter"], "unit_type": r["unit_type"],
                     "units_comparable_to_sentences": r["units_comparable_to_sentences"],
-                    "units": n, "ai_units": stats["ai"], "words": words, "ai_words": aiw,
-                    "ai_share": round(stats["ai"] / n, 6) if n else "", "ai_word_share": round(aiw / words, 6) if words else "",
+                    "units": n, "ai_units": stats["ai"], "ai_core_units": core, "words": words, "ai_words": aiw,
+                    "ai_share": round(stats["ai"] / n, 6) if n else "",
+                    "ai_core_share": round(core / n, 6) if n else "",
+                    "ai_word_share": round(aiw / words, 6) if words else "",
                     "source": "approved" if "pre2022_extra" not in str(p) else "pre2022_extra (unapproved source)"})
     with open(OUT / "mag7_word_share.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]))

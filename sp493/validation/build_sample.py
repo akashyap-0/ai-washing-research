@@ -2,7 +2,8 @@
 
 Reads   sp493/analysis_full/sentences.csv.gz (every classified unit, from run_measure.py)
 Writes  sp493/validation/
-          sample.csv               what coders see: unit id, firm, the sentence with one unit of context either side,
+          sample.csv               what coders see: an opaque id (V0001...), firm, the sentence with one unit of
+                                   context either side,
                                    blank label columns for two coders. LOCAL ONLY (git-excluded): holds transcript text.
           sample_key.csv           hidden strata and filter output per sampled unit, with sampling weights (committed)
           strata_population.csv   population count of every stratum cell (committed)
@@ -48,7 +49,8 @@ def order_key(seed, uid):
 
 
 def allocate(total, pop):
-    """Spread each tier's budget evenly over its non-empty cells, never above a cell's population."""
+    """Spread each tier's budget evenly over its non-empty cells, never above what a cell can supply.
+    pop here is each cell's capacity: units it can give under the per-firm cap (see main)."""
     alloc = {}
     for tier in TIERS:
         budget = round(total * BUDGET_SHARE[tier])
@@ -76,6 +78,7 @@ def main():
     args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     pop, short = collections.Counter(), collections.Counter()
+    firms_in = collections.defaultdict(collections.Counter)
     heaps = collections.defaultdict(list)            # per cell: the 4,000 lowest order keys (candidates)
     with gzip.open(SENT, "rt", encoding="utf-8") as f:
         for u in csv.DictReader(f):
@@ -85,6 +88,7 @@ def main():
                 short[cell] += 1
                 continue
             pop[cell] += 1
+            firms_in[cell][u["ticker"]] += 1
             item = (order_key(args.seed, u["unit_id"]), u["unit_id"], u["ticker"], u["calendar_year"],
                     u["calendar_quarter"], u["terms"])
             h = heaps[cell]
@@ -92,7 +96,10 @@ def main():
                 heapq.heappush(h, (-int(item[0][:15], 16), item))
             elif -h[0][0] > int(item[0][:15], 16):
                 heapq.heapreplace(h, (-int(item[0][:15], 16), item))
-    alloc = allocate(args.total, pop)
+    # a cell with few firms cannot fill its share under CELL_FIRM_CAP (the machine-transcript cells: about a dozen
+    # firms), so budget against what each cell can actually supply; the rest of the tier's budget moves elsewhere
+    capacity = {c: sum(min(n, CELL_FIRM_CAP) for n in fc.values()) for c, fc in firms_in.items()}
+    alloc = allocate(args.total, capacity)
     picked = []
     for cell, n in alloc.items():
         firms = collections.Counter()
@@ -117,20 +124,24 @@ def main():
     rng = random.Random(args.seed)
     rng.shuffle(picked)
     counts = collections.Counter(c for c, _ in picked)
+    # Coders see an opaque id (V0001, ... in shuffled order): the real unit id names the quarter, which would
+    # tell a coder whether the sentence is from before or after ChatGPT. The key maps it back (source_unit_id).
+    code = {it[1]: f"V{i:04d}" for i, (_, it) in enumerate(picked, 1)}
     with open(OUT / "sample.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["unit_id", "ticker", "previous_unit", "text", "next_unit",
                     "coder1_about_ai", "coder1_tone", "coder1_notes", "coder2_about_ai", "coder2_tone", "coder2_notes"])
         for cell, it in picked:
             prev, nxt = neighbours[it[1]]
-            w.writerow([it[1], it[2], text.get(prev, ""), text.get(it[1], ""), text.get(nxt, ""), "", "", "", "", "", ""])
+            w.writerow([code[it[1]], it[2], text.get(prev, ""), text.get(it[1], ""), text.get(nxt, ""),
+                        "", "", "", "", "", ""])
     with open(OUT / "sample_key.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["unit_id", "ticker", "calendar_year", "calendar_quarter", "period", "source_tier", "filter_tier",
-                    "matched_terms", "cell_population", "cell_sample", "weight"])
-        for cell, it in sorted(picked, key=lambda x: x[1][1]):
-            w.writerow([it[1], it[2], it[3], it[4], cell[0], cell[1], cell[2], it[5], pop[cell], counts[cell],
-                        round(pop[cell] / counts[cell], 3)])
+        w.writerow(["unit_id", "source_unit_id", "ticker", "calendar_year", "calendar_quarter", "period", "source_tier",
+                    "filter_tier", "matched_terms", "cell_population", "cell_sample", "weight"])
+        for cell, it in sorted(picked, key=lambda x: code[x[1][1]]):
+            w.writerow([code[it[1]], it[1], it[2], it[3], it[4], cell[0], cell[1], cell[2], it[5], pop[cell],
+                        counts[cell], round(pop[cell] / counts[cell], 3)])
     with open(OUT / "strata_population.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["period", "source_tier", "filter_tier", "population_units", "sampled",
