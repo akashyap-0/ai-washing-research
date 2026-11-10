@@ -1,0 +1,538 @@
+<title>S&amp;P 493 AI Talk Brief</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: a single research-memo column; findings as numbered sections, each a short claim then its evidence. */
+:root {
+  --bg: #fcfcfb; --panel: #f3f3f0; --fg: #0b0b0b; --fg-2: #52514e; --muted: #898781; --rule: #e1e0d9;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --ink-line: #3d3c39; --tip-bg: #ffffff;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1a1a19; --panel: #232322; --fg: #f0efec; --fg-2: #c3c2b7; --muted: #8a897f; --rule: #34332f;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --ink-line: #d6d5cc; --tip-bg: #2a2a28; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1a1a19; --panel: #232322; --fg: #f0efec; --fg-2: #c3c2b7; --muted: #8a897f; --rule: #34332f;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --ink-line: #d6d5cc; --tip-bg: #2a2a28; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--sans); }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; padding-bottom: 18px; border-bottom: 1px solid var(--rule); }
+.eyebrow { font: 500 12px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--fg-2); }
+h1 { font: 600 28px/1.2 var(--sans); margin: 0; text-wrap: balance; }
+.lede { color: var(--fg-2); margin: 0; max-width: 72ch; }
+section { display: grid; gap: 12px; padding-block: 22px; border-bottom: 1px solid var(--rule); }
+section:last-of-type { border-bottom: 0; }
+h2 { font: 600 18px/1.3 var(--sans); margin: 0; text-wrap: balance; display: flex; gap: 10px; align-items: baseline; }
+h2 .n { font: 500 13px var(--mono); color: var(--muted); }
+p { margin: 0; max-width: 74ch; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 24px; align-items: start; }
+@media (max-width: 760px) { .two { grid-template-columns: minmax(0, 1fr); } }
+ul.tight { margin: 0; padding-left: 18px; display: grid; gap: 6px; max-width: 74ch; }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.tbl { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; }
+thead th { font: 500 11.5px/1.3 var(--mono); letter-spacing: .03em; text-transform: uppercase; color: var(--fg-2); vertical-align: bottom; }
+td.key { display: flex; gap: 8px; align-items: center; }
+.swatch { width: 14px; height: 2px; border-radius: 1px; flex: none; }
+.note { font-size: 12.5px; color: var(--fg-2); max-width: 80ch; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.seg button { font: 500 12.5px var(--sans); color: var(--fg-2); background: transparent; border: 0; padding: 6px 12px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--panel); color: var(--fg); }
+.seg button:focus-visible { outline: 2px solid var(--s1); outline-offset: -2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--fg-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { fill: var(--fg-2); font: 11px var(--mono); }
+.chart .lab { fill: var(--fg); font: 500 11.5px var(--sans); }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .axis { stroke: var(--muted); stroke-width: 1; }
+.chart .event { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.chart .hair { stroke: var(--muted); stroke-width: 1; }
+.tip { position: absolute; pointer-events: none; background: var(--tip-bg); border: 1px solid var(--rule); border-radius: 6px;
+  padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 14px rgb(0 0 0 / .08); min-width: 150px; z-index: 2; }
+.tip .q { font: 500 11px var(--mono); color: var(--fg-2); margin-bottom: 4px; }
+.tip .row { display: grid; grid-template-columns: 14px auto 1fr; gap: 6px; align-items: center; }
+.tip .row b { font: 600 12.5px var(--mono); }
+.tip .row span:last-child { color: var(--fg-2); }
+.smalls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 760px) { .smalls { grid-template-columns: minmax(0, 1fr); } }
+.small h3 { font: 600 13.5px var(--sans); margin: 0 0 2px; }
+.small .sub { font-size: 12px; color: var(--fg-2); margin-bottom: 4px; }
+details { font-size: 13px; }
+summary { cursor: pointer; color: var(--fg-2); }
+details[open] summary { margin-bottom: 8px; }
+ol.qs { margin: 0; padding-left: 22px; display: grid; gap: 10px; max-width: 78ch; }
+ol.qs li::marker { font: 500 13px var(--mono); color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.stat { background: var(--panel); border-radius: 8px; padding: 10px 12px; display: grid; gap: 2px; }
+.stat b { font: 500 20px var(--mono); }
+.stat span { font-size: 12px; color: var(--fg-2); }
+.sgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px 16px; }
+.sgrid .small h3 { font-size: 13px; }
+.dumb .rowlab { fill: var(--fg); font: 12px var(--sans); }
+.dumb .val { fill: var(--fg-2); font: 11px var(--mono); }
+.keyrow { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--fg-2); align-items: center; }
+.keyrow svg { width: 12px; height: 12px; display: inline-block; vertical-align: -1px; margin-right: 6px; }
+@media (prefers-reduced-motion: no-preference) { .seg button { transition: background .12s; } }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Meeting brief &middot; Fri Nov 13, 4:15 pm ET &middot; Prof. Jason Schloetzer &middot; Tanush Appapogu, Advik Kashyap</div>
+  <h1>AI talk on S&amp;P 493 earnings calls: first full results</h1>
+  <p class="lede">{{N_CALLS}} calls from {{N_FIRMS}} firms, 2021 Q1 to 2026 Q2, measured with the same unchanged keyword filter as the Mag 7 study. All results are descriptive. Numbers as of {{RUN_DATE}}; every figure on this page is computed by <span class="num">sp493/analysis_full/brief_numbers.py</span>.</p>
+</header>
+
+<section>
+  <h2><span class="n">1</span>The share of AI sentences rose after ChatGPT, in tech and outside it</h2>
+  <div class="two">
+    <ul class="tight">
+      <li>Across the S&amp;P 493, {{SP_PRE}}% of call sentences were about AI before ChatGPT and {{SP_POST}}% after ({{SP_RATIO}}&times;; firm-bootstrap 95% CI for the change {{SP_CI}} points).</li>
+      <li>Tech firms (GICS Information Technology, {{N_TECH}} firms) went from {{TECH_PRE}}% to {{TECH_POST}}%. Everyone else went from {{NT_PRE}}% to {{NT_POST}}%.</li>
+      <li>On the core-term measure, which drops weak keywords like "model", the rise is about {{SP_CORE_RATIO}}-fold for the S&amp;P 493 and {{NT_CORE_RATIO}}-fold outside tech (section 5 explains why the two measures differ).</li>
+      <li>The Mag 7 started higher and rose further: {{M7_PRE}}% to {{M7_POST}}%.</li>
+    </ul>
+    <div class="tbl"><table id="t-prepost"><thead><tr><th>Group</th><th>Measure</th><th>Before</th><th>After</th><th>Change, pts (95% CI)</th><th>&times;</th></tr></thead><tbody></tbody></table>
+    <p class="note" style="margin-top:6px">Call-level average share of sentences flagged as AI. "All AI terms" counts core and weak keyword hits; "core terms" counts only sentences with a core term. Before/after splits at the call date, 30 Nov 2022 (Mag 7: at 2022 Q4). Mag 7: {{M7_CALLS}} calls from 2021 Q4 (Amazon's Whisper units excluded); no CI with seven firms.</p></div>
+  </div>
+  <div class="controls" role="group" aria-label="Chart options">
+    <div class="seg" id="seg-measure"><button type="button" data-v="ai_share" aria-pressed="true">All AI terms</button><button type="button" data-v="ai_core_share" aria-pressed="false">Core terms only</button></div>
+    <div class="seg" id="seg-scale"><button type="button" data-v="pct" aria-pressed="true">Share of sentences</button><button type="button" data-v="idx" aria-pressed="false">Multiple of pre-ChatGPT level</button></div>
+    <div class="legend" id="legend-main"></div>
+  </div>
+  <div class="chart" id="c-main"></div>
+  <details><summary>Show the numbers behind this chart</summary><div class="tbl"><table id="t-main"></table></div></details>
+</section>
+
+<section>
+  <h2><span class="n">2</span>By sector: AI talk rose in every sector, and tech is far ahead</h2>
+  <div class="two">
+    <ul class="tight">
+      <li>{{SECT_UP_ALL}} of {{SECT_N}} sectors talk about AI more after ChatGPT on the all-terms measure, and {{SECT_UP_CORE}} of {{SECT_N}} on core terms.</li>
+      <li>Information Technology is far ahead: {{IT_POST}}% of sentences after ChatGPT ({{IT_POST_CORE}}% on core terms). Next on core terms are {{CORE_2ND}} ({{CORE_2ND_V}}%) and {{CORE_3RD}} ({{CORE_3RD_V}}%).</li>
+      <li>Financials shows the "model" problem in one row: {{FIN_PRE}}% before ChatGPT on all terms, higher than tech's {{IT_PRE}}%, but only {{FIN_PRE_CORE}}% on core terms. Banks say "model" for credit and risk models. On core terms Financials rose to {{FIN_POST_CORE}}%.</li>
+      <li>{{LOW3}} talk about AI least (at most {{LOW3_MAX}}% after). Their core-term multiples look large only because they start near zero, so read the levels rather than the multiples.</li>
+    </ul>
+    <div style="display:grid;gap:10px;min-width:0">
+      <div class="controls">
+        <div class="seg" id="seg-sector"><button type="button" data-v="ai_share" aria-pressed="true">All AI terms</button><button type="button" data-v="ai_core_share" aria-pressed="false">Core terms only</button></div>
+        <div class="keyrow"><span><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="4.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.6"/></svg>Before ChatGPT</span><span><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5" fill="var(--ink-line)"/></svg>After</span></div>
+      </div>
+      <div class="chart dumb" id="c-dumbbell"></div>
+    </div>
+  </div>
+  <p class="note">Below, each sector by quarter, sorted the same way. Each small chart has its own vertical scale so the timing is visible in low-AI sectors; compare levels with the chart above. Every sector excludes the Mag 7 (Alphabet and Meta are Communication Services; Amazon and Tesla are Consumer Discretionary).</p>
+  <div class="sgrid" id="c-sector-grid"></div>
+  <details><summary>Show the numbers for each sector</summary><div class="tbl"><table id="t-sector"></table></div></details>
+</section>
+
+<section>
+  <h2><span class="n">3</span>The rise holds within each source, so it isn't the source mix</h2>
+  <p>The Motley Fool supplies most 2021 calls and almost none after 2024, while ROIC and MarketBeat (both Quartr text) fill later years. Splitting by source, each one shows the same jump at ChatGPT and the same late-2025 climb.</p>
+  <div class="smalls" id="c-smalls"></div>
+  <ul class="tight">
+    <li>Firm by firm: {{WF_TECH_UP}}% of tech firms and {{WF_NT_UP}}% of other firms have a higher AI share after ChatGPT than before. Comparing only calls from the same source for each firm: {{WF_TECH_SAME}}% and {{WF_NT_SAME}}%.</li>
+    <li>On the core-term measure, {{WF_NT_CORE_UP}}% of non-tech firms rose.</li>
+  </ul>
+  <p class="note">Quarters with fewer than 20 calls from a source are left out. The 45 machine transcripts we made from company recordings are too few to plot (before {{MACH_PRE}}%, after {{MACH_POST}}%).</p>
+</section>
+
+<section>
+  <h2><span class="n">4</span>Third-party transcripts give the same AI counts as the company's own text</h2>
+  <p>We fetched ROIC transcripts for {{AG_N}} calls that we also hold as the company's official transcript ({{AG_FIRMS}} firms, one call before ChatGPT and one after for each), and compared the two versions word by word and sentence by sentence.</p>
+  <div class="stats">
+    <div class="stat"><b>{{AG_SHARE_OFF}}% / {{AG_SHARE_ROIC}}%</b><span>average AI share, official / ROIC</span></div>
+    <div class="stat"><b>{{AG_FLAG}}%</b><span>of official AI sentences also flagged in ROIC</span></div>
+    <div class="stat"><b>{{AG_RECALL}}%</b><span>median share of official words found, in order, in ROIC</span></div>
+    <div class="stat"><b>{{AG_ABS}} pts</b><span>average per-call gap in AI share</span></div>
+  </div>
+  <div class="tbl"><table id="t-agree"><thead><tr><th>Comparison</th><th>Calls</th><th>Words matched (median)</th><th>AI sentences carried over</th><th>AI share, first / second</th></tr></thead><tbody></tbody></table></div>
+  <ul class="tight">
+    <li>The text is close but not word for word. Differences are editing choices: dropped "and", "so" and "um", "six" vs "6", operator boilerplate, MarketBeat timestamps. We found no paraphrasing.</li>
+    <li>Before ChatGPT the two versions average {{AG_PRE_OFF}}% vs {{AG_PRE_ROIC}}%; after, {{AG_POST_OFF}}% vs {{AG_POST_ROIC}}%. Source choice does not move the before/after change.</li>
+    <li>The five pairs with low word match trace to scrambled text in our own PDF extractions of official transcripts, not to third-party errors. Their AI counts still agree closely (for example 28 vs 27).</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">5</span>Strict vs core-only: the "model" problem</h2>
+  <div class="two">
+    <ul class="tight">
+      <li>Before ChatGPT, {{WEAK_PRE}}% of the sentences the filter calls AI matched only weak terms ({{WEAK_PRE_NT}}% outside tech). After, {{WEAK_POST}}%.</li>
+      <li>The bare word "model" alone accounts for {{MODEL_PRE}}% of the weak-only hits before ChatGPT. Outside tech it usually means a business or financial model.</li>
+      <li>So the strict measure has an inflated pre-ChatGPT baseline and understates the rise. That is why it shows {{SP_RATIO}}&times; while core-only shows {{SP_CORE_RATIO}}&times;.</li>
+      <li>The coder sample settles this: weak-only sentences are 30% of it, so we get the share of "model" hits that are really about AI, before and after, by source.</li>
+    </ul>
+    <div class="tbl"><table id="t-weak"><thead><tr><th>Weak term</th><th>Before</th><th>After</th></tr></thead><tbody></tbody></table>
+    <p class="note" style="margin-top:6px">Share of weak-only AI sentences that each term triggers.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">6</span>Coder sample: ready to send</h2>
+  <div class="two">
+    <ul class="tight">
+      <li>{{SAMPLE_N}} sentences from {{SAMPLE_FIRMS}} firms, stratified by period, source and filter tier, with at most 3 per firm in a cell. Weights let us scale results back to all 4.4 million sentences.</li>
+      <li>Coders see each sentence with one sentence of context either side. They don't see the date, the keyword that fired or the filter's verdict, and the IDs are opaque.</li>
+      <li>One column: about AI, yes / no / unclear. Tone is optional. The coding guide is two pages.</li>
+      <li>At about 10 seconds a sentence, that is roughly 2.5 hours per coder.</li>
+      <li>Scoring is ready and tested: Cohen's kappa, precision and recall by stratum, and Rogan–Gladen corrected before/after shares with bootstrap intervals.</li>
+    </ul>
+    <div class="tbl"><table id="t-sample"></table></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">7</span>Questions for Professor Schloetzer</h2>
+  <ol class="qs">
+    <li><b>Library databases.</b> {{GAP_N}} quarters have no free full transcript anywhere we can reach: CRH (7), AES (3), Kraft Heinz (2) and ten single quarters. Can Georgetown's library pull these from a licensed source? The list is attached to the email. (Our Nov 9 recheck found that Con Edison and T. Rowe Price's pre-2023 quarters had no calls, and that Vivmark's 13 are on ROIC under its old ticker EQR.)</li>
+    <li><b>Coding plan.</b> Should both coders do all {{SAMPLE_N}}, or should the undergraduate do all of them and you double-code a stratified subset for agreement? Keep the optional tone column?</li>
+    <li><b>Paper and media timing.</b> Should the corrected numbers from the coded sample be in the posted paper before the media team pitches? What date does the media team have in mind?</li>
+    <li><b>Claims.</b> We plan descriptive statements only ("AI talk on S&amp;P 500 calls rose about N-fold after ChatGPT"), with no claims that any firm is "AI washing". Is that the right line for the paper and the press?</li>
+    <li><b>Scope.</b> One paper covering the Mag 7 and the S&amp;P 493 together, or the S&amp;P 493 as its own piece?</li>
+  </ol>
+</section>
+</div>
+
+<div class="tip" id="tip" hidden></div>
+<script id="brief-data" type="application/json">__DATA__</script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById("brief-data").textContent);
+  const NS = "http://www.w3.org/2000/svg";
+  const GROUPS = [["Mag 7", "--s1"], ["S&P 493 tech", "--s2"], ["S&P 493 non-tech", "--s3"]];
+  const QUARTERS = [];
+  for (let y = 2021; y <= 2026; y++) for (let q = 1; q <= 4; q++) if (y < 2026 || q <= 2) QUARTERS.push(y + "Q" + q);
+  const PRE_LAST = QUARTERS.indexOf("2022Q3");
+  const fmt = (v, d = 2) => (v == null || isNaN(v)) ? "–" : v.toFixed(d);
+  const el = (tag, attrs = {}, parent) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+  const cell = (tr, text, tag = "td") => { const c = document.createElement(tag); c.textContent = text; tr.appendChild(c); return c; };
+  const tip = document.getElementById("tip");
+
+  function niceMax(v) {
+    const p = Math.pow(10, Math.floor(Math.log10(v)));
+    for (const m of [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) if (m * p >= v) return m * p;
+    return 10 * p;
+  }
+  function showTip(host, x, y, title, rows) {
+    tip.replaceChildren();
+    const h = document.createElement("div"); h.className = "q"; h.textContent = title; tip.appendChild(h);
+    rows.forEach(([color, val, name]) => {
+      const r = document.createElement("div"); r.className = "row";
+      const s = document.createElement("span"); s.className = "swatch"; s.style.background = color;
+      const b = document.createElement("b"); b.textContent = val;
+      const n = document.createElement("span"); n.textContent = name;
+      r.append(s, b, n); tip.appendChild(r);
+    });
+    tip.hidden = false;
+    const hb = host.getBoundingClientRect(), tw = tip.offsetWidth;
+    let left = hb.left + x + 14;
+    if (left + tw > document.documentElement.clientWidth - 8) left = Math.max(8, hb.left + x - tw - 14);
+    tip.style.left = (left + window.scrollX) + "px";
+    tip.style.top = (hb.top + window.scrollY + y) + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+
+  // ---------- main chart
+  const state = { measure: "ai_share", scale: "pct" };
+  function series(measure, scale) {
+    return GROUPS.map(([g, c]) => {
+      const pts = D.by_quarter.filter(r => r.group === g && r[measure] != null);
+      const pre = pts.filter(r => QUARTERS.indexOf(r.quarter) <= PRE_LAST);
+      const base = pre.reduce((a, r) => a + r[measure], 0) / pre.length;
+      return { g, c, pts: pts.map(r => ({ q: r.quarter, i: QUARTERS.indexOf(r.quarter), raw: r[measure], calls: r.calls,
+        v: scale === "idx" ? r[measure] / base : r[measure] })) };
+    });
+  }
+  function drawMain() {
+    const host = document.getElementById("c-main");
+    host.replaceChildren();
+    const W = 760, H = 300, m = { l: 46, r: 150, t: 14, b: 34 };
+    const S = series(state.measure, state.scale);
+    const vmax = niceMax(Math.max(...S.flatMap(s => s.pts.map(p => p.v))) * 1.05);
+    const x = i => m.l + (W - m.l - m.r) * i / (QUARTERS.length - 1);
+    const y = v => H - m.b - (H - m.t - m.b) * v / vmax;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
+      "aria-label": "AI share of earnings-call sentences by quarter for the Mag 7, S&P 493 tech and S&P 493 non-tech firms" }, host);
+    const ticks = 5;
+    for (let k = 0; k <= ticks; k++) {
+      const v = vmax * k / ticks;
+      el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), class: k ? "grid" : "axis" }, svg);
+      const t = el("text", { x: m.l - 6, y: y(v) + 3.5, "text-anchor": "end" }, svg);
+      t.textContent = state.scale === "idx" ? (v === 0 ? "0" : fmt(v, v < 10 ? 1 : 0) + "×") : fmt(v, vmax < 4 ? 1 : 0) + "%";
+    }
+    QUARTERS.forEach((q, i) => {
+      if (q.endsWith("Q1")) { const t = el("text", { x: x(i), y: H - m.b + 16, "text-anchor": "middle" }, svg); t.textContent = q.slice(0, 4); }
+    });
+    const ex = (x(PRE_LAST) + x(PRE_LAST + 1)) / 2;
+    el("line", { x1: ex, x2: ex, y1: m.t, y2: H - m.b, class: "event" }, svg);
+    const et = el("text", { x: ex + 5, y: m.t + 10 }, svg); et.textContent = "ChatGPT, 30 Nov 2022";
+    if (state.scale === "idx") { el("line", { x1: m.l, x2: W - m.r, y1: y(1), y2: y(1), class: "event" }, svg); }
+    const ends = [];
+    S.forEach(s => {
+      const col = getComputedStyle(document.documentElement).getPropertyValue(s.c).trim();
+      const d = s.pts.map((p, k) => (k ? "L" : "M") + x(p.i).toFixed(1) + "," + y(p.v).toFixed(1)).join("");
+      el("path", { d, fill: "none", stroke: col, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+      const last = s.pts[s.pts.length - 1];
+      el("circle", { cx: x(last.i), cy: y(last.v), r: 4, fill: col, stroke: "var(--bg)", "stroke-width": 2 }, svg);
+      ends.push({ y: y(last.v), s, last, col });
+    });
+    ends.sort((a, b) => a.y - b.y);
+    for (let k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 26) ends[k].y = ends[k - 1].y + 26;
+    ends.forEach(e => {
+      const t = el("text", { x: W - m.r + 10, y: e.y - 2, class: "lab" }, svg); t.textContent = e.s.g;
+      const v = el("text", { x: W - m.r + 10, y: e.y + 11 }, svg);
+      v.textContent = state.scale === "idx" ? fmt(e.last.v, 1) + "× in " + e.last.q : fmt(e.last.v) + "% in " + e.last.q;
+    });
+    const hair = el("line", { y1: m.t, y2: H - m.b, class: "hair", visibility: "hidden" }, svg);
+    const dots = S.map(s => el("circle", { r: 4, fill: getComputedStyle(document.documentElement).getPropertyValue(s.c).trim(), stroke: "var(--bg)", "stroke-width": 2, visibility: "hidden" }, svg));
+    const hit = el("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent", tabindex: 0 }, svg);
+    let cur = QUARTERS.length - 1;
+    function at(i) {
+      cur = Math.max(0, Math.min(QUARTERS.length - 1, i));
+      hair.setAttribute("x1", x(cur)); hair.setAttribute("x2", x(cur)); hair.setAttribute("visibility", "visible");
+      const rows = [];
+      S.forEach((s, k) => {
+        const p = s.pts.find(p => p.i === cur);
+        if (p) { dots[k].setAttribute("cx", x(cur)); dots[k].setAttribute("cy", y(p.v)); dots[k].setAttribute("visibility", "visible");
+          rows.push([dots[k].getAttribute("fill"), state.scale === "idx" ? fmt(p.v, 1) + "×" : fmt(p.v) + "%", s.g + " · " + p.calls + " calls"]); }
+        else dots[k].setAttribute("visibility", "hidden");
+      });
+      const r = host.getBoundingClientRect();
+      showTip(host, x(cur) / W * r.width, 8, QUARTERS[cur], rows);
+    }
+    hit.addEventListener("pointermove", ev => { const r = svg.getBoundingClientRect(); const px = (ev.clientX - r.left) / r.width * W;
+      at(Math.round((px - m.l) / (W - m.l - m.r) * (QUARTERS.length - 1))); });
+    hit.addEventListener("pointerleave", () => { hair.setAttribute("visibility", "hidden"); dots.forEach(d => d.setAttribute("visibility", "hidden")); hideTip(); });
+    hit.addEventListener("focus", () => at(cur));
+    hit.addEventListener("blur", () => { hideTip(); hair.setAttribute("visibility", "hidden"); });
+    hit.addEventListener("keydown", ev => { if (ev.key === "ArrowLeft") { at(cur - 1); ev.preventDefault(); } if (ev.key === "ArrowRight") { at(cur + 1); ev.preventDefault(); } });
+    // table view
+    const t = document.getElementById("t-main"); t.replaceChildren();
+    const hr = document.createElement("tr"); cell(hr, "Quarter", "th"); S.forEach(s => cell(hr, s.g, "th"));
+    const th = document.createElement("thead"); th.appendChild(hr); t.appendChild(th);
+    const tb = document.createElement("tbody"); t.appendChild(tb);
+    QUARTERS.forEach((q, i) => { const tr = document.createElement("tr"); cell(tr, q);
+      S.forEach(s => { const p = s.pts.find(p => p.i === i); cell(tr, p ? (state.scale === "idx" ? fmt(p.v, 2) + "×" : fmt(p.v) + "%") : "–"); }); tb.appendChild(tr); });
+  }
+  function legend() {
+    const L = document.getElementById("legend-main"); L.replaceChildren();
+    GROUPS.forEach(([g, c]) => { const s = document.createElement("span"); const k = document.createElement("i"); k.className = "swatch";
+      k.style.background = `var(${c})`; s.append(k, document.createTextNode(g)); L.appendChild(s); });
+  }
+  function wireSeg(id, key) {
+    document.querySelectorAll(`#${id} button`).forEach(b => b.addEventListener("click", () => {
+      state[key] = b.dataset.v;
+      document.querySelectorAll(`#${id} button`).forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+      drawMain();
+    }));
+  }
+
+  // ---------- small multiples by source
+  function drawSmalls() {
+    const host = document.getElementById("c-smalls"); host.replaceChildren();
+    const TIERS = [["official", "Company's own transcripts"], ["fool", "Motley Fool"], ["secondary", "ROIC, MarketBeat and other Quartr text"]];
+    const rows = D.by_quarter_tier.filter(r => r.calls >= 20);
+    const vmax = niceMax(Math.max(...rows.map(r => r.ai_share)) * 1.05);
+    TIERS.forEach(([tier, name]) => {
+      const pts = rows.filter(r => r.group === tier).map(r => ({ i: QUARTERS.indexOf(r.quarter), v: r.ai_share, q: r.quarter, calls: r.calls }));
+      const pp = D.within_source.find(r => r.subset === tier && r.measure === "ai_share");
+      const box = document.createElement("div"); box.className = "small chart";
+      const h = document.createElement("h3"); h.textContent = name;
+      const sub = document.createElement("div"); sub.className = "sub";
+      sub.textContent = pp ? `${fmt(pp.pre_pct)}% before, ${fmt(pp.post_pct)}% after · ${(pp.calls_pre + pp.calls_post).toLocaleString()} calls` : "";
+      box.append(h, sub); host.appendChild(box);
+      const W = 300, H = 170, m = { l: 34, r: 10, t: 8, b: 24 };
+      const x = i => m.l + (W - m.l - m.r) * i / (QUARTERS.length - 1);
+      const y = v => H - m.b - (H - m.t - m.b) * v / vmax;
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `AI share by quarter, ${name}` }, box);
+      for (let k = 0; k <= 4; k++) { const v = vmax * k / 4;
+        el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), class: k ? "grid" : "axis" }, svg);
+        const t = el("text", { x: m.l - 5, y: y(v) + 3.5, "text-anchor": "end" }, svg); t.textContent = fmt(v, 0) + "%"; }
+      ["2021Q1", "2023Q1", "2025Q1"].forEach(q => { const t = el("text", { x: x(QUARTERS.indexOf(q)), y: H - 6, "text-anchor": "middle" }, svg); t.textContent = q.slice(0, 4); });
+      const ex = (x(PRE_LAST) + x(PRE_LAST + 1)) / 2;
+      el("line", { x1: ex, x2: ex, y1: m.t, y2: H - m.b, class: "event" }, svg);
+      const ink = getComputedStyle(document.documentElement).getPropertyValue("--ink-line").trim();
+      el("path", { d: pts.map((p, k) => (k ? "L" : "M") + x(p.i).toFixed(1) + "," + y(p.v).toFixed(1)).join(""), fill: "none", stroke: ink, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+      const hair = el("line", { y1: m.t, y2: H - m.b, class: "hair", visibility: "hidden" }, svg);
+      const dot = el("circle", { r: 4, fill: ink, stroke: "var(--bg)", "stroke-width": 2, visibility: "hidden" }, svg);
+      const hit = el("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent" }, svg);
+      hit.addEventListener("pointermove", ev => {
+        const r = svg.getBoundingClientRect(); const px = (ev.clientX - r.left) / r.width * W;
+        const i = Math.round((px - m.l) / (W - m.l - m.r) * (QUARTERS.length - 1));
+        const p = pts.find(p => p.i === i); if (!p) { hideTip(); dot.setAttribute("visibility", "hidden"); return; }
+        hair.setAttribute("x1", x(i)); hair.setAttribute("x2", x(i)); hair.setAttribute("visibility", "visible");
+        dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(p.v)); dot.setAttribute("visibility", "visible");
+        showTip(svg, x(i) / W * r.width, 0, p.q, [[ink, fmt(p.v) + "%", p.calls + " calls"]]);
+      });
+      hit.addEventListener("pointerleave", () => { hideTip(); hair.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); });
+    });
+  }
+
+  // ---------- tables
+  function prepost() {
+    const tb = document.querySelector("#t-prepost tbody");
+    const order = [["Mag 7", "--s1"], ["S&P 493 tech", "--s2"], ["S&P 493 non-tech", "--s3"], ["S&P 493 all", null]];
+    order.forEach(([g, c]) => ["ai_share", "ai_core_share"].forEach((ms, k) => {
+      const r = D.pre_post.find(r => r.subset === g && r.measure === ms); if (!r) return;
+      const tr = document.createElement("tr");
+      const td = document.createElement("td");
+      if (k === 0) { td.className = "key"; if (c) { const s = document.createElement("i"); s.className = "swatch"; s.style.background = `var(${c})`; td.appendChild(s); }
+        td.appendChild(document.createTextNode(g)); }
+      tr.appendChild(td);
+      cell(tr, ms === "ai_share" ? "All AI terms" : "Core terms");
+      cell(tr, fmt(r.pre_pct) + "%"); cell(tr, fmt(r.post_pct) + "%");
+      cell(tr, "+" + fmt(r.diff_pp) + (r.ci_lo_pp != null ? ` (${fmt(r.ci_lo_pp)}–${fmt(r.ci_hi_pp)})` : ""));
+      cell(tr, fmt(r.ratio, 1));
+      tb.appendChild(tr);
+    }));
+  }
+  function agree() {
+    const tb = document.querySelector("#t-agree tbody");
+    const order = [["official vs ROIC (fetched)", "Company transcript vs ROIC (fetched for this test)"],
+                   ["official vs Fool Tier A", "Company transcript vs Motley Fool"],
+                   ["Fool Tier A vs Quartr site", "Motley Fool vs ROIC / MarketBeat"],
+                   ["official vs Fool Tier B (LLM layout)", "Company transcript vs Fool 2025 rewritten pages (not used)"]];
+    order.forEach(([k, name]) => {
+      const r = (D.agreement || []).find(r => r.pair_type === k); if (!r) return;
+      const tr = document.createElement("tr");
+      cell(tr, name); cell(tr, r.pairs);
+      cell(tr, fmt(100 * +r.median_word_recall, 0) + "%");
+      cell(tr, fmt(100 * +r.ai_sent_flagged, 0) + "% of " + (+r.ref_ai_sentences).toLocaleString());
+      cell(tr, fmt(+r.mean_ref_ai_share_pct) + "% / " + fmt(+r.mean_other_ai_share_pct) + "%");
+      tb.appendChild(tr);
+    });
+  }
+  function weak() {
+    const tb = document.querySelector("#t-weak tbody"); const W = D.weak_terms; if (!W) return;
+    const names = { "model (bare)": "model", "AI platform name": "AI platform names", "AI accelerator name": "AI chip names" };
+    const terms = [...new Set([...W.top_weak_terms_pre, ...W.top_weak_terms_post].map(t => t.term))].slice(0, 6);
+    terms.forEach(t => {
+      const a = W.top_weak_terms_pre.find(x => x.term === t), b = W.top_weak_terms_post.find(x => x.term === t);
+      const tr = document.createElement("tr"); cell(tr, names[t] || t);
+      cell(tr, a ? fmt(100 * a.share_of_weak, 0) + "%" : "–"); cell(tr, b ? fmt(100 * b.share_of_weak, 0) + "%" : "–"); tb.appendChild(tr);
+    });
+  }
+  function sample() {
+    const t = document.getElementById("t-sample"); const S = D.sample; if (!S) return;
+    const th = document.createElement("thead"); const hr = document.createElement("tr");
+    ["Filter tier", "Sentences", "Share"].forEach(h => cell(hr, h, "th")); th.appendChild(hr); t.appendChild(th);
+    const tb = document.createElement("tbody");
+    const lab = { core: "Core AI term", weak: "Weak term only", borderline: "Automation / infrastructure", none: "Not flagged" };
+    ["core", "weak", "borderline", "none"].forEach(k => { const tr = document.createElement("tr"); cell(tr, lab[k]);
+      cell(tr, S.by_filter_tier[k]); cell(tr, fmt(100 * S.by_filter_tier[k] / S.units, 0) + "%"); tb.appendChild(tr); });
+    const tr = document.createElement("tr"); cell(tr, "By source"); cell(tr, "");
+    cell(tr, ["official", "fool", "secondary", "machine"].map(s => ({ official: "official", fool: "Fool", secondary: "Quartr", machine: "machine" }[s] + " " + S.by_source[s])).join(" · "));
+    tb.appendChild(tr); t.appendChild(tb);
+  }
+
+
+  // ---------- sectors
+  const sstate = { measure: "ai_share" };
+  function sectorRows(ms) {
+    const rows = D.by_sector.filter(r => r.measure === ms);
+    return rows.sort((a, b) => b.post_pct - a.post_pct);
+  }
+  function drawDumbbell() {
+    const host = document.getElementById("c-dumbbell"); host.replaceChildren();
+    const rows = sectorRows(sstate.measure);
+    const W = 520, rh = 26, m = { l: 168, r: 92, t: 6, b: 26 }, H = m.t + m.b + rh * rows.length;
+    const vmax = niceMax(Math.max(...rows.map(r => r.post_pct), ...rows.map(r => r.pre_pct)) * 1.04);
+    const x = v => m.l + (W - m.l - m.r) * v / vmax;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "AI share before and after ChatGPT by sector" }, host);
+    for (let k = 0; k <= 4; k++) { const v = vmax * k / 4;
+      el("line", { x1: x(v), x2: x(v), y1: m.t, y2: H - m.b, class: k ? "grid" : "axis" }, svg);
+      const t = el("text", { x: x(v), y: H - m.b + 15, "text-anchor": "middle" }, svg); t.textContent = fmt(v, vmax < 2 ? 1 : 0) + "%"; }
+    const ink = getComputedStyle(document.documentElement).getPropertyValue("--ink-line").trim();
+    rows.forEach((r, i) => {
+      const cy = m.t + rh * i + rh / 2;
+      const lab = el("text", { x: m.l - 10, y: cy + 4, "text-anchor": "end", class: "rowlab" }, svg); lab.textContent = r.subset;
+      el("line", { x1: x(r.pre_pct), x2: x(r.post_pct), y1: cy, y2: cy, stroke: "var(--rule)", "stroke-width": 3, "stroke-linecap": "round" }, svg);
+      el("circle", { cx: x(r.pre_pct), cy, r: 4.5, fill: "var(--bg)", stroke: "var(--muted)", "stroke-width": 1.6 }, svg);
+      el("circle", { cx: x(r.post_pct), cy, r: 5, fill: ink, stroke: "var(--bg)", "stroke-width": 1.5 }, svg);
+      const v = el("text", { x: x(Math.max(r.post_pct, r.pre_pct)) + 9, y: cy + 4, class: "val" }, svg);
+      v.textContent = fmt(r.post_pct) + "%  ×" + fmt(r.ratio, 1);
+      const hit = el("rect", { x: 0, y: cy - rh / 2, width: W, height: rh, fill: "transparent" }, svg);
+      hit.addEventListener("pointermove", () => { const b = svg.getBoundingClientRect();
+        showTip(svg, x(r.post_pct) / W * b.width, (cy - rh / 2) / H * b.height + 18, r.subset + " · " + r.firms + " firms",
+          [["var(--muted)", fmt(r.pre_pct) + "%", "before · " + r.calls_pre + " calls"], [ink, fmt(r.post_pct) + "%", "after · " + r.calls_post + " calls"],
+           ["transparent", "+" + fmt(r.diff_pp) + " pts", "95% CI " + fmt(r.ci_lo_pp) + "–" + fmt(r.ci_hi_pp)]]); });
+      hit.addEventListener("pointerleave", hideTip);
+    });
+  }
+  function drawSectorGrid() {
+    const host = document.getElementById("c-sector-grid"); host.replaceChildren();
+    const ms = sstate.measure, ink = getComputedStyle(document.documentElement).getPropertyValue("--ink-line").trim();
+    sectorRows(ms).forEach(sr => {
+      const pts = D.by_quarter_sector.filter(r => r.group === sr.subset).map(r => ({ i: QUARTERS.indexOf(r.quarter), v: r[ms], q: r.quarter, calls: r.calls }));
+      const box = document.createElement("div"); box.className = "small chart";
+      const h = document.createElement("h3"); h.textContent = sr.subset;
+      const sub = document.createElement("div"); sub.className = "sub"; sub.textContent = `${fmt(sr.pre_pct)}% before, ${fmt(sr.post_pct)}% after`;
+      box.append(h, sub); host.appendChild(box);
+      const W = 240, H = 120, m = { l: 34, r: 8, t: 6, b: 20 };
+      const vmax = niceMax(Math.max(...pts.map(p => p.v)) * 1.05);
+      const x = i => m.l + (W - m.l - m.r) * i / (QUARTERS.length - 1);
+      const y = v => H - m.b - (H - m.t - m.b) * v / vmax;
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `AI share by quarter, ${sr.subset}` }, box);
+      [0, vmax / 2, vmax].forEach((v, k) => { el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), class: k ? "grid" : "axis" }, svg);
+        const t = el("text", { x: m.l - 4, y: y(v) + 3.5, "text-anchor": "end" }, svg); t.textContent = fmt(v, vmax < 1 ? 2 : 1) + "%"; });
+      ["2021Q1", "2023Q1", "2025Q1"].forEach(q => { const t = el("text", { x: x(QUARTERS.indexOf(q)), y: H - 5, "text-anchor": "middle" }, svg); t.textContent = q.slice(0, 4); });
+      const ex = (x(PRE_LAST) + x(PRE_LAST + 1)) / 2;
+      el("line", { x1: ex, x2: ex, y1: m.t, y2: H - m.b, class: "event" }, svg);
+      el("path", { d: pts.map((p, k) => (k ? "L" : "M") + x(p.i).toFixed(1) + "," + y(p.v).toFixed(1)).join(""), fill: "none", stroke: ink, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+      const hair = el("line", { y1: m.t, y2: H - m.b, class: "hair", visibility: "hidden" }, svg);
+      const dot = el("circle", { r: 4, fill: ink, stroke: "var(--bg)", "stroke-width": 2, visibility: "hidden" }, svg);
+      const hit = el("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent" }, svg);
+      hit.addEventListener("pointermove", ev => {
+        const r = svg.getBoundingClientRect(); const px = (ev.clientX - r.left) / r.width * W;
+        const i = Math.round((px - m.l) / (W - m.l - m.r) * (QUARTERS.length - 1)); const p = pts.find(p => p.i === i);
+        if (!p) { hideTip(); return; }
+        hair.setAttribute("x1", x(i)); hair.setAttribute("x2", x(i)); hair.setAttribute("visibility", "visible");
+        dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(p.v)); dot.setAttribute("visibility", "visible");
+        showTip(svg, x(i) / W * r.width, 0, sr.subset + " · " + p.q, [[ink, fmt(p.v) + "%", p.calls + " calls"]]);
+      });
+      hit.addEventListener("pointerleave", () => { hideTip(); hair.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); });
+    });
+  }
+  function sectorTable() {
+    const t = document.getElementById("t-sector"); t.replaceChildren();
+    const th = document.createElement("thead"); const hr = document.createElement("tr");
+    ["Sector", "Firms", "Calls", "All terms before", "after", "×", "Core before", "after", "×"].forEach(h => cell(hr, h, "th"));
+    th.appendChild(hr); t.appendChild(th); const tb = document.createElement("tbody");
+    sectorRows("ai_share").forEach(a => { const c = D.by_sector.find(r => r.subset === a.subset && r.measure === "ai_core_share");
+      const tr = document.createElement("tr"); cell(tr, a.subset); cell(tr, a.firms); cell(tr, (a.calls_pre + a.calls_post).toLocaleString());
+      cell(tr, fmt(a.pre_pct) + "%"); cell(tr, fmt(a.post_pct) + "%"); cell(tr, fmt(a.ratio, 1));
+      cell(tr, fmt(c.pre_pct) + "%"); cell(tr, fmt(c.post_pct) + "%"); cell(tr, fmt(c.ratio, 1)); tb.appendChild(tr); });
+    t.appendChild(tb);
+  }
+  document.querySelectorAll("#seg-sector button").forEach(b => b.addEventListener("click", () => {
+    sstate.measure = b.dataset.v;
+    document.querySelectorAll("#seg-sector button").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+    drawDumbbell(); drawSectorGrid();
+  }));
+  legend(); wireSeg("seg-measure", "measure"); wireSeg("seg-scale", "scale");
+  drawMain(); drawSmalls(); prepost(); agree(); weak(); sample(); drawDumbbell(); drawSectorGrid(); sectorTable();
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  const redraw = () => { drawMain(); drawSmalls(); drawDumbbell(); drawSectorGrid(); };
+  mq.addEventListener && mq.addEventListener("change", redraw);
+  new MutationObserver(redraw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+})();
+</script>
